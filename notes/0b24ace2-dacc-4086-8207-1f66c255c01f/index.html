@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>bpf · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>bpf</bdi> <span class="address">[0b24ace2]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="0b24ace2-dacc-4086-8207-1f66c255c01f">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">bpf</span> <a class="slug" href="/notes/0b24ace2-dacc-4086-8207-1f66c255c01f/" title="0B24ACE2-DACC-4086-8207-1F66C255C01F" aria-label="Permanent link to bpf">[0b24ace2]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" data-mention="e00fa741-9906-4793-bc95-ac454362d138" title="linux" dir="auto">linux</a></p>
 <ul>
 <li dir="auto">originally named for the packet filter, extended for a generic kernel execution engine</li>
@@ -79,33 +94,11 @@
 </ul>
 </div></section>
 
-<footer>
 
-
-
-<section id="filed" tabindex="-1">
-  <details class="outgoing" open>
-    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/1459c115-a9fc-4d4b-82dd-44c58ab54987/" dir="auto">Gregg - BFP Performance Tools</a></li></ul>
-  </details>
-</section>
-
-
-
-<section id="outgoing" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" dir="auto">linux</a></li></ul>
-  </details>
-</section>
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Topic index</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Topic index</h2></summary>
     <div class="toc-body">
     
     <div class="end-links">
@@ -118,6 +111,7 @@
     
     
     <section class="pairs" aria-label="Across topics">
+      
       <h3>Also filed under</h3>
       
       <details id="with-b296a87c-d41f-4992-9f1e-abf6896b69db">
@@ -141,5 +135,31 @@
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/1459c115-a9fc-4d4b-82dd-44c58ab54987/" dir="auto">Gregg - BFP Performance Tools</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" dir="auto">linux</a></li></ul>
+  </details>
+</section>
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

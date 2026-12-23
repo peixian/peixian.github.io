@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>emacs · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>emacs</bdi> <span class="address">[c6a0de9c]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="c6a0de9c-3e50-49c8-9073-69912962d29b">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">emacs</span> <a class="slug" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/" title="C6A0DE9C-3E50-49C8-9073-69912962D29B" aria-label="Permanent link to emacs">[c6a0de9c]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://github.com/syl20bnr/spacemacs/tree/master/layers/" title="https://github.com/syl20bnr/spacemacs/tree/master/layers/">github.com/syl20bnr/spacemacs/tree/master/layers/</a>%2Bcompletion/auto-completion</li>
@@ -107,61 +122,117 @@
 </div>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r5-section-1"><a class="link local" href="#r5-section-1" title="Tramp bastion:"><span class="taxon">1. </span><bdi>Tramp bastion:</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><a class="link local" href="#r5-section-2" title="Tramp sudo:"><span class="taxon">2. </span><bdi>Tramp sudo:</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><a class="link local" href="#r5-section-3" title="Optimizations"><span class="taxon">3. </span><bdi>Optimizations</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><a class="link local" href="#r5-section-4" title="Spacemacs export"><span class="taxon">4. </span><bdi>Spacemacs export</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 3</a>
+      <a href="#filed">Filed here 2</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      
+      <h3>Also filed under</h3>
+      
+      <details id="with-9675feba-a78e-4de1-83cf-e04d66c221af">
+        <summary><bdi>Soren - Taking Smart Notes</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-9675feba-a78e-4de1-83cf-e04d66c221af.a5b60132-60e3-41c5-bcc7-622f05aa203a" class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" dir="auto">org-mode</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/9675feba-a78e-4de1-83cf-e04d66c221af/">All of <bdi>Soren - Taking Smart Notes</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">3</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">3</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-cf577679-1813-4797-9a8c-4a20601b8f2f">
         
-        <div class="fold-label"><a class="link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/" dir="auto">erlang</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in erlang"></summary>
+        <a class="source-link link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/" title="erlang" aria-label="Open erlang"><bdi>erlang</bdi><span>[cf577679]</span></a>
+        
+        <details class="mention" data-section="r18-section-10">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>emacs</mark></span></span>
+            <span class="locator"><bdi>erlang</bdi> <span class="section-name">§ 9  emacs</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/#ref-c6a0de9c-3e50-49c8-9073-69912962d29b-1">
-              
-              <span class="locator">§ 9  emacs <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/#ref-c6a0de9c-3e50-49c8-9073-69912962d29b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-d83550dd-29a2-4fa2-b0e0-ab33853ebf58">
         
-        <div class="fold-label"><a class="link local" href="/notes/d83550dd-29a2-4fa2-b0e0-ab33853ebf58/" dir="auto">r</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in r"></summary>
+        <a class="source-link link local" href="/notes/d83550dd-29a2-4fa2-b0e0-ab33853ebf58/" title="r" aria-label="Open r"><bdi>r</bdi><span>[d83550dd]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>emacs</mark> integration with ess.r-project.org/Manual/ess.html#Activating-and-Loading-ESS</span></span>
+            <span class="locator"><bdi>r</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/d83550dd-29a2-4fa2-b0e0-ab33853ebf58/#ref-c6a0de9c-3e50-49c8-9073-69912962d29b-1">
-              <span class="excerpt" dir="auto"><mark>emacs</mark> integration with ess.r-project.org/Manual/ess.html#Activating-and-Loading-ESS</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/d83550dd-29a2-4fa2-b0e0-ab33853ebf58/#ref-c6a0de9c-3e50-49c8-9073-69912962d29b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-ccb1d7c2-7514-4350-a59e-cf2d523b4c63">
         
-        <div class="fold-label"><a class="link local" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/" dir="auto">zotero</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in zotero"></summary>
+        <a class="source-link link local" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/" title="zotero" aria-label="Open zotero"><bdi>zotero</bdi><span>[ccb1d7c2]</span></a>
+        
+        <details class="mention" data-section="r5-section-2">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>emacs</mark></span></span>
+            <span class="locator"><bdi>zotero</bdi> <span class="section-name">§ 2  emacs</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/#ref-c6a0de9c-3e50-49c8-9073-69912962d29b-1">
-              
-              <span class="locator">§ 2  emacs <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/#ref-c6a0de9c-3e50-49c8-9073-69912962d29b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -185,49 +256,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Tramp bastion:"><span class="taxon">1. </span><bdi>Tramp bastion:</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Tramp sudo:"><span class="taxon">2. </span><bdi>Tramp sudo:</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Optimizations"><span class="taxon">3. </span><bdi>Optimizations</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Spacemacs export"><span class="taxon">4. </span><bdi>Spacemacs export</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 3</a>
-      <a href="#filed">Filed here 2</a>
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    <section class="pairs" aria-label="Across topics">
-      <h3>Also filed under</h3>
-      
-      <details id="with-9675feba-a78e-4de1-83cf-e04d66c221af">
-        <summary><bdi>Soren - Taking Smart Notes</bdi><span class="relation-count">1</span></summary>
-        <ol>
-          <li><a id="with-9675feba-a78e-4de1-83cf-e04d66c221af.a5b60132-60e3-41c5-bcc7-622f05aa203a" class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" dir="auto">org-mode</a></li>
-        </ol>
-        <a class="link local topic" href="/notes/9675feba-a78e-4de1-83cf-e04d66c221af/">All of <bdi>Soren - Taking Smart Notes</bdi> →</a>
-      </details>
-      
-    </section>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

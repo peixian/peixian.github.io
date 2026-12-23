@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>cache · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>cache</bdi> <span class="address">[a4ebd239]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="a4ebd239-45cc-4915-aab3-704f534e1141">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">cache</span> <a class="slug" href="/notes/a4ebd239-45cc-4915-aab3-704f534e1141/" title="A4EBD239-45CC-4915-AAB3-704F534E1141" aria-label="Permanent link to cache">[a4ebd239]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://medium.com/vimeo-engineering-blog/video-metadata-caching-at-vimeo-a54b25f0b304" title="https://medium.com/vimeo-engineering-blog/video-metadata-caching-at-vimeo-a54b25f0b304">medium.com/vimeo-engineering-blog/video-metadata-caching-at-vimeo-a54b25f0b304</a></li>
@@ -122,6 +137,37 @@ I think the bulk of the problem here comes from the implication that the cache s
 However, all of this makes the assumption that we <strong>can&#39;t</strong> deploy fat, tall servers where your cache is co-located with your application. Obviously the Google paper does not attempt to address this point because it&#39;s not feasible for Google, but this type of co-location might be easier than you&#39;d expect. In the past I&#39;ve successfully run very tall servers co-located with <a class="link external" href="https://dbmx.net/kyototycoon/">Kyoto Tycoon</a> and communication over Unix sockets. We&#39;re not locked into the single small server model, the fat server model also solves the problems of network hops by removing it and solves the overreading problem by simply assuming that the costs of IPC communication is so low compared to the network hop that the extra data doesn&#39;t matter. While this design certainly won&#39;t work at large enough scale, I think it&#39;s actually fairly difficult to run into real world problems that scale further than this if you&#39;re not at FAANG scale.</p>
 </details></section><section class="block branch" id="r4-section-3"><details open=""><summary aria-label="3. Footnotes" data-title="Footnotes" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r4-section-1"><a class="link local" href="#r4-section-1" title="Semi-random eviction within Redis (prior to 6.0)"><span class="taxon">1. </span><bdi>Semi-random eviction within Redis (prior to 6.0)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-2"><a class="link local" href="#r4-section-2" title="Caching Blog Post"><span class="taxon">2. </span><bdi>Caching Blog Post</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-3"><a class="link local" href="#r4-section-3" title="Footnotes"><span class="taxon">3. </span><bdi>Footnotes</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
@@ -135,34 +181,8 @@ However, all of this makes the assumption that we <strong>can&#39;t</strong> dep
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Semi-random eviction within Redis (prior to 6.0)"><span class="taxon">1. </span><bdi>Semi-random eviction within Redis (prior to 6.0)</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Caching Blog Post"><span class="taxon">2. </span><bdi>Caching Blog Post</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="Footnotes"><span class="taxon">3. </span><bdi>Footnotes</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

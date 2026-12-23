@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>GFS (Google File System) · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    <a class="index-link parent-link" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/#r23-section-3" title="storage">« <bdi>storage</bdi></a>
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>GFS (Google File System)</bdi> <span class="address">[8725974f]</span>
+      <span id="running-section"></span>
+    </div>
     
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="8725974f-481e-4337-9b60-a06aa14c5e89">
+<div class="reading">
 <section class="block root-tree" data-taxon="section">
+
 <header class="document-header" tabindex="-1">
   <h1><span class="taxon">section</span><span dir="auto">GFS (Google File System)</span> <a class="slug" href="/notes/8725974f-481e-4337-9b60-a06aa14c5e89/" title="8725974F-481E-4337-9B60-A06AA14C5E89" aria-label="Permanent link to GFS (Google File System)">[8725974f]</a></h1>
   <div class="metadata">Part of <a class="link local" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/#r23-section-3">storage</a></div>
 </header>
+
 <div id="note"><ul>
 <li dir="auto">Single control plane, master, scared it wouldn&#39;t scale but it did</li>
 <li dir="auto">
@@ -183,88 +198,40 @@
 </ul>
 </details></section></div></section>
 
-<footer>
 
-
-<section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">2</span></h2>
-  
-    <ul class="references">
-      <li id="backlink-777f756c-ef76-4cee-b592-fb2de8f54ff6">
-        
-        <div class="fold-label"><a class="link local" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/" dir="auto">Chubby</a> <span class="index-context">in <bdi>paxos</bdi></span></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Chubby"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/#ref-8725974f-481e-4337-9b60-a06aa14c5e89-1">
-              <span class="excerpt" dir="auto">Used by <mark>GFS (Google File System)</mark> to appoint a manager server and stores small amounts of data</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-60e89de2-2826-4c7f-9df6-69a0c00f11a2">
-        
-        <div class="fold-label"><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in distributed systems"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/#ref-8725974f-481e-4337-9b60-a06aa14c5e89-1">
-              
-              <span class="locator">§ 9.1.1  GFS (Google File System) <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    </ul>
-  
-</section>
-
-
-
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Table of Contents</h2></summary>
     <div class="toc-body">
     
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r14-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-1" title="Locks"><span class="taxon">1. </span><bdi>Locks</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r14-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-2" title="Reading"><span class="taxon">2. </span><bdi>Reading</bdi></a></li>
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r14-section-1"><a class="link local" href="#r14-section-1" title="Locks"><span class="taxon">1. </span><bdi>Locks</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r14-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-3" title="Writing"><span class="taxon">3. </span><bdi>Writing</bdi></a></li>
+      <li class="toc-depth-0" data-target="r14-section-2"><a class="link local" href="#r14-section-2" title="Reading"><span class="taxon">2. </span><bdi>Reading</bdi></a></li>
     
-      <li class="toc-depth-1" data-target="r14-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-4" title="Writing Workflow"><span class="taxon">3.1. </span><bdi>Writing Workflow</bdi></a></li>
+      <li class="toc-depth-0" data-target="r14-section-3"><a class="link local" href="#r14-section-3" title="Writing"><span class="taxon">3. </span><bdi>Writing</bdi></a></li>
     
-      <li class="toc-depth-2" data-target="r14-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-5" title="Edge Cases on Writing"><span class="taxon">3.1.1. </span><bdi>Edge Cases on Writing</bdi></a></li>
+      <li class="toc-depth-1" data-target="r14-section-4"><a class="link local" href="#r14-section-4" title="Writing Workflow"><span class="taxon">3.1. </span><bdi>Writing Workflow</bdi></a></li>
     
-      <li class="toc-depth-2" data-target="r14-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-6" title="Control vs Data Flow"><span class="taxon">3.1.2. </span><bdi>Control vs Data Flow</bdi></a></li>
+      <li class="toc-depth-2" data-target="r14-section-5"><a class="link local" href="#r14-section-5" title="Edge Cases on Writing"><span class="taxon">3.1.1. </span><bdi>Edge Cases on Writing</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r14-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-7" title="Deletes"><span class="taxon">4. </span><bdi>Deletes</bdi></a></li>
+      <li class="toc-depth-2" data-target="r14-section-6"><a class="link local" href="#r14-section-6" title="Control vs Data Flow"><span class="taxon">3.1.2. </span><bdi>Control vs Data Flow</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r14-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-8" title="Consistency Model"><span class="taxon">5. </span><bdi>Consistency Model</bdi></a></li>
+      <li class="toc-depth-0" data-target="r14-section-7"><a class="link local" href="#r14-section-7" title="Deletes"><span class="taxon">4. </span><bdi>Deletes</bdi></a></li>
     
-      <li class="toc-depth-1" data-target="r14-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-9" title="Possible States after mutations"><span class="taxon">5.1. </span><bdi>Possible States after mutations</bdi></a></li>
+      <li class="toc-depth-0" data-target="r14-section-8"><a class="link local" href="#r14-section-8" title="Consistency Model"><span class="taxon">5. </span><bdi>Consistency Model</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r14-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-10" title="How to actually maintain consistency?"><span class="taxon">6. </span><bdi>How to actually maintain consistency?</bdi></a></li>
+      <li class="toc-depth-1" data-target="r14-section-9"><a class="link local" href="#r14-section-9" title="Possible States after mutations"><span class="taxon">5.1. </span><bdi>Possible States after mutations</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r14-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-11" title="Dealing with Data Inconsistencies"><span class="taxon">7. </span><bdi>Dealing with Data Inconsistencies</bdi></a></li>
+      <li class="toc-depth-0" data-target="r14-section-10"><a class="link local" href="#r14-section-10" title="How to actually maintain consistency?"><span class="taxon">6. </span><bdi>How to actually maintain consistency?</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r14-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-12" title="Metadata Consistency"><span class="taxon">8. </span><bdi>Metadata Consistency</bdi></a></li>
+      <li class="toc-depth-0" data-target="r14-section-11"><a class="link local" href="#r14-section-11" title="Dealing with Data Inconsistencies"><span class="taxon">7. </span><bdi>Dealing with Data Inconsistencies</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r14-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-13" title="Scalability"><span class="taxon">9. </span><bdi>Scalability</bdi></a></li>
+      <li class="toc-depth-0" data-target="r14-section-12"><a class="link local" href="#r14-section-12" title="Metadata Consistency"><span class="taxon">8. </span><bdi>Metadata Consistency</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-13"><a class="link local" href="#r14-section-13" title="Scalability"><span class="taxon">9. </span><bdi>Scalability</bdi></a></li>
     </ul>
     
     <div class="end-links">
@@ -274,10 +241,72 @@
       
       
     </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
     
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-777f756c-ef76-4cee-b592-fb2de8f54ff6">
+        
+        <a class="source-link link local" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/" title="Chubby" aria-label="Open Chubby"><bdi>Chubby</bdi><span>[777f756c]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Used by </span><span class="hit"><mark>GFS (Google File System)</mark> to appoint a manager server and stores small amounts of data</span></span>
+            <span class="locator"><bdi>Chubby</bdi> <span class="index-context">in <bdi>paxos</bdi></span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/#ref-8725974f-481e-4337-9b60-a06aa14c5e89-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-60e89de2-2826-4c7f-9df6-69a0c00f11a2">
+        
+        <a class="source-link link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" title="distributed systems" aria-label="Open distributed systems"><bdi>distributed systems</bdi><span>[60e89de2]</span></a>
+        
+        <details class="mention" data-section="r22-section-14">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>GFS (Google File System)</mark></span></span>
+            <span class="locator"><bdi>distributed systems</bdi> <span class="section-name">§ 9.1.1  GFS (Google File System)</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/#ref-8725974f-481e-4337-9b60-a06aa14c5e89-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

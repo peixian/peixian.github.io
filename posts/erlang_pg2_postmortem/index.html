@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>erlang pg2 postmortem · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>erlang pg2 postmortem</bdi> <span class="address">[b8213bb0]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="b8213bb0-5283-4343-83ce-3fd8ea785638">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">erlang pg2 postmortem</span> <a class="slug" href="/notes/b8213bb0-5283-4343-83ce-3fd8ea785638/" title="b8213bb0-5283-4343-83ce-3fd8ea785638" aria-label="Permanent link to erlang pg2 postmortem">[b8213bb0]</a></h1>
   
 </header>
+
 <div id="note"><ul>
 <li dir="auto"><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" data-mention="bf94e285-63e1-47ac-b228-2359842f79c7" title="drafts" id="ref-bf94e285-63e1-47ac-b228-2359842f79c7-1">drafts</a>, <a class="link local" href="/notes/c46dd1a4-ad17-4c2b-aa1b-e848250847ab/" data-mention="c46dd1a4-ad17-4c2b-aa1b-e848250847ab" title="postmortems and outages" id="ref-c46dd1a4-ad17-4c2b-aa1b-e848250847ab-1">postmortems and outages</a>, <a class="link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/" data-mention="cf577679-1813-4797-9a8c-4a20601b8f2f" title="erlang" id="ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">erlang</a>, <a class="link local" href="/notes/d669100c-6203-4458-a8f0-8a917513bb1e/" data-mention="d669100c-6203-4458-a8f0-8a917513bb1e" title="elixir" id="ref-d669100c-6203-4458-a8f0-8a917513bb1e-1">elixir</a></li>
 </ul>
@@ -177,6 +192,55 @@ For others who are planning on attempting to scale Erlang clusters, these additi
 </div>
 </div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r13-section-1"><a class="link local" href="#r13-section-1" title="Timeline of Events"><span class="taxon">1. </span><bdi>Timeline of Events</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-2"><a class="link local" href="#r13-section-2" title="Symptoms and Root Cause"><span class="taxon">2. </span><bdi>Symptoms and Root Cause</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-3"><a class="link local" href="#r13-section-3" title="Erlang Configuration"><span class="taxon">2.1. </span><bdi>Erlang Configuration</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-4"><a class="link local" href="#r13-section-4" title="Kubernetes Configuration"><span class="taxon">2.2. </span><bdi>Kubernetes Configuration</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-5"><a class="link local" href="#r13-section-5" title="The Issue"><span class="taxon">2.3. </span><bdi>The Issue</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-6"><a class="link local" href="#r13-section-6" title="Diagnosis"><span class="taxon">3. </span><bdi>Diagnosis</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-7"><a class="link local" href="#r13-section-7" title="Resolution"><span class="taxon">4. </span><bdi>Resolution</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-8"><a class="link local" href="#r13-section-8" title="What I Learned"><span class="taxon">5. </span><bdi>What I Learned</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-9"><a class="link local" href="#r13-section-9" title="Distillery does not have easy logs for startup"><span class="taxon">5.1. </span><bdi>Distillery does not have easy logs for startup</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-10"><a class="link local" href="#r13-section-10" title="gdb and strace don&#39;t work on the BEAM VM!"><span class="taxon">5.2. </span><bdi>gdb and strace don&#39;t work on the BEAM VM!</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-11"><a class="link local" href="#r13-section-11" title="150-170 nodes is likely the upper limit for full mesh Erlang."><span class="taxon">5.3. </span><bdi>150-170 nodes is likely the upper limit for full mesh Erlang.</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-12"><a class="link local" href="#r13-section-12" title="Footnotes"><span class="taxon">6. </span><bdi>Footnotes</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
@@ -190,52 +254,8 @@ For others who are planning on attempting to scale Erlang clusters, these additi
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r13-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-1" title="Timeline of Events"><span class="taxon">1. </span><bdi>Timeline of Events</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r13-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-2" title="Symptoms and Root Cause"><span class="taxon">2. </span><bdi>Symptoms and Root Cause</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r13-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-3" title="Erlang Configuration"><span class="taxon">2.1. </span><bdi>Erlang Configuration</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r13-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-4" title="Kubernetes Configuration"><span class="taxon">2.2. </span><bdi>Kubernetes Configuration</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r13-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-5" title="The Issue"><span class="taxon">2.3. </span><bdi>The Issue</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r13-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-6" title="Diagnosis"><span class="taxon">3. </span><bdi>Diagnosis</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r13-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-7" title="Resolution"><span class="taxon">4. </span><bdi>Resolution</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r13-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-8" title="What I Learned"><span class="taxon">5. </span><bdi>What I Learned</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r13-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-9" title="Distillery does not have easy logs for startup"><span class="taxon">5.1. </span><bdi>Distillery does not have easy logs for startup</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r13-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-10" title="gdb and strace don&#39;t work on the BEAM VM!"><span class="taxon">5.2. </span><bdi>gdb and strace don&#39;t work on the BEAM VM!</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r13-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-11" title="150-170 nodes is likely the upper limit for full mesh Erlang."><span class="taxon">5.3. </span><bdi>150-170 nodes is likely the upper limit for full mesh Erlang.</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r13-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-12" title="Footnotes"><span class="taxon">6. </span><bdi>Footnotes</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

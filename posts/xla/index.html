@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>xla · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>xla</bdi> <span class="address">[3f5ae773]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,38 +76,52 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="3f5ae773-68d3-4719-99b9-f0bd6d20c668">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">xla</span> <a class="slug" href="/notes/3f5ae773-68d3-4719-99b9-f0bd6d20c668/" title="3F5AE773-68D3-4719-99B9-F0BD6D20C668" aria-label="Permanent link to xla">[3f5ae773]</a></h1>
   
 </header>
+
 <div id="note"><ul>
 <li dir="auto"><a class="link local" href="/notes/dfa9e03b-c9ea-474b-b8e0-9923154b91ff/" data-mention="dfa9e03b-c9ea-474b-b8e0-9923154b91ff" title="tensorflow" id="ref-dfa9e03b-c9ea-474b-b8e0-9923154b91ff-1">tensorflow</a></li>
 <li dir="auto">runtime language for tensorflow</li>
 </ul>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-cfd84d3b-2259-49bb-9a81-b9ba4fa2c059">
         
-        <div class="fold-label"><a class="link local" href="/notes/cfd84d3b-2259-49bb-9a81-b9ba4fa2c059/" dir="auto">Levien: Towards GPGPU JSON parsing</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Levien: Towards GPGPU JSON parsing"></summary>
+        <a class="source-link link local" href="/notes/cfd84d3b-2259-49bb-9a81-b9ba4fa2c059/" title="Levien: Towards GPGPU JSON parsing" aria-label="Open Levien: Towards GPGPU JSON parsing"><bdi>Levien: Towards GPGPU JSON parsing</bdi><span>[cfd84d3b]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>uses scatter gather semantics (</span><span class="hit"><mark>xla</mark>) to scan, scatter/gather, and sort json texts over gpu&#39;s</span></span>
+            <span class="locator"><bdi>Levien: Towards GPGPU JSON parsing</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/cfd84d3b-2259-49bb-9a81-b9ba4fa2c059/#ref-3f5ae773-68d3-4719-99b9-f0bd6d20c668-1">
-              <span class="excerpt" dir="auto">uses scatter gather semantics (<mark>xla</mark>) to scan, scatter/gather, and sort json texts over gpu&#39;s</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/cfd84d3b-2259-49bb-9a81-b9ba4fa2c059/#ref-3f5ae773-68d3-4719-99b9-f0bd6d20c668-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -112,8 +138,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

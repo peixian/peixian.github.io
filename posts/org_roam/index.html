@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>org-roam · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>org-roam</bdi> <span class="address">[07b6b671]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="07b6b671-af53-4af5-bcdf-468f5fe7489a">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">org-roam</span> <a class="slug" href="/notes/07b6b671-af53-4af5-bcdf-468f5fe7489a/" title="07B6B671-AF53-4AF5-BCDF-468F5FE7489A" aria-label="Permanent link to org-roam">[07b6b671]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" data-mention="a5b60132-60e3-41c5-bcc7-622f05aa203a" title="org-mode" dir="auto">org-mode</a></p>
 <section class="block branch" id="r7-section-1"><details open=""><summary aria-label="1. Org-Download" data-title="Org-Download" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Org-Download</span></h2></header></summary><ul>
 <li dir="auto"><a class="link external bare-url" href="https://github.com/syl20bnr/spacemacs/issues/8479" title="https://github.com/syl20bnr/spacemacs/issues/8479">github.com/syl20bnr/spacemacs/issues/8479</a></li>
@@ -155,71 +170,26 @@ Sync on Dropbox, does it work better with task tracking? </p>
 </div>
 </details></section></div></section>
 
-<footer>
 
-
-<section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
-  
-    <ul class="references">
-      <li id="backlink-9f4eeeca-bc29-451f-be03-45285ededead">
-        
-        <div class="fold-label"><a class="link local" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/" dir="auto">logseq</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in logseq"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/#ref-07b6b671-af53-4af5-bcdf-468f5fe7489a-1">
-              <span class="excerpt" dir="auto">notes graph, <mark>org-roam</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    </ul>
-  
-</section>
-
-
-<section id="filed" tabindex="-1">
-  <details class="outgoing" open>
-    <summary><h2>Filed here <span class="relation-count">3</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/16466be0-9783-491e-8e46-92c98d3b7494/" dir="auto">community detection with org-roam library</a></li><li><a class="link local" href="/notes/830dfeed-14b1-45e2-83e6-b62dc1f66505/" dir="auto">roam themes</a></li><li><a class="link local" href="/notes/8f7b5c35-82dc-43b7-b461-0ebe01e9e3a7/" dir="auto">stats from org roam</a></li></ul>
-  </details>
-</section>
-
-
-
-<section id="outgoing" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" dir="auto">org-mode</a></li></ul>
-  </details>
-</section>
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Table of Contents</h2></summary>
     <div class="toc-body">
     
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Org-Download"><span class="taxon">1. </span><bdi>Org-Download</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Graphs"><span class="taxon">2. </span><bdi>Graphs</bdi></a></li>
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r7-section-1"><a class="link local" href="#r7-section-1" title="Org-Download"><span class="taxon">1. </span><bdi>Org-Download</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Org-roam-bibtex"><span class="taxon">3. </span><bdi>Org-roam-bibtex</bdi></a></li>
+      <li class="toc-depth-0" data-target="r7-section-2"><a class="link local" href="#r7-section-2" title="Graphs"><span class="taxon">2. </span><bdi>Graphs</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Org-roam-v2"><span class="taxon">4. </span><bdi>Org-roam-v2</bdi></a></li>
+      <li class="toc-depth-0" data-target="r7-section-3"><a class="link local" href="#r7-section-3" title="Org-roam-bibtex"><span class="taxon">3. </span><bdi>Org-roam-bibtex</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Org-roam mobile with Plainorg"><span class="taxon">5. </span><bdi>Org-roam mobile with Plainorg</bdi></a></li>
+      <li class="toc-depth-0" data-target="r7-section-4"><a class="link local" href="#r7-section-4" title="Org-roam-v2"><span class="taxon">4. </span><bdi>Org-roam-v2</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Org-roam export"><span class="taxon">6. </span><bdi>Org-roam export</bdi></a></li>
+      <li class="toc-depth-0" data-target="r7-section-5"><a class="link local" href="#r7-section-5" title="Org-roam mobile with Plainorg"><span class="taxon">5. </span><bdi>Org-roam mobile with Plainorg</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-6"><a class="link local" href="#r7-section-6" title="Org-roam export"><span class="taxon">6. </span><bdi>Org-roam export</bdi></a></li>
     </ul>
     
     <div class="end-links">
@@ -229,9 +199,10 @@ Sync on Dropbox, does it work better with task tracking? </p>
       
       <a href="#outgoing">Links from this note</a>
     </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
     
     <section class="pairs" aria-label="Across topics">
+      
       <h3>Also filed under</h3>
       
       <details id="with-6327b337-4ecf-499f-853a-9d94f8650975">
@@ -263,5 +234,64 @@ Sync on Dropbox, does it work better with task tracking? </p>
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-9f4eeeca-bc29-451f-be03-45285ededead">
+        
+        <a class="source-link link local" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/" title="logseq" aria-label="Open logseq"><bdi>logseq</bdi><span>[9f4eeeca]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>notes graph, </span><span class="hit"><mark>org-roam</mark></span></span>
+            <span class="locator"><bdi>logseq</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/#ref-07b6b671-af53-4af5-bcdf-468f5fe7489a-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/16466be0-9783-491e-8e46-92c98d3b7494/" dir="auto">community detection with org-roam library</a></li><li><a class="link local" href="/notes/830dfeed-14b1-45e2-83e6-b62dc1f66505/" dir="auto">roam themes</a></li><li><a class="link local" href="/notes/8f7b5c35-82dc-43b7-b461-0ebe01e9e3a7/" dir="auto">stats from org roam</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" dir="auto">org-mode</a></li></ul>
+  </details>
+</section>
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

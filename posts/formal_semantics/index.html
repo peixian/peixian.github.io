@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>formal semantics · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>formal semantics</bdi> <span class="address">[dcf8d543]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="dcf8d543-265e-4077-9437-9c449ba6036d">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">formal semantics</span> <a class="slug" href="/notes/dcf8d543-265e-4077-9437-9c449ba6036d/" title="DCF8D543-265E-4077-9437-9C449BA6036D" aria-label="Permanent link to formal semantics">[dcf8d543]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Computational Semantics" data-title="Computational Semantics" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Computational Semantics</span></h2></header></summary><ul>
 <li dir="auto">how do we represent meanings of words and sentences</li>
@@ -89,80 +104,18 @@
 </ul>
 </details></section></div></section>
 
-<footer>
 
-
-<section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">2</span></h2>
-  
-    <ul class="references">
-      <li id="backlink-f4327cdc-2afe-46ba-a229-6a97f7ac9c13">
-        
-        <div class="fold-label"><a class="link local" href="/notes/f4327cdc-2afe-46ba-a229-6a97f7ac9c13/" dir="auto">ling 1012 lecture 1 - introduction and scope</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in ling 1012 lecture 1 - introduction and scope"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/f4327cdc-2afe-46ba-a229-6a97f7ac9c13/#ref-dcf8d543-265e-4077-9437-9c449ba6036d-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-0a290153-c654-42ba-8716-91506ce27f81">
-        
-        <div class="fold-label"><a class="link local" href="/notes/0a290153-c654-42ba-8716-91506ce27f81/" dir="auto">MU puzzle</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in MU puzzle"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/0a290153-c654-42ba-8716-91506ce27f81/#ref-dcf8d543-265e-4077-9437-9c449ba6036d-1">
-              <span class="excerpt" dir="auto">Unsolvable puzzle by holfstadr, meant as an example of a <mark>formal semantics</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    </ul>
-  
-</section>
-
-
-<section id="filed" tabindex="-1">
-  <details class="outgoing" open>
-    <summary><h2>Filed here <span class="relation-count">4</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/044fcf29-8bbd-4278-bd05-439c13caadb8/" dir="auto">Coppercock - Invitation into Formal Semantics</a></li><li><a class="link local" href="/notes/3dfb8ed4-b97f-4e08-a253-82c6f02bd325/" dir="auto">lambda calculus</a></li><li><a class="link local" href="/notes/47812306-4d95-489c-a697-e2535f50308c/" dir="auto">notation as a tool of thought</a></li><li><a class="link local" href="/notes/990fa6fd-ebe6-4ec0-b088-85ab47b197d2/" dir="auto">zeno&#39;s paradoxes</a></li></ul>
-  </details>
-</section>
-
-
-
-<section id="outgoing" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/a475182b-c7b6-441c-8d92-4c6704a9b54f/" dir="auto">computational syntax</a></li><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li></ul>
-  </details>
-</section>
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Table of Contents</h2></summary>
     <div class="toc-body">
     
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Computational Semantics"><span class="taxon">1. </span><bdi>Computational Semantics</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Property based testing"><span class="taxon">2. </span><bdi>Property based testing</bdi></a></li>
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r3-section-1"><a class="link local" href="#r3-section-1" title="Computational Semantics"><span class="taxon">1. </span><bdi>Computational Semantics</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><a class="link local" href="#r3-section-2" title="Property based testing"><span class="taxon">2. </span><bdi>Property based testing</bdi></a></li>
     </ul>
     
     <div class="end-links">
@@ -172,9 +125,10 @@
       
       <a href="#outgoing">Links from this note</a>
     </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
     
     <section class="pairs" aria-label="Across topics">
+      
       <h3>Also filed under</h3>
       
       <details id="with-b296a87c-d41f-4992-9f1e-abf6896b69db">
@@ -214,5 +168,81 @@
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-f4327cdc-2afe-46ba-a229-6a97f7ac9c13">
+        
+        <a class="source-link link local" href="/notes/f4327cdc-2afe-46ba-a229-6a97f7ac9c13/" title="ling 1012 lecture 1 - introduction and scope" aria-label="Open ling 1012 lecture 1 - introduction and scope"><bdi>ling 1012 lecture 1 - introduction and scope</bdi><span>[f4327cdc]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>formal semantics</mark></span></span>
+            <span class="locator"><bdi>ling 1012 lecture 1 - introduction and scope</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/f4327cdc-2afe-46ba-a229-6a97f7ac9c13/#ref-dcf8d543-265e-4077-9437-9c449ba6036d-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-0a290153-c654-42ba-8716-91506ce27f81">
+        
+        <a class="source-link link local" href="/notes/0a290153-c654-42ba-8716-91506ce27f81/" title="MU puzzle" aria-label="Open MU puzzle"><bdi>MU puzzle</bdi><span>[0a290153]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Unsolvable puzzle by holfstadr, meant as an example of a </span><span class="hit"><mark>formal semantics</mark></span></span>
+            <span class="locator"><bdi>MU puzzle</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/0a290153-c654-42ba-8716-91506ce27f81/#ref-dcf8d543-265e-4077-9437-9c449ba6036d-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/044fcf29-8bbd-4278-bd05-439c13caadb8/" dir="auto">Coppercock - Invitation into Formal Semantics</a></li><li><a class="link local" href="/notes/3dfb8ed4-b97f-4e08-a253-82c6f02bd325/" dir="auto">lambda calculus</a></li><li><a class="link local" href="/notes/47812306-4d95-489c-a697-e2535f50308c/" dir="auto">notation as a tool of thought</a></li><li><a class="link local" href="/notes/990fa6fd-ebe6-4ec0-b088-85ab47b197d2/" dir="auto">zeno&#39;s paradoxes</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a475182b-c7b6-441c-8d92-4c6704a9b54f/" dir="auto">computational syntax</a></li><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li></ul>
+  </details>
+</section>
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

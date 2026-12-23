@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>android · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>android</bdi> <span class="address">[e8bfec75]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,36 +76,50 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="e8bfec75-3dcc-449a-b545-8058d7367c4f">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">android</span> <a class="slug" href="/notes/e8bfec75-3dcc-449a-b545-8058d7367c4f/" title="E8BFEC75-3DCC-449A-B545-8058D7367C4F" aria-label="Permanent link to android">[e8bfec75]</a></h1>
   
 </header>
+
 <div id="note"><p dir="auto">
 <a class="link local" href="/notes/b05008d3-364d-4c69-ae50-798ad2860551/" data-mention="b05008d3-364d-4c69-ae50-798ad2860551" title="operating systems" id="ref-b05008d3-364d-4c69-ae50-798ad2860551-1">operating systems</a></p>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-e8c52845-9e1f-41da-b196-af6faf4ca6ef">
         
-        <div class="fold-label"><a class="link local" href="/notes/e8c52845-9e1f-41da-b196-af6faf4ca6ef/" dir="auto">Sanitizers</a> <span class="index-context">in <bdi>cpp</bdi></span></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Sanitizers"></summary>
+        <a class="source-link link local" href="/notes/e8c52845-9e1f-41da-b196-af6faf4ca6ef/" title="Sanitizers" aria-label="Open Sanitizers"><bdi>Sanitizers</bdi><span>[e8c52845]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>llvm.org/docs/ScudoHardenedAllocator.html allocators for </span><span class="hit"><mark>android</mark> that is memory hardened</span></span>
+            <span class="locator"><bdi>Sanitizers</bdi> <span class="index-context">in <bdi>cpp</bdi></span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/e8c52845-9e1f-41da-b196-af6faf4ca6ef/#ref-e8bfec75-3dcc-449a-b545-8058d7367c4f-1">
-              <span class="excerpt" dir="auto">llvm.org/docs/ScudoHardenedAllocator.html allocators for <mark>android</mark> that is memory hardened</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/e8c52845-9e1f-41da-b196-af6faf4ca6ef/#ref-e8bfec75-3dcc-449a-b545-8058d7367c4f-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -110,8 +136,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>llvm · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>llvm</bdi> <span class="address">[94e90fc3]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="94e90fc3-d8dc-4922-be57-0e2a3a9328f3">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">llvm</span> <a class="slug" href="/notes/94e90fc3-d8dc-4922-be57-0e2a3a9328f3/" title="94E90FC3-D8DC-4922-BE57-0E2A3A9328F3" aria-label="Permanent link to llvm">[94e90fc3]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/5b3fa555-7c9b-47b1-a463-983a682072fc/" data-mention="5b3fa555-7c9b-47b1-a463-983a682072fc" title="compilers" dir="auto">compilers</a></p>
 <ul>
 <li dir="auto">Issues: <a class="link external bare-url" href="https://www.npopov.com/2026/01/11/LLVM-The-bad-parts.html" title="https://www.npopov.com/2026/01/11/LLVM-The-bad-parts.html">www.npopov.com/2026/01/11/LLVM-The-bad-parts.html</a></li>
@@ -80,27 +95,63 @@
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r2-section-1"><a class="link local" href="#r2-section-1" title="LLVM Machine Code Project"><span class="taxon">1. </span><bdi>LLVM Machine Code Project</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-dfea4efc-0dd7-4fef-8ea9-81fdd88abf63">
         
-        <div class="fold-label"><a class="link local" href="/notes/dfea4efc-0dd7-4fef-8ea9-81fdd88abf63/" dir="auto">how jit compilers are implemented and fast: pypy, luajit, graal, and more</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in how jit compilers are implemented and fast: pypy, luajit, graal, and more"></summary>
+        <a class="source-link link local" href="/notes/dfea4efc-0dd7-4fef-8ea9-81fdd88abf63/" title="how jit compilers are implemented and fast: pypy, luajit, graal, and more" aria-label="Open how jit compilers are implemented and fast: pypy, luajit, graal, and more"><bdi>how jit compilers are implemented and fast: pypy, luajit, graal, and more</bdi><span>[dfea4efc]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>llvm</mark> bitcode can be seen</span></span>
+            <span class="locator"><bdi>how jit compilers are implemented and fast: pypy, luajit, graal, and more</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/dfea4efc-0dd7-4fef-8ea9-81fdd88abf63/#ref-94e90fc3-d8dc-4922-be57-0e2a3a9328f3-1">
-              <span class="excerpt" dir="auto"><mark>llvm</mark> bitcode can be seen</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/dfea4efc-0dd7-4fef-8ea9-81fdd88abf63/#ref-94e90fc3-d8dc-4922-be57-0e2a3a9328f3-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -117,30 +168,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="LLVM Machine Code Project"><span class="taxon">1. </span><bdi>LLVM Machine Code Project</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 1</a>
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

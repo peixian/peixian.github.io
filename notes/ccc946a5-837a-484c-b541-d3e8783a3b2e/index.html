@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>DPO (direct preference optimization) · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    <a class="index-link parent-link" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/#r10-section-6" title="ml">« <bdi>ml</bdi></a>
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>DPO (direct preference optimization)</bdi> <span class="address">[ccc946a5]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="ccc946a5-837a-484c-b541-d3e8783a3b2e">
+<div class="reading">
 <section class="block root-tree" data-taxon="section">
+
 <header class="document-header" tabindex="-1">
   <h1><span class="taxon">section</span><span dir="auto">DPO (direct preference optimization)</span> <a class="slug" href="/notes/ccc946a5-837a-484c-b541-d3e8783a3b2e/" title="CCC946A5-837A-484C-B541-D3E8783A3B2E" aria-label="Permanent link to DPO (direct preference optimization)">[ccc946a5]</a></h1>
   <div class="metadata">Part of <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/#r10-section-6">ml</a></div>
 </header>
+
 <div id="note"><ul>
 <li dir="auto">Rafailov, Rafael, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, and Chelsea Finn. “Direct Preference Optimization: Your Language Model Is Secretly a Reward Model.” arXiv:2305.18290. Preprint, arXiv, July 29, 2024. <a class="link external bare-url" href="https://doi.org/10.48550/arXiv.2305.18290" title="https://doi.org/10.48550/arXiv.2305.18290">doi.org/10.48550/arXiv.2305.18290</a>. - <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" id="ref-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb-1">papers</a></li>
 <li dir="auto">Used generally now, llama 4 was done with a combination of online RL (where we have ground truths) and then DPO</li>
@@ -137,6 +152,8 @@ The per-example weight curbs the naive “push ratios” failure mode observed w
 </ul>
 </div></section>
 
+
+</div>
 <footer>
 
 
@@ -150,8 +167,8 @@ The per-example weight curbs the naive “push ratios” failure mode observed w
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

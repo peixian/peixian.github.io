@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>java · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>java</bdi> <span class="address">[0e4e6abb]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">java</span> <a class="slug" href="/notes/0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0/" title="0E4E6ABB-2CD6-4D9E-9E8F-2B2B1500B2F0" aria-label="Permanent link to java">[0e4e6abb]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <section class="block branch" id="r5-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title"><a class="link local" href="/notes/536a2e92-a8df-4c50-acfc-144169fca6b5/" data-mention="536a2e92-a8df-4c50-acfc-144169fca6b5" title="tail call optimization" id="ref-536a2e92-a8df-4c50-acfc-144169fca6b5-1">tail call optimization</a></span></h2></header><details open=""><summary aria-label="1. tail call optimization" data-title="tail call optimization" data-number="1"></summary><ul>
 <li dir="auto"><a class="link external bare-url" href="https://github.com/Sipkab/jvm-tail-recursion" title="https://github.com/Sipkab/jvm-tail-recursion">github.com/Sipkab/jvm-tail-recursion</a></li>
@@ -82,44 +97,86 @@
 </ul>
 </details></section><section class="block branch" id="r5-section-4"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title"><a class="link external bare-url" href="https://stopjava.com/" title="https://stopjava.com/">stopjava.com/</a></span></h2></header><details open=""><summary aria-label="4. https://stopjava.com/" data-title="https://stopjava.com/" data-number="4"></summary></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r5-section-1"><a class="link local" href="#r5-section-1" title="tail call optimization"><span class="taxon">1. </span><bdi>tail call optimization</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><a class="link local" href="#r5-section-2" title="JVM profiling"><span class="taxon">2. </span><bdi>JVM profiling</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><a class="link local" href="#r5-section-3" title="Hibernate"><span class="taxon">3. </span><bdi>Hibernate</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><a class="link local" href="#r5-section-4" title="https://stopjava.com/"><span class="taxon">4. </span><bdi>https://stopjava.com/</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      <a href="#filed">Filed here 2</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">2</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-a99fae6c-3f78-4491-b3e5-19d1c850d822">
         
-        <div class="fold-label"><a class="link local" href="/notes/a99fae6c-3f78-4491-b3e5-19d1c850d822/" dir="auto">akka</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in akka"></summary>
+        <a class="source-link link local" href="/notes/a99fae6c-3f78-4491-b3e5-19d1c850d822/" title="akka" aria-label="Open akka"><bdi>akka</bdi><span>[a99fae6c]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>actor model framework for </span><span class="hit"><mark>java</mark> and scala</span></span>
+            <span class="locator"><bdi>akka</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/a99fae6c-3f78-4491-b3e5-19d1c850d822/#ref-0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0-1">
-              <span class="excerpt" dir="auto">actor model framework for <mark>java</mark> and scala</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/a99fae6c-3f78-4491-b3e5-19d1c850d822/#ref-0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-b99d51cf-2aed-4239-831f-66a4f026b8d5">
         
-        <div class="fold-label"><a class="link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/" dir="auto">kafka</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in kafka"></summary>
+        <a class="source-link link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/" title="kafka" aria-label="Open kafka"><bdi>kafka</bdi><span>[b99d51cf]</span></a>
+        
+        <details class="mention" data-section="r14-section-2">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>java</mark></span></span>
+            <span class="locator"><bdi>kafka</bdi> <span class="section-name">§ 2  SmallRye (java)</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/#ref-0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0-1">
-              
-              <span class="locator">§ 2  SmallRye (java) <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/#ref-0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -143,36 +200,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="tail call optimization"><span class="taxon">1. </span><bdi>tail call optimization</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="JVM profiling"><span class="taxon">2. </span><bdi>JVM profiling</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Hibernate"><span class="taxon">3. </span><bdi>Hibernate</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="https://stopjava.com/"><span class="taxon">4. </span><bdi>https://stopjava.com/</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 2</a>
-      <a href="#filed">Filed here 2</a>
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

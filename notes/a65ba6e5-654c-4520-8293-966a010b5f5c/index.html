@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>informers (k8s) · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>informers (k8s)</bdi> <span class="address">[a65ba6e5]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="a65ba6e5-654c-4520-8293-966a010b5f5c">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">informers (k8s)</span> <a class="slug" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/" title="A65BA6E5-654C-4520-8293-966A010B5F5C" aria-label="Permanent link to informers (k8s)">[a65ba6e5]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" data-mention="a0a37a5e-a266-46b3-8148-d7a40a5f1f78" title="kubernetes (k8s)" dir="auto">kubernetes (k8s)</a></p>
 <ul>
 <li dir="auto">Gives higher level programming interface for most common use case of watches: in memory caching and fast lookup of objects by name or other properties</li>
@@ -83,32 +98,48 @@
 </ul>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-c45d33e0-e996-47be-bd16-a0de8d4979be">
         
-        <div class="fold-label"><a class="link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/" dir="auto">programming kubernetes chapter 3 - client-go</a> <span class="relation-count">2 mentions</span></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in programming kubernetes chapter 3 - client-go"></summary>
+        <a class="source-link link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/" title="programming kubernetes chapter 3 - client-go" aria-label="Open programming kubernetes chapter 3 - client-go"><bdi>programming kubernetes chapter 3 - client-go</bdi><span>[c45d33e0]</span></a>
+        
+        <details class="mention" data-section="r12-section-6">
+          <summary>
+            <span class="excerpt" dir="auto"><span>actually discouraged, should try to use </span><span class="hit"><mark>informers (k8s)</mark> instead</span></span>
+            <span class="locator"><bdi>programming kubernetes chapter 3 - client-go</bdi> <span class="section-name">§ 6  Watches</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/#ref-a65ba6e5-654c-4520-8293-966a010b5f5c-1">
-              <span class="excerpt" dir="auto">actually discouraged, should try to use <mark>informers (k8s)</mark> instead</span>
-              <span class="locator">§ 6  Watches <span aria-hidden="true">→</span></span>
-            </a>
-            
-            <a class="passage" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/#ref-a65ba6e5-654c-4520-8293-966a010b5f5c-2">
-              
-              <span class="locator">§ 8  informers (k8s) and caching <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/#ref-a65ba6e5-654c-4520-8293-966a010b5f5c-1">Read full note</a>
           </div>
         </details>
+        
+        <details class="mention" id="cite-1-c45d33e0-e996-47be-bd16-a0de8d4979be" data-section="r12-section-8">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>informers (k8s)</mark></span></span>
+            <span class="locator"><bdi>programming kubernetes chapter 3 - client-go</bdi> <span class="section-name">§ 8  informers (k8s) and caching</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/#ref-a65ba6e5-654c-4520-8293-966a010b5f5c-2">Read full note</a>
+          </div>
+        </details>
+        
         
       </li>
     </ul>
@@ -125,8 +156,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

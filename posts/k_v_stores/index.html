@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>k/v stores · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>k/v stores</bdi> <span class="address">[9a4127a0]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="9a4127a0-2ea8-46b9-a0c2-da6bb24b1405">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">k/v stores</span> <a class="slug" href="/notes/9a4127a0-2ea8-46b9-a0c2-da6bb24b1405/" title="9A4127A0-2EA8-46B9-A0C2-DA6BB24B1405" aria-label="Permanent link to k/v stores">[9a4127a0]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/" data-mention="4d8f680d-3043-42f2-8635-12ee3f560c8b" title="Databases" dir="auto">Databases</a></p>
 <section class="block branch" id="r10-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">RocksDB</span> <a class="slug" href="/notes/0601014d-70e8-49a1-bc80-539b71887d75/" title="0601014D-70E8-49A1-BC80-539B71887D75" aria-label="Open this section on its own">[0601014d]</a></h2></header><details open="" data-context="/notes/0601014d-70e8-49a1-bc80-539b71887d75/"><summary aria-label="1. RocksDB" data-title="RocksDB" data-number="1"></summary><ul>
 <li dir="auto">Dong, Siying, Andrew Kryczka, Yanqin Jin, and Michael Stumm. “RocksDB: Evolution of Development Priorities in a Key-Value Store Serving Large-Scale Applications.” ACM Transactions on Storage 17, no. 4 (2021): 1–32. <a class="link external bare-url" href="https://doi.org/10.1145/3483840" title="https://doi.org/10.1145/3483840">doi.org/10.1145/3483840</a>.</li>
@@ -194,6 +209,63 @@
 </ul>
 </details></section></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r10-section-1"><a class="link local" href="#r10-section-1" title="RocksDB"><span class="taxon">1. </span><bdi>RocksDB</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-2"><a class="link local" href="#r10-section-2" title="MyRocks"><span class="taxon">1.1. </span><bdi>MyRocks</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-3"><a class="link local" href="#r10-section-3" title="SpeedDB - https://github.com/speedb-io/speedb"><span class="taxon">2. </span><bdi>SpeedDB - https://github.com/speedb-io/speedb</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-4"><a class="link local" href="#r10-section-4" title="ZippyDB"><span class="taxon">3. </span><bdi>ZippyDB</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-5"><a class="link local" href="#r10-section-5" title="SILT Design -&gt; From Cassandra/dynamo"><span class="taxon">4. </span><bdi>SILT Design -&gt; From Cassandra/dynamo</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-6"><a class="link local" href="#r10-section-6" title="Note which things we can put in RAM vs Storage"><span class="taxon">4.1. </span><bdi>Note which things we can put in RAM vs Storage</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-7"><a class="link local" href="#r10-section-7" title="Looking up logs via In Memory Hash Table"><span class="taxon">4.2. </span><bdi>Looking up logs via In Memory Hash Table</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-8"><a class="link local" href="#r10-section-8" title="Intemediary Stores"><span class="taxon">4.3. </span><bdi>Intemediary Stores</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-9"><a class="link local" href="#r10-section-9" title="Memory Efficient Store"><span class="taxon">4.4. </span><bdi>Memory Efficient Store</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      
+      <h3>Also filed under</h3>
+      
+      <details id="with-0c832bad-e9a5-4b04-8a2a-851647119a10">
+        <summary><bdi>computers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-0c832bad-e9a5-4b04-8a2a-851647119a10.0227c046-09bb-4c99-9b36-47e447fc7489" class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" dir="auto">etcd</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">All of <bdi>computers</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
@@ -214,59 +286,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="RocksDB"><span class="taxon">1. </span><bdi>RocksDB</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="MyRocks"><span class="taxon">1.1. </span><bdi>MyRocks</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="SpeedDB - https://github.com/speedb-io/speedb"><span class="taxon">2. </span><bdi>SpeedDB - https://github.com/speedb-io/speedb</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="ZippyDB"><span class="taxon">3. </span><bdi>ZippyDB</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="SILT Design -&gt; From Cassandra/dynamo"><span class="taxon">4. </span><bdi>SILT Design -&gt; From Cassandra/dynamo</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="Note which things we can put in RAM vs Storage"><span class="taxon">4.1. </span><bdi>Note which things we can put in RAM vs Storage</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="Looking up logs via In Memory Hash Table"><span class="taxon">4.2. </span><bdi>Looking up logs via In Memory Hash Table</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Intemediary Stores"><span class="taxon">4.3. </span><bdi>Intemediary Stores</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Memory Efficient Store"><span class="taxon">4.4. </span><bdi>Memory Efficient Store</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      
-      <a href="#filed">Filed here 1</a>
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    <section class="pairs" aria-label="Across topics">
-      <h3>Also filed under</h3>
-      
-      <details id="with-0c832bad-e9a5-4b04-8a2a-851647119a10">
-        <summary><bdi>computers</bdi><span class="relation-count">1</span></summary>
-        <ol>
-          <li><a id="with-0c832bad-e9a5-4b04-8a2a-851647119a10.0227c046-09bb-4c99-9b36-47e447fc7489" class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" dir="auto">etcd</a></li>
-        </ol>
-        <a class="link local topic" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">All of <bdi>computers</bdi> →</a>
-      </details>
-      
-    </section>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

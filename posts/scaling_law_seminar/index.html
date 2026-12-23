@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>scaling law seminar · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>scaling law seminar</bdi> <span class="address">[e562c6a9]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="e562c6a9-cf05-40b2-8b7e-84aa81d14976">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">scaling law seminar</span> <a class="slug" href="/notes/e562c6a9-cf05-40b2-8b7e-84aa81d14976/" title="E562C6A9-CF05-40B2-8B7E-84AA81D14976" aria-label="Permanent link to scaling law seminar">[e562c6a9]</a></h1>
   
 </header>
+
 <div id="note"><p dir="auto">
 <a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" data-mention="12580bab-8366-47ad-a690-bab8b773fa85" title="fall 2021 classes" id="ref-12580bab-8366-47ad-a690-bab8b773fa85-1">fall 2021 classes</a>, <a class="link local" href="/notes/51bc9bea-4f6d-4438-87f8-f6322ba475a3/" data-mention="51bc9bea-4f6d-4438-87f8-f6322ba475a3" title="transformers" id="ref-51bc9bea-4f6d-4438-87f8-f6322ba475a3-1">transformers</a></p>
 <p dir="auto">
@@ -210,78 +225,140 @@ Seminar on scaling laws</p>
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r15-section-1"><a class="link local" href="#r15-section-1" title="Scaling Laws for Acoustic Models"><span class="taxon">1. </span><bdi>Scaling Laws for Acoustic Models</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-2"><a class="link local" href="#r15-section-2" title="Scaling laws for solution compressibility - aka Information Bottleneck"><span class="taxon">2. </span><bdi>Scaling laws for solution compressibility - aka Information Bottleneck</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-3"><a class="link local" href="#r15-section-3" title="On the Information Bottleneck Theory of Deep Learning"><span class="taxon">2.1. </span><bdi>On the Information Bottleneck Theory of Deep Learning</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-4"><a class="link local" href="#r15-section-4" title="Paper questions"><span class="taxon">2.2. </span><bdi>Paper questions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-5"><a class="link local" href="#r15-section-5" title="Effects of Parameter Norm Growth During Transformer Training"><span class="taxon">2.3. </span><bdi>Effects of Parameter Norm Growth During Transformer Training</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-6"><a class="link local" href="#r15-section-6" title="Discussions"><span class="taxon">3. </span><bdi>Discussions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-7"><a class="link local" href="#r15-section-7" title="reddit"><span class="taxon">3.1. </span><bdi>reddit</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-8"><a class="link local" href="#r15-section-8" title="Other papers"><span class="taxon">3.2. </span><bdi>Other papers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-9"><a class="link local" href="#r15-section-9" title="Videos"><span class="taxon">4. </span><bdi>Videos</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-10"><a class="link local" href="#r15-section-10" title="The Information Bottleneck Problem and Its Applications in Machine Learning"><span class="taxon">5. </span><bdi>The Information Bottleneck Problem and Its Applications in Machine Learning</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-11"><a class="link local" href="#r15-section-11" title="Deep variational information bottleneck"><span class="taxon">6. </span><bdi>Deep variational information bottleneck</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-12"><a class="link local" href="#r15-section-12" title="Saxe et al Paper"><span class="taxon">7. </span><bdi>Saxe et al Paper</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-13"><a class="link local" href="#r15-section-13" title="Code"><span class="taxon">8. </span><bdi>Code</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-14"><a class="link local" href="#r15-section-14" title="Scalable Mutual Information Using Dependence Graphs"><span class="taxon">9. </span><bdi>Scalable Mutual Information Using Dependence Graphs</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 4</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">4</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">4</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-12580bab-8366-47ad-a690-bab8b773fa85">
         
-        <div class="fold-label"><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" dir="auto">fall 2021 classes</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in fall 2021 classes"></summary>
+        <a class="source-link link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" title="fall 2021 classes" aria-label="Open fall 2021 classes"><bdi>fall 2021 classes</bdi><span>[12580bab]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>scaling law seminar</mark></span></span>
+            <span class="locator"><bdi>fall 2021 classes</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-36012164-c155-4814-9175-145dd031f907">
         
-        <div class="fold-label"><a class="link local" href="/notes/36012164-c155-4814-9175-145dd031f907/" dir="auto">scaling laws survey paper (information bottleneck, minimum description length, etc)</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in scaling laws survey paper (information bottleneck, minimum description length, etc)"></summary>
+        <a class="source-link link local" href="/notes/36012164-c155-4814-9175-145dd031f907/" title="scaling laws survey paper (information bottleneck, minimum description length, etc)" aria-label="Open scaling laws survey paper (information bottleneck, minimum description length, etc)"><bdi>scaling laws survey paper (information bottleneck, minimum description length, etc)</bdi><span>[36012164]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>scaling law seminar</mark></span></span>
+            <span class="locator"><bdi>scaling laws survey paper (information bottleneck, minimum description length, etc)</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/36012164-c155-4814-9175-145dd031f907/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/36012164-c155-4814-9175-145dd031f907/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-caf233b3-dff0-43bc-b691-a349b594f78d">
         
-        <div class="fold-label"><a class="link local" href="/notes/caf233b3-dff0-43bc-b691-a349b594f78d/" dir="auto">truthfulqa</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in truthfulqa"></summary>
+        <a class="source-link link local" href="/notes/caf233b3-dff0-43bc-b691-a349b594f78d/" title="truthfulqa" aria-label="Open truthfulqa"><bdi>truthfulqa</bdi><span>[caf233b3]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>datasets, </span><span class="hit"><mark>scaling law seminar</mark></span></span>
+            <span class="locator"><bdi>truthfulqa</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/caf233b3-dff0-43bc-b691-a349b594f78d/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">
-              <span class="excerpt" dir="auto">datasets, <mark>scaling law seminar</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/caf233b3-dff0-43bc-b691-a349b594f78d/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3">
         
-        <div class="fold-label"><a class="link local" href="/notes/c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3/" dir="auto">Weng: Are Deep Neural Networks Dramatically Overfitted?</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Weng: Are Deep Neural Networks Dramatically Overfitted?"></summary>
+        <a class="source-link link local" href="/notes/c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3/" title="Weng: Are Deep Neural Networks Dramatically Overfitted?" aria-label="Open Weng: Are Deep Neural Networks Dramatically Overfitted?"><bdi>Weng: Are Deep Neural Networks Dramatically Overfitted?</bdi><span>[c80ce798]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>somewhat related to the </span><span class="hit"><mark>scaling law seminar</mark></span></span>
+            <span class="locator"><bdi>Weng: Are Deep Neural Networks Dramatically Overfitted?</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">
-              <span class="excerpt" dir="auto">somewhat related to the <mark>scaling law seminar</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -298,56 +375,8 @@ Seminar on scaling laws</p>
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r15-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-1" title="Scaling Laws for Acoustic Models"><span class="taxon">1. </span><bdi>Scaling Laws for Acoustic Models</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-2" title="Scaling laws for solution compressibility - aka Information Bottleneck"><span class="taxon">2. </span><bdi>Scaling laws for solution compressibility - aka Information Bottleneck</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-3" title="On the Information Bottleneck Theory of Deep Learning"><span class="taxon">2.1. </span><bdi>On the Information Bottleneck Theory of Deep Learning</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-4" title="Paper questions"><span class="taxon">2.2. </span><bdi>Paper questions</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-5" title="Effects of Parameter Norm Growth During Transformer Training"><span class="taxon">2.3. </span><bdi>Effects of Parameter Norm Growth During Transformer Training</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-6" title="Discussions"><span class="taxon">3. </span><bdi>Discussions</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-7" title="reddit"><span class="taxon">3.1. </span><bdi>reddit</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-8" title="Other papers"><span class="taxon">3.2. </span><bdi>Other papers</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-9" title="Videos"><span class="taxon">4. </span><bdi>Videos</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-10" title="The Information Bottleneck Problem and Its Applications in Machine Learning"><span class="taxon">5. </span><bdi>The Information Bottleneck Problem and Its Applications in Machine Learning</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-11" title="Deep variational information bottleneck"><span class="taxon">6. </span><bdi>Deep variational information bottleneck</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-12" title="Saxe et al Paper"><span class="taxon">7. </span><bdi>Saxe et al Paper</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-13" title="Code"><span class="taxon">8. </span><bdi>Code</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-14" title="Scalable Mutual Information Using Dependence Graphs"><span class="taxon">9. </span><bdi>Scalable Mutual Information Using Dependence Graphs</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 4</a>
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

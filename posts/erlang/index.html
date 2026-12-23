@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>erlang · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>erlang</bdi> <span class="address">[cf577679]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="cf577679-1813-4797-9a8c-4a20601b8f2f">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">erlang</span> <a class="slug" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/" title="CF577679-1813-4797-9A8C-4A20601B8F2F" aria-label="Permanent link to erlang">[cf577679]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b/" data-mention="5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b" title="programming languages" dir="auto">programming languages</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://erlangexplained.com/index.php/about" title="https://erlangexplained.com/index.php/about">erlangexplained.com/index.php/about</a></li>
@@ -313,246 +328,52 @@ fold([Command|Tail], State, Acc) -&gt;
 </ul>
 </details></section></div></section>
 
-<footer>
 
-
-<section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">10</span></h2>
-  
-    <ul class="references">
-      <li id="backlink-81e6ef47-b252-4240-95e2-7817174cf4e2">
-        
-        <div class="fold-label"><a class="link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/" dir="auto">2021 goals</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in 2021 goals"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              
-              <span class="locator">§ 1  Actively need prioritization <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-09f78f9d-3bf1-46f0-beb1-0d90a4337b78">
-        
-        <div class="fold-label"><a class="link local" href="/notes/09f78f9d-3bf1-46f0-beb1-0d90a4337b78/" dir="auto">actor model</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in actor model"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/09f78f9d-3bf1-46f0-beb1-0d90a4337b78/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              <span class="excerpt" dir="auto">programming pattern for distributed systems, led to innovations such as <mark>erlang</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-2b66ab05-7d64-4f75-8f46-5ff063795801">
-        
-        <div class="fold-label"><a class="link local" href="/notes/2b66ab05-7d64-4f75-8f46-5ff063795801/" dir="auto">erlang hot reloading post</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in erlang hot reloading post"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/2b66ab05-7d64-4f75-8f46-5ff063795801/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              <span class="excerpt" dir="auto">drafts, <mark>erlang</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-b8213bb0-5283-4343-83ce-3fd8ea785638">
-        
-        <div class="fold-label"><a class="link local" href="/notes/b8213bb0-5283-4343-83ce-3fd8ea785638/" dir="auto">erlang pg2 postmortem</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in erlang pg2 postmortem"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/b8213bb0-5283-4343-83ce-3fd8ea785638/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              <span class="excerpt" dir="auto">drafts, postmortems and outages, <mark>erlang</mark>, elixir</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-e7b86834-a85c-42d9-bec0-de3c61db468e">
-        
-        <div class="fold-label"><a class="link local" href="/notes/e7b86834-a85c-42d9-bec0-de3c61db468e/" dir="auto">flatbuffers project</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in flatbuffers project"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/e7b86834-a85c-42d9-bec0-de3c61db468e/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              <span class="excerpt" dir="auto"><mark>erlang</mark>, cpp, project ideas</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-5129b53f-6d64-4b38-8e86-77f598696a3a">
-        
-        <div class="fold-label"><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" dir="auto">golang</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in golang"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              <span class="excerpt" dir="auto"><mark>erlang</mark>/elixir connection with github.com/ergo-services/ergo</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-9dd0abdc-ee80-463d-a375-3a6630a0c736">
-        
-        <div class="fold-label"><a class="link local" href="/notes/9dd0abdc-ee80-463d-a375-3a6630a0c736/" dir="auto">Herbert - Erlang in Anger</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in Herbert - Erlang in Anger"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/9dd0abdc-ee80-463d-a375-3a6630a0c736/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              <span class="excerpt" dir="auto">books, <mark>erlang</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-992b5e2b-0990-4521-a550-6a55908f6c03">
-        
-        <div class="fold-label"><a class="link local" href="/notes/992b5e2b-0990-4521-a550-6a55908f6c03/" dir="auto">Infer</a> <span class="index-context">in <bdi>compilers</bdi></span></div>
-        <details class="mention">
-          <summary aria-label="Passages in Infer"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/992b5e2b-0990-4521-a550-6a55908f6c03/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              <span class="excerpt" dir="auto">static analysis tool, but can do <mark>erlang</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-3bd6bee5-2b72-4739-add0-4e535f5d5cf7">
-        
-        <div class="fold-label"><a class="link local" href="/notes/3bd6bee5-2b72-4739-add0-4e535f5d5cf7/" dir="auto">Lunatic</a> <span class="index-context">in <bdi>rust</bdi></span></div>
-        <details class="mention">
-          <summary aria-label="Passages in Lunatic"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/3bd6bee5-2b72-4739-add0-4e535f5d5cf7/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              <span class="excerpt" dir="auto"><mark>erlang</mark> inspired rust substrate for wasm</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-af3276d0-7830-476f-8935-0182fed888ad">
-        
-        <div class="fold-label"><a class="link local" href="/notes/af3276d0-7830-476f-8935-0182fed888ad/" dir="auto">runtimes</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in runtimes"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/af3276d0-7830-476f-8935-0182fed888ad/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">
-              
-              <span class="locator">§ 1  erlang runtime <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    </ul>
-  
-</section>
-
-
-<section id="filed" tabindex="-1">
-  <details class="outgoing" open>
-    <summary><h2>Filed here <span class="relation-count">6</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/3bf82df0-ba0f-4690-9896-261f0e81a6cf/" dir="auto">beam vm</a></li><li><a class="link local" href="/notes/2a7b49b5-4e3f-40e3-9f08-a76c42279b78/" dir="auto">erlang beam vs jvm</a></li><li><a class="link local" href="/notes/81e31cf4-c4e7-4c84-85c7-8e066e100e3b/" dir="auto">erlang in kubernetes</a></li><li><a class="link local" href="/notes/b9aa6c08-718d-4106-af71-a9c4b5491024/" dir="auto">erlang jit</a></li><li><a class="link local" href="/notes/db866025-fc8d-4611-b1ed-2ad491eb936c/" dir="auto">erlang live market parser api on kubernetes</a></li><li><a class="link local" href="/notes/d4f59a5f-7447-448d-bdee-913e08a6f82f/" dir="auto">high performance erlang project (HiPE)</a></li></ul>
-  </details>
-</section>
-
-
-
-<section id="outgoing" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Links from this note <span class="relation-count">5</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/" dir="auto">emacs</a></li><li><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" dir="auto">golang</a></li><li><a class="link local" href="/notes/354ef17f-3930-45ec-b25d-44bbdc58eb79/" dir="auto">json</a></li><li><a class="link local" href="/notes/5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b/" dir="auto">programming languages</a></li><li><a class="link local" href="/notes/91b1f808-c83b-4877-a9b6-22aaa464a2ec/" dir="auto">rust</a></li></ul>
-  </details>
-</section>
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Table of Contents</h2></summary>
     <div class="toc-body">
     
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r18-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-1" title="Erlang/OTP 24 Highlights"><span class="taxon">1. </span><bdi>Erlang/OTP 24 Highlights</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-2" title="Erlang Projects"><span class="taxon">2. </span><bdi>Erlang Projects</bdi></a></li>
+    <button type="button" class="text-control js-only" id="toc-scope" aria-expanded="false" aria-controls="section-list">All 17</button>
+    <input id="toc-filter" type="search" placeholder="Find a section or number" aria-label="Find a section or number" autocomplete="off" hidden>
+    <p id="toc-empty" role="status" hidden>No matching sections.</p>
     
-      <li class="toc-depth-0" data-target="r18-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-3" title="Interop"><span class="taxon">3. </span><bdi>Interop</bdi></a></li>
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r18-section-1"><a class="link local" href="#r18-section-1" title="Erlang/OTP 24 Highlights"><span class="taxon">1. </span><bdi>Erlang/OTP 24 Highlights</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-4" title="Rustler"><span class="taxon">4. </span><bdi>Rustler</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-2"><a class="link local" href="#r18-section-2" title="Erlang Projects"><span class="taxon">2. </span><bdi>Erlang Projects</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-5" title="Erlang Scaling Limitations"><span class="taxon">5. </span><bdi>Erlang Scaling Limitations</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-3"><a class="link local" href="#r18-section-3" title="Interop"><span class="taxon">3. </span><bdi>Interop</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-6" title="json with erlang"><span class="taxon">6. </span><bdi>json with erlang</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-4"><a class="link local" href="#r18-section-4" title="Rustler"><span class="taxon">4. </span><bdi>Rustler</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-7" title="Supervisor Trees for golang"><span class="taxon">7. </span><bdi>Supervisor Trees for golang</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-5"><a class="link local" href="#r18-section-5" title="Erlang Scaling Limitations"><span class="taxon">5. </span><bdi>Erlang Scaling Limitations</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-8" title="Nif Issues"><span class="taxon">8. </span><bdi>Nif Issues</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-6"><a class="link local" href="#r18-section-6" title="json with erlang"><span class="taxon">6. </span><bdi>json with erlang</bdi></a></li>
     
-      <li class="toc-depth-1" data-target="r18-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-9" title="Enabling"><span class="taxon">8.1. </span><bdi>Enabling</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-7"><a class="link local" href="#r18-section-7" title="Supervisor Trees for golang"><span class="taxon">7. </span><bdi>Supervisor Trees for golang</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-10" title="emacs"><span class="taxon">9. </span><bdi>emacs</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-8"><a class="link local" href="#r18-section-8" title="Nif Issues"><span class="taxon">8. </span><bdi>Nif Issues</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-11" title="Cowboy Web Server"><span class="taxon">10. </span><bdi>Cowboy Web Server</bdi></a></li>
+      <li class="toc-depth-1" data-target="r18-section-9"><a class="link local" href="#r18-section-9" title="Enabling"><span class="taxon">8.1. </span><bdi>Enabling</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-12" title="Installing on M1"><span class="taxon">11. </span><bdi>Installing on M1</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-10"><a class="link local" href="#r18-section-10" title="emacs"><span class="taxon">9. </span><bdi>emacs</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-13" title="rust Killing Senders by Sending Back Unexpected Responses"><span class="taxon">12. </span><bdi>rust Killing Senders by Sending Back Unexpected Responses</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-11"><a class="link local" href="#r18-section-11" title="Cowboy Web Server"><span class="taxon">10. </span><bdi>Cowboy Web Server</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-14" title="Dist"><span class="taxon">13. </span><bdi>Dist</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-12"><a class="link local" href="#r18-section-12" title="Installing on M1"><span class="taxon">11. </span><bdi>Installing on M1</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-15" title="Scheduler"><span class="taxon">14. </span><bdi>Scheduler</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-13"><a class="link local" href="#r18-section-13" title="rust Killing Senders by Sending Back Unexpected Responses"><span class="taxon">12. </span><bdi>rust Killing Senders by Sending Back Unexpected Responses</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-16" title="Tiny Erlang"><span class="taxon">15. </span><bdi>Tiny Erlang</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-14"><a class="link local" href="#r18-section-14" title="Dist"><span class="taxon">13. </span><bdi>Dist</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r18-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r18-section-17" title="Busy Wait"><span class="taxon">16. </span><bdi>Busy Wait</bdi></a></li>
+      <li class="toc-depth-0" data-target="r18-section-15"><a class="link local" href="#r18-section-15" title="Scheduler"><span class="taxon">14. </span><bdi>Scheduler</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r18-section-16"><a class="link local" href="#r18-section-16" title="Tiny Erlang"><span class="taxon">15. </span><bdi>Tiny Erlang</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r18-section-17"><a class="link local" href="#r18-section-17" title="Busy Wait"><span class="taxon">16. </span><bdi>Busy Wait</bdi></a></li>
     </ul>
     
     <div class="end-links">
@@ -562,9 +383,10 @@ fold([Command|Tail], State, Acc) -&gt;
       
       <a href="#outgoing">Links from this note</a>
     </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
     
     <section class="pairs" aria-label="Across topics">
+      
       <h3>Also filed under</h3>
       
       <details id="with-e0c0f234-1659-42ab-8c30-d1926315531d">
@@ -604,5 +426,217 @@ fold([Command|Tail], State, Acc) -&gt;
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">10</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-81e6ef47-b252-4240-95e2-7817174cf4e2">
+        
+        <a class="source-link link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/" title="2021 goals" aria-label="Open 2021 goals"><bdi>2021 goals</bdi><span>[81e6ef47]</span></a>
+        
+        <details class="mention" data-section="r6-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>erlang</mark></span></span>
+            <span class="locator"><bdi>2021 goals</bdi> <span class="section-name">§ 1  Actively need prioritization</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-09f78f9d-3bf1-46f0-beb1-0d90a4337b78">
+        
+        <a class="source-link link local" href="/notes/09f78f9d-3bf1-46f0-beb1-0d90a4337b78/" title="actor model" aria-label="Open actor model"><bdi>actor model</bdi><span>[09f78f9d]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>programming pattern for distributed systems, led to innovations such as </span><span class="hit"><mark>erlang</mark></span></span>
+            <span class="locator"><bdi>actor model</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/09f78f9d-3bf1-46f0-beb1-0d90a4337b78/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-2b66ab05-7d64-4f75-8f46-5ff063795801">
+        
+        <a class="source-link link local" href="/notes/2b66ab05-7d64-4f75-8f46-5ff063795801/" title="erlang hot reloading post" aria-label="Open erlang hot reloading post"><bdi>erlang hot reloading post</bdi><span>[2b66ab05]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>drafts, </span><span class="hit"><mark>erlang</mark></span></span>
+            <span class="locator"><bdi>erlang hot reloading post</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/2b66ab05-7d64-4f75-8f46-5ff063795801/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-b8213bb0-5283-4343-83ce-3fd8ea785638">
+        
+        <a class="source-link link local" href="/notes/b8213bb0-5283-4343-83ce-3fd8ea785638/" title="erlang pg2 postmortem" aria-label="Open erlang pg2 postmortem"><bdi>erlang pg2 postmortem</bdi><span>[b8213bb0]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>drafts, postmortems and outages, </span><span class="hit"><mark>erlang</mark>, elixir</span></span>
+            <span class="locator"><bdi>erlang pg2 postmortem</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/b8213bb0-5283-4343-83ce-3fd8ea785638/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-e7b86834-a85c-42d9-bec0-de3c61db468e">
+        
+        <a class="source-link link local" href="/notes/e7b86834-a85c-42d9-bec0-de3c61db468e/" title="flatbuffers project" aria-label="Open flatbuffers project"><bdi>flatbuffers project</bdi><span>[e7b86834]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>erlang</mark>, cpp, project ideas</span></span>
+            <span class="locator"><bdi>flatbuffers project</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/e7b86834-a85c-42d9-bec0-de3c61db468e/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-5129b53f-6d64-4b38-8e86-77f598696a3a">
+        
+        <a class="source-link link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" title="golang" aria-label="Open golang"><bdi>golang</bdi><span>[5129b53f]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>erlang</mark>/elixir connection with github.com/ergo-services/ergo</span></span>
+            <span class="locator"><bdi>golang</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-9dd0abdc-ee80-463d-a375-3a6630a0c736">
+        
+        <a class="source-link link local" href="/notes/9dd0abdc-ee80-463d-a375-3a6630a0c736/" title="Herbert - Erlang in Anger" aria-label="Open Herbert - Erlang in Anger"><bdi>Herbert - Erlang in Anger</bdi><span>[9dd0abdc]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>books, </span><span class="hit"><mark>erlang</mark></span></span>
+            <span class="locator"><bdi>Herbert - Erlang in Anger</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/9dd0abdc-ee80-463d-a375-3a6630a0c736/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-992b5e2b-0990-4521-a550-6a55908f6c03">
+        
+        <a class="source-link link local" href="/notes/992b5e2b-0990-4521-a550-6a55908f6c03/" title="Infer" aria-label="Open Infer"><bdi>Infer</bdi><span>[992b5e2b]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>static analysis tool, but can do </span><span class="hit"><mark>erlang</mark></span></span>
+            <span class="locator"><bdi>Infer</bdi> <span class="index-context">in <bdi>compilers</bdi></span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/992b5e2b-0990-4521-a550-6a55908f6c03/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-3bd6bee5-2b72-4739-add0-4e535f5d5cf7">
+        
+        <a class="source-link link local" href="/notes/3bd6bee5-2b72-4739-add0-4e535f5d5cf7/" title="Lunatic" aria-label="Open Lunatic"><bdi>Lunatic</bdi><span>[3bd6bee5]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>erlang</mark> inspired rust substrate for wasm</span></span>
+            <span class="locator"><bdi>Lunatic</bdi> <span class="index-context">in <bdi>rust</bdi></span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/3bd6bee5-2b72-4739-add0-4e535f5d5cf7/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-af3276d0-7830-476f-8935-0182fed888ad">
+        
+        <a class="source-link link local" href="/notes/af3276d0-7830-476f-8935-0182fed888ad/" title="runtimes" aria-label="Open runtimes"><bdi>runtimes</bdi><span>[af3276d0]</span></a>
+        
+        <details class="mention" data-section="r4-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>erlang</mark></span></span>
+            <span class="locator"><bdi>runtimes</bdi> <span class="section-name">§ 1  erlang runtime</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/af3276d0-7830-476f-8935-0182fed888ad/#ref-cf577679-1813-4797-9a8c-4a20601b8f2f-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">6</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/3bf82df0-ba0f-4690-9896-261f0e81a6cf/" dir="auto">beam vm</a></li><li><a class="link local" href="/notes/2a7b49b5-4e3f-40e3-9f08-a76c42279b78/" dir="auto">erlang beam vs jvm</a></li><li><a class="link local" href="/notes/81e31cf4-c4e7-4c84-85c7-8e066e100e3b/" dir="auto">erlang in kubernetes</a></li><li><a class="link local" href="/notes/b9aa6c08-718d-4106-af71-a9c4b5491024/" dir="auto">erlang jit</a></li><li><a class="link local" href="/notes/db866025-fc8d-4611-b1ed-2ad491eb936c/" dir="auto">erlang live market parser api on kubernetes</a></li><li><a class="link local" href="/notes/d4f59a5f-7447-448d-bdee-913e08a6f82f/" dir="auto">high performance erlang project (HiPE)</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">5</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/" dir="auto">emacs</a></li><li><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" dir="auto">golang</a></li><li><a class="link local" href="/notes/354ef17f-3930-45ec-b25d-44bbdc58eb79/" dir="auto">json</a></li><li><a class="link local" href="/notes/5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b/" dir="auto">programming languages</a></li><li><a class="link local" href="/notes/91b1f808-c83b-4877-a9b6-22aaa464a2ec/" dir="auto">rust</a></li></ul>
+  </details>
+</section>
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

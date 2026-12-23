@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>gaussian mixture model · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>gaussian mixture model</bdi> <span class="address">[e5aa5c1e]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,35 +76,49 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="e5aa5c1e-4521-459b-aae3-da844593a211">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">gaussian mixture model</span> <a class="slug" href="/notes/e5aa5c1e-4521-459b-aae3-da844593a211/" title="E5AA5C1E-4521-459B-AAE3-DA844593A211" aria-label="Permanent link to gaussian mixture model">[e5aa5c1e]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/45ce3b54-0fb4-4088-bd85-799e1258c645/" data-mention="45ce3b54-0fb4-4088-bd85-799e1258c645" title="gaussian distribution" dir="auto">gaussian distribution</a></p>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-48d6ac77-574a-4b86-ae72-466d32b48588">
         
-        <div class="fold-label"><a class="link local" href="/notes/48d6ac77-574a-4b86-ae72-466d32b48588/" dir="auto">Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences"></summary>
+        <a class="source-link link local" href="/notes/48d6ac77-574a-4b86-ae72-466d32b48588/" title="Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences" aria-label="Open Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences"><bdi>Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences</bdi><span>[48d6ac77]</span></a>
+        
+        <details class="mention" data-section="r7-section-4">
+          <summary>
+            <span class="excerpt" dir="auto"><span>If there are &#34;multiple&#34; truths, then a </span><span class="hit"><mark>gaussian mixture model</mark> should be correct</span></span>
+            <span class="locator"><bdi>Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences</bdi> <span class="section-name">§ 3  Analysis</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/48d6ac77-574a-4b86-ae72-466d32b48588/#ref-e5aa5c1e-4521-459b-aae3-da844593a211-1">
-              <span class="excerpt" dir="auto">If there are &#34;multiple&#34; truths, then a <mark>gaussian mixture model</mark> should be correct</span>
-              <span class="locator">§ 3  Analysis <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/48d6ac77-574a-4b86-ae72-466d32b48588/#ref-e5aa5c1e-4521-459b-aae3-da844593a211-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -109,8 +135,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

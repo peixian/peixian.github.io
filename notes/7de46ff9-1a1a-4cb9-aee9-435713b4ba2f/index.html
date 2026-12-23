@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>NVMe · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    <a class="index-link parent-link" href="/notes/e5490541-44f7-4d9f-8acd-9ab684d1c56b/#r5-section-2" title="hard drives">« <bdi>hard drives</bdi></a>
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>NVMe</bdi> <span class="address">[7de46ff9]</span>
+      <span id="running-section"></span>
+    </div>
     
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="7de46ff9-1a1a-4cb9-aee9-435713b4ba2f">
+<div class="reading">
 <section class="block root-tree" data-taxon="section">
+
 <header class="document-header" tabindex="-1">
   <h1><span class="taxon">section</span><span dir="auto">NVMe</span> <a class="slug" href="/notes/7de46ff9-1a1a-4cb9-aee9-435713b4ba2f/" title="7DE46FF9-1A1A-4CB9-AEE9-435713B4BA2F" aria-label="Permanent link to NVMe">[7de46ff9]</a></h1>
   <div class="metadata">Part of <a class="link local" href="/notes/e5490541-44f7-4d9f-8acd-9ab684d1c56b/#r5-section-2">hard drives</a></div>
 </header>
+
 <div id="note"><ul>
 <li dir="auto">NVMe drives will lie about write speeds under low traffic</li>
 <li dir="auto">NVMe drives are good for append-operations (aka <a class="link local" href="/notes/a523e85d-aae7-4f1b-9600-259c4f34430e/" data-mention="a523e85d-aae7-4f1b-9600-259c4f34430e" title="structured logs" id="ref-a523e85d-aae7-4f1b-9600-259c4f34430e-1">structured logs</a>)</li>
@@ -89,44 +104,82 @@
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r3-section-1"><a class="link local" href="#r3-section-1" title="Writes and Reads"><span class="taxon">1. </span><bdi>Writes and Reads</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><a class="link local" href="#r3-section-2" title="VS SATA and SCSI"><span class="taxon">2. </span><bdi>VS SATA and SCSI</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">2</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-5a2b0672-10ae-439b-babd-7af8c0660f47">
         
-        <div class="fold-label"><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/" dir="auto">allocators</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in allocators"></summary>
+        <a class="source-link link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/" title="allocators" aria-label="Open allocators"><bdi>allocators</bdi><span>[5a2b0672]</span></a>
+        
+        <details class="mention" data-section="r6-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Heterogenous memory allocation across </span><span class="hit"><mark>NVMe</mark> and RAM</span></span>
+            <span class="locator"><bdi>allocators</bdi> <span class="section-name">§ 1  linux Nimble Allocator</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/#ref-7de46ff9-1a1a-4cb9-aee9-435713b4ba2f-1">
-              <span class="excerpt" dir="auto">Heterogenous memory allocation across <mark>NVMe</mark> and RAM</span>
-              <span class="locator">§ 1  linux Nimble Allocator <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/#ref-7de46ff9-1a1a-4cb9-aee9-435713b4ba2f-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-e00fa741-9906-4793-bc95-ac454362d138">
         
-        <div class="fold-label"><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" dir="auto">linux</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in linux"></summary>
+        <a class="source-link link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" title="linux" aria-label="Open linux"><bdi>linux</bdi><span>[e00fa741]</span></a>
+        
+        <details class="mention" data-section="r70-section-39">
+          <summary>
+            <span class="excerpt" dir="auto"><span>FS knows how to talk SCSI or SATA or </span><span class="hit"><mark>NVMe</mark></span></span>
+            <span class="locator"><bdi>linux</bdi> <span class="section-name">§ 2.5.2  Block I/O</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#ref-7de46ff9-1a1a-4cb9-aee9-435713b4ba2f-1">
-              <span class="excerpt" dir="auto">FS knows how to talk SCSI or SATA or <mark>NVMe</mark></span>
-              <span class="locator">§ 2.5.2  Block I/O <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#ref-7de46ff9-1a1a-4cb9-aee9-435713b4ba2f-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -143,32 +196,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Writes and Reads"><span class="taxon">1. </span><bdi>Writes and Reads</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="VS SATA and SCSI"><span class="taxon">2. </span><bdi>VS SATA and SCSI</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 2</a>
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

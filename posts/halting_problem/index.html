@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>halting problem · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>halting problem</bdi> <span class="address">[670b0ac3]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,52 +76,66 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="670b0ac3-a80d-4dbe-8b4f-7b1fb74a8da1">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">halting problem</span> <a class="slug" href="/notes/670b0ac3-a80d-4dbe-8b4f-7b1fb74a8da1/" title="670B0AC3-A80D-4DBE-8B4F-7B1FB74A8DA1" aria-label="Permanent link to halting problem">[670b0ac3]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">2</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-ea30b619-e3c1-415a-8625-14a827f0a439">
         
-        <div class="fold-label"><a class="link local" href="/notes/ea30b619-e3c1-415a-8625-14a827f0a439/" dir="auto">geb chapter 2</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in geb chapter 2"></summary>
+        <a class="source-link link local" href="/notes/ea30b619-e3c1-415a-8625-14a827f0a439/" title="geb chapter 2" aria-label="Open geb chapter 2"><bdi>geb chapter 2</bdi><span>[ea30b619]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>…longer theorems from shorter ones requires a decision procedure, which leads to </span><span class="hit"><mark>halting problem</mark></span></span>
+            <span class="locator"><bdi>geb chapter 2</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/ea30b619-e3c1-415a-8625-14a827f0a439/#ref-670b0ac3-a80d-4dbe-8b4f-7b1fb74a8da1-1">
-              <span class="excerpt" dir="auto">…longer theorems from shorter ones requires a decision procedure, which leads to <mark>halting problem</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/ea30b619-e3c1-415a-8625-14a827f0a439/#ref-670b0ac3-a80d-4dbe-8b4f-7b1fb74a8da1-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-9a35e4c5-3536-41ad-bdbb-b2e3e52e4b4a">
         
-        <div class="fold-label"><a class="link local" href="/notes/9a35e4c5-3536-41ad-bdbb-b2e3e52e4b4a/" dir="auto">geb chapter 3 (figure and ground)</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in geb chapter 3 (figure and ground)"></summary>
+        <a class="source-link link local" href="/notes/9a35e4c5-3536-41ad-bdbb-b2e3e52e4b4a/" title="geb chapter 3 (figure and ground)" aria-label="Open geb chapter 3 (figure and ground)"><bdi>geb chapter 3 (figure and ground)</bdi><span>[9a35e4c5]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>halting problem</mark></span></span>
+            <span class="locator"><bdi>geb chapter 3 (figure and ground)</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/9a35e4c5-3536-41ad-bdbb-b2e3e52e4b4a/#ref-670b0ac3-a80d-4dbe-8b4f-7b1fb74a8da1-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/9a35e4c5-3536-41ad-bdbb-b2e3e52e4b4a/#ref-670b0ac3-a80d-4dbe-8b4f-7b1fb74a8da1-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -126,8 +152,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

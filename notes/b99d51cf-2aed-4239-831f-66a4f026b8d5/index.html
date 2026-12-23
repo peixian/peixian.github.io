@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>kafka · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>kafka</bdi> <span class="address">[b99d51cf]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="b99d51cf-2aed-4239-831f-66a4f026b8d5">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">kafka</span> <a class="slug" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/" title="B99D51CF-2AED-4239-831F-66A4F026B8D5" aria-label="Permanent link to kafka">[b99d51cf]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">Computers</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://www.cloudkarafka.com/blog/2019-09-28-what-does-in-sync-in-apache-kafka-really-mean.html" title="https://www.cloudkarafka.com/blog/2019-09-28-what-does-in-sync-in-apache-kafka-really-mean.html">www.cloudkarafka.com/blog/2019-09-28-what-does-in-sync-in-apache-kafka-really-mean.html</a></li>
@@ -236,27 +251,101 @@
 </ul>
 </details></section></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r14-section-1"><a class="link local" href="#r14-section-1" title="Kafka Debugging"><span class="taxon">1. </span><bdi>Kafka Debugging</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-2"><a class="link local" href="#r14-section-2" title="SmallRye (java)"><span class="taxon">2. </span><bdi>SmallRye (java)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-3"><a class="link local" href="#r14-section-3" title="Design"><span class="taxon">3. </span><bdi>Design</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-4"><a class="link local" href="#r14-section-4" title="Producers"><span class="taxon">3.1. </span><bdi>Producers</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-5"><a class="link local" href="#r14-section-5" title="Broker"><span class="taxon">3.2. </span><bdi>Broker</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-6"><a class="link local" href="#r14-section-6" title="Consumers"><span class="taxon">3.3. </span><bdi>Consumers</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-7"><a class="link local" href="#r14-section-7" title="Efficiency"><span class="taxon">3.4. </span><bdi>Efficiency</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-8"><a class="link local" href="#r14-section-8" title="storage layout is simple"><span class="taxon">3.4.1. </span><bdi>storage layout is simple</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-9"><a class="link local" href="#r14-section-9" title="Efficient transfer"><span class="taxon">3.4.2. </span><bdi>Efficient transfer</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-10"><a class="link local" href="#r14-section-10" title="Stateless broker"><span class="taxon">3.4.3. </span><bdi>Stateless broker</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-11"><a class="link local" href="#r14-section-11" title="Distributed coordination"><span class="taxon">3.5. </span><bdi>Distributed coordination</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-12"><a class="link local" href="#r14-section-12" title="Delivery guarnetees"><span class="taxon">3.6. </span><bdi>Delivery guarnetees</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-13"><a class="link local" href="#r14-section-13" title="Design Wisdom"><span class="taxon">3.7. </span><bdi>Design Wisdom</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      <a href="#filed">Filed here 2</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      
+      <h3>Also filed under</h3>
+      
+      <details id="with-6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0">
+        <summary><bdi>broadcasting and multicast</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0.bffe592e-7a99-4b20-933d-5fc66762996e" class="link local" href="/notes/bffe592e-7a99-4b20-933d-5fc66762996e/" dir="auto">exactly once semantics in kafka (atomic broadcast)</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0/">All of <bdi>broadcasting and multicast</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-092fd8bd-ad47-4447-9172-f373aef0b3d0">
         
-        <div class="fold-label"><a class="link local" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/" dir="auto">big data processing</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in big data processing"></summary>
+        <a class="source-link link local" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/" title="big data processing" aria-label="Open big data processing"><bdi>big data processing</bdi><span>[092fd8bd]</span></a>
+        
+        <details class="mention" data-section="r8-section-7">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>kafka</mark></span></span>
+            <span class="locator"><bdi>big data processing</bdi> <span class="section-name">§ 3  kafka</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/#ref-b99d51cf-2aed-4239-831f-66a4f026b8d5-1">
-              
-              <span class="locator">§ 3  kafka <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/#ref-b99d51cf-2aed-4239-831f-66a4f026b8d5-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -280,67 +369,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r14-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-1" title="Kafka Debugging"><span class="taxon">1. </span><bdi>Kafka Debugging</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-2" title="SmallRye (java)"><span class="taxon">2. </span><bdi>SmallRye (java)</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-3" title="Design"><span class="taxon">3. </span><bdi>Design</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-4" title="Producers"><span class="taxon">3.1. </span><bdi>Producers</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-5" title="Broker"><span class="taxon">3.2. </span><bdi>Broker</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-6" title="Consumers"><span class="taxon">3.3. </span><bdi>Consumers</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-7" title="Efficiency"><span class="taxon">3.4. </span><bdi>Efficiency</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r14-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-8" title="storage layout is simple"><span class="taxon">3.4.1. </span><bdi>storage layout is simple</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r14-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-9" title="Efficient transfer"><span class="taxon">3.4.2. </span><bdi>Efficient transfer</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r14-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-10" title="Stateless broker"><span class="taxon">3.4.3. </span><bdi>Stateless broker</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-11" title="Distributed coordination"><span class="taxon">3.5. </span><bdi>Distributed coordination</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-12" title="Delivery guarnetees"><span class="taxon">3.6. </span><bdi>Delivery guarnetees</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-13" title="Design Wisdom"><span class="taxon">3.7. </span><bdi>Design Wisdom</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 1</a>
-      <a href="#filed">Filed here 2</a>
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    <section class="pairs" aria-label="Across topics">
-      <h3>Also filed under</h3>
-      
-      <details id="with-6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0">
-        <summary><bdi>broadcasting and multicast</bdi><span class="relation-count">1</span></summary>
-        <ol>
-          <li><a id="with-6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0.bffe592e-7a99-4b20-933d-5fc66762996e" class="link local" href="/notes/bffe592e-7a99-4b20-933d-5fc66762996e/" dir="auto">exactly once semantics in kafka (atomic broadcast)</a></li>
-        </ol>
-        <a class="link local topic" href="/notes/6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0/">All of <bdi>broadcasting and multicast</bdi> →</a>
-      </details>
-      
-    </section>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

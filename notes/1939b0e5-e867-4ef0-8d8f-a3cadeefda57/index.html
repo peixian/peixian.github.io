@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>programming kubernetes chapter 1 - intro · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>programming kubernetes chapter 1 - intro</bdi> <span class="address">[1939b0e5]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="1939b0e5-e867-4ef0-8d8f-a3cadeefda57">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">programming kubernetes chapter 1 - intro</span> <a class="slug" href="/notes/1939b0e5-e867-4ef0-8d8f-a3cadeefda57/" title="1939B0E5-E867-4EF0-8D8F-A3CADEEFDA57" aria-label="Permanent link to programming kubernetes chapter 1 - intro">[1939b0e5]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" data-mention="565a859a-81c4-493b-83c9-cb96d65c479b" title="hausenblas - programming kubernetes" dir="auto">hausenblas - programming kubernetes</a></p>
 <ul>
 <li dir="auto">Building native apps that speak to both the kubelet and the API server</li>
@@ -142,27 +157,71 @@
     For example, a <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" data-mention="5e6d1746-a542-4380-961e-1d323a5f1601" title="Cassandra" id="ref-5e6d1746-a542-4380-961e-1d323a5f1601-1">Cassandra</a> operator can balance nodes accordingly</p>
 </details></section></details></section></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r6-section-1"><a class="link local" href="#r6-section-1" title="controllers (k8s) and Operators"><span class="taxon">1. </span><bdi>controllers (k8s) and Operators</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r6-section-2"><a class="link local" href="#r6-section-2" title="The control loop"><span class="taxon">1.1. </span><bdi>The control loop</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r6-section-3"><a class="link local" href="#r6-section-3" title="Data structures used by the controller"><span class="taxon">1.1.1. </span><bdi>Data structures used by the controller</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r6-section-4"><a class="link local" href="#r6-section-4" title="State transitions"><span class="taxon">1.1.2. </span><bdi>State transitions</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r6-section-5"><a class="link local" href="#r6-section-5" title="Operators"><span class="taxon">1.1.3. </span><bdi>Operators</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-565a859a-81c4-493b-83c9-cb96d65c479b">
         
-        <div class="fold-label"><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" dir="auto">hausenblas - programming kubernetes</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in hausenblas - programming kubernetes"></summary>
+        <a class="source-link link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" title="hausenblas - programming kubernetes" aria-label="Open hausenblas - programming kubernetes"><bdi>hausenblas - programming kubernetes</bdi><span>[565a859a]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming kubernetes chapter 1 - intro</mark></span></span>
+            <span class="locator"><bdi>hausenblas - programming kubernetes</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/#ref-1939b0e5-e867-4ef0-8d8f-a3cadeefda57-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/#ref-1939b0e5-e867-4ef0-8d8f-a3cadeefda57-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -179,38 +238,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="controllers (k8s) and Operators"><span class="taxon">1. </span><bdi>controllers (k8s) and Operators</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="The control loop"><span class="taxon">1.1. </span><bdi>The control loop</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="Data structures used by the controller"><span class="taxon">1.1.1. </span><bdi>Data structures used by the controller</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="State transitions"><span class="taxon">1.1.2. </span><bdi>State transitions</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Operators"><span class="taxon">1.1.3. </span><bdi>Operators</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 1</a>
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

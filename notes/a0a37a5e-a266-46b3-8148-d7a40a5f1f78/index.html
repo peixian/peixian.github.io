@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>kubernetes (k8s) · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>kubernetes (k8s)</bdi> <span class="address">[a0a37a5e]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="a0a37a5e-a266-46b3-8148-d7a40a5f1f78">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">kubernetes (k8s)</span> <a class="slug" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" title="A0A37A5E-A266-46B3-8148-D7A40A5F1F78" aria-label="Permanent link to kubernetes (k8s)">[a0a37a5e]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a> · <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" data-mention="60e89de2-2826-4c7f-9df6-69a0c00f11a2" title="distributed systems" dir="auto">distributed systems</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://github.com/ramitsurana/awesome-kubernetes" title="https://github.com/ramitsurana/awesome-kubernetes">github.com/ramitsurana/awesome-kubernetes</a></li>
@@ -158,177 +173,30 @@ Example:</p>
 </ul>
 </details></section></div></section>
 
-<footer>
 
-
-<section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">7</span></h2>
-  
-    <ul class="references">
-      <li id="backlink-81e6ef47-b252-4240-95e2-7817174cf4e2">
-        
-        <div class="fold-label"><a class="link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/" dir="auto">2021 goals</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in 2021 goals"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">
-              
-              <span class="locator">§ 1  Actively need prioritization <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-9c7bdadd-0a27-4ac4-9c42-660f9e553948">
-        
-        <div class="fold-label"><a class="link local" href="/notes/9c7bdadd-0a27-4ac4-9c42-660f9e553948/" dir="auto">bowes: level triggering and reconciliation</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in bowes: level triggering and reconciliation"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/9c7bdadd-0a27-4ac4-9c42-660f9e553948/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">
-              <span class="excerpt" dir="auto"><mark>kubernetes (k8s)</mark> is focused on reconciling desired and actual states:</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-1fcf33ee-84d1-44fc-a870-5341f5b2df55">
-        
-        <div class="fold-label"><a class="link local" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/" dir="auto">configuration langauges</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in configuration langauges"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">
-              
-              <span class="locator">§ 3  kubernetes (k8s) declarative config <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-3a46fcc0-9538-4349-9468-608985086d3a">
-        
-        <div class="fold-label"><a class="link local" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/" dir="auto">docker/containers</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in docker/containers"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">
-              <span class="excerpt" dir="auto">…complete container lifecycle, from image transfer to exec to supervision. Used by <mark>kubernetes (k8s)</mark> and docker internally</span>
-              <span class="locator">§ 3  High Levels <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-0227c046-09bb-4c99-9b36-47e447fc7489">
-        
-        <div class="fold-label"><a class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" dir="auto">etcd</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in etcd"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">
-              <span class="excerpt" dir="auto">Fast k/v used in <mark>kubernetes (k8s)</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-b5aa9179-3b1b-4889-a710-a7c5b1199fa0">
-        
-        <div class="fold-label"><a class="link local" href="/notes/b5aa9179-3b1b-4889-a710-a7c5b1199fa0/" dir="auto">jaeger deep dive</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in jaeger deep dive"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/b5aa9179-3b1b-4889-a710-a7c5b1199fa0/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">
-              <span class="excerpt" dir="auto">deploying jaeger onto <mark>kubernetes (k8s)</mark></span>
-              <span class="locator">§ 2  opentracing <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-e00fa741-9906-4793-bc95-ac454362d138">
-        
-        <div class="fold-label"><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" dir="auto">linux</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in linux"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">
-              <span class="excerpt" dir="auto">Foundations of containers for <mark>kubernetes (k8s)</mark></span>
-              <span class="locator">§ 19  cgroups and names <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    </ul>
-  
-</section>
-
-
-<section id="filed" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Filed here <span class="relation-count">18</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/" dir="auto">api machinery (k8s)</a></li><li><a class="link local" href="/notes/f2a68fd0-36b2-4f11-88c9-508128d887a4/" dir="auto">containerd</a></li><li><a class="link local" href="/notes/f5441954-b74e-4ff3-be85-653d7b55ad50/" dir="auto">controllers (k8s)</a></li><li><a class="link local" href="/notes/88b7fcaa-1e3b-4a6e-9bd0-c746983dbb8c/" dir="auto">custom resource definitions (crds)</a></li><li><a class="link local" href="/notes/81e31cf4-c4e7-4c84-85c7-8e066e100e3b/" dir="auto">erlang in kubernetes</a></li><li><a class="link local" href="/notes/fe4f63cc-47ad-498e-af27-b798c3e746bc/" dir="auto">gasch: events, the dna of kubernetes</a></li><li><a class="link local" href="/notes/d1aefdfd-a1e9-44e7-875e-1fa1acb063f6/" dir="auto">grpc</a></li><li><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" dir="auto">hausenblas - programming kubernetes</a></li><li><a class="link local" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/" dir="auto">informers (k8s)</a></li><li><a class="link local" href="/notes/664be28f-ddd3-4910-b25e-c74ff2db5c08/" dir="auto">init containers</a></li><li><a class="link local" href="/notes/b5aa9179-3b1b-4889-a710-a7c5b1199fa0/" dir="auto">jaeger deep dive</a></li><li><a class="link local" href="/notes/5cdf9de3-3aaa-4a7d-b90a-bd5844291b12/" dir="auto">kube/ooda loop blog post</a></li><li><a class="link local" href="/notes/1185ab96-494e-4825-8a1b-6a91be22a9b8/" dir="auto">kubectl-trace</a></li><li><a class="link local" href="/notes/716c6b3c-d028-47cd-98e9-e1ea0eaf9d05/" dir="auto">kubeflow</a></li><li><a class="link local" href="/notes/c0c3f07b-86b5-4367-b9db-b69044c74afc/" dir="auto">operators (k8s)</a></li><li><a class="link local" href="/notes/8e06fda6-a305-4833-9e55-97d68ef86d35/" dir="auto">philips: introducing operators</a></li><li><a class="link local" href="/notes/e0b55c49-fbd7-45f1-8ee0-1904027c00fa/" dir="auto">pod lifecycles</a></li><li><a class="link local" href="/notes/42f2e786-01de-4f92-9935-046abc077247/" dir="auto">raspberry pi kubernetes clusters</a></li></ul>
-  </details>
-</section>
-
-
-
-<section id="outgoing" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></li><li><a class="link local" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/" dir="auto">docker/containers</a></li><li><a class="link local" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/" dir="auto">postgres</a></li></ul>
-  </details>
-</section>
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Table of Contents</h2></summary>
     <div class="toc-body">
     
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r9-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r9-section-1" title="Tracing"><span class="taxon">1. </span><bdi>Tracing</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r9-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r9-section-2" title="Kubernetes get all logs for pods of a specific type"><span class="taxon">2. </span><bdi>Kubernetes get all logs for pods of a specific type</bdi></a></li>
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r9-section-1"><a class="link local" href="#r9-section-1" title="Tracing"><span class="taxon">1. </span><bdi>Tracing</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r9-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r9-section-3" title="Kube 1.24 and 1.25 major changes"><span class="taxon">3. </span><bdi>Kube 1.24 and 1.25 major changes</bdi></a></li>
+      <li class="toc-depth-0" data-target="r9-section-2"><a class="link local" href="#r9-section-2" title="Kubernetes get all logs for pods of a specific type"><span class="taxon">2. </span><bdi>Kubernetes get all logs for pods of a specific type</bdi></a></li>
     
-      <li class="toc-depth-1" data-target="r9-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r9-section-4" title="Things to worry about"><span class="taxon">3.1. </span><bdi>Things to worry about</bdi></a></li>
+      <li class="toc-depth-0" data-target="r9-section-3"><a class="link local" href="#r9-section-3" title="Kube 1.24 and 1.25 major changes"><span class="taxon">3. </span><bdi>Kube 1.24 and 1.25 major changes</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r9-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r9-section-5" title="Cloud Native postgres"><span class="taxon">4. </span><bdi>Cloud Native postgres</bdi></a></li>
+      <li class="toc-depth-1" data-target="r9-section-4"><a class="link local" href="#r9-section-4" title="Things to worry about"><span class="taxon">3.1. </span><bdi>Things to worry about</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r9-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r9-section-6" title="Kubeshark (API traffic analyzer for kube)"><span class="taxon">5. </span><bdi>Kubeshark (API traffic analyzer for kube)</bdi></a></li>
+      <li class="toc-depth-0" data-target="r9-section-5"><a class="link local" href="#r9-section-5" title="Cloud Native postgres"><span class="taxon">4. </span><bdi>Cloud Native postgres</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r9-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r9-section-7" title="BSD Jails vs cgroups and namespaces"><span class="taxon">6. </span><bdi>BSD Jails vs cgroups and namespaces</bdi></a></li>
+      <li class="toc-depth-0" data-target="r9-section-6"><a class="link local" href="#r9-section-6" title="Kubeshark (API traffic analyzer for kube)"><span class="taxon">5. </span><bdi>Kubeshark (API traffic analyzer for kube)</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r9-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r9-section-8" title="Local Development"><span class="taxon">7. </span><bdi>Local Development</bdi></a></li>
+      <li class="toc-depth-0" data-target="r9-section-7"><a class="link local" href="#r9-section-7" title="BSD Jails vs cgroups and namespaces"><span class="taxon">6. </span><bdi>BSD Jails vs cgroups and namespaces</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r9-section-8"><a class="link local" href="#r9-section-8" title="Local Development"><span class="taxon">7. </span><bdi>Local Development</bdi></a></li>
     </ul>
     
     <div class="end-links">
@@ -338,9 +206,10 @@ Example:</p>
       
       <a href="#outgoing">Links from this note</a>
     </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
     
     <section class="pairs" aria-label="Across topics">
+      <button id="topic-scope" class="text-control js-only" type="button" aria-expanded="false">All 7</button>
       <h3>Also filed under</h3>
       
       <details id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d">
@@ -406,5 +275,166 @@ Example:</p>
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">7</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-81e6ef47-b252-4240-95e2-7817174cf4e2">
+        
+        <a class="source-link link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/" title="2021 goals" aria-label="Open 2021 goals"><bdi>2021 goals</bdi><span>[81e6ef47]</span></a>
+        
+        <details class="mention" data-section="r6-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>kubernetes (k8s)</mark></span></span>
+            <span class="locator"><bdi>2021 goals</bdi> <span class="section-name">§ 1  Actively need prioritization</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-9c7bdadd-0a27-4ac4-9c42-660f9e553948">
+        
+        <a class="source-link link local" href="/notes/9c7bdadd-0a27-4ac4-9c42-660f9e553948/" title="bowes: level triggering and reconciliation" aria-label="Open bowes: level triggering and reconciliation"><bdi>bowes: level triggering and reconciliation</bdi><span>[9c7bdadd]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>kubernetes (k8s)</mark> is focused on reconciling desired and actual states:</span></span>
+            <span class="locator"><bdi>bowes: level triggering and reconciliation</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/9c7bdadd-0a27-4ac4-9c42-660f9e553948/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-1fcf33ee-84d1-44fc-a870-5341f5b2df55">
+        
+        <a class="source-link link local" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/" title="configuration langauges" aria-label="Open configuration langauges"><bdi>configuration langauges</bdi><span>[1fcf33ee]</span></a>
+        
+        <details class="mention" data-section="r5-section-3">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>kubernetes (k8s)</mark></span></span>
+            <span class="locator"><bdi>configuration langauges</bdi> <span class="section-name">§ 3  kubernetes (k8s) declarative config</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-3a46fcc0-9538-4349-9468-608985086d3a">
+        
+        <a class="source-link link local" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/" title="docker/containers" aria-label="Open docker/containers"><bdi>docker/containers</bdi><span>[3a46fcc0]</span></a>
+        
+        <details class="mention" data-section="r8-section-3">
+          <summary>
+            <span class="excerpt" dir="auto"><span>…complete container lifecycle, from image transfer to exec to supervision. Used by </span><span class="hit"><mark>kubernetes (k8s)</mark> and docker internally</span></span>
+            <span class="locator"><bdi>docker/containers</bdi> <span class="section-name">§ 3  High Levels</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-0227c046-09bb-4c99-9b36-47e447fc7489">
+        
+        <a class="source-link link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" title="etcd" aria-label="Open etcd"><bdi>etcd</bdi><span>[0227c046]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Fast k/v used in </span><span class="hit"><mark>kubernetes (k8s)</mark></span></span>
+            <span class="locator"><bdi>etcd</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-b5aa9179-3b1b-4889-a710-a7c5b1199fa0">
+        
+        <a class="source-link link local" href="/notes/b5aa9179-3b1b-4889-a710-a7c5b1199fa0/" title="jaeger deep dive" aria-label="Open jaeger deep dive"><bdi>jaeger deep dive</bdi><span>[b5aa9179]</span></a>
+        
+        <details class="mention" data-section="r3-section-2">
+          <summary>
+            <span class="excerpt" dir="auto"><span>deploying jaeger onto </span><span class="hit"><mark>kubernetes (k8s)</mark></span></span>
+            <span class="locator"><bdi>jaeger deep dive</bdi> <span class="section-name">§ 2  opentracing</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/b5aa9179-3b1b-4889-a710-a7c5b1199fa0/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-e00fa741-9906-4793-bc95-ac454362d138">
+        
+        <a class="source-link link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" title="linux" aria-label="Open linux"><bdi>linux</bdi><span>[e00fa741]</span></a>
+        
+        <details class="mention" data-section="r70-section-62">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Foundations of containers for </span><span class="hit"><mark>kubernetes (k8s)</mark></span></span>
+            <span class="locator"><bdi>linux</bdi> <span class="section-name">§ 19  cgroups and names</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Filed here <span class="relation-count">18</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/" dir="auto">api machinery (k8s)</a></li><li><a class="link local" href="/notes/f2a68fd0-36b2-4f11-88c9-508128d887a4/" dir="auto">containerd</a></li><li><a class="link local" href="/notes/f5441954-b74e-4ff3-be85-653d7b55ad50/" dir="auto">controllers (k8s)</a></li><li><a class="link local" href="/notes/88b7fcaa-1e3b-4a6e-9bd0-c746983dbb8c/" dir="auto">custom resource definitions (crds)</a></li><li><a class="link local" href="/notes/81e31cf4-c4e7-4c84-85c7-8e066e100e3b/" dir="auto">erlang in kubernetes</a></li><li><a class="link local" href="/notes/fe4f63cc-47ad-498e-af27-b798c3e746bc/" dir="auto">gasch: events, the dna of kubernetes</a></li><li><a class="link local" href="/notes/d1aefdfd-a1e9-44e7-875e-1fa1acb063f6/" dir="auto">grpc</a></li><li><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" dir="auto">hausenblas - programming kubernetes</a></li><li><a class="link local" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/" dir="auto">informers (k8s)</a></li><li><a class="link local" href="/notes/664be28f-ddd3-4910-b25e-c74ff2db5c08/" dir="auto">init containers</a></li><li><a class="link local" href="/notes/b5aa9179-3b1b-4889-a710-a7c5b1199fa0/" dir="auto">jaeger deep dive</a></li><li><a class="link local" href="/notes/5cdf9de3-3aaa-4a7d-b90a-bd5844291b12/" dir="auto">kube/ooda loop blog post</a></li><li><a class="link local" href="/notes/1185ab96-494e-4825-8a1b-6a91be22a9b8/" dir="auto">kubectl-trace</a></li><li><a class="link local" href="/notes/716c6b3c-d028-47cd-98e9-e1ea0eaf9d05/" dir="auto">kubeflow</a></li><li><a class="link local" href="/notes/c0c3f07b-86b5-4367-b9db-b69044c74afc/" dir="auto">operators (k8s)</a></li><li><a class="link local" href="/notes/8e06fda6-a305-4833-9e55-97d68ef86d35/" dir="auto">philips: introducing operators</a></li><li><a class="link local" href="/notes/e0b55c49-fbd7-45f1-8ee0-1904027c00fa/" dir="auto">pod lifecycles</a></li><li><a class="link local" href="/notes/42f2e786-01de-4f92-9935-046abc077247/" dir="auto">raspberry pi kubernetes clusters</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></li><li><a class="link local" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/" dir="auto">docker/containers</a></li><li><a class="link local" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/" dir="auto">postgres</a></li></ul>
+  </details>
+</section>
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

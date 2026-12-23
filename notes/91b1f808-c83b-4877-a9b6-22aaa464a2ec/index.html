@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>rust · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>rust</bdi> <span class="address">[91b1f808]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="91b1f808-c83b-4877-a9b6-22aaa464a2ec">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">rust</span> <a class="slug" href="/notes/91b1f808-c83b-4877-a9b6-22aaa464a2ec/" title="91B1F808-C83B-4877-A9B6-22AAA464A2EC" aria-label="Permanent link to rust">[91b1f808]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://rust-analyzer.github.io/blog/2020/04/20/first-release.html" title="https://rust-analyzer.github.io/blog/2020/04/20/first-release.html">rust-analyzer.github.io/blog/2020/04/20/first-release.html</a></li>
@@ -101,83 +116,146 @@
 </ul>
 </details></section><section class="block branch" id="r6-section-5"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Performance on Linux: <a class="link external bare-url" href="https://justperf.dev/" title="https://justperf.dev/">justperf.dev/</a></span></h2></header><details open=""><summary aria-label="5. Performance on Linux: https://justperf.dev/" data-title="Performance on Linux: https://justperf.dev/" data-number="5"></summary></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r6-section-1"><a class="link local" href="#r6-section-1" title="tools"><span class="taxon">1. </span><bdi>tools</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-2"><a class="link local" href="#r6-section-2" title="Learning Rust"><span class="taxon">2. </span><bdi>Learning Rust</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-3"><a class="link local" href="#r6-section-3" title="Racer (auto-complete for rust in emacs)"><span class="taxon">3. </span><bdi>Racer (auto-complete for rust in emacs)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-4"><a class="link local" href="#r6-section-4" title="Lunatic"><span class="taxon">4. </span><bdi>Lunatic</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-5"><a class="link local" href="#r6-section-5" title="Performance on Linux: https://justperf.dev/"><span class="taxon">5. </span><bdi>Performance on Linux: https://justperf.dev/</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 4</a>
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      
+      <h3>Also filed under</h3>
+      
+      <details id="with-46ae072b-7a5e-4a2d-92b9-896284d37c81">
+        <summary><bdi>gui</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-46ae072b-7a5e-4a2d-92b9-896284d37c81.c983489e-a65a-4769-a0b7-998e4882586c" class="link local" href="/notes/c983489e-a65a-4769-a0b7-998e4882586c/" dir="auto">rust guis</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/46ae072b-7a5e-4a2d-92b9-896284d37c81/">All of <bdi>gui</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">4</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">4</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-cf577679-1813-4797-9a8c-4a20601b8f2f">
         
-        <div class="fold-label"><a class="link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/" dir="auto">erlang</a> <span class="relation-count">2 mentions</span></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in erlang"></summary>
+        <a class="source-link link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/" title="erlang" aria-label="Open erlang"><bdi>erlang</bdi><span>[cf577679]</span></a>
+        
+        <details class="mention" data-section="r18-section-4">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>rust</mark> bridge for erlang</span></span>
+            <span class="locator"><bdi>erlang</bdi> <span class="section-name">§ 4  Rustler</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">
-              <span class="excerpt" dir="auto"><mark>rust</mark> bridge for erlang</span>
-              <span class="locator">§ 4  Rustler <span aria-hidden="true">→</span></span>
-            </a>
-            
-            <a class="passage" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-2">
-              
-              <span class="locator">§ 12  rust Killing Senders by Sending Back Unexpected Responses <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">Read full note</a>
           </div>
         </details>
+        
+        <details class="mention" id="cite-1-cf577679-1813-4797-9a8c-4a20601b8f2f" data-section="r18-section-13">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>rust</mark></span></span>
+            <span class="locator"><bdi>erlang</bdi> <span class="section-name">§ 12  rust Killing Senders by Sending Back Unexpected Responses</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-2">Read full note</a>
+          </div>
+        </details>
+        
         
       </li>
     
       <li id="backlink-3503c025-162b-42e4-86a5-726ef5dd4388">
         
-        <div class="fold-label"><a class="link local" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/" dir="auto">generative art</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in generative art"></summary>
+        <a class="source-link link local" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/" title="generative art" aria-label="Open generative art"><bdi>generative art</bdi><span>[3503c025]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>paytonturnage.gitbook.io/valora/gallery - </span><span class="hit"><mark>rust</mark> based art</span></span>
+            <span class="locator"><bdi>generative art</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">
-              <span class="excerpt" dir="auto">paytonturnage.gitbook.io/valora/gallery - <mark>rust</mark> based art</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-30615763-eb93-4016-bbd3-d2e0747e1970">
         
-        <div class="fold-label"><a class="link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/" dir="auto">open source commercialization</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in open source commercialization"></summary>
+        <a class="source-link link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/" title="open source commercialization" aria-label="Open open source commercialization"><bdi>open source commercialization</bdi><span>[30615763]</span></a>
+        
+        <details class="mention" data-section="r2-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span>are the non-profit foundations (such as </span><span class="hit"><mark>rust</mark>) the only way to go?</span></span>
+            <span class="locator"><bdi>open source commercialization</bdi> <span class="section-name">§ 1  https://kristoff.it/blog/the-open-source-game/</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">
-              <span class="excerpt" dir="auto">are the non-profit foundations (such as <mark>rust</mark>) the only way to go?</span>
-              <span class="locator">§ 1  https://kristoff.it/blog/the-open-source-game/ <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-608b68f7-dc64-4e88-af21-7962354e9758">
         
-        <div class="fold-label"><a class="link local" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/" dir="auto">Torchscript</a> <span class="index-context">in <bdi>pytorch</bdi></span></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Torchscript"></summary>
+        <a class="source-link link local" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/" title="Torchscript" aria-label="Open Torchscript"><bdi>Torchscript</bdi><span>[608b68f7]</span></a>
+        
+        <details class="mention" data-section="r2-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>rust</mark></span></span>
+            <span class="locator"><bdi>Torchscript</bdi> <span class="index-context">in <bdi>pytorch</bdi></span> <span class="section-name">§ 1  rust torchscript</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">
-              
-              <span class="locator">§ 1  rust torchscript <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -201,51 +279,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="tools"><span class="taxon">1. </span><bdi>tools</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="Learning Rust"><span class="taxon">2. </span><bdi>Learning Rust</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="Racer (auto-complete for rust in emacs)"><span class="taxon">3. </span><bdi>Racer (auto-complete for rust in emacs)</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="Lunatic"><span class="taxon">4. </span><bdi>Lunatic</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Performance on Linux: https://justperf.dev/"><span class="taxon">5. </span><bdi>Performance on Linux: https://justperf.dev/</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 4</a>
-      <a href="#filed">Filed here 1</a>
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    <section class="pairs" aria-label="Across topics">
-      <h3>Also filed under</h3>
-      
-      <details id="with-46ae072b-7a5e-4a2d-92b9-896284d37c81">
-        <summary><bdi>gui</bdi><span class="relation-count">1</span></summary>
-        <ol>
-          <li><a id="with-46ae072b-7a5e-4a2d-92b9-896284d37c81.c983489e-a65a-4769-a0b7-998e4882586c" class="link local" href="/notes/c983489e-a65a-4769-a0b7-998e4882586c/" dir="auto">rust guis</a></li>
-        </ol>
-        <a class="link local topic" href="/notes/46ae072b-7a5e-4a2d-92b9-896284d37c81/">All of <bdi>gui</bdi> →</a>
-      </details>
-      
-    </section>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

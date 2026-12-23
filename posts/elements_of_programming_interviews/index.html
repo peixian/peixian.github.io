@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>elements of programming interviews · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>elements of programming interviews</bdi> <span class="address">[fe9e7c74]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="fe9e7c74-8db8-4006-b41d-adc12b8cacd2">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">elements of programming interviews</span> <a class="slug" href="/notes/fe9e7c74-8db8-4006-b41d-adc12b8cacd2/" title="FE9E7C74-8DB8-4006-B41D-ADC12B8CACD2" aria-label="Permanent link to elements of programming interviews">[fe9e7c74]</a></h1>
   
 </header>
+
 <div id="note"><p dir="auto">
 <a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/" data-mention="caff2018-7c24-402e-9528-464a87d2dc39" title="personal" id="ref-caff2018-7c24-402e-9528-464a87d2dc39-1">personal</a></p>
 <section class="block branch" id="r23-section-1"><details open=""><summary aria-label="1. Interviewing Strats" data-title="Interviewing Strats" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Interviewing Strats</span></h2></header></summary><ul>
@@ -316,26 +331,26 @@
 <table>
 <thead>
 <tr>
-<th>sorting</th>
-<th>in place (O(1) space)?</th>
-<th>stable (duplicate items remain in the same order)?</th>
+<th dir="auto">sorting</th>
+<th dir="auto">in place (O(1) space)?</th>
+<th dir="auto">stable (duplicate items remain in the same order)?</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>heapsort</td>
-<td>yes</td>
-<td>no</td>
+<td dir="auto">heapsort</td>
+<td dir="auto">yes</td>
+<td dir="auto">no</td>
 </tr>
 <tr>
-<td>merge sort</td>
-<td>no</td>
-<td>yes</td>
+<td dir="auto">merge sort</td>
+<td dir="auto">no</td>
+<td dir="auto">yes</td>
 </tr>
 <tr>
-<td>quicksort</td>
-<td>yes</td>
-<td>yes</td>
+<td dir="auto">quicksort</td>
+<td dir="auto">yes</td>
+<td dir="auto">yes</td>
 </tr>
 </tbody>
 </table>
@@ -498,6 +513,79 @@
 </ul>
 </details></section><section class="block branch" id="r23-section-18"><details open=""><summary aria-label="16. Graphs" data-title="Graphs" data-number="16"><header><h2 class="tree-heading"><span class="taxon">16. </span><span class="section-title">Graphs</span></h2></header></summary></details></section><section class="block branch" id="r23-section-19"><details open=""><summary aria-label="17. Parallel Computing" data-title="Parallel Computing" data-number="17"><header><h2 class="tree-heading"><span class="taxon">17. </span><span class="section-title">Parallel Computing</span></h2></header></summary></details></section><section class="block branch" id="r23-section-20"><details open=""><summary aria-label="18. Design Problems" data-title="Design Problems" data-number="18"><header><h2 class="tree-heading"><span class="taxon">18. </span><span class="section-title">Design Problems</span></h2></header></summary></details></section><section class="block branch" id="r23-section-21"><details open=""><summary aria-label="19. Language Questions" data-title="Language Questions" data-number="19"><header><h2 class="tree-heading"><span class="taxon">19. </span><span class="section-title">Language Questions</span></h2></header></summary></details></section><section class="block branch" id="r23-section-22"><details open=""><summary aria-label="20. OOP" data-title="OOP" data-number="20"><header><h2 class="tree-heading"><span class="taxon">20. </span><span class="section-title">OOP</span></h2></header></summary></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <button type="button" class="text-control js-only" id="toc-scope" aria-expanded="false" aria-controls="section-list">All 22</button>
+    <input id="toc-filter" type="search" placeholder="Find a section or number" aria-label="Find a section or number" autocomplete="off" hidden>
+    <p id="toc-empty" role="status" hidden>No matching sections.</p>
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r23-section-1"><a class="link local" href="#r23-section-1" title="Interviewing Strats"><span class="taxon">1. </span><bdi>Interviewing Strats</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-2"><a class="link local" href="#r23-section-2" title="Bit Primitives"><span class="taxon">2. </span><bdi>Bit Primitives</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-3"><a class="link local" href="#r23-section-3" title="Arrays"><span class="taxon">3. </span><bdi>Arrays</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-4"><a class="link local" href="#r23-section-4" title="Strings"><span class="taxon">4. </span><bdi>Strings</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-5"><a class="link local" href="#r23-section-5" title="Linked Lists"><span class="taxon">5. </span><bdi>Linked Lists</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-6"><a class="link local" href="#r23-section-6" title="Stacks and Queues"><span class="taxon">6. </span><bdi>Stacks and Queues</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-7"><a class="link local" href="#r23-section-7" title="Binary Trees"><span class="taxon">7. </span><bdi>Binary Trees</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-8"><a class="link local" href="#r23-section-8" title="Heaps"><span class="taxon">8. </span><bdi>Heaps</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-9"><a class="link local" href="#r23-section-9" title="Searching"><span class="taxon">9. </span><bdi>Searching</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-10"><a class="link local" href="#r23-section-10" title="binary search"><span class="taxon">9.1. </span><bdi>binary search</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-11"><a class="link local" href="#r23-section-11" title="general searching"><span class="taxon">9.2. </span><bdi>general searching</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-12"><a class="link local" href="#r23-section-12" title="Hash tables"><span class="taxon">10. </span><bdi>Hash tables</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-13"><a class="link local" href="#r23-section-13" title="Sorting"><span class="taxon">11. </span><bdi>Sorting</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-14"><a class="link local" href="#r23-section-14" title="Binary Search Trees"><span class="taxon">12. </span><bdi>Binary Search Trees</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-15"><a class="link local" href="#r23-section-15" title="Recursion"><span class="taxon">13. </span><bdi>Recursion</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-16"><a class="link local" href="#r23-section-16" title="DP"><span class="taxon">14. </span><bdi>DP</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-17"><a class="link local" href="#r23-section-17" title="Greedy Algorithms and Invariants"><span class="taxon">15. </span><bdi>Greedy Algorithms and Invariants</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-18"><a class="link local" href="#r23-section-18" title="Graphs"><span class="taxon">16. </span><bdi>Graphs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-19"><a class="link local" href="#r23-section-19" title="Parallel Computing"><span class="taxon">17. </span><bdi>Parallel Computing</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-20"><a class="link local" href="#r23-section-20" title="Design Problems"><span class="taxon">18. </span><bdi>Design Problems</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-21"><a class="link local" href="#r23-section-21" title="Language Questions"><span class="taxon">19. </span><bdi>Language Questions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-22"><a class="link local" href="#r23-section-22" title="OOP"><span class="taxon">20. </span><bdi>OOP</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
@@ -511,72 +599,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r23-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-1" title="Interviewing Strats"><span class="taxon">1. </span><bdi>Interviewing Strats</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-2" title="Bit Primitives"><span class="taxon">2. </span><bdi>Bit Primitives</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-3" title="Arrays"><span class="taxon">3. </span><bdi>Arrays</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-4" title="Strings"><span class="taxon">4. </span><bdi>Strings</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-5" title="Linked Lists"><span class="taxon">5. </span><bdi>Linked Lists</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-6" title="Stacks and Queues"><span class="taxon">6. </span><bdi>Stacks and Queues</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-7" title="Binary Trees"><span class="taxon">7. </span><bdi>Binary Trees</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-8" title="Heaps"><span class="taxon">8. </span><bdi>Heaps</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-9" title="Searching"><span class="taxon">9. </span><bdi>Searching</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-10" title="binary search"><span class="taxon">9.1. </span><bdi>binary search</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-11" title="general searching"><span class="taxon">9.2. </span><bdi>general searching</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-12" title="Hash tables"><span class="taxon">10. </span><bdi>Hash tables</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-13" title="Sorting"><span class="taxon">11. </span><bdi>Sorting</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-14" title="Binary Search Trees"><span class="taxon">12. </span><bdi>Binary Search Trees</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-15" title="Recursion"><span class="taxon">13. </span><bdi>Recursion</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-16" title="DP"><span class="taxon">14. </span><bdi>DP</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-17" title="Greedy Algorithms and Invariants"><span class="taxon">15. </span><bdi>Greedy Algorithms and Invariants</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-18" title="Graphs"><span class="taxon">16. </span><bdi>Graphs</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-19" title="Parallel Computing"><span class="taxon">17. </span><bdi>Parallel Computing</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-20" title="Design Problems"><span class="taxon">18. </span><bdi>Design Problems</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-21" title="Language Questions"><span class="taxon">19. </span><bdi>Language Questions</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-22"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-22" title="OOP"><span class="taxon">20. </span><bdi>OOP</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>bert · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>bert</bdi> <span class="address">[b23ddbd4]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="b23ddbd4-476a-4518-97b2-f433192a023d">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">bert</span> <a class="slug" href="/notes/b23ddbd4-476a-4518-97b2-f433192a023d/" title="B23DDBD4-476A-4518-97B2-F433192A023D" aria-label="Permanent link to bert">[b23ddbd4]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" data-mention="48350662-53e9-4a91-9adb-2bc9dfea6098" title="nlp" dir="auto">nlp</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://huggingface.co/transformers/bertology.html" title="https://huggingface.co/transformers/bertology.html">huggingface.co/transformers/bertology.html</a>\</li>
@@ -94,97 +109,18 @@
 </ul>
 </details></section></div></section>
 
-<footer>
 
-
-<section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">3</span></h2>
-  
-    <ul class="references">
-      <li id="backlink-b183bf01-4f8f-4b30-97cb-27e1c695b01c">
-        
-        <div class="fold-label"><a class="link local" href="/notes/b183bf01-4f8f-4b30-97cb-27e1c695b01c/" dir="auto">Adversarial NLI (ANLI)</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Adversarial NLI (ANLI)"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/b183bf01-4f8f-4b30-97cb-27e1c695b01c/#ref-b23ddbd4-476a-4518-97b2-f433192a023d-1">
-              <span class="excerpt" dir="auto">…creation as Multi-Genre NLI (MNLI), but annotators can only submit an example if a <mark>bert</mark>-style model gets it wrong</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-48d6ac77-574a-4b86-ae72-466d32b48588">
-        
-        <div class="fold-label"><a class="link local" href="/notes/48d6ac77-574a-4b86-ae72-466d32b48588/" dir="auto">Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/48d6ac77-574a-4b86-ae72-466d32b48588/#ref-b23ddbd4-476a-4518-97b2-f433192a023d-1">
-              <span class="excerpt" dir="auto">They used a pretrained <mark>bert</mark> and fine tuned it on the labels</span>
-              <span class="locator">§ 4  Model Predictions <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-608b68f7-dc64-4e88-af21-7962354e9758">
-        
-        <div class="fold-label"><a class="link local" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/" dir="auto">Torchscript</a> <span class="index-context">in <bdi>pytorch</bdi></span></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Torchscript"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/#ref-b23ddbd4-476a-4518-97b2-f433192a023d-1">
-              <span class="excerpt" dir="auto">rust <mark>bert</mark>: github.com/guillaume-be/rust-bert</span>
-              <span class="locator">§ 1  rust torchscript <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    </ul>
-  
-</section>
-
-
-<section id="filed" tabindex="-1">
-  <details class="outgoing" open>
-    <summary><h2>Filed here <span class="relation-count">3</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/55a7aca5-fcf0-47a7-8bcc-26b9951a58a5/" dir="auto">multi-dialect bert</a></li><li><a class="link local" href="/notes/309b960f-4c34-4fc1-84c0-de8534fd7747/" dir="auto">roberta</a></li><li><a class="link local" href="/notes/08146d28-b89b-4e7b-8237-3b6203209c3c/" dir="auto">xml-roberta</a></li></ul>
-  </details>
-</section>
-
-
-
-<section id="outgoing" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" dir="auto">nlp</a></li></ul>
-  </details>
-</section>
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Table of Contents</h2></summary>
     <div class="toc-body">
     
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="distilled bert"><span class="taxon">1. </span><bdi>distilled bert</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Exploring bert"><span class="taxon">2. </span><bdi>Exploring bert</bdi></a></li>
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r3-section-1"><a class="link local" href="#r3-section-1" title="distilled bert"><span class="taxon">1. </span><bdi>distilled bert</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><a class="link local" href="#r3-section-2" title="Exploring bert"><span class="taxon">2. </span><bdi>Exploring bert</bdi></a></li>
     </ul>
     
     <div class="end-links">
@@ -194,9 +130,10 @@
       
       <a href="#outgoing">Links from this note</a>
     </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
     
     <section class="pairs" aria-label="Across topics">
+      
       <h3>Also filed under</h3>
       
       <details id="with-ed6f69d5-4336-4042-b0e5-ec5707f22838">
@@ -228,5 +165,98 @@
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">3</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-b183bf01-4f8f-4b30-97cb-27e1c695b01c">
+        
+        <a class="source-link link local" href="/notes/b183bf01-4f8f-4b30-97cb-27e1c695b01c/" title="Adversarial NLI (ANLI)" aria-label="Open Adversarial NLI (ANLI)"><bdi>Adversarial NLI (ANLI)</bdi><span>[b183bf01]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>…creation as Multi-Genre NLI (MNLI), but annotators can only submit an example if a </span><span class="hit"><mark>bert</mark>-style model gets it wrong</span></span>
+            <span class="locator"><bdi>Adversarial NLI (ANLI)</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/b183bf01-4f8f-4b30-97cb-27e1c695b01c/#ref-b23ddbd4-476a-4518-97b2-f433192a023d-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-48d6ac77-574a-4b86-ae72-466d32b48588">
+        
+        <a class="source-link link local" href="/notes/48d6ac77-574a-4b86-ae72-466d32b48588/" title="Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences" aria-label="Open Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences"><bdi>Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences</bdi><span>[48d6ac77]</span></a>
+        
+        <details class="mention" data-section="r7-section-6">
+          <summary>
+            <span class="excerpt" dir="auto"><span>They used a pretrained </span><span class="hit"><mark>bert</mark> and fine tuned it on the labels</span></span>
+            <span class="locator"><bdi>Pavlick and Kwiatkowski: Inherent Disagreements in Human Textual Inferences</bdi> <span class="section-name">§ 4  Model Predictions</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/48d6ac77-574a-4b86-ae72-466d32b48588/#ref-b23ddbd4-476a-4518-97b2-f433192a023d-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-608b68f7-dc64-4e88-af21-7962354e9758">
+        
+        <a class="source-link link local" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/" title="Torchscript" aria-label="Open Torchscript"><bdi>Torchscript</bdi><span>[608b68f7]</span></a>
+        
+        <details class="mention" data-section="r2-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span>rust </span><span class="hit"><mark>bert</mark>: github.com/guillaume-be/rust-bert</span></span>
+            <span class="locator"><bdi>Torchscript</bdi> <span class="index-context">in <bdi>pytorch</bdi></span> <span class="section-name">§ 1  rust torchscript</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/#ref-b23ddbd4-476a-4518-97b2-f433192a023d-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/55a7aca5-fcf0-47a7-8bcc-26b9951a58a5/" dir="auto">multi-dialect bert</a></li><li><a class="link local" href="/notes/309b960f-4c34-4fc1-84c0-de8534fd7747/" dir="auto">roberta</a></li><li><a class="link local" href="/notes/08146d28-b89b-4e7b-8237-3b6203209c3c/" dir="auto">xml-roberta</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" dir="auto">nlp</a></li></ul>
+  </details>
+</section>
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

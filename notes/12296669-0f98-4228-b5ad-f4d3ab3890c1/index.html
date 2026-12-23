@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>MapReduce · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    <a class="index-link parent-link" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/#r8-section-1" title="big data processing">« <bdi>big data processing</bdi></a>
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>MapReduce</bdi> <span class="address">[12296669]</span>
+      <span id="running-section"></span>
+    </div>
     
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="12296669-0f98-4228-b5ad-f4d3ab3890c1">
+<div class="reading">
 <section class="block root-tree" data-taxon="section">
+
 <header class="document-header" tabindex="-1">
   <h1><span class="taxon">section</span><span dir="auto">MapReduce</span> <a class="slug" href="/notes/12296669-0f98-4228-b5ad-f4d3ab3890c1/" title="12296669-0f98-4228-b5ad-f4d3ab3890c1" aria-label="Permanent link to MapReduce">[12296669]</a></h1>
   <div class="metadata">Part of <a class="link local" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/#r8-section-1">big data processing</a></div>
 </header>
+
 <div id="note"><p dir="auto"><img loading="lazy" decoding="async" src="/assets/672cb97d4245b76ba73906f337edeefb.png" alt="2024-03-05_18-03-19_screenshot.png" width="954" height="634"/></p>
 <ul>
 <li dir="auto">
@@ -146,58 +161,22 @@
 </ul>
 </details></section></details></section></div></section>
 
-<footer>
 
-
-<section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
-  
-    <ul class="references">
-      <li id="backlink-e707c883-bdb6-4409-b19a-fcaee65985b2">
-        
-        <div class="fold-label"><a class="link local" href="/notes/e707c883-bdb6-4409-b19a-fcaee65985b2/" dir="auto">spark</a> <span class="relation-count">2 mentions</span></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in spark"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/e707c883-bdb6-4409-b19a-fcaee65985b2/#ref-12296669-0f98-4228-b5ad-f4d3ab3890c1-1">
-              <span class="excerpt" dir="auto">Similar to <mark>MapReduce</mark>, processes large volumes of data efficiently</span>
-              <span class="locator">§ 1  Overview <span aria-hidden="true">→</span></span>
-            </a>
-            
-            <a class="passage" href="/notes/e707c883-bdb6-4409-b19a-fcaee65985b2/#ref-12296669-0f98-4228-b5ad-f4d3ab3890c1-2">
-              <span class="excerpt" dir="auto">However, for <mark>MapReduce</mark>, we would need to perform k means multiple times via cascading jobs, and also mapreduce…</span>
-              <span class="locator">§ 1  Overview <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    </ul>
-  
-</section>
-
-
-
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Table of Contents</h2></summary>
     <div class="toc-body">
     
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Implementation"><span class="taxon">1. </span><bdi>Implementation</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Design Refinements"><span class="taxon">2. </span><bdi>Design Refinements</bdi></a></li>
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r5-section-1"><a class="link local" href="#r5-section-1" title="Implementation"><span class="taxon">1. </span><bdi>Implementation</bdi></a></li>
     
-      <li class="toc-depth-1" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Processing"><span class="taxon">2.1. </span><bdi>Processing</bdi></a></li>
+      <li class="toc-depth-0" data-target="r5-section-2"><a class="link local" href="#r5-section-2" title="Design Refinements"><span class="taxon">2. </span><bdi>Design Refinements</bdi></a></li>
     
-      <li class="toc-depth-1" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Misc"><span class="taxon">2.2. </span><bdi>Misc</bdi></a></li>
+      <li class="toc-depth-1" data-target="r5-section-3"><a class="link local" href="#r5-section-3" title="Processing"><span class="taxon">2.1. </span><bdi>Processing</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r5-section-4"><a class="link local" href="#r5-section-4" title="Misc"><span class="taxon">2.2. </span><bdi>Misc</bdi></a></li>
     </ul>
     
     <div class="end-links">
@@ -207,10 +186,65 @@
       
       
     </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
     
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-e707c883-bdb6-4409-b19a-fcaee65985b2">
+        
+        <a class="source-link link local" href="/notes/e707c883-bdb6-4409-b19a-fcaee65985b2/" title="spark" aria-label="Open spark"><bdi>spark</bdi><span>[e707c883]</span></a>
+        
+        <details class="mention" data-section="r13-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Similar to </span><span class="hit"><mark>MapReduce</mark>, processes large volumes of data efficiently</span></span>
+            <span class="locator"><bdi>spark</bdi> <span class="section-name">§ 1  Overview</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/e707c883-bdb6-4409-b19a-fcaee65985b2/#ref-12296669-0f98-4228-b5ad-f4d3ab3890c1-1">Read full note</a>
+          </div>
+        </details>
+        
+        <details class="mention" id="cite-1-e707c883-bdb6-4409-b19a-fcaee65985b2" data-section="r13-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span>However, for </span><span class="hit"><mark>MapReduce</mark>, we would need to perform k means multiple times via cascading jobs, and also mapreduce…</span></span>
+            <span class="locator"><bdi>spark</bdi> <span class="section-name">§ 1  Overview</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/e707c883-bdb6-4409-b19a-fcaee65985b2/#ref-12296669-0f98-4228-b5ad-f4d3ab3890c1-2">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

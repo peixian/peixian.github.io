@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>Gregg - BFP Performance Tools · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>Gregg - BFP Performance Tools</bdi> <span class="address">[1459c115]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="1459c115-a9fc-4d4b-82dd-44c58ab54987">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">Gregg - BFP Performance Tools</span> <a class="slug" href="/notes/1459c115-a9fc-4d4b-82dd-44c58ab54987/" title="1459C115-A9FC-4D4B-82DD-44C58AB54987" aria-label="Permanent link to Gregg - BFP Performance Tools">[1459c115]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a> · <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" dir="auto">books</a> · <a class="link local" href="/notes/0b24ace2-dacc-4086-8207-1f66c255c01f/" data-mention="0b24ace2-dacc-4086-8207-1f66c255c01f" title="bpf" dir="auto">bpf</a></p>
 <section class="block branch" id="r14-section-1"><details open=""><summary aria-label="1. Chapter 1 - Intro" data-title="Chapter 1 - Intro" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Chapter 1 - Intro</span></h2></header></summary><ul>
 <li dir="auto">Turned into a general purpose execution engine in 2014</li>
@@ -164,26 +179,26 @@
 <table>
 <thead>
 <tr>
-<th>Probe</th>
-<th>Description</th>
+<th dir="auto">Probe</th>
+<th dir="auto">Description</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>kprobe:vfs_read</td>
-<td>Beginning of vfs_read()</td>
+<td dir="auto">kprobe:vfs_read</td>
+<td dir="auto">Beginning of vfs_read()</td>
 </tr>
 <tr>
-<td>kretprobe:vfs_read</td>
-<td>End of vfs_read()</td>
+<td dir="auto">kretprobe:vfs_read</td>
+<td dir="auto">End of vfs_read()</td>
 </tr>
 <tr>
-<td>uprobe:/bin/bash:readline</td>
-<td>Beginning of readline() function in bash</td>
+<td dir="auto">uprobe:/bin/bash:readline</td>
+<td dir="auto">Beginning of readline() function in bash</td>
 </tr>
 <tr>
-<td>uretprobe:/bin/bash:readline</td>
-<td>End of readline() function in bas</td>
+<td dir="auto">uretprobe:/bin/bash:readline</td>
+<td dir="auto">End of readline() function in bas</td>
 </tr>
 </tbody>
 </table>
@@ -196,18 +211,18 @@
 <table>
 <thead>
 <tr>
-<th>Probe</th>
-<th>Description</th>
+<th dir="auto">Probe</th>
+<th dir="auto">Description</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>tracepoint:syscalls:sys_enter_open</td>
-<td>instrument open(2) syscall</td>
+<td dir="auto">tracepoint:syscalls:sys_enter_open</td>
+<td dir="auto">instrument open(2) syscall</td>
 </tr>
 <tr>
-<td>usdt:/usr/sbin/mysqld:mysql:query__start</td>
-<td>query__start probe</td>
+<td dir="auto">usdt:/usr/sbin/mysqld:mysql:query__start</td>
+<td dir="auto">query__start probe</td>
 </tr>
 </tbody>
 </table>
@@ -219,6 +234,57 @@
 </ul>
 </details></section></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r14-section-1"><a class="link local" href="#r14-section-1" title="Chapter 1 - Intro"><span class="taxon">1. </span><bdi>Chapter 1 - Intro</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-2"><a class="link local" href="#r14-section-2" title="Tracing, Snooping, Sampling, Profiling, and Observability"><span class="taxon">1.1. </span><bdi>Tracing, Snooping, Sampling, Profiling, and Observability</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-3"><a class="link local" href="#r14-section-3" title="BCC/BFPTrace/IO Visor"><span class="taxon">1.2. </span><bdi>BCC/BFPTrace/IO Visor</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-4"><a class="link local" href="#r14-section-4" title="BCC: BFP Compiler Collection"><span class="taxon">1.2.1. </span><bdi>BCC: BFP Compiler Collection</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-5"><a class="link local" href="#r14-section-5" title="bfptrace"><span class="taxon">1.2.2. </span><bdi>bfptrace</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-6"><a class="link local" href="#r14-section-6" title="IO Visor"><span class="taxon">1.2.3. </span><bdi>IO Visor</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-7"><a class="link local" href="#r14-section-7" title="BCC"><span class="taxon">1.3. </span><bdi>BCC</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-8"><a class="link local" href="#r14-section-8" title="execsnoop(8)"><span class="taxon">1.3.1. </span><bdi>execsnoop(8)</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-9"><a class="link local" href="#r14-section-9" title="biolatency(8)"><span class="taxon">1.3.2. </span><bdi>biolatency(8)</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-10"><a class="link local" href="#r14-section-10" title="Visability"><span class="taxon">1.4. </span><bdi>Visability</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-11"><a class="link local" href="#r14-section-11" title="Dynamic instrumentation: kprobes and uprobes"><span class="taxon">1.5. </span><bdi>Dynamic instrumentation: kprobes and uprobes</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-12"><a class="link local" href="#r14-section-12" title="Static instrumentation: tracepoints and usdt"><span class="taxon">1.6. </span><bdi>Static instrumentation: tracepoints and usdt</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-13"><a class="link local" href="#r14-section-13" title="bpftrace"><span class="taxon">1.7. </span><bdi>bpftrace</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
@@ -232,54 +298,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r14-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-1" title="Chapter 1 - Intro"><span class="taxon">1. </span><bdi>Chapter 1 - Intro</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-2" title="Tracing, Snooping, Sampling, Profiling, and Observability"><span class="taxon">1.1. </span><bdi>Tracing, Snooping, Sampling, Profiling, and Observability</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-3" title="BCC/BFPTrace/IO Visor"><span class="taxon">1.2. </span><bdi>BCC/BFPTrace/IO Visor</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r14-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-4" title="BCC: BFP Compiler Collection"><span class="taxon">1.2.1. </span><bdi>BCC: BFP Compiler Collection</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r14-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-5" title="bfptrace"><span class="taxon">1.2.2. </span><bdi>bfptrace</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r14-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-6" title="IO Visor"><span class="taxon">1.2.3. </span><bdi>IO Visor</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-7" title="BCC"><span class="taxon">1.3. </span><bdi>BCC</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r14-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-8" title="execsnoop(8)"><span class="taxon">1.3.1. </span><bdi>execsnoop(8)</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r14-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-9" title="biolatency(8)"><span class="taxon">1.3.2. </span><bdi>biolatency(8)</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-10" title="Visability"><span class="taxon">1.4. </span><bdi>Visability</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-11" title="Dynamic instrumentation: kprobes and uprobes"><span class="taxon">1.5. </span><bdi>Dynamic instrumentation: kprobes and uprobes</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-12" title="Static instrumentation: tracepoints and usdt"><span class="taxon">1.6. </span><bdi>Static instrumentation: tracepoints and usdt</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-13" title="bpftrace"><span class="taxon">1.7. </span><bdi>bpftrace</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

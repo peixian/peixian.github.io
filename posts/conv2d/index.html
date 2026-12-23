@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>conv2d · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>conv2d</bdi> <span class="address">[73331959]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,37 +76,51 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="73331959-68d0-4673-888b-610a64e0e90d">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">conv2d</span> <a class="slug" href="/notes/73331959-68d0-4673-888b-610a64e0e90d/" title="73331959-68D0-4673-888B-610A64E0E90D" aria-label="Permanent link to conv2d">[73331959]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/8cf9a0f7-2e51-4922-b6b7-2c42e8e2be16/" data-mention="8cf9a0f7-2e51-4922-b6b7-2c42e8e2be16" title="pytorch" dir="auto">pytorch</a></p>
 <p dir="auto">
 https://pytorch.org/docs/stable/generated/torch.nn.Conv2d.html</p>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-db1ddd46-1bd1-4218-be12-f882489d6392">
         
-        <div class="fold-label"><a class="link local" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/" dir="auto">convolutions</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in convolutions"></summary>
+        <a class="source-link link local" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/" title="convolutions" aria-label="Open convolutions"><bdi>convolutions</bdi><span>[db1ddd46]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>pytorch implements this with </span><span class="hit"><mark>conv2d</mark></span></span>
+            <span class="locator"><bdi>convolutions</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/#ref-73331959-68d0-4673-888b-610a64e0e90d-1">
-              <span class="excerpt" dir="auto">pytorch implements this with <mark>conv2d</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/#ref-73331959-68d0-4673-888b-610a64e0e90d-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -111,8 +137,8 @@ https://pytorch.org/docs/stable/generated/torch.nn.Conv2d.html</p>
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

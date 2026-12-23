@@ -25,11 +25,12 @@
     const url = new URL(link.href, location.href);
     return url.origin === location.origin && /^\/notes\/[^/]+\/$/.test(url.pathname) && !url.search && !url.hash ? url : null;
   }
-  function loadNote(url) {
+  function loadNote(url, retry = false) {
     const key = url.pathname;
+    if (retry) notePages.delete(key);
     if (!notePages.has(key)) {
       if (notePages.size >= 20) notePages.delete(notePages.keys().next().value);
-      const pending = fetch(key).then(response => {
+      const pending = fetch(key, retry ? { cache:'reload' } : {}).then(response => {
         if (!response.ok) throw Error('note');
         return response.text();
       }).then(text => {
@@ -84,7 +85,7 @@
   function makePreview(link, kind = 'inline') {
     const url = noteURL(link);
     if (!url) return null;
-    const relation = kind === 'relation', passage = kind === 'passage';
+    const relation = kind === 'relation';
     const wrapper = document.createElement('section'), details = document.createElement('details');
     const summary = document.createElement('summary'), heading = document.createElement('header');
     const content = document.createElement('div'), serial = ++previewSerial;
@@ -103,20 +104,10 @@
     }
     summary.setAttribute('aria-label', `Read ${title.textContent.trim()} here`);
     title.classList.add('preview-title');
-    if (!passage) {
-      heading.className = 'fold-label';
-      heading.append(title);
-      wrapper.append(heading);
-    }
+    heading.className = 'fold-label';
+    heading.append(title);
+    wrapper.append(heading);
     details.append(summary, content); wrapper.append(details);
-    if (passage) {
-      wrapper.classList.add('full-note');
-      summary.className = 'read-here text-control';
-      summary.removeAttribute('title');
-      summary.removeAttribute('aria-label');
-      summary.textContent = 'Read note here';
-      expanders.set(summary, link);
-    }
     previews.set(link, details); previews.set(title, details);
     const control = expanders.get(link);
     if (control) control.setAttribute('aria-controls', details.id);
@@ -128,15 +119,11 @@
         control.setAttribute('aria-label', `${details.open ? 'Collapse' : 'Read'} ${link.textContent.trim()} here`);
       }
       if (kind === 'inline') {
-        if (!details.open && details.contains(document.activeElement)) (control || link).focus({ preventScroll:true });
-        wrapper.hidden = !details.open;
-      }
-      if (passage) {
-        if (details.open) {
-          wrapper.querySelector('.preview-error')?.remove();
-          summary.removeAttribute('aria-describedby');
+        if (!details.open && details.contains(document.activeElement)) {
+          const origin = link.matches('.source-link') ? link.parentElement.querySelector('.mention>summary') : link;
+          (control || origin).focus({ preventScroll:true });
         }
-        summary.textContent = details.open ? 'Close note' : wrapper.querySelector('.preview-error') ? 'Retry' : 'Read note here';
+        wrapper.hidden = !details.open;
       }
       if (!details.open || state !== 'empty') return;
       state = 'loading';
@@ -145,24 +132,13 @@
       message.className = 'preview-status'; message.textContent = 'Loading note…'; content.replaceChildren(message);
       try {
         const body = previewBody(await loadNote(url), `preview-${serial}-`);
+        manuscript.prepare(body);
         renderMath(body);
         enhanceNoteLinks(body);
         content.replaceChildren(body); state = 'loaded';
       } catch {
         state = 'empty';
         message.textContent = 'Could not load this note. ';
-        if (passage) {
-          // Close the empty disclosure. The same focusable control retries
-          // the request, while the citing passage remains available.
-          message.className = 'preview-error';
-          message.setAttribute('role', 'status');
-          message.id = details.id + '-error';
-          wrapper.prepend(message);
-          summary.setAttribute('aria-describedby', message.id);
-          details.open = false;
-          announce(message.textContent + 'Retry.');
-          return;
-        }
         const retry = document.createElement('button');
         retry.type = 'button'; retry.className = 'text-control'; retry.textContent = 'Retry';
         retry.addEventListener('click', () => {
@@ -183,7 +159,7 @@
     if (!details) {
       const preview = makePreview(link);
       // Keep a complete block outside paragraphs, headings, tables and lists.
-      const anchor = link.closest('table, summary, .fold-label, p, li, blockquote, .document-header') || link;
+      const anchor = link.closest('.table-scroll') || link.closest('table, summary, .fold-label, p, li, blockquote, .document-header') || link;
       if (anchor.tagName === 'LI') anchor.append(preview.wrapper);
       else if (anchor.classList.contains('fold-label')) anchor.nextElementSibling.querySelector('summary').after(preview.wrapper);
       else anchor.after(preview.wrapper);
@@ -191,14 +167,14 @@
     }
     details.open = !details.open;
     const control = expanders.get(link);
-    const inline = !details.parentElement.matches('.relation-note,.full-note');
+    const inline = !details.parentElement.matches('.relation-note');
     if (inline) details.parentElement.hidden = !details.open;
     focusNode(!details.open && inline ? control || link : details.querySelector(':scope>summary'));
     return true;
   }
   function enhanceNoteLinks(root) {
     root.querySelectorAll('a[href]').forEach(link => {
-      if (!noteURL(link) || link.closest('summary, .fold-label, .index-context, .topics') || link.classList.contains('slug') || expanders.has(link)) return;
+      if (!noteURL(link) || link.closest('summary, .fold-label, .index-context, .topics, .footnote-definition, table') || link.classList.contains('slug') || expanders.has(link)) return;
       const item = link.parentElement;
       // A list entry consisting of one linked note is already a tree row.
       // Reuse that title and replace its bullet with a native disclosure.
@@ -222,7 +198,7 @@
       reference.className = 'inline-reference';
       reference.append(control);
       const tail = link.nextSibling;
-      const punctuation = tail?.nodeType === Node.TEXT_NODE && tail.data.match(/^[.,!?،؛:;؟]+/u);
+      const punctuation = tail?.nodeType === Node.TEXT_NODE && tail.data.match(/^[.,!?،؛:;؟)\]»”’]+/u);
       if (punctuation) {
         tail.deleteData(0, punctuation[0].length);
         link.after(punctuation[0], reference);
@@ -230,7 +206,6 @@
     });
   }
   const noteBody = $('#note');
-  if (noteBody && !noteBody.querySelector('.index-groups')) enhanceNoteLinks(noteBody);
   // An alphabetical index can have thousands of rows. Build a full branch
   // only for a title the reader actually opens, leaving one keyboard stop.
   const directory = $('.index-groups');
@@ -247,11 +222,6 @@
       if (event.target.matches('.index-expander')) expandLink(expanders.get(event.target));
     });
   }
-  main.querySelectorAll('.mention').forEach(note => {
-    const link = note.previousElementSibling.querySelector('a');
-    const preview = makePreview(link, 'passage');
-    note.querySelector('.passages').append(preview.wrapper);
-  });
   function unfoldableRow(item) {
     const link = item.querySelector(':scope>a');
     const preview = makePreview(link, 'relation');
@@ -298,7 +268,9 @@
   const modifiedClick = event => event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;
   const isOpen = panel => panel.classList.contains('is-open') || location.hash === '#' + panel.id;
   function rememberPosition() {
-    utilityOrigin ??= { element:document.activeElement, x:window.scrollX, y:window.scrollY };
+    const origin = document.activeElement;
+    utilityOrigin ??= { element:narrow.matches && contents?.contains(origin) ? tocOpen : origin,
+      x:window.scrollX, y:window.scrollY };
   }
   function restorePosition(trigger) {
     const origin = utilityOrigin;
@@ -320,8 +292,8 @@
   }
   function closeHelp(restore = true) { hidePanel(help, $('#help-toggle'), restore); }
   function openSearch() {
-    closeOutline();
     rememberPosition();
+    closeOutline();
     closeHelp(false);
     search.classList.add('is-open');
     $('#search-toggle').setAttribute('aria-expanded', 'true');
@@ -331,8 +303,8 @@
     input.select();
   }
   function openHelp() {
-    closeOutline();
     rememberPosition();
+    closeOutline();
     closeSearch(false);
     help.classList.add('is-open');
     $('#help-toggle').setAttribute('aria-expanded', 'true');
@@ -471,7 +443,7 @@
     }
     node.focus({ preventScroll:true });
     node.scrollIntoView({ block:'nearest' });
-    markOutline(node.closest('details'), true);
+    if (!node.closest('#toc')) markOutline(node.closest('details'), true);
   }
   // Keep the source jump and the return independently addressable. Plain
   // links (including modified clicks) work without a stored reading history.
@@ -482,24 +454,85 @@
     crossings.open = !narrow.matches;
     narrow.addEventListener('change', () => { crossings.open = !narrow.matches; });
   }
+  const tocOpen = $('#toc-open'), actions = $('.site-actions');
+  const indexHeader = $('.home-page .header .document-header');
+  if (indexHeader) {
+    const compact = window.matchMedia('(max-width:599px)');
+    function layoutIndex() {
+      const searchLink = $('#search-toggle');
+      if (compact.matches) {
+        $('.nav').append(searchLink);
+        noteBody.after(actions);
+      } else {
+        $('.nav').append(actions);
+        actions.insertBefore(searchLink, themeButton);
+      }
+    }
+    compact.addEventListener('change', layoutIndex);
+    layoutIndex();
+  }
+  const manuscript = window.ForestManuscript({ narrow, modifiedClick, scheduleOutline, announce });
+  const concordance = window.ForestConcordance({ loadNote, previewBody, renderMath, narrow, modifiedClick, announce });
+  if (!directory) {
+    manuscript.prepare(noteBody);
+    enhanceNoteLinks(noteBody);
+  }
+
   function closeOutline() {
-    if (contents && narrow.matches) contents.open = false;
+    if (contents && narrow.matches) {
+      contents.open = false;
+      syncContents();
+    }
+  }
+  function syncContents() {
+    const shown = narrow.matches && contents.open;
+    document.body.classList.toggle('outline-open', shown);
+    tocOpen.setAttribute('aria-expanded', String(shown));
+    tocOpen.querySelector('span').textContent = shown ? 'Close' : 'Contents';
+    $('.root-tree').inert = shown;
+    $('article > footer').inert = shown;
+    scheduleOutline();
+  }
+  function showOutline() {
+    contents.open = true;
+    syncContents();
+    const current = contents.querySelector('a[aria-current]') || contents.querySelector('a, button, .pairs summary');
+    if (current) focusNode(current);
+  }
+  function layoutContents() {
+    contents.open = !narrow.matches;
+    if (narrow.matches) contents.querySelector('.toc-body').append(actions);
+    else $('.nav').insertBefore(actions, $('.logo'));
+    syncContents();
   }
   if (contents) {
-    contents.open = !narrow.matches;
-    contents.addEventListener('toggle', scheduleOutline);
-    narrow.addEventListener('change', () => { contents.open = !narrow.matches; });
-    document.addEventListener('click', event => {
-      if (!contents.contains(event.target)) closeOutline();
+    contents.addEventListener('toggle', syncContents);
+    narrow.addEventListener('change', layoutContents);
+    tocOpen.addEventListener('click', () => {
+      if (contents.open) closeOutline();
+      else {
+        closeSearch(false); closeHelp(false);
+        showOutline();
+      }
     });
-    contents.addEventListener('focusout', event => {
-      if (event.relatedTarget && !contents.contains(event.relatedTarget)) closeOutline();
+    document.addEventListener('click', event => {
+      if (!contents.contains(event.target) && !tocOpen.contains(event.target)) closeOutline();
+    });
+    // WebKit briefly focuses the article between touchend and click.
+    // Closing on focusout would remove the tapped link before activation.
+    document.addEventListener('focusin', event => {
+      if (event.target.closest('.nav,.utility') && event.target !== tocOpen) closeOutline();
     });
   }
-  document.querySelectorAll('a.passage, .pairs a').forEach(link => {
+  const topicScope = $('#topic-scope');
+  function setTopics(all) {
+    topicScope.setAttribute('aria-expanded', String(all));
+    topicScope.textContent = all ? 'Fewer' : 'All ' + document.querySelectorAll('.pairs details').length;
+  }
+  topicScope?.addEventListener('click', () => setTopics(topicScope.getAttribute('aria-expanded') !== 'true'));
+  document.querySelectorAll('.pairs a').forEach(link => {
     link.addEventListener('click', event => {
-      if (modifiedClick(event)) return;
-      history.replaceState(history.state, '', '#' + link.closest('[id]').id);
+      if (!modifiedClick(event)) history.replaceState(history.state, '', '#' + link.closest('[id]').id);
     });
   });
   // Fragment IDs address the whole section, including linked headings
@@ -507,7 +540,10 @@
   const branchDetails = node => node?.matches('section.block') ? node.querySelector(':scope > details') : null;
   let citedLink;
   function reveal() {
+    if (manuscript.restore()) return;
     document.getElementById('return-to-reference')?.remove();
+    main.querySelector('.source-line')?.classList.remove('source-line');
+    scheduleOutline();
     if (citedLink) {
       citedLink.style.removeProperty('scroll-margin-top');
       expanders.get(citedLink)?.removeAttribute('hidden');
@@ -527,6 +563,8 @@
     // Keep the document title in view. Only the index needs to scroll.
     // Each entry has an address of its own, even on a fresh visit.
     if (node.closest('.pairs')) {
+      if (topicScope && node.closest('details').matches(':nth-of-type(n+5)')) setTopics(true);
+      syncContents();
       const panel = narrow.matches ? contents.querySelector('.toc-body') : $('#toc');
       const heading = node.closest('details').querySelector('summary');
       const item = node.matches('a') ? node : heading;
@@ -537,49 +575,27 @@
       panel.scrollTop += node.getBoundingClientRect().top - panel.getBoundingClientRect().top - inset;
       return;
     }
-    const mention = node.querySelector(':scope > .mention');
+    if (concordance.restore(node)) return;
     const group = node.querySelector(':scope > .outgoing');
     if (group) group.open = true;
-    if (mention) {
-      mention.open = true;
-      mention.querySelector('summary').focus({ preventScroll:true });
-    } else if (node.id.startsWith('backlink-')) {
+    if (node.id.startsWith('backlink-')) {
       (node.querySelector('summary') || node.querySelector('a'))?.focus({ preventScroll:true });
     }
     if (node.matches('a[data-mention]') && main.dataset.note) {
       citedLink = node;
-      // A link back to the note we just left needs no second control.
       const control = expanders.get(node);
       if (control) control.hidden = true;
-      const back = document.createElement('a');
-      back.id = 'return-to-reference'; back.className = 'link local';
-      back.href = node.href + '#backlink-' + main.dataset.note;
-      back.textContent = '‹ Return to ' + (node.title || node.textContent.trim()) + ' · Backlinks';
-      const block = node.closest('table') || node.closest('summary, .fold-label, p, li, dt, dd') || node;
-      if (block.matches('summary, .fold-label')) block.parentElement.before(back);
-      else if (block.matches('li, dt, dd')) block.prepend(back);
-      else block.before(back);
+      const block = node.closest('p,li,td,th,dd,dt,.fold-label') || node;
+      block.classList.add('source-line');
       node.focus({ preventScroll:true });
-      // Long paragraphs still land at the link itself.
-      const rect = node.getBoundingClientRect(), before = back.getBoundingClientRect();
-      if (rect.bottom + window.scrollY < window.innerHeight * .75) {
-        node.style.scrollMarginTop = (rect.top + window.scrollY) + 'px';
-        window.scrollTo({ top:0, behavior:'instant' });
-        return;
-      }
-      // WebKit can repeat native fragment scrolling *after* pageshow.
-      // Give the fragment the same landing position as the return link.
-      const margin = parseFloat(getComputedStyle(back).scrollMarginTop);
-      if (rect.bottom - before.top < window.innerHeight * .65) {
-        node.style.scrollMarginTop = (margin + rect.top - before.top) + 'px';
-        back.scrollIntoView({ block:'start' });
-        return;
-      }
-      if (block.matches('p,li,dd,dt')) {
-        block.prepend(back);
-        back.classList.add('long-passage');
-      }
-      node.style.scrollMarginTop = (margin + before.height + 12) + 'px';
+      node.style.scrollMarginTop = Math.max($('.header').offsetHeight + 12, innerHeight * .35) + 'px';
+    } else if (node.matches('.footnote-reference a, .passage-label, .footnote-definition sup')) {
+      node.tabIndex = node.matches('a') ? 0 : -1;
+      node.focus({ preventScroll:true });
+    }
+    if (main.dataset.note && (citedLink || branchDetails(node))) {
+      const back = concordance.returnLink(node, main.dataset.note);
+      if (back) $('.nav').prepend(back);
     }
     const branch = branchDetails(node) || (node.matches('details') && node);
     if (branch) {
@@ -595,13 +611,14 @@
     const hash = location.hash;
     if (!hash || isOpen(search) || isOpen(help)) return;
     const back = event.persisted || performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
-    if (back && !/^#(backlink|ref|with)-/.test(hash)) return;
+    if (back && !/^#(backlink|cite|ref|with)-/.test(hash) && !history.state?.footnote) return;
     document.fonts.ready.then(() => requestAnimationFrame(() => {
       if (location.hash === hash) reveal();
     }));
   });
   document.querySelectorAll('#toc a[href^="#"], .index-jump a, .letter-heading a').forEach(link => link.addEventListener('click', event => {
     if (modifiedClick(event)) return;
+    if (filter && !filter.hidden) scopeOutline(false);
     const node = document.getElementById(decodeURIComponent(link.hash.slice(1)));
     if (node) {
       event.preventDefault();
@@ -611,25 +628,64 @@
       else node.focus({ preventScroll:true });
     }
   }));
-  const outline = $('#toc');
-  const currentSection = $('#current-section');
-  const pageName = $('.document-header h1 [dir]').textContent;
+  const outline = $('#toc'), scope = $('#toc-scope'), filter = $('#toc-filter');
+  const currentSection = $('#current-section'), running = $('.running');
   const endLinks = Array.from(document.querySelectorAll('.end-links a')).map(link => ({
     link, target:document.getElementById(link.hash.slice(1))
   }));
-  const outlineItems = Array.from(document.querySelectorAll('#toc li[data-target]')).map(item => ({
-    item, target:branchDetails(document.getElementById(item.dataset.target)), link:item.querySelector('a')
-  }));
-  let outlineFrame = 0;
-  let activeRow;
+  const outlineItems = Array.from(document.querySelectorAll('#section-list li')).map(item => {
+    const node = document.getElementById(item.dataset.target);
+    const target = branchDetails(node) || node;
+    const link = item.querySelector('a');
+    return { item, target, link, number:target?.querySelector('summary')?.dataset.number,
+      title:link.querySelector('bdi').textContent };
+  });
+  let outlineFrame = 0, activeRow;
+  function filterOutline() {
+    if (!scope) return;
+    const here = Math.max(0, outlineItems.indexOf(activeRow));
+    const query = filter.value.trim().toLowerCase().replace(/^§\s*/, '');
+    let count = 0, last = -1;
+    outlineItems.forEach(({ number, title, item }, i) => {
+      const near = Math.abs(here - i) <= 4 || activeRow?.number?.startsWith(number + '.') ||
+        (!number?.includes('.') && (i < 3 || i >= outlineItems.length - 2));
+      const show = query ? (number + ' ' + title).toLowerCase().includes(query) : !filter.hidden || near;
+      item.hidden = !show;
+      item.classList.toggle('context-gap', !query && show && last + 1 < i);
+      if (show) { last = i; count++; }
+    });
+    $('#toc-empty').hidden = count > 0;
+  }
+  function scopeOutline(all) {
+    scope.textContent = all ? 'Near here' : 'All ' + outlineItems.length;
+    scope.setAttribute('aria-expanded', String(all));
+    filter.hidden = !all;
+    filter.value = '';
+    filterOutline();
+    if (all) filter.focus();
+  }
+  scope?.addEventListener('click', () => scopeOutline(filter.hidden));
+  filter?.addEventListener('input', filterOutline);
+  filter?.addEventListener('keydown', event => {
+    if (event.isComposing) return;
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      const exact = filter.value.trim().replace(/^§\s*/, '');
+      const hit = outlineItems.find(row => row.number === exact) || outlineItems.find(row => !row.item.hidden);
+      if (hit) { scopeOutline(false); hit.link.click(); }
+    } else if (event.key === 'Escape') {
+      event.preventDefault(); scopeOutline(false); scope.focus();
+    }
+  });
   function markOutline(target, bringIntoView = false) {
     if (!outline) return;
     if (activeRow?.target !== target) {
       activeRow?.link.removeAttribute('aria-current');
       activeRow = outlineItems.find(r => r.target === target) || endLinks.find(r => r.target === target);
       activeRow?.link.setAttribute('aria-current', 'location');
+      filterOutline();
     }
-    if (activeRow && bringIntoView && !narrow.matches) {
+    if (activeRow && bringIntoView && !narrow.matches && !activeRow.item?.hidden) {
       const bounds = outline.getBoundingClientRect(), rect = activeRow.link.getBoundingClientRect();
       if (rect.top < bounds.top) outline.scrollTop -= bounds.top - rect.top;
       else if (rect.bottom > bounds.bottom) outline.scrollTop += rect.bottom - bounds.bottom;
@@ -637,39 +693,41 @@
   }
   function updateOutline() {
     outlineFrame = 0;
-    if (!outline) return;
-    let current = null;
+    const roof = $('.header').offsetHeight;
+    const passed = $('.document-header').getBoundingClientRect().bottom < roof;
+    if (running) running.classList.toggle('visible', passed || Boolean(citedLink));
+    if (!outline || isOpen(search) || isOpen(help) || (narrow.matches && contents.open)) return;
+    const line = roof + Math.min(150, innerHeight * .22);
+    let current;
     for (const row of outlineItems) {
-      let hidden = !row.target;
-      for (let parent = row.target?.parentElement; parent; parent = parent.parentElement) {
-        if (parent.tagName === 'DETAILS' && !parent.open) hidden = true;
-      }
-      if (row.item.hidden !== hidden) row.item.hidden = hidden;
-      if (!hidden && row.target.querySelector('summary').getBoundingClientRect().top <= 100) current = row.target;
+      if (!row.target?.getClientRects().length) continue;
+      if (!current || row.target.getBoundingClientRect().top <= line) current = row.target;
     }
-    if (!isOpen(search) && !isOpen(help)) {
-      for (const { target } of endLinks) {
-        if (target.getBoundingClientRect().top <= 100) current = target;
-      }
-      markOutline(current);
-      const summary = current?.querySelector(':scope > summary');
-      let text = current || contents.open || citedLink ? pageName : '';
-      if (summary && current.contains($('#return-to-reference'))) {
-        text = pageName + ' · § ' + summary.dataset.number;
-      } else if (summary) {
-        text = summary.dataset.number + '. ' + summary.dataset.title;
-      }
-      if (currentSection.textContent !== text) currentSection.textContent = text;
+    for (const { target } of endLinks) {
+      if (target && target.getBoundingClientRect().top <= line) current = target;
     }
+    if (window.scrollY > 0 && window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2) {
+      current = endLinks.at(-1)?.target || current;
+    }
+    markOutline(current);
+    const section = activeRow?.number ? '§ ' + activeRow.number : '';
+    const title = activeRow?.title || activeRow?.link.textContent || '';
+    const shortLabels = { outgoing:'Links', filed:'Filed', related:'Topics', 'included-in':'Embedded', backlinks:'Backlinks' };
+    const short = section || shortLabels[current?.id] || title;
+    const full = (section ? section + ' ' : '') + title;
+    if (currentSection.textContent !== short) currentSection.textContent = short;
+    if (running && $('#running-section').textContent !== full) $('#running-section').textContent = full;
   }
   function scheduleOutline() {
-    if (outline && !outlineFrame) outlineFrame = requestAnimationFrame(updateOutline);
+    if (!outlineFrame) outlineFrame = requestAnimationFrame(updateOutline);
   }
   main.addEventListener('toggle', scheduleOutline, true);
   window.addEventListener('scroll', scheduleOutline, { passive:true });
   window.addEventListener('resize', scheduleOutline);
+  if (contents) layoutContents();
+  filterOutline();
   updateOutline();
-  const allTargets = () => Array.from(main.querySelectorAll('.document-header, .block>details>summary, .mention>summary, .note-index>li>.note-link'));
+  const allTargets = () => Array.from(document.querySelectorAll('.document-header, #main .block>details>summary, #main .mention>summary, #main .note-index>li>.note-link'));
   const visibleTargets = () => allTargets().filter(node => {
     for (let parent = node.parentElement?.parentElement; parent; parent = parent.parentElement) if (parent.tagName === 'DETAILS' && !parent.open) return false;
     return true;
@@ -682,9 +740,10 @@
   }
   function focusedLink() {
     const el = document.activeElement;
-    if (el.matches('.note-expander,.index-expander,.read-here')) return expanders.get(el);
+    if (el.matches('.note-expander,.index-expander')) return expanders.get(el);
     if (el.closest('a')) return el.closest('a');
     const row = currentTarget();
+    if (row?.parentElement?.matches('.mention')) return row.closest('li').querySelector('.source-link');
     const label = row?.tagName === 'SUMMARY' ? row.parentElement.previousElementSibling : row;
     return label?.querySelector?.('a.slug') || label?.querySelector?.('a');
   }
@@ -720,11 +779,11 @@
       if (backlinks) focusNode(backlinks.querySelector('li summary') || backlinks.querySelector('li a')); else announce('This note has no backlinks.');
     } else if (key === 't') {
       const toc = $('.toc-disclosure');
-      if (toc) { toc.open = true; focusNode(toc.querySelector('a')); } else announce('This note has no table of contents.');
+      if (toc) showOutline(); else announce('This note has no table of contents.');
     }
   }
   document.addEventListener('keydown', event => {
-    if (event.isComposing || event.defaultPrevented) return;
+    if (event.isComposing || event.defaultPrevented || $('dialog[open]')) return;
     const key = event.key;
     if ((event.metaKey || event.ctrlKey) && !event.altKey && key.toLowerCase() === 'k') { event.preventDefault(); clearPrefix(); openSearch(); return; }
     if (key === 'Escape') {
@@ -732,7 +791,14 @@
       if (isOpen(search)) { event.preventDefault(); closeSearch(); }
       else if (isOpen(help)) { event.preventDefault(); closeHelp(); }
       else if (contents?.open && narrow.matches) {
-        event.preventDefault(); closeOutline(); contents.querySelector('summary').focus({ preventScroll:true });
+        event.preventDefault(); closeOutline(); tocOpen.focus({ preventScroll:true });
+      } else if (manuscript.escape()) {
+        event.preventDefault();
+      } else if (document.activeElement.closest('.mention[open]')) {
+        event.preventDefault();
+        const row = document.activeElement.closest('.mention');
+        row.open = false;
+        focusNode(row.querySelector('summary'));
       } else {
         const preview = document.activeElement.closest('.linked-note')?.querySelector(':scope>details');
         if (preview?.open) { event.preventDefault(); preview.open = false; focusNode(preview.querySelector(':scope>summary')); }
@@ -759,10 +825,12 @@
     }
   });
   document.querySelectorAll('[data-action]').forEach(button => button.addEventListener('click', () => {
-    document.querySelectorAll('article .block:not(.root-tree)>details').forEach(details => {
+    noteBody.querySelectorAll('.block>details').forEach(details => {
       // Expand all must not fetch an entire backlink graph.
       if (!details.closest('.linked-note') || button.dataset.action === 'collapse') details.open = button.dataset.action === 'expand';
     });
+    closeOutline();
+    if (narrow.matches) tocOpen.focus({ preventScroll:true });
   }));
   // Print a complete authored tree. A print dialog must never traverse
   // the link graph, or leave the reader's folded sections open.

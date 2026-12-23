@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>api machinery (k8s) · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>api machinery (k8s)</bdi> <span class="address">[e77cac60]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="e77cac60-0dab-41bd-9be6-91958f86c4ac">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">api machinery (k8s)</span> <a class="slug" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/" title="E77CAC60-0DAB-41BD-9BE6-91958F86C4AC" aria-label="Permanent link to api machinery (k8s)">[e77cac60]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" data-mention="a0a37a5e-a266-46b3-8148-d7a40a5f1f78" title="kubernetes (k8s)" dir="auto">kubernetes (k8s)</a></p>
 <p dir="auto">
 https://github.com/kubernetes/apimachinery</p>
@@ -100,27 +115,69 @@ https://github.com/kubernetes/apimachinery</p>
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r5-section-1"><a class="link local" href="#r5-section-1" title="Kinds"><span class="taxon">1. </span><bdi>Kinds</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><a class="link local" href="#r5-section-2" title="Resources"><span class="taxon">2. </span><bdi>Resources</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><a class="link local" href="#r5-section-3" title="Rest Mapping"><span class="taxon">3. </span><bdi>Rest Mapping</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><a class="link local" href="#r5-section-4" title="Scheme"><span class="taxon">4. </span><bdi>Scheme</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-c45d33e0-e996-47be-bd16-a0de8d4979be">
         
-        <div class="fold-label"><a class="link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/" dir="auto">programming kubernetes chapter 3 - client-go</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in programming kubernetes chapter 3 - client-go"></summary>
+        <a class="source-link link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/" title="programming kubernetes chapter 3 - client-go" aria-label="Open programming kubernetes chapter 3 - client-go"><bdi>programming kubernetes chapter 3 - client-go</bdi><span>[c45d33e0]</span></a>
+        
+        <details class="mention" data-section="r12-section-10">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>api machinery (k8s)</mark></span></span>
+            <span class="locator"><bdi>programming kubernetes chapter 3 - client-go</bdi> <span class="section-name">§ 10  api machinery (k8s)</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/#ref-e77cac60-0dab-41bd-9be6-91958f86c4ac-1">
-              
-              <span class="locator">§ 10  api machinery (k8s) <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/#ref-e77cac60-0dab-41bd-9be6-91958f86c4ac-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -137,36 +194,8 @@ https://github.com/kubernetes/apimachinery</p>
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Kinds"><span class="taxon">1. </span><bdi>Kinds</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Resources"><span class="taxon">2. </span><bdi>Resources</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Rest Mapping"><span class="taxon">3. </span><bdi>Rest Mapping</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Scheme"><span class="taxon">4. </span><bdi>Scheme</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 1</a>
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

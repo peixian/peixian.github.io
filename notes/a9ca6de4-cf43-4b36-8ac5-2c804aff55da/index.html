@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>fasttext · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>fasttext</bdi> <span class="address">[a9ca6de4]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="a9ca6de4-cf43-4b36-8ac5-2c804aff55da">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">fasttext</span> <a class="slug" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" title="A9CA6DE4-CF43-4B36-8AC5-2C804AFF55DA" aria-label="Permanent link to fasttext">[a9ca6de4]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" data-mention="ac49be54-789a-45ae-8838-70611529b1ef" title="ml" dir="auto">ml</a> · <a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" data-mention="48350662-53e9-4a91-9adb-2bc9dfea6098" title="nlp" dir="auto">nlp</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://fasttext.cc/docs/en/supervised-tutorial.html" title="https://fasttext.cc/docs/en/supervised-tutorial.html">fasttext.cc/docs/en/supervised-tutorial.html</a></li>
@@ -98,44 +113,82 @@
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r3-section-1"><a class="link local" href="#r3-section-1" title="Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606."><span class="taxon">1. </span><bdi>Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606.</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><a class="link local" href="#r3-section-2" title="Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651."><span class="taxon">2. </span><bdi>Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651.</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">2</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-00e21b40-64c5-4fee-b54b-4962fadc29c7">
         
-        <div class="fold-label"><a class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" dir="auto">embedding text into vector spaces</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in embedding text into vector spaces"></summary>
+        <a class="source-link link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" title="embedding text into vector spaces" aria-label="Open embedding text into vector spaces"><bdi>embedding text into vector spaces</bdi><span>[00e21b40]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>fasttext</mark></span></span>
+            <span class="locator"><bdi>embedding text into vector spaces</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/#ref-a9ca6de4-cf43-4b36-8ac5-2c804aff55da-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/#ref-a9ca6de4-cf43-4b36-8ac5-2c804aff55da-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-0c7a6e44-5d73-4d73-a6ba-42b6652ed59c">
         
-        <div class="fold-label"><a class="link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/" dir="auto">product quantization</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in product quantization"></summary>
+        <a class="source-link link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/" title="product quantization" aria-label="Open product quantization"><bdi>product quantization</bdi><span>[0c7a6e44]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Successfully applied in Computer Vision before it got applied to </span><span class="hit"><mark>fasttext</mark></span></span>
+            <span class="locator"><bdi>product quantization</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/#ref-a9ca6de4-cf43-4b36-8ac5-2c804aff55da-1">
-              <span class="excerpt" dir="auto">Successfully applied in Computer Vision before it got applied to <mark>fasttext</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/#ref-a9ca6de4-cf43-4b36-8ac5-2c804aff55da-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -161,32 +214,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606."><span class="taxon">1. </span><bdi>Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606.</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651."><span class="taxon">2. </span><bdi>Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651.</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 2</a>
-      
-      <a href="#related">Shared topics</a>
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

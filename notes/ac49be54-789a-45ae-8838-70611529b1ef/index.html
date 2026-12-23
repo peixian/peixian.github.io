@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>ml · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>ml</bdi> <span class="address">[ac49be54]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="ac49be54-789a-45ae-8838-70611529b1ef">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">ml</span> <a class="slug" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" title="AC49BE54-789A-45AE-8838-70611529B1EF" aria-label="Permanent link to ml">[ac49be54]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">Computers</a> · <a class="link local" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/" data-mention="0c55e344-f9ae-4584-b54f-83ec2fce9062" title="math" dir="auto">math</a></p>
 <section class="block branch" id="r10-section-1"><details open=""><summary aria-label="1. Neural Architecture Search" data-title="Neural Architecture Search" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Neural Architecture Search</span></h2></header></summary><ul>
 <li dir="auto"><a class="link external bare-url" href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background" title="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background">docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background</a></li>
@@ -93,36 +108,36 @@
 </details></section><section class="block branch" id="r10-section-5"><details open=""><summary aria-label="5. Post Training Methods" data-title="Post Training Methods" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Post Training Methods</span></h2></header></summary><table>
 <thead>
 <tr>
-<th>Method</th>
-<th>Who supplies preferences?</th>
-<th>Reward model?</th>
-<th>Optimizer / loss</th>
+<th dir="auto">Method</th>
+<th dir="auto">Who supplies preferences?</th>
+<th dir="auto">Reward model?</th>
+<th dir="auto">Optimizer / loss</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>RLHF</td>
-<td>Humans</td>
-<td>Yes</td>
-<td>RL (policy‑gradient) with KL to reference policy</td>
+<td dir="auto">RLHF</td>
+<td dir="auto">Humans</td>
+<td dir="auto">Yes</td>
+<td dir="auto">RL (policy‑gradient) with KL to reference policy</td>
 </tr>
 <tr>
-<td>RLAIF</td>
-<td>LLM (AI)</td>
-<td>Yes</td>
-<td>RL (policy‑gradient) with KL to reference policy</td>
+<td dir="auto">RLAIF</td>
+<td dir="auto">LLM (AI)</td>
+<td dir="auto">Yes</td>
+<td dir="auto">RL (policy‑gradient) with KL to reference policy</td>
 </tr>
 <tr>
-<td>d‑RLAIF</td>
-<td>LLM (AI), on‑policy scoring</td>
-<td>No — LLM provides scalar reward</td>
-<td>RL (policy‑gradient) with KL to reference policy</td>
+<td dir="auto">d‑RLAIF</td>
+<td dir="auto">LLM (AI), on‑policy scoring</td>
+<td dir="auto">No — LLM provides scalar reward</td>
+<td dir="auto">RL (policy‑gradient) with KL to reference policy</td>
 </tr>
 <tr>
-<td>DPO</td>
-<td>Humans or AI (pairwise prefs)</td>
-<td>No</td>
-<td>Direct Preference Optimization (classification‑style)</td>
+<td dir="auto">DPO</td>
+<td dir="auto">Humans or AI (pairwise prefs)</td>
+<td dir="auto">No</td>
+<td dir="auto">Direct Preference Optimization (classification‑style)</td>
 </tr>
 </tbody>
 </table>
@@ -203,226 +218,32 @@ The per-example weight curbs the naive “push ratios” failure mode observed w
 </ul>
 </details></section></div></section>
 
-<footer>
 
-
-<section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">9</span></h2>
-  
-    <ul class="references">
-      <li id="backlink-368d0903-0dff-422e-bc19-7c60383ef9bc">
-        
-        <div class="fold-label"><a class="link local" href="/notes/368d0903-0dff-422e-bc19-7c60383ef9bc/" dir="auto">chatgpt</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in chatgpt"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/368d0903-0dff-422e-bc19-7c60383ef9bc/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-49986cdc-e33b-416d-ac4c-6e0f1817995f">
-        
-        <div class="fold-label"><a class="link local" href="/notes/49986cdc-e33b-416d-ac4c-6e0f1817995f/" dir="auto">clustering</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in clustering"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/49986cdc-e33b-416d-ac4c-6e0f1817995f/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-d010b569-6f86-4109-a6cd-5fb0b6d97e70">
-        
-        <div class="fold-label"><a class="link local" href="/notes/d010b569-6f86-4109-a6cd-5fb0b6d97e70/" dir="auto">convolutional neural networks (cnn)</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in convolutional neural networks (cnn)"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/d010b569-6f86-4109-a6cd-5fb0b6d97e70/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              <span class="excerpt" dir="auto">Tags: <mark>ml</mark> A CNN is designed for working with two dimensional image data, but can be used with one or…</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-8836d2a6-95fd-40db-a8ab-911b780a695a">
-        
-        <div class="fold-label"><a class="link local" href="/notes/8836d2a6-95fd-40db-a8ab-911b780a695a/" dir="auto">federenko - EMNLP Keynote</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in federenko - EMNLP Keynote"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/8836d2a6-95fd-40db-a8ab-911b780a695a/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7">
-        
-        <div class="fold-label"><a class="link local" href="/notes/8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7/" dir="auto">jupyter notebooks</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in jupyter notebooks"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              <span class="excerpt" dir="auto">python, <mark>ml</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-ff3dba92-02a4-41fe-bea9-6757cf336101">
-        
-        <div class="fold-label"><a class="link local" href="/notes/ff3dba92-02a4-41fe-bea9-6757cf336101/" dir="auto">llms</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in llms"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/ff3dba92-02a4-41fe-bea9-6757cf336101/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-4a6485d4-ad85-437c-84bd-843ce81e80ce">
-        
-        <div class="fold-label"><a class="link local" href="/notes/4a6485d4-ad85-437c-84bd-843ce81e80ce/" dir="auto">positive labeling</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in positive labeling"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/4a6485d4-ad85-437c-84bd-843ce81e80ce/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              <span class="excerpt" dir="auto">statistics, <mark>ml</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-f263b2d9-bf92-411b-ba51-a12944b3f367">
-        
-        <div class="fold-label"><a class="link local" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/" dir="auto">structured space modeling</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in structured space modeling"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    
-      <li id="backlink-d059e2cb-5863-4ea0-b24a-02ee6a7d50eb">
-        
-        <div class="fold-label"><a class="link local" href="/notes/d059e2cb-5863-4ea0-b24a-02ee6a7d50eb/" dir="auto">visual question answering</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in visual question answering"></summary>
-          <div class="passages">
-            
-            <a class="passage" href="/notes/d059e2cb-5863-4ea0-b24a-02ee6a7d50eb/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
-          </div>
-        </details>
-        
-      </li>
-    </ul>
-  
-</section>
-
-
-<section id="filed" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Filed here <span class="relation-count">46</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/25b78822-4c7f-41b6-8948-50caf4e2222d/" dir="auto">adam optimizer</a></li><li><a class="link local" href="/notes/d0afe47e-ff75-4f51-99f9-293d1df97b8a/" dir="auto">annotations</a></li><li><a class="link local" href="/notes/6d58f45f-d8da-497d-ab13-b42791369996/" dir="auto">approximate nearest neighbor</a></li><li><a class="link local" href="/notes/05cefe4a-e9bd-40ba-900d-52bb4f60dc56/" dir="auto">atomic</a></li><li><a class="link local" href="/notes/189cfb68-ffc5-4e1f-af8f-f03d6829ae67/" dir="auto">automatic differentiation</a></li><li><a class="link local" href="/notes/ad3866dd-db5c-4418-8471-db1de6f33dc0/" dir="auto">backprop</a></li><li><a class="link local" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/" dir="auto">convolutions</a></li><li><a class="link local" href="/notes/0e236cf0-3f8e-4dd0-85f1-42b99b45efeb/" dir="auto">cyc</a></li><li><a class="link local" href="/notes/a904921d-f574-41fc-b41c-4b6114932ac5/" dir="auto">datasets</a></li><li><a class="link local" href="/notes/752931e3-e592-49d3-bf89-617fcdd816f6/" dir="auto">deep learning</a></li><li><a class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" dir="auto">embedding text into vector spaces</a></li><li><a class="link local" href="/notes/11bb1191-4df1-44a7-a352-b3331c960f69/" dir="auto">energy based models</a></li><li><a class="link local" href="/notes/1ef4930a-7eb6-42bc-aa58-dcd337e65dc4/" dir="auto">ensemble learning</a></li><li><a class="link local" href="/notes/4aab32c7-f826-40b2-be99-ff72bda54abe/" dir="auto">ESIM model</a></li><li><a class="link local" href="/notes/3b27de30-954d-4a53-9724-765e4c0bb15c/" dir="auto">explaining away</a></li><li><a class="link local" href="/notes/4a510681-307f-4e80-8575-609eb1e1f9c0/" dir="auto">Fact Extraction and Verification (2018)</a></li><li><a class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" dir="auto">fasttext</a></li><li><a class="link local" href="/notes/40ada9b4-2f0c-414e-a9a9-83197bc043b1/" dir="auto">glue</a></li><li><a class="link local" href="/notes/efee9127-7c20-42ce-aeaf-c220d4e794d2/" dir="auto">Goode: Artifical Intelligence and the Future of Nationalism</a></li><li><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/" dir="auto">gpt2</a></li><li><a class="link local" href="/notes/954a6637-b199-4082-a388-c6ff5bd9653b/" dir="auto">gradient descent</a></li><li><a class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/" dir="auto">hierarchical navigable small-world graph (HNSW)</a></li><li><a class="link local" href="/notes/e2bcd142-a8b3-4d68-a551-c72491c42bb4/" dir="auto">higher (fb library)</a></li><li><a class="link local" href="/notes/716c6b3c-d028-47cd-98e9-e1ea0eaf9d05/" dir="auto">kubeflow</a></li><li><a class="link local" href="/notes/dfda3b4e-6216-4463-a8b3-37a0cb0f5b93/" dir="auto">loss function</a></li><li><a class="link local" href="/notes/0399f774-27f5-42ec-97af-71fc882e0ce3/" dir="auto">misinterpretations of what ai is</a></li><li><a class="link local" href="/notes/3269433f-81a7-4f67-b781-3b9969240615/" dir="auto">ml conferences</a></li><li><a class="link local" href="/notes/28daf769-0d18-4f01-9ce3-f6d47ee70dfa/" dir="auto">multi-level IR</a></li><li><a class="link local" href="/notes/2f913183-69d2-4b13-8314-3239d3619918/" dir="auto">MultiRC</a></li><li><a class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/" dir="auto">nearest neighbor</a></li><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" dir="auto">nlp</a></li><li><a class="link local" href="/notes/e9ebafb4-4e59-42e6-a0c4-9cf3dc31e70a/" dir="auto">OpenBook</a></li><li><a class="link local" href="/notes/8124fc24-fb7b-48bf-8165-77614cfc2e4b/" dir="auto">optuna</a></li><li><a class="link local" href="/notes/e898d280-0e18-478f-be20-1dc110b2273f/" dir="auto">pandas</a></li><li><a class="link local" href="/notes/8cf9a0f7-2e51-4922-b6b7-2c42e8e2be16/" dir="auto">pytorch</a></li><li><a class="link local" href="/notes/9546b108-efcc-478a-9957-1e377efbbc1d/" dir="auto">recurrent neural networks (rnn)</a></li><li><a class="link local" href="/notes/00cdca2c-4f7d-47cc-bf89-ad2a95e126cf/" dir="auto">relu</a></li><li><a class="link local" href="/notes/61808419-d9f7-451f-8b87-f4c675f320af/" dir="auto">sacred</a></li><li><a class="link local" href="/notes/7e61fe14-4288-48b6-a496-417817ed69ea/" dir="auto">softmax</a></li><li><a class="link local" href="/notes/1e597fd3-d60c-4ebe-8eaa-fa0ebcb0be7e/" dir="auto">superintelligence as an infohazard</a></li><li><a class="link local" href="/notes/1a1f511e-b83e-4906-9757-52950602551a/" dir="auto">Sutton: The Bitter Lesson</a></li><li><a class="link local" href="/notes/437a2714-8902-44e6-abad-cad246e7c57d/" dir="auto">tensorboard</a></li><li><a class="link local" href="/notes/dfa9e03b-c9ea-474b-b8e0-9923154b91ff/" dir="auto">tensorflow</a></li><li><a class="link local" href="/notes/cd85a4a6-ca4d-428e-b397-b625ce9abc48/" dir="auto">training, validation, and tests sets</a></li><li><a class="link local" href="/notes/b61bd731-989d-415f-b6e1-1011c6cd69b2/" dir="auto">winograd schemas</a></li><li><a class="link local" href="/notes/388f17bd-c28e-4e76-927e-6448b49b5ec1/" dir="auto">Zhang et al: Tropical Geometry of Deep Neural Networks</a></li></ul>
-  </details>
-</section>
-
-
-<section id="related" tabindex="-1">
-  <h2>Shared topics <span class="relation-count">4</span></h2>
-  <ul class="backlinks">
-    <li><a class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a> <span class="index-context" dir="auto">computers · math</span></li>
-  
-    <li><a class="link local" href="/notes/a07603af-95cb-44f7-a19b-0b09c18c4470/" dir="auto">information theory</a> <span class="index-context" dir="auto">computers · math</span></li>
-  
-    <li><a class="link local" href="/notes/3bd7f49f-4ff5-4576-82a1-bd28421bcb38/" dir="auto">mechanized proofs</a> <span class="index-context" dir="auto">computers · math</span></li>
-  
-    <li><a class="link local" href="/notes/3e0b9612-fc1c-486c-85c5-f1f6bb60e53a/" dir="auto">Shannon - A Mathematical Theory of Communication</a> <span class="index-context" dir="auto">computers · math</span></li>
-  </ul>
-</section>
-
-
-<section id="outgoing" tabindex="-1">
-  <details class="outgoing">
-    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
-    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/" dir="auto">math</a></li></ul>
-  </details>
-</section>
-
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
-</footer>
-</article>
-
+<div class="margin">
 <nav id="toc" aria-label="Table of contents">
   <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <summary><h2>Table of Contents</h2></summary>
     <div class="toc-body">
     
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="Neural Architecture Search"><span class="taxon">1. </span><bdi>Neural Architecture Search</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="Failures"><span class="taxon">2. </span><bdi>Failures</bdi></a></li>
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r10-section-1"><a class="link local" href="#r10-section-1" title="Neural Architecture Search"><span class="taxon">1. </span><bdi>Neural Architecture Search</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="ML Tools"><span class="taxon">3. </span><bdi>ML Tools</bdi></a></li>
+      <li class="toc-depth-0" data-target="r10-section-2"><a class="link local" href="#r10-section-2" title="Failures"><span class="taxon">2. </span><bdi>Failures</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="Tree Based Models"><span class="taxon">4. </span><bdi>Tree Based Models</bdi></a></li>
+      <li class="toc-depth-0" data-target="r10-section-3"><a class="link local" href="#r10-section-3" title="ML Tools"><span class="taxon">3. </span><bdi>ML Tools</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="Post Training Methods"><span class="taxon">5. </span><bdi>Post Training Methods</bdi></a></li>
+      <li class="toc-depth-0" data-target="r10-section-4"><a class="link local" href="#r10-section-4" title="Tree Based Models"><span class="taxon">4. </span><bdi>Tree Based Models</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="DPO (direct preference optimization)"><span class="taxon">6. </span><bdi>DPO (direct preference optimization)</bdi></a></li>
+      <li class="toc-depth-0" data-target="r10-section-5"><a class="link local" href="#r10-section-5" title="Post Training Methods"><span class="taxon">5. </span><bdi>Post Training Methods</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="RL"><span class="taxon">7. </span><bdi>RL</bdi></a></li>
+      <li class="toc-depth-0" data-target="r10-section-6"><a class="link local" href="#r10-section-6" title="DPO (direct preference optimization)"><span class="taxon">6. </span><bdi>DPO (direct preference optimization)</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Computer Vision"><span class="taxon">8. </span><bdi>Computer Vision</bdi></a></li>
+      <li class="toc-depth-0" data-target="r10-section-7"><a class="link local" href="#r10-section-7" title="RL"><span class="taxon">7. </span><bdi>RL</bdi></a></li>
     
-      <li class="toc-depth-0" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Running Models Locally"><span class="taxon">9. </span><bdi>Running Models Locally</bdi></a></li>
+      <li class="toc-depth-0" data-target="r10-section-8"><a class="link local" href="#r10-section-8" title="Computer Vision"><span class="taxon">8. </span><bdi>Computer Vision</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-9"><a class="link local" href="#r10-section-9" title="Running Models Locally"><span class="taxon">9. </span><bdi>Running Models Locally</bdi></a></li>
     </ul>
     
     <div class="end-links">
@@ -432,9 +253,10 @@ The per-example weight curbs the naive “push ratios” failure mode observed w
       <a href="#related">Shared topics</a>
       <a href="#outgoing">Links from this note</a>
     </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
     
     <section class="pairs" aria-label="Across topics">
+      <button id="topic-scope" class="text-control js-only" type="button" aria-expanded="false">All 13</button>
       <h3>Also filed under</h3>
       
       <details id="with-2c626284-f74c-4110-83a7-ae07b6d0a451">
@@ -562,5 +384,213 @@ The per-example weight curbs the naive “push ratios” failure mode observed w
     </div>
   </details>
 </nav>
+</div>
 
+</div>
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">9</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-368d0903-0dff-422e-bc19-7c60383ef9bc">
+        
+        <a class="source-link link local" href="/notes/368d0903-0dff-422e-bc19-7c60383ef9bc/" title="chatgpt" aria-label="Open chatgpt"><bdi>chatgpt</bdi><span>[368d0903]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>ml</mark></span></span>
+            <span class="locator"><bdi>chatgpt</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/368d0903-0dff-422e-bc19-7c60383ef9bc/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-49986cdc-e33b-416d-ac4c-6e0f1817995f">
+        
+        <a class="source-link link local" href="/notes/49986cdc-e33b-416d-ac4c-6e0f1817995f/" title="clustering" aria-label="Open clustering"><bdi>clustering</bdi><span>[49986cdc]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>ml</mark></span></span>
+            <span class="locator"><bdi>clustering</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/49986cdc-e33b-416d-ac4c-6e0f1817995f/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-d010b569-6f86-4109-a6cd-5fb0b6d97e70">
+        
+        <a class="source-link link local" href="/notes/d010b569-6f86-4109-a6cd-5fb0b6d97e70/" title="convolutional neural networks (cnn)" aria-label="Open convolutional neural networks (cnn)"><bdi>convolutional neural networks (cnn)</bdi><span>[d010b569]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Tags: </span><span class="hit"><mark>ml</mark> A CNN is designed for working with two dimensional image data, but can be used with one or…</span></span>
+            <span class="locator"><bdi>convolutional neural networks (cnn)</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/d010b569-6f86-4109-a6cd-5fb0b6d97e70/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-8836d2a6-95fd-40db-a8ab-911b780a695a">
+        
+        <a class="source-link link local" href="/notes/8836d2a6-95fd-40db-a8ab-911b780a695a/" title="federenko - EMNLP Keynote" aria-label="Open federenko - EMNLP Keynote"><bdi>federenko - EMNLP Keynote</bdi><span>[8836d2a6]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>ml</mark></span></span>
+            <span class="locator"><bdi>federenko - EMNLP Keynote</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/8836d2a6-95fd-40db-a8ab-911b780a695a/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7">
+        
+        <a class="source-link link local" href="/notes/8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7/" title="jupyter notebooks" aria-label="Open jupyter notebooks"><bdi>jupyter notebooks</bdi><span>[8fc99945]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>python, </span><span class="hit"><mark>ml</mark></span></span>
+            <span class="locator"><bdi>jupyter notebooks</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-ff3dba92-02a4-41fe-bea9-6757cf336101">
+        
+        <a class="source-link link local" href="/notes/ff3dba92-02a4-41fe-bea9-6757cf336101/" title="llms" aria-label="Open llms"><bdi>llms</bdi><span>[ff3dba92]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>ml</mark></span></span>
+            <span class="locator"><bdi>llms</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/ff3dba92-02a4-41fe-bea9-6757cf336101/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-4a6485d4-ad85-437c-84bd-843ce81e80ce">
+        
+        <a class="source-link link local" href="/notes/4a6485d4-ad85-437c-84bd-843ce81e80ce/" title="positive labeling" aria-label="Open positive labeling"><bdi>positive labeling</bdi><span>[4a6485d4]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>statistics, </span><span class="hit"><mark>ml</mark></span></span>
+            <span class="locator"><bdi>positive labeling</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/4a6485d4-ad85-437c-84bd-843ce81e80ce/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-f263b2d9-bf92-411b-ba51-a12944b3f367">
+        
+        <a class="source-link link local" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/" title="structured space modeling" aria-label="Open structured space modeling"><bdi>structured space modeling</bdi><span>[f263b2d9]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>ml</mark></span></span>
+            <span class="locator"><bdi>structured space modeling</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-d059e2cb-5863-4ea0-b24a-02ee6a7d50eb">
+        
+        <a class="source-link link local" href="/notes/d059e2cb-5863-4ea0-b24a-02ee6a7d50eb/" title="visual question answering" aria-label="Open visual question answering"><bdi>visual question answering</bdi><span>[d059e2cb]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>ml</mark></span></span>
+            <span class="locator"><bdi>visual question answering</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/d059e2cb-5863-4ea0-b24a-02ee6a7d50eb/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Filed here <span class="relation-count">46</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/25b78822-4c7f-41b6-8948-50caf4e2222d/" dir="auto">adam optimizer</a></li><li><a class="link local" href="/notes/d0afe47e-ff75-4f51-99f9-293d1df97b8a/" dir="auto">annotations</a></li><li><a class="link local" href="/notes/6d58f45f-d8da-497d-ab13-b42791369996/" dir="auto">approximate nearest neighbor</a></li><li><a class="link local" href="/notes/05cefe4a-e9bd-40ba-900d-52bb4f60dc56/" dir="auto">atomic</a></li><li><a class="link local" href="/notes/189cfb68-ffc5-4e1f-af8f-f03d6829ae67/" dir="auto">automatic differentiation</a></li><li><a class="link local" href="/notes/ad3866dd-db5c-4418-8471-db1de6f33dc0/" dir="auto">backprop</a></li><li><a class="link local" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/" dir="auto">convolutions</a></li><li><a class="link local" href="/notes/0e236cf0-3f8e-4dd0-85f1-42b99b45efeb/" dir="auto">cyc</a></li><li><a class="link local" href="/notes/a904921d-f574-41fc-b41c-4b6114932ac5/" dir="auto">datasets</a></li><li><a class="link local" href="/notes/752931e3-e592-49d3-bf89-617fcdd816f6/" dir="auto">deep learning</a></li><li><a class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" dir="auto">embedding text into vector spaces</a></li><li><a class="link local" href="/notes/11bb1191-4df1-44a7-a352-b3331c960f69/" dir="auto">energy based models</a></li><li><a class="link local" href="/notes/1ef4930a-7eb6-42bc-aa58-dcd337e65dc4/" dir="auto">ensemble learning</a></li><li><a class="link local" href="/notes/4aab32c7-f826-40b2-be99-ff72bda54abe/" dir="auto">ESIM model</a></li><li><a class="link local" href="/notes/3b27de30-954d-4a53-9724-765e4c0bb15c/" dir="auto">explaining away</a></li><li><a class="link local" href="/notes/4a510681-307f-4e80-8575-609eb1e1f9c0/" dir="auto">Fact Extraction and Verification (2018)</a></li><li><a class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" dir="auto">fasttext</a></li><li><a class="link local" href="/notes/40ada9b4-2f0c-414e-a9a9-83197bc043b1/" dir="auto">glue</a></li><li><a class="link local" href="/notes/efee9127-7c20-42ce-aeaf-c220d4e794d2/" dir="auto">Goode: Artifical Intelligence and the Future of Nationalism</a></li><li><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/" dir="auto">gpt2</a></li><li><a class="link local" href="/notes/954a6637-b199-4082-a388-c6ff5bd9653b/" dir="auto">gradient descent</a></li><li><a class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/" dir="auto">hierarchical navigable small-world graph (HNSW)</a></li><li><a class="link local" href="/notes/e2bcd142-a8b3-4d68-a551-c72491c42bb4/" dir="auto">higher (fb library)</a></li><li><a class="link local" href="/notes/716c6b3c-d028-47cd-98e9-e1ea0eaf9d05/" dir="auto">kubeflow</a></li><li><a class="link local" href="/notes/dfda3b4e-6216-4463-a8b3-37a0cb0f5b93/" dir="auto">loss function</a></li><li><a class="link local" href="/notes/0399f774-27f5-42ec-97af-71fc882e0ce3/" dir="auto">misinterpretations of what ai is</a></li><li><a class="link local" href="/notes/3269433f-81a7-4f67-b781-3b9969240615/" dir="auto">ml conferences</a></li><li><a class="link local" href="/notes/28daf769-0d18-4f01-9ce3-f6d47ee70dfa/" dir="auto">multi-level IR</a></li><li><a class="link local" href="/notes/2f913183-69d2-4b13-8314-3239d3619918/" dir="auto">MultiRC</a></li><li><a class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/" dir="auto">nearest neighbor</a></li><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" dir="auto">nlp</a></li><li><a class="link local" href="/notes/e9ebafb4-4e59-42e6-a0c4-9cf3dc31e70a/" dir="auto">OpenBook</a></li><li><a class="link local" href="/notes/8124fc24-fb7b-48bf-8165-77614cfc2e4b/" dir="auto">optuna</a></li><li><a class="link local" href="/notes/e898d280-0e18-478f-be20-1dc110b2273f/" dir="auto">pandas</a></li><li><a class="link local" href="/notes/8cf9a0f7-2e51-4922-b6b7-2c42e8e2be16/" dir="auto">pytorch</a></li><li><a class="link local" href="/notes/9546b108-efcc-478a-9957-1e377efbbc1d/" dir="auto">recurrent neural networks (rnn)</a></li><li><a class="link local" href="/notes/00cdca2c-4f7d-47cc-bf89-ad2a95e126cf/" dir="auto">relu</a></li><li><a class="link local" href="/notes/61808419-d9f7-451f-8b87-f4c675f320af/" dir="auto">sacred</a></li><li><a class="link local" href="/notes/7e61fe14-4288-48b6-a496-417817ed69ea/" dir="auto">softmax</a></li><li><a class="link local" href="/notes/1e597fd3-d60c-4ebe-8eaa-fa0ebcb0be7e/" dir="auto">superintelligence as an infohazard</a></li><li><a class="link local" href="/notes/1a1f511e-b83e-4906-9757-52950602551a/" dir="auto">Sutton: The Bitter Lesson</a></li><li><a class="link local" href="/notes/437a2714-8902-44e6-abad-cad246e7c57d/" dir="auto">tensorboard</a></li><li><a class="link local" href="/notes/dfa9e03b-c9ea-474b-b8e0-9923154b91ff/" dir="auto">tensorflow</a></li><li><a class="link local" href="/notes/cd85a4a6-ca4d-428e-b397-b625ce9abc48/" dir="auto">training, validation, and tests sets</a></li><li><a class="link local" href="/notes/b61bd731-989d-415f-b6e1-1011c6cd69b2/" dir="auto">winograd schemas</a></li><li><a class="link local" href="/notes/388f17bd-c28e-4e76-927e-6448b49b5ec1/" dir="auto">Zhang et al: Tropical Geometry of Deep Neural Networks</a></li></ul>
+  </details>
+</section>
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">4</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a> <span class="index-context" dir="auto">computers · math</span></li>
+  
+    <li><a class="link local" href="/notes/a07603af-95cb-44f7-a19b-0b09c18c4470/" dir="auto">information theory</a> <span class="index-context" dir="auto">computers · math</span></li>
+  
+    <li><a class="link local" href="/notes/3bd7f49f-4ff5-4576-82a1-bd28421bcb38/" dir="auto">mechanized proofs</a> <span class="index-context" dir="auto">computers · math</span></li>
+  
+    <li><a class="link local" href="/notes/3e0b9612-fc1c-486c-85c5-f1f6bb60e53a/" dir="auto">Shannon - A Mathematical Theory of Communication</a> <span class="index-context" dir="auto">computers · math</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/" dir="auto">math</a></li></ul>
+  </details>
+</section>
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+</footer>
+</article>
 </main></body></html>

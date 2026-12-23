@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>Paging · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    <a class="index-link parent-link" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#r70-section-18" title="linux">« <bdi>linux</bdi></a>
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>Paging</bdi> <span class="address">[812ab3d6]</span>
+      <span id="running-section"></span>
+    </div>
     
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="812ab3d6-cc8b-4f88-b19a-7afccb25e3b2">
+<div class="reading">
 <section class="block root-tree" data-taxon="section">
+
 <header class="document-header" tabindex="-1">
   <h1><span class="taxon">section</span><span dir="auto">Paging</span> <a class="slug" href="/notes/812ab3d6-cc8b-4f88-b19a-7afccb25e3b2/" title="812AB3D6-CC8B-4F88-B19A-7AFCCB25E3B2" aria-label="Permanent link to Paging">[812ab3d6]</a></h1>
   <div class="metadata">Part of <a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#r70-section-18">linux</a></div>
 </header>
+
 <div id="note"><ul>
 <li dir="auto">Page sizes traditionally 4kb, but really if you&#39;re a big boy we&#39;re all huge pages now</li>
 <li dir="auto">There&#39;s a page table, and we represent the address space of the program and how it&#39;s mapped into the actual ram</li>
@@ -215,6 +230,41 @@
 </ul>
 </details></section><section class="block branch" id="r6-section-5"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Arm Paging: <a class="link external bare-url" href="https://wiki.osdev.org/ARM_Paging" title="https://wiki.osdev.org/ARM_Paging">wiki.osdev.org/ARM_Paging</a></span></h2></header><details open=""><summary aria-label="5. Arm Paging: https://wiki.osdev.org/ARM_Paging" data-title="Arm Paging: https://wiki.osdev.org/ARM_Paging" data-number="5"></summary></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r6-section-1"><a class="link local" href="#r6-section-1" title="ASLR"><span class="taxon">1. </span><bdi>ASLR</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-2"><a class="link local" href="#r6-section-2" title="48 bit addressing"><span class="taxon">2. </span><bdi>48 bit addressing</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-3"><a class="link local" href="#r6-section-3" title="pgd, pud, pmd, etc"><span class="taxon">3. </span><bdi>pgd, pud, pmd, etc</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-4"><a class="link local" href="#r6-section-4" title="Huge TLB (hugetlbfs)"><span class="taxon">4. </span><bdi>Huge TLB (hugetlbfs)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-5"><a class="link local" href="#r6-section-5" title="Arm Paging: https://wiki.osdev.org/ARM_Paging"><span class="taxon">5. </span><bdi>Arm Paging: https://wiki.osdev.org/ARM_Paging</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
@@ -228,38 +278,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="ASLR"><span class="taxon">1. </span><bdi>ASLR</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="48 bit addressing"><span class="taxon">2. </span><bdi>48 bit addressing</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="pgd, pud, pmd, etc"><span class="taxon">3. </span><bdi>pgd, pud, pmd, etc</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="Huge TLB (hugetlbfs)"><span class="taxon">4. </span><bdi>Huge TLB (hugetlbfs)</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Arm Paging: https://wiki.osdev.org/ARM_Paging"><span class="taxon">5. </span><bdi>Arm Paging: https://wiki.osdev.org/ARM_Paging</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

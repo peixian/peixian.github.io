@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>epaxos · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>epaxos</bdi> <span class="address">[605258dd]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="605258dd-10c6-4840-ae8f-28f636db8c24">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">epaxos</span> <a class="slug" href="/notes/605258dd-10c6-4840-ae8f-28f636db8c24/" title="605258DD-10C6-4840-AE8F-28F636DB8C24" aria-label="Permanent link to epaxos">[605258dd]</a></h1>
   
 </header>
+
 <div id="note"><p dir="auto">
 <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" data-mention="60e89de2-2826-4c7f-9df6-69a0c00f11a2" title="distributed systems" id="ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">distributed systems</a>, <a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/" data-mention="b61cd1ff-6157-4754-a625-a1ae4fcc5770" title="paxos" id="ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">paxos</a></p>
 <ul>
@@ -76,44 +91,55 @@
 </ul>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">2</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-b61cd1ff-6157-4754-a625-a1ae4fcc5770">
         
-        <div class="fold-label"><a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/" dir="auto">paxos</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in paxos"></summary>
+        <a class="source-link link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/" title="paxos" aria-label="Open paxos"><bdi>paxos</bdi><span>[b61cd1ff]</span></a>
+        
+        <details class="mention" data-section="r31-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>epaxos</mark></span></span>
+            <span class="locator"><bdi>paxos</bdi> <span class="section-name">§ 1  Tradeoffs Table</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/#ref-605258dd-10c6-4840-ae8f-28f636db8c24-1">
-              
-              <span class="locator">§ 1  Tradeoffs Table <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/#ref-605258dd-10c6-4840-ae8f-28f636db8c24-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-2ceba35b-da5b-4795-b4bd-2616bbd9a9ac">
         
-        <div class="fold-label"><a class="link local" href="/notes/2ceba35b-da5b-4795-b4bd-2616bbd9a9ac/" dir="auto">paxos vs raft reading group</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in paxos vs raft reading group"></summary>
+        <a class="source-link link local" href="/notes/2ceba35b-da5b-4795-b4bd-2616bbd9a9ac/" title="paxos vs raft reading group" aria-label="Open paxos vs raft reading group"><bdi>paxos vs raft reading group</bdi><span>[2ceba35b]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>what other algorithms are out there? </span><span class="hit"><mark>epaxos</mark></span></span>
+            <span class="locator"><bdi>paxos vs raft reading group</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/2ceba35b-da5b-4795-b4bd-2616bbd9a9ac/#ref-605258dd-10c6-4840-ae8f-28f636db8c24-1">
-              <span class="excerpt" dir="auto">what other algorithms are out there? <mark>epaxos</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/2ceba35b-da5b-4795-b4bd-2616bbd9a9ac/#ref-605258dd-10c6-4840-ae8f-28f636db8c24-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -130,8 +156,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

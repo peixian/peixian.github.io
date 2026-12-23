@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>programming kubernetes chapter 3 - client-go · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>programming kubernetes chapter 3 - client-go</bdi> <span class="address">[c45d33e0]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="c45d33e0-e996-47be-bd16-a0de8d4979be">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">programming kubernetes chapter 3 - client-go</span> <a class="slug" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/" title="C45D33E0-E996-47BE-BD16-A0DE8D4979BE" aria-label="Permanent link to programming kubernetes chapter 3 - client-go">[c45d33e0]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" data-mention="565a859a-81c4-493b-83c9-cb96d65c479b" title="hausenblas - programming kubernetes" dir="auto">hausenblas - programming kubernetes</a></p>
 <ul>
 <li dir="auto">Overview: controllers can be constructed by calling the client-go library, which provides a set of sensible defaults such as work queues and informers</li>
@@ -184,6 +199,53 @@ Note that the type and version are not set by the user, they are set when being 
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r12-section-1"><a class="link local" href="#r12-section-1" title="type meta"><span class="taxon">1. </span><bdi>type meta</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-2"><a class="link local" href="#r12-section-2" title="ObjectMeta"><span class="taxon">2. </span><bdi>ObjectMeta</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-3"><a class="link local" href="#r12-section-3" title="Client Sets"><span class="taxon">3. </span><bdi>Client Sets</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-4"><a class="link local" href="#r12-section-4" title="Status subresources"><span class="taxon">4. </span><bdi>Status subresources</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-5"><a class="link local" href="#r12-section-5" title="Listing and Deletions"><span class="taxon">5. </span><bdi>Listing and Deletions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-6"><a class="link local" href="#r12-section-6" title="Watches"><span class="taxon">6. </span><bdi>Watches</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-7"><a class="link local" href="#r12-section-7" title="Client Options"><span class="taxon">7. </span><bdi>Client Options</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-8"><a class="link local" href="#r12-section-8" title="informers (k8s) and caching"><span class="taxon">8. </span><bdi>informers (k8s) and caching</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-9"><a class="link local" href="#r12-section-9" title="work queue"><span class="taxon">9. </span><bdi>work queue</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-10"><a class="link local" href="#r12-section-10" title="api machinery (k8s)"><span class="taxon">10. </span><bdi>api machinery (k8s)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-11"><a class="link local" href="#r12-section-11" title="vendoring"><span class="taxon">11. </span><bdi>vendoring</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
@@ -197,50 +259,8 @@ Note that the type and version are not set by the user, they are set when being 
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r12-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-1" title="type meta"><span class="taxon">1. </span><bdi>type meta</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-2" title="ObjectMeta"><span class="taxon">2. </span><bdi>ObjectMeta</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-3" title="Client Sets"><span class="taxon">3. </span><bdi>Client Sets</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-4" title="Status subresources"><span class="taxon">4. </span><bdi>Status subresources</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-5" title="Listing and Deletions"><span class="taxon">5. </span><bdi>Listing and Deletions</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-6" title="Watches"><span class="taxon">6. </span><bdi>Watches</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-7" title="Client Options"><span class="taxon">7. </span><bdi>Client Options</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-8" title="informers (k8s) and caching"><span class="taxon">8. </span><bdi>informers (k8s) and caching</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-9" title="work queue"><span class="taxon">9. </span><bdi>work queue</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-10" title="api machinery (k8s)"><span class="taxon">10. </span><bdi>api machinery (k8s)</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-11" title="vendoring"><span class="taxon">11. </span><bdi>vendoring</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

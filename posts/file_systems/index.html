@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>file systems · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>file systems</bdi> <span class="address">[cf0b03c9]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,38 +76,77 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="cf0b03c9-020a-4d76-8ffc-a46587b03b4f">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">file systems</span> <a class="slug" href="/notes/cf0b03c9-020a-4d76-8ffc-a46587b03b4f/" title="CF0B03C9-020A-4D76-8FFC-A46587B03B4F" aria-label="Permanent link to file systems">[cf0b03c9]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a> · <a class="link local" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/" data-mention="00df33a8-c997-49fc-97b2-8f7429e55bf6" title="storage" dir="auto">storage</a></p>
 <section class="block branch" id="r2-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">ZFS</span> <a class="slug" href="/notes/b1f6962e-1da2-4658-af5a-020de39e8e60/" title="b1f6962e-1da2-4658-af5a-020de39e8e60" aria-label="Open this section on its own">[b1f6962e]</a></h2></header><details open="" data-context="/notes/b1f6962e-1da2-4658-af5a-020de39e8e60/"><summary aria-label="1. ZFS" data-title="ZFS" data-number="1"></summary><ul>
 <li dir="auto"><a class="link external bare-url" href="https://ikrima.dev/dev-notes/homelab/zfs-for-dummies/" title="https://ikrima.dev/dev-notes/homelab/zfs-for-dummies/">ikrima.dev/dev-notes/homelab/zfs-for-dummies/</a></li>
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r2-section-1"><a class="link local" href="#r2-section-1" title="ZFS"><span class="taxon">1. </span><bdi>ZFS</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-e00fa741-9906-4793-bc95-ac454362d138">
         
-        <div class="fold-label"><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" dir="auto">linux</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in linux"></summary>
+        <a class="source-link link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" title="linux" aria-label="Open linux"><bdi>linux</bdi><span>[e00fa741]</span></a>
+        
+        <details class="mention" data-section="r70-section-39">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>file systems</mark></span></span>
+            <span class="locator"><bdi>linux</bdi> <span class="section-name">§ 2.5.2  Block I/O</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#ref-cf0b03c9-020a-4d76-8ffc-a46587b03b4f-1">
-              
-              <span class="locator">§ 2.5.2  Block I/O <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#ref-cf0b03c9-020a-4d76-8ffc-a46587b03b4f-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -112,30 +163,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="ZFS"><span class="taxon">1. </span><bdi>ZFS</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 1</a>
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

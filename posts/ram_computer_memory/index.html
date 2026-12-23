@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>ram (computer memory) · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>ram (computer memory)</bdi> <span class="address">[c47113a8]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="c47113a8-3114-4274-b899-168ba1467a55">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">ram (computer memory)</span> <a class="slug" href="/notes/c47113a8-3114-4274-b899-168ba1467a55/" title="C47113A8-3114-4274-B899-168BA1467A55" aria-label="Permanent link to ram (computer memory)">[c47113a8]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="http://landley.net/writing/memory-faq.txt" title="http://landley.net/writing/memory-faq.txt">landley.net/writing/memory-faq.txt</a></li>
@@ -182,27 +197,83 @@
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r12-section-1"><a class="link local" href="#r12-section-1" title="What Every Programmer Needs to Know About Memory:"><span class="taxon">1. </span><bdi>What Every Programmer Needs to Know About Memory:</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-2"><a class="link local" href="#r12-section-2" title="SRAM vs DRAM"><span class="taxon">1.1. </span><bdi>SRAM vs DRAM</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-3"><a class="link local" href="#r12-section-3" title="Stack Smashing Protector"><span class="taxon">2. </span><bdi>Stack Smashing Protector</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-4"><a class="link local" href="#r12-section-4" title="Memory Management"><span class="taxon">3. </span><bdi>Memory Management</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-5"><a class="link local" href="#r12-section-5" title="Garbage Collection"><span class="taxon">3.1. </span><bdi>Garbage Collection</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-6"><a class="link local" href="#r12-section-6" title="Linux Virtual Memory"><span class="taxon">4. </span><bdi>Linux Virtual Memory</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-7"><a class="link local" href="#r12-section-7" title="Data Centers"><span class="taxon">5. </span><bdi>Data Centers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-8"><a class="link local" href="#r12-section-8" title="Memory Overlays"><span class="taxon">6. </span><bdi>Memory Overlays</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-9"><a class="link local" href="#r12-section-9" title="Prefetching"><span class="taxon">7. </span><bdi>Prefetching</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-10"><a class="link local" href="#r12-section-10" title="Memory Access Patterns/Prefetching Series By Grant Ayers"><span class="taxon">7.1. </span><bdi>Memory Access Patterns/Prefetching Series By Grant Ayers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-11"><a class="link local" href="#r12-section-11" title="RDMA"><span class="taxon">8. </span><bdi>RDMA</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-5a2b0672-10ae-439b-babd-7af8c0660f47">
         
-        <div class="fold-label"><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/" dir="auto">allocators</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in allocators"></summary>
+        <a class="source-link link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/" title="allocators" aria-label="Open allocators"><bdi>allocators</bdi><span>[5a2b0672]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>ram (computer memory)</mark></span></span>
+            <span class="locator"><bdi>allocators</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/#ref-c47113a8-3114-4274-b899-168ba1467a55-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/#ref-c47113a8-3114-4274-b899-168ba1467a55-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -226,50 +297,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r12-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-1" title="What Every Programmer Needs to Know About Memory:"><span class="taxon">1. </span><bdi>What Every Programmer Needs to Know About Memory:</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r12-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-2" title="SRAM vs DRAM"><span class="taxon">1.1. </span><bdi>SRAM vs DRAM</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-3" title="Stack Smashing Protector"><span class="taxon">2. </span><bdi>Stack Smashing Protector</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-4" title="Memory Management"><span class="taxon">3. </span><bdi>Memory Management</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r12-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-5" title="Garbage Collection"><span class="taxon">3.1. </span><bdi>Garbage Collection</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-6" title="Linux Virtual Memory"><span class="taxon">4. </span><bdi>Linux Virtual Memory</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-7" title="Data Centers"><span class="taxon">5. </span><bdi>Data Centers</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-8" title="Memory Overlays"><span class="taxon">6. </span><bdi>Memory Overlays</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-9" title="Prefetching"><span class="taxon">7. </span><bdi>Prefetching</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r12-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-10" title="Memory Access Patterns/Prefetching Series By Grant Ayers"><span class="taxon">7.1. </span><bdi>Memory Access Patterns/Prefetching Series By Grant Ayers</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r12-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-11" title="RDMA"><span class="taxon">8. </span><bdi>RDMA</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 1</a>
-      <a href="#filed">Filed here 1</a>
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

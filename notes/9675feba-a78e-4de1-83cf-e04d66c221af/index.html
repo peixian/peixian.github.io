@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>Soren - Taking Smart Notes · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>Soren - Taking Smart Notes</bdi> <span class="address">[9675feba]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="9675feba-a78e-4de1-83cf-e04d66c221af">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">Soren - Taking Smart Notes</span> <a class="slug" href="/notes/9675feba-a78e-4de1-83cf-e04d66c221af/" title="9675FEBA-A78E-4DE1-83CF-E04D66C221AF" aria-label="Permanent link to Soren - Taking Smart Notes">[9675feba]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" dir="auto">books</a> · <a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/" data-mention="caff2018-7c24-402e-9528-464a87d2dc39" title="personal" dir="auto">personal</a> · <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" data-mention="2a85e866-79d8-4271-acfd-90914338ae18" title="episteme" dir="auto">episteme</a></p>
 <blockquote>
 <p dir="auto">Rather, you will try to learn as efficiently as possible so you can quickly get to the point where actual open questions arise, as these are the only questions worth writing about.</p>
@@ -93,61 +108,106 @@ When cutting things from a piece of writing, make a second note that contains th
 </ul>
 </div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Topic index</h2></summary>
+    <div class="toc-body">
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 3</a>
+      <a href="#filed">Filed here 2</a>
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    
+    
+    <section class="pairs" aria-label="Across topics">
+      
+      <h3>Also filed under</h3>
+      
+      <details id="with-c6a0de9c-3e50-49c8-9073-69912962d29b">
+        <summary><bdi>emacs</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-c6a0de9c-3e50-49c8-9073-69912962d29b.a5b60132-60e3-41c5-bcc7-622f05aa203a" class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" dir="auto">org-mode</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/">All of <bdi>emacs</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">3</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">3</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-b0d5a7da-c4ed-4310-8ed6-20d87b05b550">
         
-        <div class="fold-label"><a class="link local" href="/notes/b0d5a7da-c4ed-4310-8ed6-20d87b05b550/" dir="auto">anki</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in anki"></summary>
+        <a class="source-link link local" href="/notes/b0d5a7da-c4ed-4310-8ed6-20d87b05b550/" title="anki" aria-label="Open anki"><bdi>anki</bdi><span>[b0d5a7da]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>Taking Smart Notes</mark></span></span>
+            <span class="locator"><bdi>anki</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/b0d5a7da-c4ed-4310-8ed6-20d87b05b550/#ref-9675feba-a78e-4de1-83cf-e04d66c221af-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/b0d5a7da-c4ed-4310-8ed6-20d87b05b550/#ref-9675feba-a78e-4de1-83cf-e04d66c221af-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-2a6413a1-ff4a-4095-a2d8-68e64307b956">
         
-        <div class="fold-label"><a class="link local" href="/notes/2a6413a1-ff4a-4095-a2d8-68e64307b956/" dir="auto">learning tower of babel</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in learning tower of babel"></summary>
+        <a class="source-link link local" href="/notes/2a6413a1-ff4a-4095-a2d8-68e64307b956/" title="learning tower of babel" aria-label="Open learning tower of babel"><bdi>learning tower of babel</bdi><span>[2a6413a1]</span></a>
+        
+        <details class="mention" data-section="r7-section-4">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>Taking Smart Notes</mark></span></span>
+            <span class="locator"><bdi>learning tower of babel</bdi> <span class="section-name">§ 1.3  Processing and learning</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/2a6413a1-ff4a-4095-a2d8-68e64307b956/#ref-9675feba-a78e-4de1-83cf-e04d66c221af-1">
-              
-              <span class="locator">§ 1.3  Processing and learning <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/2a6413a1-ff4a-4095-a2d8-68e64307b956/#ref-9675feba-a78e-4de1-83cf-e04d66c221af-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-e8b80724-75b2-43e6-940d-30ba9bec0beb">
         
-        <div class="fold-label"><a class="link local" href="/notes/e8b80724-75b2-43e6-940d-30ba9bec0beb/" dir="auto">reading books article</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in reading books article"></summary>
+        <a class="source-link link local" href="/notes/e8b80724-75b2-43e6-940d-30ba9bec0beb/" title="reading books article" aria-label="Open reading books article"><bdi>reading books article</bdi><span>[e8b80724]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>favorite book so far: </span><span class="hit"><mark>Taking Smart Notes</mark></span></span>
+            <span class="locator"><bdi>reading books article</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/e8b80724-75b2-43e6-940d-30ba9bec0beb/#ref-9675feba-a78e-4de1-83cf-e04d66c221af-1">
-              <span class="excerpt" dir="auto">favorite book so far: <mark>Taking Smart Notes</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/e8b80724-75b2-43e6-940d-30ba9bec0beb/#ref-9675feba-a78e-4de1-83cf-e04d66c221af-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -186,39 +246,8 @@ When cutting things from a piece of writing, make a second note that contains th
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Topic index</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 3</a>
-      <a href="#filed">Filed here 2</a>
-      <a href="#related">Shared topics</a>
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    
-    
-    <section class="pairs" aria-label="Across topics">
-      <h3>Also filed under</h3>
-      
-      <details id="with-c6a0de9c-3e50-49c8-9073-69912962d29b">
-        <summary><bdi>emacs</bdi><span class="relation-count">1</span></summary>
-        <ol>
-          <li><a id="with-c6a0de9c-3e50-49c8-9073-69912962d29b.a5b60132-60e3-41c5-bcc7-622f05aa203a" class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" dir="auto">org-mode</a></li>
-        </ol>
-        <a class="link local topic" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/">All of <bdi>emacs</bdi> →</a>
-      </details>
-      
-    </section>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

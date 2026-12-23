@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>embedding text into vector spaces · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>embedding text into vector spaces</bdi> <span class="address">[00e21b40]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="00e21b40-64c5-4fee-b54b-4962fadc29c7">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">embedding text into vector spaces</span> <a class="slug" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" title="00E21B40-64C5-4FEE-B54B-4962FADC29C7" aria-label="Permanent link to embedding text into vector spaces">[00e21b40]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" data-mention="ac49be54-789a-45ae-8838-70611529b1ef" title="ml" dir="auto">ml</a> · <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" data-mention="5d4fd56c-329e-4881-aebc-efe6ddf0f29d" title="articles" dir="auto">articles</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://www.instapaper.com/read/1260653942" title="https://www.instapaper.com/read/1260653942">www.instapaper.com/read/1260653942</a></li>
@@ -116,27 +131,38 @@
 </ul>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-97f5a685-47a2-4867-b47b-8260a4640a70">
         
-        <div class="fold-label"><a class="link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/" dir="auto">quantization/discretization</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in quantization/discretization"></summary>
+        <a class="source-link link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/" title="quantization/discretization" aria-label="Open quantization/discretization"><bdi>quantization/discretization</bdi><span>[97f5a685]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>…but did not manage to get them to work with sufficient quality at scale. </span><span class="hit"><mark>embedding text into vector spaces</mark></span></span>
+            <span class="locator"><bdi>quantization/discretization</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/#ref-00e21b40-64c5-4fee-b54b-4962fadc29c7-1">
-              <span class="excerpt" dir="auto">…but did not manage to get them to work with sufficient quality at scale. <mark>embedding text into vector spaces</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/#ref-00e21b40-64c5-4fee-b54b-4962fadc29c7-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -160,8 +186,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

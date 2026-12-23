@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>programming languages · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>programming languages</bdi> <span class="address">[5717ac93]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">programming languages</span> <a class="slug" href="/notes/5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b/" title="5717AC93-7D2F-4E0B-BB2D-FD5C09FE4A9B" aria-label="Permanent link to programming languages">[5717ac93]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <section class="block branch" id="r10-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Literate Programming</span> <a class="slug" href="/notes/fdd3f536-4216-4d89-84cb-b7c361f0aa14/" title="FDD3F536-4216-4D89-84CB-B7C361F0AA14" aria-label="Open this section on its own">[fdd3f536]</a></h2></header><details open="" data-context="/notes/fdd3f536-4216-4d89-84cb-b7c361f0aa14/"><summary aria-label="1. Literate Programming" data-title="Literate Programming" data-number="1"></summary><ul>
 <li dir="auto"><a class="link external bare-url" href="https://github.com/zyedidia/Literate" title="https://github.com/zyedidia/Literate">github.com/zyedidia/Literate</a> &lt;- tool for building literate programming, like org mode</li>
@@ -111,197 +126,263 @@
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r10-section-1"><a class="link local" href="#r10-section-1" title="Literate Programming"><span class="taxon">1. </span><bdi>Literate Programming</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-2"><a class="link local" href="#r10-section-2" title="What programming langauges are used mostly on weekends?"><span class="taxon">2. </span><bdi>What programming langauges are used mostly on weekends?</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-3"><a class="link local" href="#r10-section-3" title="History of Programming Languages"><span class="taxon">3. </span><bdi>History of Programming Languages</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-4"><a class="link local" href="#r10-section-4" title="Array Based Programming Langs"><span class="taxon">4. </span><bdi>Array Based Programming Langs</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-5"><a class="link local" href="#r10-section-5" title="Podcasts"><span class="taxon">4.1. </span><bdi>Podcasts</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-6"><a class="link local" href="#r10-section-6" title="Functional Programming Languages"><span class="taxon">4.2. </span><bdi>Functional Programming Languages</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-7"><a class="link local" href="#r10-section-7" title="Inko"><span class="taxon">5. </span><bdi>Inko</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-8"><a class="link local" href="#r10-section-8" title="Jank"><span class="taxon">6. </span><bdi>Jank</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-9"><a class="link local" href="#r10-section-9" title="Arthur Whitney Languages (Q, K, K&#43;, XY)"><span class="taxon">7. </span><bdi>Arthur Whitney Languages (Q, K, K&#43;, XY)</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 11</a>
+      <a href="#filed">Filed here 8</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      
+      <h3>Also filed under</h3>
+      
+      <details id="with-45ea2da1-e0ff-4521-9c10-550eaab128a3">
+        <summary><bdi>lua</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-45ea2da1-e0ff-4521-9c10-550eaab128a3.d13fbdb5-5662-49c8-992c-7db18fa4015c" class="link local" href="/notes/d13fbdb5-5662-49c8-992c-7db18fa4015c/" dir="auto">terra lang</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/45ea2da1-e0ff-4521-9c10-550eaab128a3/">All of <bdi>lua</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">11</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">11</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-e34045d4-d764-4667-b898-15f871ed4d1f">
         
-        <div class="fold-label"><a class="link local" href="/notes/e34045d4-d764-4667-b898-15f871ed4d1f/" dir="auto">alloy (spec lang)</a></div>
+        <a class="source-link link local" href="/notes/e34045d4-d764-4667-b898-15f871ed4d1f/" title="alloy (spec lang)" aria-label="Open alloy (spec lang)"><bdi>alloy (spec lang)</bdi><span>[e34045d4]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in alloy (spec lang)"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>alloy (spec lang)</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/e34045d4-d764-4667-b898-15f871ed4d1f/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/e34045d4-d764-4667-b898-15f871ed4d1f/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-94fc4d5c-d198-4ae8-91f9-fe73c24e1ac0">
         
-        <div class="fold-label"><a class="link local" href="/notes/94fc4d5c-d198-4ae8-91f9-fe73c24e1ac0/" dir="auto">c-sharp</a></div>
+        <a class="source-link link local" href="/notes/94fc4d5c-d198-4ae8-91f9-fe73c24e1ac0/" title="c-sharp" aria-label="Open c-sharp"><bdi>c-sharp</bdi><span>[94fc4d5c]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in c-sharp"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>c-sharp</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/94fc4d5c-d198-4ae8-91f9-fe73c24e1ac0/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/94fc4d5c-d198-4ae8-91f9-fe73c24e1ac0/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-1fcf33ee-84d1-44fc-a870-5341f5b2df55">
         
-        <div class="fold-label"><a class="link local" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/" dir="auto">configuration langauges</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in configuration langauges"></summary>
+        <a class="source-link link local" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/" title="configuration langauges" aria-label="Open configuration langauges"><bdi>configuration langauges</bdi><span>[1fcf33ee]</span></a>
+        
+        <details class="mention" data-section="r5-section-2">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>configuration langauges</bdi> <span class="section-name">§ 2  Cuelang - https://github.com/cue-lang/cue (programming languages)</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              
-              <span class="locator">§ 2  Cuelang - https://github.com/cue-lang/cue (programming languages) <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-197218f2-90a6-4a99-854f-2ec25e440392">
         
-        <div class="fold-label"><a class="link local" href="/notes/197218f2-90a6-4a99-854f-2ec25e440392/" dir="auto">cpp</a></div>
+        <a class="source-link link local" href="/notes/197218f2-90a6-4a99-854f-2ec25e440392/" title="cpp" aria-label="Open cpp"><bdi>cpp</bdi><span>[197218f2]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in cpp"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>cpp</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/197218f2-90a6-4a99-854f-2ec25e440392/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/197218f2-90a6-4a99-854f-2ec25e440392/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-214c171a-5cd2-4ab9-ba62-f30cf45db885">
         
-        <div class="fold-label"><a class="link local" href="/notes/214c171a-5cd2-4ab9-ba62-f30cf45db885/" dir="auto">cuelang</a></div>
+        <a class="source-link link local" href="/notes/214c171a-5cd2-4ab9-ba62-f30cf45db885/" title="cuelang" aria-label="Open cuelang"><bdi>cuelang</bdi><span>[214c171a]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in cuelang"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>cuelang</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/214c171a-5cd2-4ab9-ba62-f30cf45db885/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/214c171a-5cd2-4ab9-ba62-f30cf45db885/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-5eb20d3a-5dd0-4b70-b17b-03d9be173a2a">
         
-        <div class="fold-label"><a class="link local" href="/notes/5eb20d3a-5dd0-4b70-b17b-03d9be173a2a/" dir="auto">hhvm</a></div>
+        <a class="source-link link local" href="/notes/5eb20d3a-5dd0-4b70-b17b-03d9be173a2a/" title="hhvm" aria-label="Open hhvm"><bdi>hhvm</bdi><span>[5eb20d3a]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in hhvm"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>hhvm</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/5eb20d3a-5dd0-4b70-b17b-03d9be173a2a/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/5eb20d3a-5dd0-4b70-b17b-03d9be173a2a/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-a44e70bb-3fab-473a-ab0e-d7b419a34277">
         
-        <div class="fold-label"><a class="link local" href="/notes/a44e70bb-3fab-473a-ab0e-d7b419a34277/" dir="auto">.net</a></div>
+        <a class="source-link link local" href="/notes/a44e70bb-3fab-473a-ab0e-d7b419a34277/" title=".net" aria-label="Open .net"><bdi>.net</bdi><span>[a44e70bb]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in .net"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>.net</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/a44e70bb-3fab-473a-ab0e-d7b419a34277/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/a44e70bb-3fab-473a-ab0e-d7b419a34277/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-30615763-eb93-4016-bbd3-d2e0747e1970">
         
-        <div class="fold-label"><a class="link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/" dir="auto">open source commercialization</a></div>
-        <details class="mention">
-          <summary aria-label="Passages in open source commercialization"></summary>
+        <a class="source-link link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/" title="open source commercialization" aria-label="Open open source commercialization"><bdi>open source commercialization</bdi><span>[30615763]</span></a>
+        
+        <details class="mention" data-section="r2-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span>about zig, a </span><span class="hit"><mark>programming languages</mark> that has built up a separate community</span></span>
+            <span class="locator"><bdi>open source commercialization</bdi> <span class="section-name">§ 1  https://kristoff.it/blog/the-open-source-game/</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              <span class="excerpt" dir="auto">about zig, a <mark>programming languages</mark> that has built up a separate community</span>
-              <span class="locator">§ 1  https://kristoff.it/blog/the-open-source-game/ <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-78a27f28-2aa5-433c-96ac-7183ca768b95">
         
-        <div class="fold-label"><a class="link local" href="/notes/78a27f28-2aa5-433c-96ac-7183ca768b95/" dir="auto">type systems (programming)</a></div>
+        <a class="source-link link local" href="/notes/78a27f28-2aa5-433c-96ac-7183ca768b95/" title="type systems (programming)" aria-label="Open type systems (programming)"><bdi>type systems (programming)</bdi><span>[78a27f28]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in type systems (programming)"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span>category theory, </span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>type systems (programming)</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/78a27f28-2aa5-433c-96ac-7183ca768b95/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              <span class="excerpt" dir="auto">category theory, <mark>programming languages</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/78a27f28-2aa5-433c-96ac-7183ca768b95/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-c5905ec4-da9f-46d1-8f18-1992d3b364b1">
         
-        <div class="fold-label"><a class="link local" href="/notes/c5905ec4-da9f-46d1-8f18-1992d3b364b1/" dir="auto">zetasql</a></div>
+        <a class="source-link link local" href="/notes/c5905ec4-da9f-46d1-8f18-1992d3b364b1/" title="zetasql" aria-label="Open zetasql"><bdi>zetasql</bdi><span>[c5905ec4]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in zetasql"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span>open source, sql, </span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>zetasql</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/c5905ec4-da9f-46d1-8f18-1992d3b364b1/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              <span class="excerpt" dir="auto">open source, sql, <mark>programming languages</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/c5905ec4-da9f-46d1-8f18-1992d3b364b1/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-4dccd552-21ba-49e0-bda9-3ba8cb43e1eb">
         
-        <div class="fold-label"><a class="link local" href="/notes/4dccd552-21ba-49e0-bda9-3ba8cb43e1eb/" dir="auto">zig</a></div>
+        <a class="source-link link local" href="/notes/4dccd552-21ba-49e0-bda9-3ba8cb43e1eb/" title="zig" aria-label="Open zig"><bdi>zig</bdi><span>[4dccd552]</span></a>
+        
         <details class="mention">
-          <summary aria-label="Passages in zig"></summary>
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>programming languages</mark></span></span>
+            <span class="locator"><bdi>zig</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/4dccd552-21ba-49e0-bda9-3ba8cb43e1eb/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/4dccd552-21ba-49e0-bda9-3ba8cb43e1eb/#ref-5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -325,59 +406,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="Literate Programming"><span class="taxon">1. </span><bdi>Literate Programming</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="What programming langauges are used mostly on weekends?"><span class="taxon">2. </span><bdi>What programming langauges are used mostly on weekends?</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="History of Programming Languages"><span class="taxon">3. </span><bdi>History of Programming Languages</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="Array Based Programming Langs"><span class="taxon">4. </span><bdi>Array Based Programming Langs</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="Podcasts"><span class="taxon">4.1. </span><bdi>Podcasts</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="Functional Programming Languages"><span class="taxon">4.2. </span><bdi>Functional Programming Languages</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="Inko"><span class="taxon">5. </span><bdi>Inko</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Jank"><span class="taxon">6. </span><bdi>Jank</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Arthur Whitney Languages (Q, K, K&#43;, XY)"><span class="taxon">7. </span><bdi>Arthur Whitney Languages (Q, K, K&#43;, XY)</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 11</a>
-      <a href="#filed">Filed here 8</a>
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    <section class="pairs" aria-label="Across topics">
-      <h3>Also filed under</h3>
-      
-      <details id="with-45ea2da1-e0ff-4521-9c10-550eaab128a3">
-        <summary><bdi>lua</bdi><span class="relation-count">1</span></summary>
-        <ol>
-          <li><a id="with-45ea2da1-e0ff-4521-9c10-550eaab128a3.d13fbdb5-5662-49c8-992c-7db18fa4015c" class="link local" href="/notes/d13fbdb5-5662-49c8-992c-7db18fa4015c/" dir="auto">terra lang</a></li>
-        </ol>
-        <a class="link local topic" href="/notes/45ea2da1-e0ff-4521-9c10-550eaab128a3/">All of <bdi>lua</bdi> →</a>
-      </details>
-      
-    </section>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

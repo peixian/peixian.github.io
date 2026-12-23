@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>postgres · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>postgres</bdi> <span class="address">[1076478c]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="1076478c-ba87-4c59-bf16-93eb1832cfcc">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">postgres</span> <a class="slug" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/" title="1076478C-BA87-4C59-BF16-93EB1832CFCC" aria-label="Permanent link to postgres">[1076478c]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/" data-mention="4d8f680d-3043-42f2-8635-12ee3f560c8b" title="Databases" dir="auto">Databases</a> · <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">Computers</a></p>
 <section class="block branch" id="r15-section-1"><details open=""><summary aria-label="1. Resources" data-title="Resources" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Resources</span></h2></header></summary><ul>
 <li dir="auto"><a class="link external bare-url" href="https://gist.github.com/cpursley/c8fb81fe8a7e5df038158bdfe0f06dbb" title="https://gist.github.com/cpursley/c8fb81fe8a7e5df038158bdfe0f06dbb">gist.github.com/cpursley/c8fb81fe8a7e5df038158bdfe0f06dbb</a></li>
@@ -209,27 +224,89 @@ TOAST tables slice up medium/large size text data using a separate TOAST partiti
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r15-section-1"><a class="link local" href="#r15-section-1" title="Resources"><span class="taxon">1. </span><bdi>Resources</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-2"><a class="link local" href="#r15-section-2" title="Concepts"><span class="taxon">2. </span><bdi>Concepts</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-3"><a class="link local" href="#r15-section-3" title="relfilenode"><span class="taxon">2.1. </span><bdi>relfilenode</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-4"><a class="link local" href="#r15-section-4" title="Slotted Pages"><span class="taxon">2.2. </span><bdi>Slotted Pages</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-5"><a class="link local" href="#r15-section-5" title="Indices"><span class="taxon">2.3. </span><bdi>Indices</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-6"><a class="link local" href="#r15-section-6" title="Postgres Issues"><span class="taxon">3. </span><bdi>Postgres Issues</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-7"><a class="link local" href="#r15-section-7" title="Performance"><span class="taxon">3.1. </span><bdi>Performance</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r15-section-8"><a class="link local" href="#r15-section-8" title="TOAST Tables"><span class="taxon">3.1.1. </span><bdi>TOAST Tables</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-9"><a class="link local" href="#r15-section-9" title="Scalablity"><span class="taxon">3.2. </span><bdi>Scalablity</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-10"><a class="link local" href="#r15-section-10" title="Queues"><span class="taxon">4. </span><bdi>Queues</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-11"><a class="link local" href="#r15-section-11" title="JSON Types"><span class="taxon">5. </span><bdi>JSON Types</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-12"><a class="link local" href="#r15-section-12" title="Postgres GIST indicies"><span class="taxon">6. </span><bdi>Postgres GIST indicies</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-13"><a class="link local" href="#r15-section-13" title="Multiranges"><span class="taxon">7. </span><bdi>Multiranges</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-14"><a class="link local" href="#r15-section-14" title="WAL"><span class="taxon">8. </span><bdi>WAL</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-a0a37a5e-a266-46b3-8148-d7a40a5f1f78">
         
-        <div class="fold-label"><a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" dir="auto">kubernetes (k8s)</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in kubernetes (k8s)"></summary>
+        <a class="source-link link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" title="kubernetes (k8s)" aria-label="Open kubernetes (k8s)"><bdi>kubernetes (k8s)</bdi><span>[a0a37a5e]</span></a>
+        
+        <details class="mention" data-section="r9-section-5">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>postgres</mark></span></span>
+            <span class="locator"><bdi>kubernetes (k8s)</bdi> <span class="section-name">§ 4  Cloud Native postgres</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/#ref-1076478c-ba87-4c59-bf16-93eb1832cfcc-1">
-              
-              <span class="locator">§ 4  Cloud Native postgres <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/#ref-1076478c-ba87-4c59-bf16-93eb1832cfcc-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -246,56 +323,8 @@ TOAST tables slice up medium/large size text data using a separate TOAST partiti
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r15-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-1" title="Resources"><span class="taxon">1. </span><bdi>Resources</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-2" title="Concepts"><span class="taxon">2. </span><bdi>Concepts</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-3" title="relfilenode"><span class="taxon">2.1. </span><bdi>relfilenode</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-4" title="Slotted Pages"><span class="taxon">2.2. </span><bdi>Slotted Pages</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-5" title="Indices"><span class="taxon">2.3. </span><bdi>Indices</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-6" title="Postgres Issues"><span class="taxon">3. </span><bdi>Postgres Issues</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-7" title="Performance"><span class="taxon">3.1. </span><bdi>Performance</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r15-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-8" title="TOAST Tables"><span class="taxon">3.1.1. </span><bdi>TOAST Tables</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r15-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-9" title="Scalablity"><span class="taxon">3.2. </span><bdi>Scalablity</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-10" title="Queues"><span class="taxon">4. </span><bdi>Queues</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-11" title="JSON Types"><span class="taxon">5. </span><bdi>JSON Types</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-12" title="Postgres GIST indicies"><span class="taxon">6. </span><bdi>Postgres GIST indicies</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-13" title="Multiranges"><span class="taxon">7. </span><bdi>Multiranges</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r15-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-14" title="WAL"><span class="taxon">8. </span><bdi>WAL</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 1</a>
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

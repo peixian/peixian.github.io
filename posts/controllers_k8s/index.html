@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>controllers (k8s) · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>controllers (k8s)</bdi> <span class="address">[f5441954]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="f5441954-b74e-4ff3-be85-653d7b55ad50">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">controllers (k8s)</span> <a class="slug" href="/notes/f5441954-b74e-4ff3-be85-653d7b55ad50/" title="F5441954-B74E-4FF3-BE85-653D7B55AD50" aria-label="Permanent link to controllers (k8s)">[f5441954]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" data-mention="a0a37a5e-a266-46b3-8148-d7a40a5f1f78" title="kubernetes (k8s)" dir="auto">kubernetes (k8s)</a></p>
 <p dir="auto">
 Core component that implements a control loop and optimistically transitions state</p>
@@ -76,61 +91,72 @@ Core component that implements a control loop and optimistically transitions sta
 Docs: <a class="link external bare-url" href="https://kubernetes.io/docs/concepts/architecture/controller/" title="https://kubernetes.io/docs/concepts/architecture/controller/">kubernetes.io/docs/concepts/architecture/controller/</a></p>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">3</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">3</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-fe4f63cc-47ad-498e-af27-b798c3e746bc">
         
-        <div class="fold-label"><a class="link local" href="/notes/fe4f63cc-47ad-498e-af27-b798c3e746bc/" dir="auto">gasch: events, the dna of kubernetes</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in gasch: events, the dna of kubernetes"></summary>
+        <a class="source-link link local" href="/notes/fe4f63cc-47ad-498e-af27-b798c3e746bc/" title="gasch: events, the dna of kubernetes" aria-label="Open gasch: events, the dna of kubernetes"><bdi>gasch: events, the dna of kubernetes</bdi><span>[fe4f63cc]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>…with multiple replicated logs or queues. Events are causually related, and every </span><span class="hit"><mark>controllers (k8s)</mark> can be understood to be a producer and/or consumer of events from these logs.</span></span>
+            <span class="locator"><bdi>gasch: events, the dna of kubernetes</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/fe4f63cc-47ad-498e-af27-b798c3e746bc/#ref-f5441954-b74e-4ff3-be85-653d7b55ad50-1">
-              <span class="excerpt" dir="auto">…with multiple replicated logs or queues. Events are causually related, and every <mark>controllers (k8s)</mark> can be understood to be a producer and/or consumer of events from these logs.</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/fe4f63cc-47ad-498e-af27-b798c3e746bc/#ref-f5441954-b74e-4ff3-be85-653d7b55ad50-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-c0c3f07b-86b5-4367-b9db-b69044c74afc">
         
-        <div class="fold-label"><a class="link local" href="/notes/c0c3f07b-86b5-4367-b9db-b69044c74afc/" dir="auto">operators (k8s)</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in operators (k8s)"></summary>
+        <a class="source-link link local" href="/notes/c0c3f07b-86b5-4367-b9db-b69044c74afc/" title="operators (k8s)" aria-label="Open operators (k8s)"><bdi>operators (k8s)</bdi><span>[c0c3f07b]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Builds on top of </span><span class="hit"><mark>controllers (k8s)</mark> and adds sets of knowledge or configuration to allow it to manage common application tasks</span></span>
+            <span class="locator"><bdi>operators (k8s)</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/c0c3f07b-86b5-4367-b9db-b69044c74afc/#ref-f5441954-b74e-4ff3-be85-653d7b55ad50-1">
-              <span class="excerpt" dir="auto">Builds on top of <mark>controllers (k8s)</mark> and adds sets of knowledge or configuration to allow it to manage common application tasks</span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/c0c3f07b-86b5-4367-b9db-b69044c74afc/#ref-f5441954-b74e-4ff3-be85-653d7b55ad50-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-1939b0e5-e867-4ef0-8d8f-a3cadeefda57">
         
-        <div class="fold-label"><a class="link local" href="/notes/1939b0e5-e867-4ef0-8d8f-a3cadeefda57/" dir="auto">programming kubernetes chapter 1 - intro</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in programming kubernetes chapter 1 - intro"></summary>
+        <a class="source-link link local" href="/notes/1939b0e5-e867-4ef0-8d8f-a3cadeefda57/" title="programming kubernetes chapter 1 - intro" aria-label="Open programming kubernetes chapter 1 - intro"><bdi>programming kubernetes chapter 1 - intro</bdi><span>[1939b0e5]</span></a>
+        
+        <details class="mention" data-section="r6-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>controllers (k8s)</mark></span></span>
+            <span class="locator"><bdi>programming kubernetes chapter 1 - intro</bdi> <span class="section-name">§ 1  controllers (k8s) and Operators</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/1939b0e5-e867-4ef0-8d8f-a3cadeefda57/#ref-f5441954-b74e-4ff3-be85-653d7b55ad50-1">
-              
-              <span class="locator">§ 1  controllers (k8s) and Operators <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/1939b0e5-e867-4ef0-8d8f-a3cadeefda57/#ref-f5441954-b74e-4ff3-be85-653d7b55ad50-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -154,8 +180,8 @@ Docs: <a class="link external bare-url" href="https://kubernetes.io/docs/concept
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

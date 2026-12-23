@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>storage · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
     
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>storage</bdi> <span class="address">[00df33a8]</span>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="00df33a8-c997-49fc-97b2-8f7429e55bf6">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">storage</span> <a class="slug" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/" title="00DF33A8-C997-49FC-97B2-8F7429E55BF6" aria-label="Permanent link to storage">[00df33a8]</a></h1>
   
 </header>
+
 <div id="note"><p dir="auto">
 <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" id="ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">computers</a></p>
 <section class="block branch" id="r23-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Ceph</span> <a class="slug" href="/notes/e48b0462-19bc-4c55-a371-0a64ec3c7f0a/" title="E48B0462-19BC-4C55-A371-0A64EC3C7F0A" aria-label="Open this section on its own">[e48b0462]</a></h2></header><details open="" data-context="/notes/e48b0462-19bc-4c55-a371-0a64ec3c7f0a/"><summary aria-label="1. Ceph" data-title="Ceph" data-number="1"></summary><ul>
@@ -299,61 +314,157 @@
 </ul>
 </details></section></details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <button type="button" class="text-control js-only" id="toc-scope" aria-expanded="false" aria-controls="section-list">All 22</button>
+    <input id="toc-filter" type="search" placeholder="Find a section or number" aria-label="Find a section or number" autocomplete="off" hidden>
+    <p id="toc-empty" role="status" hidden>No matching sections.</p>
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r23-section-1"><a class="link local" href="#r23-section-1" title="Ceph"><span class="taxon">1. </span><bdi>Ceph</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-2"><a class="link local" href="#r23-section-2" title="Crucible"><span class="taxon">2. </span><bdi>Crucible</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-3"><a class="link local" href="#r23-section-3" title="GFS (Google File System)"><span class="taxon">3. </span><bdi>GFS (Google File System)</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-4"><a class="link local" href="#r23-section-4" title="Locks"><span class="taxon">3.1. </span><bdi>Locks</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-5"><a class="link local" href="#r23-section-5" title="Reading"><span class="taxon">3.2. </span><bdi>Reading</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-6"><a class="link local" href="#r23-section-6" title="Writing"><span class="taxon">3.3. </span><bdi>Writing</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r23-section-7"><a class="link local" href="#r23-section-7" title="Writing Workflow"><span class="taxon">3.3.1. </span><bdi>Writing Workflow</bdi></a></li>
+    
+      <li class="toc-depth-3" data-target="r23-section-8"><a class="link local" href="#r23-section-8" title="Edge Cases on Writing"><span class="taxon">3.3.1.1. </span><bdi>Edge Cases on Writing</bdi></a></li>
+    
+      <li class="toc-depth-3" data-target="r23-section-9"><a class="link local" href="#r23-section-9" title="Control vs Data Flow"><span class="taxon">3.3.1.2. </span><bdi>Control vs Data Flow</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-10"><a class="link local" href="#r23-section-10" title="Deletes"><span class="taxon">3.4. </span><bdi>Deletes</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-11"><a class="link local" href="#r23-section-11" title="Consistency Model"><span class="taxon">3.5. </span><bdi>Consistency Model</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r23-section-12"><a class="link local" href="#r23-section-12" title="Possible States after mutations"><span class="taxon">3.5.1. </span><bdi>Possible States after mutations</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-13"><a class="link local" href="#r23-section-13" title="How to actually maintain consistency?"><span class="taxon">3.6. </span><bdi>How to actually maintain consistency?</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-14"><a class="link local" href="#r23-section-14" title="Dealing with Data Inconsistencies"><span class="taxon">3.7. </span><bdi>Dealing with Data Inconsistencies</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-15"><a class="link local" href="#r23-section-15" title="Metadata Consistency"><span class="taxon">3.8. </span><bdi>Metadata Consistency</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-16"><a class="link local" href="#r23-section-16" title="Scalability"><span class="taxon">3.9. </span><bdi>Scalability</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-17"><a class="link local" href="#r23-section-17" title="Colossus"><span class="taxon">4. </span><bdi>Colossus</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-18"><a class="link local" href="#r23-section-18" title="Client Library"><span class="taxon">4.1. </span><bdi>Client Library</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-19"><a class="link local" href="#r23-section-19" title="Control Plane and Metadata Database"><span class="taxon">4.2. </span><bdi>Control Plane and Metadata Database</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-20"><a class="link local" href="#r23-section-20" title="Tectonic"><span class="taxon">5. </span><bdi>Tectonic</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-21"><a class="link local" href="#r23-section-21" title="Multitenancy"><span class="taxon">5.1. </span><bdi>Multitenancy</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-22"><a class="link local" href="#r23-section-22" title="Tenant Specific Optimizations"><span class="taxon">5.2. </span><bdi>Tenant Specific Optimizations</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 3</a>
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      
+      <h3>Also filed under</h3>
+      
+      <details id="with-0c832bad-e9a5-4b04-8a2a-851647119a10">
+        <summary><bdi>computers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-0c832bad-e9a5-4b04-8a2a-851647119a10.cf0b03c9-020a-4d76-8ffc-a46587b03b4f" class="link local" href="/notes/cf0b03c9-020a-4d76-8ffc-a46587b03b4f/" dir="auto">file systems</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">All of <bdi>computers</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">3</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">3</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-60e89de2-2826-4c7f-9df6-69a0c00f11a2">
         
-        <div class="fold-label"><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in distributed systems"></summary>
+        <a class="source-link link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" title="distributed systems" aria-label="Open distributed systems"><bdi>distributed systems</bdi><span>[60e89de2]</span></a>
+        
+        <details class="mention" data-section="r22-section-13">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>storage</mark></span></span>
+            <span class="locator"><bdi>distributed systems</bdi> <span class="section-name">§ 9.1  storage</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/#ref-00df33a8-c997-49fc-97b2-8f7429e55bf6-1">
-              
-              <span class="locator">§ 9.1  storage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/#ref-00df33a8-c997-49fc-97b2-8f7429e55bf6-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-b99d51cf-2aed-4239-831f-66a4f026b8d5">
         
-        <div class="fold-label"><a class="link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/" dir="auto">kafka</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in kafka"></summary>
+        <a class="source-link link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/" title="kafka" aria-label="Open kafka"><bdi>kafka</bdi><span>[b99d51cf]</span></a>
+        
+        <details class="mention" data-section="r14-section-8">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>storage</mark></span></span>
+            <span class="locator"><bdi>kafka</bdi> <span class="section-name">§ 3.4.1  storage layout is simple</span></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/#ref-00df33a8-c997-49fc-97b2-8f7429e55bf6-1">
-              
-              <span class="locator">§ 3.4.1  storage layout is simple <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/#ref-00df33a8-c997-49fc-97b2-8f7429e55bf6-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     
       <li id="backlink-30b54d11-838b-4653-84ef-384b5f139f9a">
         
-        <div class="fold-label"><a class="link local" href="/notes/30b54d11-838b-4653-84ef-384b5f139f9a/" dir="auto">Wu et al: BPF for Storage</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in Wu et al: BPF for Storage"></summary>
+        <a class="source-link link local" href="/notes/30b54d11-838b-4653-84ef-384b5f139f9a/" title="Wu et al: BPF for Storage" aria-label="Open Wu et al: BPF for Storage"><bdi>Wu et al: BPF for Storage</bdi><span>[30b54d11]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>papers, </span><span class="hit"><mark>storage</mark></span></span>
+            <span class="locator"><bdi>Wu et al: BPF for Storage</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/30b54d11-838b-4653-84ef-384b5f139f9a/#ref-00df33a8-c997-49fc-97b2-8f7429e55bf6-1">
-              <span class="excerpt" dir="auto">papers, <mark>storage</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/30b54d11-838b-4653-84ef-384b5f139f9a/#ref-00df33a8-c997-49fc-97b2-8f7429e55bf6-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -377,81 +488,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r23-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-1" title="Ceph"><span class="taxon">1. </span><bdi>Ceph</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-2" title="Crucible"><span class="taxon">2. </span><bdi>Crucible</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-3" title="GFS (Google File System)"><span class="taxon">3. </span><bdi>GFS (Google File System)</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-4" title="Locks"><span class="taxon">3.1. </span><bdi>Locks</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-5" title="Reading"><span class="taxon">3.2. </span><bdi>Reading</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-6" title="Writing"><span class="taxon">3.3. </span><bdi>Writing</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r23-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-7" title="Writing Workflow"><span class="taxon">3.3.1. </span><bdi>Writing Workflow</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-10" title="Deletes"><span class="taxon">3.4. </span><bdi>Deletes</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-11" title="Consistency Model"><span class="taxon">3.5. </span><bdi>Consistency Model</bdi></a></li>
-    
-      <li class="toc-depth-2" data-target="r23-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-12" title="Possible States after mutations"><span class="taxon">3.5.1. </span><bdi>Possible States after mutations</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-13" title="How to actually maintain consistency?"><span class="taxon">3.6. </span><bdi>How to actually maintain consistency?</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-14" title="Dealing with Data Inconsistencies"><span class="taxon">3.7. </span><bdi>Dealing with Data Inconsistencies</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-15" title="Metadata Consistency"><span class="taxon">3.8. </span><bdi>Metadata Consistency</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-16" title="Scalability"><span class="taxon">3.9. </span><bdi>Scalability</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-17" title="Colossus"><span class="taxon">4. </span><bdi>Colossus</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-18" title="Client Library"><span class="taxon">4.1. </span><bdi>Client Library</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-19" title="Control Plane and Metadata Database"><span class="taxon">4.2. </span><bdi>Control Plane and Metadata Database</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r23-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-20" title="Tectonic"><span class="taxon">5. </span><bdi>Tectonic</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-21" title="Multitenancy"><span class="taxon">5.1. </span><bdi>Multitenancy</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r23-section-22"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-22" title="Tenant Specific Optimizations"><span class="taxon">5.2. </span><bdi>Tenant Specific Optimizations</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      <a href="#backlinks">Backlinks 3</a>
-      <a href="#filed">Filed here 1</a>
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    <section class="pairs" aria-label="Across topics">
-      <h3>Also filed under</h3>
-      
-      <details id="with-0c832bad-e9a5-4b04-8a2a-851647119a10">
-        <summary><bdi>computers</bdi><span class="relation-count">1</span></summary>
-        <ol>
-          <li><a id="with-0c832bad-e9a5-4b04-8a2a-851647119a10.cf0b03c9-020a-4d76-8ffc-a46587b03b4f" class="link local" href="/notes/cf0b03c9-020a-4d76-8ffc-a46587b03b4f/" dir="auto">file systems</a></li>
-        </ol>
-        <a class="link local topic" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">All of <bdi>computers</bdi> →</a>
-      </details>
-      
-    </section>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>

@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>nvmeof · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>nvmeof</bdi> <span class="address">[1ae0a487]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="1ae0a487-f585-4f55-ae93-c69b509f9472">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">nvmeof</span> <a class="slug" href="/notes/1ae0a487-f585-4f55-ae93-c69b509f9472/" title="1AE0A487-F585-4F55-AE93-C69B509F9472" aria-label="Permanent link to nvmeof">[1ae0a487]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/e5490541-44f7-4d9f-8acd-9ab684d1c56b/" data-mention="e5490541-44f7-4d9f-8acd-9ab684d1c56b" title="hard drives" dir="auto">hard drives</a> · <a class="link local" href="/notes/4160986b-afee-4d2e-b2ef-264a43a75d91/" data-mention="4160986b-afee-4d2e-b2ef-264a43a75d91" title="protocols" dir="auto">protocols</a></p>
 <p dir="auto">
 NVMe over Fabric, technology to allow direct access to NVMe drives from TCP, built into <a class="link local" href="/notes/0114c679-a926-41fa-9bc6-01dcf9fc0bae/" data-mention="0114c679-a926-41fa-9bc6-01dcf9fc0bae" title="CentOS" id="ref-0114c679-a926-41fa-9bc6-01dcf9fc0bae-1">CentOS</a> 8.2</p>
@@ -76,6 +91,8 @@ NVMe over Fabric, technology to allow direct access to NVMe drives from TCP, bui
 Works with TCP over any network card, requires <a class="link local" href="/notes/82210e03-62ef-4e0f-bc42-8dd433aa6caa/" data-mention="82210e03-62ef-4e0f-bc42-8dd433aa6caa" title="Mellanox" id="ref-82210e03-62ef-4e0f-bc42-8dd433aa6caa-1">Mellanox</a> for RoCE (NVMEoF voer UDP)</p>
 </div></section>
 
+
+</div>
 <footer>
 
 
@@ -89,8 +106,8 @@ Works with TCP over any network card, requires <a class="link local" href="/note
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

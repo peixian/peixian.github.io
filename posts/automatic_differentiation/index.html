@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>automatic differentiation · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>automatic differentiation</bdi> <span class="address">[189cfb68]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="189cfb68-ffc5-4e1f-af8f-f03d6829ae67">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">automatic differentiation</span> <a class="slug" href="/notes/189cfb68-ffc5-4e1f-af8f-f03d6829ae67/" title="189CFB68-FFC5-4E1F-AF8F-F03D6829AE67" aria-label="Permanent link to automatic differentiation">[189cfb68]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" data-mention="ac49be54-789a-45ae-8838-70611529b1ef" title="ml" dir="auto">ml</a> · <a class="link local" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/" data-mention="0c55e344-f9ae-4584-b54f-83ec2fce9062" title="math" dir="auto">math</a></p>
 <p dir="auto">
 Mathemtical principals to implement <a class="link local" href="/notes/ad3866dd-db5c-4418-8471-db1de6f33dc0/" data-mention="ad3866dd-db5c-4418-8471-db1de6f33dc0" title="backprop" id="ref-ad3866dd-db5c-4418-8471-db1de6f33dc0-1">backprop</a></p>
@@ -78,27 +93,38 @@ https://www.cs.toronto.edu/~rgrosse/courses/csc321_2018/slides/lec10.pdf</p>
 https://j-towns.github.io/2017/06/12/A-new-trick.html</p>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-7ac60211-10e5-4b91-8c0d-51b55f4dc13f">
         
-        <div class="fold-label"><a class="link local" href="/notes/7ac60211-10e5-4b91-8c0d-51b55f4dc13f/" dir="auto">autograd (pytorch)</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in autograd (pytorch)"></summary>
+        <a class="source-link link local" href="/notes/7ac60211-10e5-4b91-8c0d-51b55f4dc13f/" title="autograd (pytorch)" aria-label="Open autograd (pytorch)"><bdi>autograd (pytorch)</bdi><span>[7ac60211]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Implements </span><span class="hit"><mark>automatic differentiation</mark></span></span>
+            <span class="locator"><bdi>autograd (pytorch)</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/7ac60211-10e5-4b91-8c0d-51b55f4dc13f/#ref-189cfb68-ffc5-4e1f-af8f-f03d6829ae67-1">
-              <span class="excerpt" dir="auto">Implements <mark>automatic differentiation</mark></span>
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/7ac60211-10e5-4b91-8c0d-51b55f4dc13f/#ref-189cfb68-ffc5-4e1f-af8f-f03d6829ae67-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -122,8 +148,8 @@ https://j-towns.github.io/2017/06/12/A-new-trick.html</p>
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

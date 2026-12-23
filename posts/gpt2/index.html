@@ -6,19 +6,30 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>gpt2 · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class="">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>gpt2</bdi> <span class="address">[16f392e7]</span>
+      <span id="running-section"></span>
+    </div>
+    
     
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
@@ -26,6 +37,7 @@
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,38 +76,52 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="16f392e7-63a2-419e-9afc-9bf823027b3b">
+<div class="reading">
 <section class="block root-tree" data-taxon="">
+
 <header class="document-header" tabindex="-1">
   <h1><span dir="auto">gpt2</span> <a class="slug" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/" title="16F392E7-63A2-419E-9AFC-9BF823027B3B" aria-label="Permanent link to gpt2">[16f392e7]</a></h1>
   
 </header>
+
 <div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" data-mention="ac49be54-789a-45ae-8838-70611529b1ef" title="ml" dir="auto">ml</a> · <a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" data-mention="48350662-53e9-4a91-9adb-2bc9dfea6098" title="nlp" dir="auto">nlp</a></p>
 <ul>
 <li dir="auto"><a class="link external bare-url" href="https://github.com/peixian/gpt2-testing" title="https://github.com/peixian/gpt2-testing">github.com/peixian/gpt2-testing</a></li>
 </ul>
 </div></section>
 
+
+</div>
 <footer>
 
 
 <section id="backlinks" tabindex="-1">
-  <h2>Backlinks <span class="relation-count">1</span></h2>
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="false">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="true">By phrase</button>
+    </div>
+    <span class="source-label" aria-hidden="true">Source</span>
+    
+  </div>
   
     <ul class="references">
       <li id="backlink-00e21b40-64c5-4fee-b54b-4962fadc29c7">
         
-        <div class="fold-label"><a class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" dir="auto">embedding text into vector spaces</a></div>
-        <details class="mention" open>
-          <summary aria-label="Passages in embedding text into vector spaces"></summary>
+        <a class="source-link link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" title="embedding text into vector spaces" aria-label="Open embedding text into vector spaces"><bdi>embedding text into vector spaces</bdi><span>[00e21b40]</span></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>gpt2</mark></span></span>
+            <span class="locator"><bdi>embedding text into vector spaces</bdi></span>
+          </summary>
           <div class="passages">
-            
-            <a class="passage" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/#ref-16f392e7-63a2-419e-9afc-9bf823027b3b-1">
-              
-              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
-            </a>
-            
+            <a class="passage link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/#ref-16f392e7-63a2-419e-9afc-9bf823027b3b-1">Read full note</a>
           </div>
         </details>
+        
         
       </li>
     </ul>
@@ -121,8 +147,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
 </main></body></html>

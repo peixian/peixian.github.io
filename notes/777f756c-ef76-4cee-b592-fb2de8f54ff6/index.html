@@ -6,26 +6,38 @@
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
   <title>Chubby · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
   <link rel="stylesheet" href="/static/serif.css">
   <link rel="stylesheet" href="/static/style.css">
   <link rel="stylesheet" href="/static/katex/katex.min.css">
   <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
   <script defer src="/static/reader.js"></script>
 </head>
-<body>
+<body class=" with-outline">
 <a class="skip" href="#main">Skip to notes</a>
 <header class="header">
+  
   <nav class="nav" aria-label="Main">
     
-      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    <a class="index-link parent-link" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/#r31-section-8" title="paxos">« <bdi>paxos</bdi></a>
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>Chubby</bdi> <span class="address">[777f756c]</span>
+      <span id="running-section"></span>
+    </div>
     
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
     <div class="site-actions">
       <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
       <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
       <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -64,11 +76,14 @@
 <div class="sr-only" id="reader-status" role="status"></div>
 <main id="grid-wrapper">
 <article id="main" tabindex="-1" data-note="777f756c-ef76-4cee-b592-fb2de8f54ff6">
+<div class="reading">
 <section class="block root-tree" data-taxon="section">
+
 <header class="document-header" tabindex="-1">
   <h1><span class="taxon">section</span><span dir="auto">Chubby</span> <a class="slug" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/" title="777F756C-EF76-4CEE-B592-FB2DE8F54FF6" aria-label="Permanent link to Chubby">[777f756c]</a></h1>
   <div class="metadata">Part of <a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/#r31-section-8">paxos</a></div>
 </header>
+
 <div id="note"><ul>
 <li dir="auto">Google locking system that predates <a class="link local" href="/notes/c159b3c2-f80e-4621-8187-3d7ffb2b06c3/" data-mention="c159b3c2-f80e-4621-8187-3d7ffb2b06c3" title="Zookeeper" id="ref-c159b3c2-f80e-4621-8187-3d7ffb2b06c3-1">Zookeeper</a></li>
 <li dir="auto">Used by <a class="link local" href="/notes/8725974f-481e-4337-9b60-a06aa14c5e89/" data-mention="8725974f-481e-4337-9b60-a06aa14c5e89" title="GFS (Google File System)" id="ref-8725974f-481e-4337-9b60-a06aa14c5e89-1">GFS (Google File System)</a> to appoint a manager server and stores small amounts of data</li>
@@ -191,6 +206,57 @@
 </ul>
 </details></section></div></section>
 
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Table of Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r14-section-1"><a class="link local" href="#r14-section-1" title="Requirements"><span class="taxon">1. </span><bdi>Requirements</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-2"><a class="link local" href="#r14-section-2" title="Design"><span class="taxon">2. </span><bdi>Design</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-3"><a class="link local" href="#r14-section-3" title="Chubby Cell"><span class="taxon">2.1. </span><bdi>Chubby Cell</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-4"><a class="link local" href="#r14-section-4" title="Chubby Library"><span class="taxon">2.2. </span><bdi>Chubby Library</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-5"><a class="link local" href="#r14-section-5" title="Locking"><span class="taxon">3. </span><bdi>Locking</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-6"><a class="link local" href="#r14-section-6" title="Sequencers and lock delays"><span class="taxon">3.1. </span><bdi>Sequencers and lock delays</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-7"><a class="link local" href="#r14-section-7" title="Caching"><span class="taxon">4. </span><bdi>Caching</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-8"><a class="link local" href="#r14-section-8" title="Sessions"><span class="taxon">5. </span><bdi>Sessions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-9"><a class="link local" href="#r14-section-9" title="Failovers"><span class="taxon">6. </span><bdi>Failovers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-10"><a class="link local" href="#r14-section-10" title="Proxies and Partitioning"><span class="taxon">7. </span><bdi>Proxies and Partitioning</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-11"><a class="link local" href="#r14-section-11" title="Design Decisions"><span class="taxon">8. </span><bdi>Design Decisions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-12"><a class="link local" href="#r14-section-12" title="Differences from Boxwood"><span class="taxon">8.1. </span><bdi>Differences from Boxwood</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-13"><a class="link local" href="#r14-section-13" title="Coarse grained vs fine-grained locking"><span class="taxon">9. </span><bdi>Coarse grained vs fine-grained locking</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Open all</button><button type="button" data-action="collapse">Fold all</button></p>
+    
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
 <footer>
 
 
@@ -204,54 +270,8 @@
   </details>
 </section>
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
 </footer>
 </article>
-
-<nav id="toc" aria-label="Table of contents">
-  <details open class="toc-disclosure">
-    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
-    <div class="toc-body">
-    
-    <ul class="block">
-      <li class="toc-depth-0" data-target="r14-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-1" title="Requirements"><span class="taxon">1. </span><bdi>Requirements</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-2" title="Design"><span class="taxon">2. </span><bdi>Design</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-3" title="Chubby Cell"><span class="taxon">2.1. </span><bdi>Chubby Cell</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-4" title="Chubby Library"><span class="taxon">2.2. </span><bdi>Chubby Library</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-5" title="Locking"><span class="taxon">3. </span><bdi>Locking</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-6" title="Sequencers and lock delays"><span class="taxon">3.1. </span><bdi>Sequencers and lock delays</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-7" title="Caching"><span class="taxon">4. </span><bdi>Caching</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-8" title="Sessions"><span class="taxon">5. </span><bdi>Sessions</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-9" title="Failovers"><span class="taxon">6. </span><bdi>Failovers</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-10" title="Proxies and Partitioning"><span class="taxon">7. </span><bdi>Proxies and Partitioning</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-11" title="Design Decisions"><span class="taxon">8. </span><bdi>Design Decisions</bdi></a></li>
-    
-      <li class="toc-depth-1" data-target="r14-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-12" title="Differences from Boxwood"><span class="taxon">8.1. </span><bdi>Differences from Boxwood</bdi></a></li>
-    
-      <li class="toc-depth-0" data-target="r14-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r14-section-13" title="Coarse grained vs fine-grained locking"><span class="taxon">9. </span><bdi>Coarse grained vs fine-grained locking</bdi></a></li>
-    </ul>
-    
-    <div class="end-links">
-      
-      
-      
-      
-      <a href="#outgoing">Links from this note</a>
-    </div>
-    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
-    
-    </div>
-  </details>
-</nav>
-
 </main></body></html>
