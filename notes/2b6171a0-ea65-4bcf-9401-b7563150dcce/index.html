@@ -1,47 +1,173 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>georgia · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>georgia · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">georgia</span> <a class="slug" href="/notes/2b6171a0-ea65-4bcf-9401-b7563150dcce/" title="2B6171A0-EA65-4BCF-9401-B7563150DCCE" aria-label="Permanent link to georgia">[2b6171a0]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/e69d04fc-4187-4a6a-b30c-c732d00c14d5/">central asia</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="2b6171a0-ea65-4bcf-9401-b7563150dcce">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">georgia</span> <a class="slug" href="/notes/2b6171a0-ea65-4bcf-9401-b7563150dcce/" title="2B6171A0-EA65-4BCF-9401-B7563150DCCE" aria-label="Permanent link to georgia">[2b6171a0]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/e69d04fc-4187-4a6a-b30c-c732d00c14d5/" data-mention="e69d04fc-4187-4a6a-b30c-c732d00c14d5" title="central asia" dir="auto">central asia</a></p>
+<p dir="auto">
 Georgia · Peixian
 <a class="link external bare-url" href="https://maps.app.goo.gl/wacWxjXWNvHzhYs59?g_st=i" title="https://maps.app.goo.gl/wacWxjXWNvHzhYs59?g_st=i">maps.app.goo.gl/wacWxjXWNvHzhYs59?g_st=i</a></p>
-<section class="block branch"><details open="" id="r5-section-1"><summary aria-label="1. Georgian (language)" data-title="Georgian (language)" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Georgian (language)</span> <a class="slug" href="/notes/2ddd8c9a-fb33-46da-90d7-8795b2ab24fc/" title="2ddd8c9a-fb33-46da-90d7-8795b2ab24fc" aria-label="Open this section on its own">[2ddd8c9a]</a></h2></header></summary><ul>
-<li>Ergative case, which is shared with <a class="link local" href="/notes/5969e82f-ddca-404b-a8f4-2c775c7ecf55/">kurdish</a></li>
-<li>32 letters, 5 vowels</li>
-<li>Prefixes, infixes, and suffixes</li>
-<li>No article</li>
-<li>No uppercase</li>
+<section class="block branch" id="r5-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Georgian (language)</span> <a class="slug" href="/notes/2ddd8c9a-fb33-46da-90d7-8795b2ab24fc/" title="2ddd8c9a-fb33-46da-90d7-8795b2ab24fc" aria-label="Open this section on its own">[2ddd8c9a]</a></h2></header><details open="" data-context="/notes/2ddd8c9a-fb33-46da-90d7-8795b2ab24fc/"><summary aria-label="1. Georgian (language)" data-title="Georgian (language)" data-number="1"></summary><ul>
+<li dir="auto">Ergative case, which is shared with <a class="link local" href="/notes/5969e82f-ddca-404b-a8f4-2c775c7ecf55/">kurdish</a></li>
+<li dir="auto">32 letters, 5 vowels</li>
+<li dir="auto">Prefixes, infixes, and suffixes</li>
+<li dir="auto">No article</li>
+<li dir="auto">No uppercase</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-2"><summary aria-label="2. Tbilisi" data-title="Tbilisi" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Tbilisi</span></h2></header></summary><ul>
-<li>Lots of churches</li>
-<li>Very hilly</li>
-<li>Hot during the summers, can get up to 40C</li>
-<li>Lots of indian students (weirdly)</li>
-<li>Late start culture, usually first thing at 9/10</li>
-<li>Coffee is usually made at home</li>
-<li>Kukia is the largest graveyard here</li>
-<li>protests</li>
-<li>churches</li>
-<li>conservatism, not so much</li>
+</details></section><section class="block branch" id="r5-section-2"><details open=""><summary aria-label="2. Tbilisi" data-title="Tbilisi" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Tbilisi</span></h2></header></summary><ul>
+<li dir="auto">Lots of churches</li>
+<li dir="auto">Very hilly</li>
+<li dir="auto">Hot during the summers, can get up to 40C</li>
+<li dir="auto">Lots of indian students (weirdly)</li>
+<li dir="auto">Late start culture, usually first thing at 9/10</li>
+<li dir="auto">Coffee is usually made at home</li>
+<li dir="auto">Kukia is the largest graveyard here</li>
+<li dir="auto">protests</li>
+<li dir="auto">churches</li>
+<li dir="auto">conservatism, not so much</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-3"><summary aria-label="3. Gori" data-title="Gori" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Gori</span></h2></header></summary><ul>
-<li>interesting place, kinda run down</li>
+</details></section><section class="block branch" id="r5-section-3"><details open=""><summary aria-label="3. Gori" data-title="Gori" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Gori</span></h2></header></summary><ul>
+<li dir="auto">interesting place, kinda run down</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-4"><summary aria-label="4. Sighnaghi" data-title="Sighnaghi" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Sighnaghi</span></h2></header></summary><ul>
-<li>very pretty in the mountains</li>
-<li>orthodox easter</li>
+</details></section><section class="block branch" id="r5-section-4"><details open=""><summary aria-label="4. Sighnaghi" data-title="Sighnaghi" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Sighnaghi</span></h2></header></summary><ul>
+<li dir="auto">very pretty in the mountains</li>
+<li dir="auto">orthodox easter</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/">Alaaldin et al: The Rise and the Future of Militias in the MENA Region</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/e69d04fc-4187-4a6a-b30c-c732d00c14d5/">central asia</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-c45d52e5-30ca-44dc-8b1a-b1e3cd77e247">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/" dir="auto">Alaaldin et al: The Rise and the Future of Militias in the MENA Region</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Alaaldin et al: The Rise and the Future of Militias in the MENA Region"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/#ref-2b6171a0-ea65-4bcf-9401-b7563150dcce-1">
+              <span class="excerpt" dir="auto">russia in <mark>georgia</mark>, ukraine, and syria</span>
+              <span class="locator">§ 3  1 - The Past, Present &amp; Future of Militias - Raaj Alaaldin <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e69d04fc-4187-4a6a-b30c-c732d00c14d5/" dir="auto">central asia</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Georgian (language)"><span class="taxon">1. </span>Georgian (language)</a></li><li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Tbilisi"><span class="taxon">2. </span>Tbilisi</a></li><li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Gori"><span class="taxon">3. </span>Gori</a></li><li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Sighnaghi"><span class="taxon">4. </span>Sighnaghi</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Georgian (language)"><span class="taxon">1. </span><bdi>Georgian (language)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Tbilisi"><span class="taxon">2. </span><bdi>Tbilisi</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Gori"><span class="taxon">3. </span><bdi>Gori</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Sighnaghi"><span class="taxon">4. </span><bdi>Sighnaghi</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

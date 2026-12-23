@@ -1,152 +1,291 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Bayat - Revolution without Revolutionaries · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Bayat - Revolution without Revolutionaries · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Bayat - Revolution without Revolutionaries</span> <a class="slug" href="/notes/42d5ea33-3ee3-4a69-bddc-2f590d82b9fe/" title="42D5EA33-3EE3-4A69-BDDC-2F590D82B9FE" aria-label="Permanent link to Bayat - Revolution without Revolutionaries">[42d5ea33]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></p>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Introduction" data-title="Introduction" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Introduction</span></h2></header></summary><ul>
-<li>Most people expect revolutions to &#34;simply&#34; happen</li>
-<li>
-<p>Revolution without &#34;revolutionary ideas&#34;</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="42d5ea33-3ee3-4a69-bddc-2f590d82b9fe">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Bayat - Revolution without Revolutionaries</span> <a class="slug" href="/notes/42d5ea33-3ee3-4a69-bddc-2f590d82b9fe/" title="42D5EA33-3EE3-4A69-BDDC-2F590D82B9FE" aria-label="Permanent link to Bayat - Revolution without Revolutionaries">[42d5ea33]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" dir="auto">books</a></p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Introduction" data-title="Introduction" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Introduction</span></h2></header></summary><ul>
+<li dir="auto">Most people expect revolutions to &#34;simply&#34; happen</li>
+<li dir="auto">
+<p dir="auto">Revolution without &#34;revolutionary ideas&#34;</p>
 <ul>
-<li>No shariati, Rousseau, etc</li>
+<li dir="auto">No shariati, Rousseau, etc</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Revolutions of Wrong Times" data-title="Revolutions of Wrong Times" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Revolutions of Wrong Times</span></h2></header></summary><ul>
-<li>Marxist-Lenist liberation front in PDRY and Oman</li>
-<li>Why did the meaning of &#34;revolution&#34; become &#34;refolution&#34;?</li>
-<li>
-<p>1970 Revolutions</p>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Revolutions of Wrong Times" data-title="Revolutions of Wrong Times" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Revolutions of Wrong Times</span></h2></header></summary><ul>
+<li dir="auto">Marxist-Lenist liberation front in PDRY and Oman</li>
+<li dir="auto">Why did the meaning of &#34;revolution&#34; become &#34;refolution&#34;?</li>
+<li dir="auto">
+<p dir="auto">1970 Revolutions</p>
 <ul>
-<li>
-<p>Reza Shah</p>
+<li dir="auto">
+<p dir="auto">Reza Shah</p>
 <ul>
-<li><a class="link local" href="/notes/3040a268-b128-4755-b9ac-0853cb9cff1c/">Ali Shariati</a></li>
-<li>Moderate Clerics and Islamic figures like Mehdi Bazagarn became leaders and evening lecturers</li>
-<li>Oil refinery workers and nationwide strike brought down the regime</li>
+<li dir="auto"><a class="link local" href="/notes/3040a268-b128-4755-b9ac-0853cb9cff1c/" data-mention="3040a268-b128-4755-b9ac-0853cb9cff1c" title="Ali Shariati" id="ref-3040a268-b128-4755-b9ac-0853cb9cff1c-1">Ali Shariati</a></li>
+<li dir="auto">Moderate Clerics and Islamic figures like Mehdi Bazagarn became leaders and evening lecturers</li>
+<li dir="auto">Oil refinery workers and nationwide strike brought down the regime</li>
 </ul>
 </li>
-<li>
-<p>Arab World</p>
+<li dir="auto">
+<p dir="auto">Arab World</p>
 <ul>
-<li>Nasserite anti-Imperialism</li>
-<li>
-<p>Maxism-Lenism</p>
+<li dir="auto">Nasserite anti-Imperialism</li>
+<li dir="auto">
+<p dir="auto">Maxism-Lenism</p>
 <ul>
-<li><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/">Victory for NLF in yemen</a> opened the door for a People&#39;s Front for the Liberation of <a class="link local" href="/notes/f23234c0-1f44-48c7-a7ef-10a59976dd6f/">Oman</a> in mid 1960&#39;s</li>
-<li><a class="link local" href="/notes/2f90e8e5-3b4b-4acc-89d9-10998ab7517f/">palestine liberation organization (PLO)</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>Arab Spring</p>
-<ul>
-<li><a class="link local" href="/notes/6005e7cc-3c52-420a-b99a-8531be324c8e/">Mohamed Bouazizi</a></li>
-<li>
-<p><a class="link local" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/">tunisia</a></p>
-<ul>
-<li>Trade unionists played pivotal role</li>
-</ul>
-</li>
-<li>
-<p><a class="link local" href="/notes/98f9993a-f5ad-44c5-a732-8bbad7fa6bee/">egypt</a></p>
-<ul>
-<li>Largely related to Tunisia</li>
-<li>the &#34;We are all Khaled Said&#34; movement (April 6 Youth Movement)</li>
-<li>Toppled Mubarak</li>
-</ul>
-</li>
-<li><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/">yemen</a> brought down <a class="link local" href="/notes/b48a4c18-13c4-4975-a88b-fe670a1107e6/">Ali Abudllah Saleh</a></li>
-<li><a class="link local" href="/notes/8fbc97dd-df57-4e32-bb34-2f1f81b76025/">bahrain</a> - thousands of Sunni and Shia occupied Pearl Roundable in Manama, three month Emergency law in response</li>
-</ul>
-</li>
-<li>
-<p>Big differences between Arab Spring and 1970 Revolutions</p>
-<ul>
-<li>&#34;Lacked any associated intellectual anchor&#34; - pg 11</li>
-<li>
-<p>&#34;Unlike the revolutions of the 1970&#39;s that espoused a powerful socialist, anti-imperialist, anticapitalist, and social justice implulse, Arab revolutionaries were preoccupied more with the borad issues oif human rights, political accountability, and legal reform&#34; - pg 11</p>
-<ul>
-<li>How much of this is due to peripherialization? As the power of individual states fade on the global stage, does that mean our goals are similariy less defined?</li>
+<li dir="auto"><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/" data-mention="87825e0d-cf52-42bd-ac39-4eac4b565ea3" title="yemen" id="ref-87825e0d-cf52-42bd-ac39-4eac4b565ea3-1">Victory for NLF in yemen</a> opened the door for a People&#39;s Front for the Liberation of <a class="link local" href="/notes/f23234c0-1f44-48c7-a7ef-10a59976dd6f/" data-mention="f23234c0-1f44-48c7-a7ef-10a59976dd6f" title="Oman" id="ref-f23234c0-1f44-48c7-a7ef-10a59976dd6f-1">Oman</a> in mid 1960&#39;s</li>
+<li dir="auto"><a class="link local" href="/notes/2f90e8e5-3b4b-4acc-89d9-10998ab7517f/" data-mention="2f90e8e5-3b4b-4acc-89d9-10998ab7517f" title="palestine liberation organization (PLO)" id="ref-2f90e8e5-3b4b-4acc-89d9-10998ab7517f-1">palestine liberation organization (PLO)</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>&#34;Occupy&#34;</p>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Arab Spring</p>
 <ul>
-<li>
-<p>Draws links to the <a class="link local" href="/notes/89f1ebbe-2b1e-439a-98ba-47aaa849bafa/">occupy movement</a></p>
+<li dir="auto"><a class="link local" href="/notes/6005e7cc-3c52-420a-b99a-8531be324c8e/" data-mention="6005e7cc-3c52-420a-b99a-8531be324c8e" title="Mohamed Bouazizi" id="ref-6005e7cc-3c52-420a-b99a-8531be324c8e-1">Mohamed Bouazizi</a></li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/" data-mention="b7920589-79cc-4353-a685-8c5dae0aeab4" title="tunisia" id="ref-b7920589-79cc-4353-a685-8c5dae0aeab4-1">tunisia</a></p>
 <ul>
-<li>&#34;Almost all expressed dissent against the effects of neoliberal policies, notably staggering inequality, unemployment, precarious work, and uncertain life that had gripped  a large segment of ordinary citizens&#34; - pg 13</li>
-<li>&#34;Sociologists Manuel Castells and Sideny Tarrow suggest that the achievement of the Occupy movements was their very operation. Consdering the process as the product&#34; - pg 13</li>
-<li>
-<p>&#34;Philosphers Alain Badiuo and Slavoj Zizek imagined in these revolutionary arenas the propsect of a new social order…&#34;</p>
+<li dir="auto">Trade unionists played pivotal role</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/98f9993a-f5ad-44c5-a732-8bbad7fa6bee/" data-mention="98f9993a-f5ad-44c5-a732-8bbad7fa6bee" title="egypt" id="ref-98f9993a-f5ad-44c5-a732-8bbad7fa6bee-1">egypt</a></p>
 <ul>
-<li>Matt Ford points out - &#34;one cannot live in a cradle forever&#34;</li>
+<li dir="auto">Largely related to Tunisia</li>
+<li dir="auto">the &#34;We are all Khaled Said&#34; movement (April 6 Youth Movement)</li>
+<li dir="auto">Toppled Mubarak</li>
+</ul>
+</li>
+<li dir="auto"><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/" data-mention="87825e0d-cf52-42bd-ac39-4eac4b565ea3" title="yemen" id="ref-87825e0d-cf52-42bd-ac39-4eac4b565ea3-2">yemen</a> brought down <a class="link local" href="/notes/b48a4c18-13c4-4975-a88b-fe670a1107e6/" data-mention="b48a4c18-13c4-4975-a88b-fe670a1107e6" title="Ali Abdullah Saleh" id="ref-b48a4c18-13c4-4975-a88b-fe670a1107e6-1">Ali Abudllah Saleh</a></li>
+<li dir="auto"><a class="link local" href="/notes/8fbc97dd-df57-4e32-bb34-2f1f81b76025/" data-mention="8fbc97dd-df57-4e32-bb34-2f1f81b76025" title="bahrain" id="ref-8fbc97dd-df57-4e32-bb34-2f1f81b76025-1">bahrain</a> - thousands of Sunni and Shia occupied Pearl Roundable in Manama, three month Emergency law in response</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Big differences between Arab Spring and 1970 Revolutions</p>
+<ul>
+<li dir="auto">&#34;Lacked any associated intellectual anchor&#34; - pg 11</li>
+<li dir="auto">
+<p dir="auto">&#34;Unlike the revolutions of the 1970&#39;s that espoused a powerful socialist, anti-imperialist, anticapitalist, and social justice implulse, Arab revolutionaries were preoccupied more with the borad issues oif human rights, political accountability, and legal reform&#34; - pg 11</p>
+<ul>
+<li dir="auto">How much of this is due to peripherialization? As the power of individual states fade on the global stage, does that mean our goals are similariy less defined?</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Questionable linkage, given that they were temporally and capitally the same</p>
+<li dir="auto">
+<p dir="auto">&#34;Occupy&#34;</p>
 <ul>
-<li>One can ask, why did the same type of revolutions not play out as a result of the <a class="link local" href="/notes/bea3898c-4d64-450e-9a9d-bb35b463bb49/">1997 asian financial crisis</a></li>
-<li>mid-way between 1970 and 2010</li>
-<li>Why did the asian financial crisis coalese into protests? Massive looting, but less structural reform? Was that because many of the governements knew what to do?</li>
-<li>
-<p>&#34;The protests of 2011, however, were neither for revolution nor for reform; rather, they expressed a rebellion against the insitutions of representative democracy without offering any alternative&#34; - pg 17</p>
+<li dir="auto">
+<p dir="auto">Draws links to the <a class="link local" href="/notes/89f1ebbe-2b1e-439a-98ba-47aaa849bafa/" data-mention="89f1ebbe-2b1e-439a-98ba-47aaa849bafa" title="occupy movement" id="ref-89f1ebbe-2b1e-439a-98ba-47aaa849bafa-1">occupy movement</a></p>
 <ul>
-<li>What baggage does this claim bring?</li>
-</ul>
-</li>
-<li>Alternative political parties, Syriza in Greece, Pdemos in Spaim, Aam Aadmi Party in India gained support</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>&#34;Refolutions&#34;</p>
+<li dir="auto">&#34;Almost all expressed dissent against the effects of neoliberal policies, notably staggering inequality, unemployment, precarious work, and uncertain life that had gripped  a large segment of ordinary citizens&#34; - pg 13</li>
+<li dir="auto">&#34;Sociologists Manuel Castells and Sideny Tarrow suggest that the achievement of the Occupy movements was their very operation. Consdering the process as the product&#34; - pg 13</li>
+<li dir="auto">
+<p dir="auto">&#34;Philosphers Alain Badiuo and Slavoj Zizek imagined in these revolutionary arenas the propsect of a new social order…&#34;</p>
 <ul>
-<li>Complex mix of revolutions in the 20th century fashion and reform</li>
-<li>
-<p>If we take the fact that these revolutions happened at all as the achievement, why did they not happen in 1997</p>
+<li dir="auto">Matt Ford points out - &#34;one cannot live in a cradle forever&#34;</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Questionable linkage, given that they were temporally and capitally the same</p>
 <ul>
-<li>&#34;The arab revolutions occured at an ideaological time in post-cold war history, when the very idea of revolution had largely disappeared from social thought and political struggles, where the three major postcolonial ideaologies - anticolonial nationalism, maxism-leninism, and militant islam - that vigorously advocated revolution had vanished or had been undermined. In their place was the powerful neoliberal paradigm and its normative frame&#34; - pg 18</li>
-</ul>
-</li>
-<li>&#34;Foucault&#39;s idea of entrapment in disciplinary power, as Edward Said contended, ended up replacing &#34;insurrenctionary scholarship&#34; with &#34;quietism&#34;</li>
-<li>Movemnts became more fluid, states become more intelligent</li>
-</ul>
-</li>
-<li>
-<p>&#34;Neoliberal Effect&#34;</p>
+<li dir="auto">One can ask, why did the same type of revolutions not play out as a result of the <a class="link local" href="/notes/bea3898c-4d64-450e-9a9d-bb35b463bb49/" data-mention="bea3898c-4d64-450e-9a9d-bb35b463bb49" title="1997 asian financial crisis" id="ref-bea3898c-4d64-450e-9a9d-bb35b463bb49-1">1997 asian financial crisis</a></li>
+<li dir="auto">mid-way between 1970 and 2010</li>
+<li dir="auto">Why did the asian financial crisis coalese into protests? Massive looting, but less structural reform? Was that because many of the governements knew what to do?</li>
+<li dir="auto">
+<p dir="auto">&#34;The protests of 2011, however, were neither for revolution nor for reform; rather, they expressed a rebellion against the insitutions of representative democracy without offering any alternative&#34; - pg 17</p>
 <ul>
-<li>1974 military coup against Chile</li>
-<li>Argues that the diminishing of hte social contract with the IMF and World Bank, alongside structural adjustment policies and liberalization had initiaited this</li>
+<li dir="auto">What baggage does this claim bring?</li>
 </ul>
 </li>
-<li>
-<p>Novel revolutions?</p>
+<li dir="auto">Alternative political parties, Syriza in Greece, Pdemos in Spaim, Aam Aadmi Party in India gained support</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">&#34;Refolutions&#34;</p>
 <ul>
-<li>Why did the 2011 revolutions turn out to be different?</li>
+<li dir="auto">Complex mix of revolutions in the 20th century fashion and reform</li>
+<li dir="auto">
+<p dir="auto">If we take the fact that these revolutions happened at all as the achievement, why did they not happen in 1997</p>
+<ul>
+<li dir="auto">&#34;The arab revolutions occured at an ideaological time in post-cold war history, when the very idea of revolution had largely disappeared from social thought and political struggles, where the three major postcolonial ideaologies - anticolonial nationalism, maxism-leninism, and militant islam - that vigorously advocated revolution had vanished or had been undermined. In their place was the powerful neoliberal paradigm and its normative frame&#34; - pg 18</li>
 </ul>
 </li>
-<li></li>
+<li dir="auto">&#34;Foucault&#39;s idea of entrapment in disciplinary power, as Edward Said contended, ended up replacing &#34;insurrenctionary scholarship&#34; with &#34;quietism&#34;</li>
+<li dir="auto">Movemnts became more fluid, states become more intelligent</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">&#34;Neoliberal Effect&#34;</p>
+<ul>
+<li dir="auto">1974 military coup against Chile</li>
+<li dir="auto">Argues that the diminishing of hte social contract with the IMF and World Bank, alongside structural adjustment policies and liberalization had initiaited this</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Novel revolutions?</p>
+<ul>
+<li dir="auto">Why did the 2011 revolutions turn out to be different?</li>
+</ul>
+</li>
+<li dir="auto"></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/">Macaes - History has Begun</a></li><li><a class="link local" href="/notes/5db38b3b-4350-4a9f-b266-9fb2578af7b9/">Problems and Methods - Revolutions</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">12</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/bea3898c-4d64-450e-9a9d-bb35b463bb49/">1997 asian financial crisis</a></li><li><a class="link local" href="/notes/b48a4c18-13c4-4975-a88b-fe670a1107e6/">Ali Abdullah Saleh</a></li><li><a class="link local" href="/notes/3040a268-b128-4755-b9ac-0853cb9cff1c/">Ali Shariati</a></li><li><a class="link local" href="/notes/8fbc97dd-df57-4e32-bb34-2f1f81b76025/">bahrain</a></li><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></li><li><a class="link local" href="/notes/98f9993a-f5ad-44c5-a732-8bbad7fa6bee/">egypt</a></li><li><a class="link local" href="/notes/6005e7cc-3c52-420a-b99a-8531be324c8e/">Mohamed Bouazizi</a></li><li><a class="link local" href="/notes/89f1ebbe-2b1e-439a-98ba-47aaa849bafa/">occupy movement</a></li><li><a class="link local" href="/notes/f23234c0-1f44-48c7-a7ef-10a59976dd6f/">Oman</a></li><li><a class="link local" href="/notes/2f90e8e5-3b4b-4acc-89d9-10998ab7517f/">palestine liberation organization (PLO)</a></li><li><a class="link local" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/">tunisia</a></li><li><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/">yemen</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-61cd4b11-3134-45d1-8149-30f841c1805a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/" dir="auto">Macaes - History has Begun</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Macaes - History has Begun"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/#ref-42d5ea33-3ee3-4a69-bddc-2f590d82b9fe-1">
+              <span class="excerpt" dir="auto">&#34;Revolutionaries who have lost faith in the revolution&#34; -&gt; <mark>Bayat - Revolution without Revolutionaries</mark></span>
+              <span class="locator">§ 1  Preface <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5db38b3b-4350-4a9f-b266-9fb2578af7b9">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5db38b3b-4350-4a9f-b266-9fb2578af7b9/" dir="auto">Problems and Methods - Revolutions</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Problems and Methods - Revolutions"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5db38b3b-4350-4a9f-b266-9fb2578af7b9/#ref-42d5ea33-3ee3-4a69-bddc-2f590d82b9fe-1">
+              
+              <span class="locator">§ 1  Books <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">12</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/bea3898c-4d64-450e-9a9d-bb35b463bb49/" dir="auto">1997 asian financial crisis</a></li><li><a class="link local" href="/notes/b48a4c18-13c4-4975-a88b-fe670a1107e6/" dir="auto">Ali Abdullah Saleh</a></li><li><a class="link local" href="/notes/3040a268-b128-4755-b9ac-0853cb9cff1c/" dir="auto">Ali Shariati</a></li><li><a class="link local" href="/notes/8fbc97dd-df57-4e32-bb34-2f1f81b76025/" dir="auto">bahrain</a></li><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" dir="auto">books</a></li><li><a class="link local" href="/notes/98f9993a-f5ad-44c5-a732-8bbad7fa6bee/" dir="auto">egypt</a></li><li><a class="link local" href="/notes/6005e7cc-3c52-420a-b99a-8531be324c8e/" dir="auto">Mohamed Bouazizi</a></li><li><a class="link local" href="/notes/89f1ebbe-2b1e-439a-98ba-47aaa849bafa/" dir="auto">occupy movement</a></li><li><a class="link local" href="/notes/f23234c0-1f44-48c7-a7ef-10a59976dd6f/" dir="auto">Oman</a></li><li><a class="link local" href="/notes/2f90e8e5-3b4b-4acc-89d9-10998ab7517f/" dir="auto">palestine liberation organization (PLO)</a></li><li><a class="link local" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/" dir="auto">tunisia</a></li><li><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/" dir="auto">yemen</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Introduction"><span class="taxon">1. </span>Introduction</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Revolutions of Wrong Times"><span class="taxon">2. </span>Revolutions of Wrong Times</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Introduction"><span class="taxon">1. </span><bdi>Introduction</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Revolutions of Wrong Times"><span class="taxon">2. </span><bdi>Revolutions of Wrong Times</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

@@ -1,193 +1,305 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>problems and methods - final · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>problems and methods - final · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">problems and methods - final</span> <a class="slug" href="/notes/a7c4f176-2b9f-4a42-b409-73f06a837701/" title="A7C4F176-2B9F-4A42-B409-73F06A837701" aria-label="Permanent link to problems and methods - final">[a7c4f176]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/fad07e42-4924-452a-a438-6f6dadfad1be/">problems and methods</a></p>
-<section class="block branch"><details open="" id="r10-section-1"><summary aria-label="1. Outline" data-title="Outline" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Outline</span></h2></header></summary><section class="block branch"><details open="" id="r10-section-2"><summary aria-label="1.1. Starting point: The Community as a system wrt Iraqi Militias" data-title="Starting point: The Community as a system wrt Iraqi Militias" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Starting point: <em>The Community as a system wrt Iraqi Militias</em></span></h3></header></summary><p>Draft: <a class="link local" href="/notes/d00c1bfb-32f5-4bac-8660-c36d4883bcbf/">master&#39;s thesis</a></p>
-</details></section><section class="block branch"><details open="" id="r10-section-3"><summary aria-label="1.2. Concept" data-title="Concept" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">Concept</span></h3></header></summary><ul>
-<li>Communities are often held as the crucial center for deradicalization and reintegration programs. For the context of Iraqi Militias/Hashd al-Shaabi/PMF, what does this look like? How can communities foster peacebuilding within this context?</li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="a7c4f176-2b9f-4a42-b409-73f06a837701">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">problems and methods - final</span> <a class="slug" href="/notes/a7c4f176-2b9f-4a42-b409-73f06a837701/" title="A7C4F176-2B9F-4A42-B409-73F06A837701" aria-label="Permanent link to problems and methods - final">[a7c4f176]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/fad07e42-4924-452a-a438-6f6dadfad1be/" data-mention="fad07e42-4924-452a-a438-6f6dadfad1be" title="problems and methods" dir="auto">problems and methods</a></p>
+<section class="block branch" id="r10-section-1"><details open=""><summary aria-label="1. Outline" data-title="Outline" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Outline</span></h2></header></summary><section class="block branch" id="r10-section-2"><details open=""><summary aria-label="1.1. Starting point: The Community as a system wrt Iraqi Militias" data-title="Starting point: The Community as a system wrt Iraqi Militias" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Starting point: <em>The Community as a system wrt Iraqi Militias</em></span></h3></header></summary><p dir="auto">Draft: <a class="link local" href="/notes/d00c1bfb-32f5-4bac-8660-c36d4883bcbf/" data-mention="d00c1bfb-32f5-4bac-8660-c36d4883bcbf" title="master&#39;s thesis" id="ref-d00c1bfb-32f5-4bac-8660-c36d4883bcbf-1">master&#39;s thesis</a></p>
+</details></section><section class="block branch" id="r10-section-3"><details open=""><summary aria-label="1.2. Concept" data-title="Concept" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">Concept</span></h3></header></summary><ul>
+<li dir="auto">Communities are often held as the crucial center for deradicalization and reintegration programs. For the context of Iraqi Militias/Hashd al-Shaabi/PMF, what does this look like? How can communities foster peacebuilding within this context?</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-4"><summary aria-label="1.3. Baselines" data-title="Baselines" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">Baselines</span></h3></header></summary><ul>
-<li>
-<p>Terrorism &#34;deradicalization&#34; vs DDR vs refugee reintegration</p>
+</details></section><section class="block branch" id="r10-section-4"><details open=""><summary aria-label="1.3. Baselines" data-title="Baselines" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">Baselines</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Terrorism &#34;deradicalization&#34; vs DDR vs refugee reintegration</p>
 <ul>
-<li>
-<p>Is the difference between terrorism &#34;deradicalization&#34; and militia reintegration a purely judicial/<a class="link local" href="/notes/cc0efb92-1661-4a5a-be0d-46fb07d94241/">jurisprudence</a> one?</p>
+<li dir="auto">
+<p dir="auto">Is the difference between terrorism &#34;deradicalization&#34; and militia reintegration a purely judicial/<a class="link local" href="/notes/cc0efb92-1661-4a5a-be0d-46fb07d94241/" data-mention="cc0efb92-1661-4a5a-be0d-46fb07d94241" title="jurisprudence" id="ref-cc0efb92-1661-4a5a-be0d-46fb07d94241-1">jurisprudence</a> one?</p>
 <ul>
-<li>&#34;Deradicalization&#34; is for &#34;strong&#34; states</li>
-<li>&#34;reintegration&#34; is for states emerging from post-conflict conditions</li>
-<li>Refugee reintegration is a whole different ballgame &lt;- have not yet fleshed this one out</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>How do communities impact reintegration programs?</p>
-<ul>
-<li>
-<p>Commonly assumed that ideas impact behavior, changing ideas changes behavior (not played out, poor theory, many radicalize/fail to demobilize from the communities they live in)</p>
-<ul>
-<li>This concept of &#34;ideology&#34; typically atomizes the individual and reduces them to a bag of ideas</li>
-</ul>
-</li>
-<li>
-<p>Feelings of loneliness and outcast</p>
-<ul>
-<li>Bosnia case - Darryl Li</li>
-</ul>
-</li>
-<li>
-<p>Communities that sustain radicalization/failure to demobilize</p>
-<ul>
-<li><a class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/">Dayon et al: Career Foreign Fighters</a></li>
+<li dir="auto">&#34;Deradicalization&#34; is for &#34;strong&#34; states</li>
+<li dir="auto">&#34;reintegration&#34; is for states emerging from post-conflict conditions</li>
+<li dir="auto">Refugee reintegration is a whole different ballgame &lt;- have not yet fleshed this one out</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Sectarianism/Divisions</p>
+<li dir="auto">
+<p dir="auto">How do communities impact reintegration programs?</p>
 <ul>
-<li>
-<p>Does it matter? Does it influence <a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/">ddr</a></p>
+<li dir="auto">
+<p dir="auto">Commonly assumed that ideas impact behavior, changing ideas changes behavior (not played out, poor theory, many radicalize/fail to demobilize from the communities they live in)</p>
 <ul>
-<li><a class="link local" href="/notes/41916275-b19e-48af-90c7-ec4c38d7bada/">Hinnebusch - Identity and State Formation in Multi‐sectarian Societies</a></li>
+<li dir="auto">This concept of &#34;ideology&#34; typically atomizes the individual and reduces them to a bag of ideas</li>
 </ul>
 </li>
-<li>
-<p><a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/">religion</a></p>
+<li dir="auto">
+<p dir="auto">Feelings of loneliness and outcast</p>
 <ul>
-<li><a class="link local" href="/notes/fe7cb59f-5b9b-4852-80a8-03bde16b9f41/">Nagel, Ferran - Politics of Religion and Nationalism</a></li>
-<li><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li>
-<li>
-<p>Talal Asad - What role does religion play in this?</p>
+<li dir="auto">Bosnia case - Darryl Li</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Communities that sustain radicalization/failure to demobilize</p>
 <ul>
-<li><a class="link local" href="/notes/e48f6d7f-36eb-4f1e-8df6-35af238e024f/">muslim brotherhood</a>?</li>
+<li dir="auto"><a class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" data-mention="c10c31d1-de90-4e00-a08a-1010be32b042" title="Dayon et al: Career Foreign Fighters" id="ref-c10c31d1-de90-4e00-a08a-1010be32b042-1">Dayon et al: Career Foreign Fighters</a></li>
 </ul>
 </li>
 </ul>
 </li>
+<li dir="auto">
+<p dir="auto">Sectarianism/Divisions</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Does it matter? Does it influence <a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/" data-mention="e900796c-250a-474b-9054-c0c109c94a24" title="ddr" id="ref-e900796c-250a-474b-9054-c0c109c94a24-1">ddr</a></p>
+<ul>
+<li dir="auto"><a class="link local" href="/notes/41916275-b19e-48af-90c7-ec4c38d7bada/" data-mention="41916275-b19e-48af-90c7-ec4c38d7bada" title="Hinnebusch - Identity and State Formation in Multi‐sectarian Societies" id="ref-41916275-b19e-48af-90c7-ec4c38d7bada-1">Hinnebusch - Identity and State Formation in Multi‐sectarian Societies</a></li>
 </ul>
 </li>
-<li>
-<p>State of the Art - How does peacebuilding and DDR work now?</p>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/" data-mention="4d07a7f6-aa30-415e-b718-b82e4151a482" title="religion" id="ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">religion</a></p>
 <ul>
-<li><a class="link local" href="/notes/b7499357-d6dd-4419-b930-1338431aed56/">Pouligny - Peace Operations Seen From Below</a></li>
-<li>Other external actors</li>
-</ul>
-</li>
-<li>
-<p>Comparative Cases - What can we compare against?</p>
+<li dir="auto"><a class="link local" href="/notes/fe7cb59f-5b9b-4852-80a8-03bde16b9f41/" data-mention="fe7cb59f-5b9b-4852-80a8-03bde16b9f41" title="Nagel, Ferran - Politics of Religion and Nationalism" id="ref-fe7cb59f-5b9b-4852-80a8-03bde16b9f41-1">Nagel, Ferran - Politics of Religion and Nationalism</a></li>
+<li dir="auto"><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/" data-mention="08718e6f-cb03-47e2-91cd-a45e3f04a4bd" title="Soper, Fetzer - Religion and Nationalism in Global Perspective" id="ref-08718e6f-cb03-47e2-91cd-a45e3f04a4bd-1">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li>
+<li dir="auto">
+<p dir="auto">Talal Asad - What role does religion play in this?</p>
 <ul>
-<li>
-<p>Unique, successful cases (reach out to Patty Chang, Sally Sharif)</p>
-<ul>
-<li><a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/">maoist fighters in nepal</a></li>
-<li>namibia</li>
-<li><a class="link local" href="/notes/1092ba8c-a5bf-45e3-81c4-2439e032debd/">colombia</a></li>
-</ul>
-</li>
-<li>
-<p><a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/">middle east</a> cases</p>
-<ul>
-<li><a class="link local" href="/notes/de11b1de-9de7-4b29-a074-c962666085e1/">hezbollah</a></li>
-<li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">bosnia</a></li>
+<li dir="auto"><a class="link local" href="/notes/e48f6d7f-36eb-4f1e-8df6-35af238e024f/" data-mention="e48f6d7f-36eb-4f1e-8df6-35af238e024f" title="muslim brotherhood" id="ref-e48f6d7f-36eb-4f1e-8df6-35af238e024f-1">muslim brotherhood</a>?</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-5"><summary aria-label="1.4. Bring it together" data-title="Bring it together" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title">Bring it together</span></h3></header></summary><ul>
-<li>Start by talking about how communities, not ideas are the center point for successful reintegrating of former fighters (nepal, namibia)</li>
-<li>
-<p>Talk about the current state of the PMF and how they are semi-state</p>
+</li>
+<li dir="auto">
+<p dir="auto">State of the Art - How does peacebuilding and DDR work now?</p>
 <ul>
-<li>Talk about the religious/sectarian aspects of the PMF</li>
+<li dir="auto"><a class="link local" href="/notes/b7499357-d6dd-4419-b930-1338431aed56/" data-mention="b7499357-d6dd-4419-b930-1338431aed56" title="Pouligny - Peace Operations Seen From Below" id="ref-b7499357-d6dd-4419-b930-1338431aed56-1">Pouligny - Peace Operations Seen From Below</a></li>
+<li dir="auto">Other external actors</li>
 </ul>
 </li>
-<li>Talk about how communities impact reintegration programs</li>
-<li>Answer how peacebuilding works now, and why it doesn&#39;t work, and where it&#39;s worked before</li>
-<li>Dive into deeper comparative cases</li>
+<li dir="auto">
+<p dir="auto">Comparative Cases - What can we compare against?</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Unique, successful cases (reach out to Patty Chang, Sally Sharif)</p>
+<ul>
+<li dir="auto"><a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/" data-mention="0e683482-1aa6-4de1-9c07-4f52f96caede" title="maoist fighters in nepal" id="ref-0e683482-1aa6-4de1-9c07-4f52f96caede-1">maoist fighters in nepal</a></li>
+<li dir="auto">namibia</li>
+<li dir="auto"><a class="link local" href="/notes/1092ba8c-a5bf-45e3-81c4-2439e032debd/" data-mention="1092ba8c-a5bf-45e3-81c4-2439e032debd" title="colombia" id="ref-1092ba8c-a5bf-45e3-81c4-2439e032debd-1">colombia</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-6"><summary aria-label="1.5. Outline" data-title="Outline" data-number="1.5"><header><h3 class="tree-heading"><span class="taxon">1.5. </span><span class="section-title">Outline</span></h3></header></summary><ul>
-<li>Clauswitz On War</li>
-<li>DDR as a requirement for post-conflict statebuilding</li>
-<li>
-<p>Conceptualize the iraqi PMF issue as a dual countery insurgency one and a SSR/DDR one</p>
+</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/" data-mention="c61c3fe4-06c6-4621-818b-503e36e83b7c" title="middle east" id="ref-c61c3fe4-06c6-4621-818b-503e36e83b7c-1">middle east</a> cases</p>
 <ul>
-<li>
-<p>PMF&#39;s seen in sectarian caraiture</p>
-<ul>
-<li>much more complicated, mosaic</li>
+<li dir="auto"><a class="link local" href="/notes/de11b1de-9de7-4b29-a074-c962666085e1/" data-mention="de11b1de-9de7-4b29-a074-c962666085e1" title="hezbollah" id="ref-de11b1de-9de7-4b29-a074-c962666085e1-1">hezbollah</a></li>
+<li dir="auto"><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/" data-mention="4a892609-eef5-441d-92cd-0330210d954f" title="bosnia" id="ref-4a892609-eef5-441d-92cd-0330210d954f-1">bosnia</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li>State lead reintegration on Iraq</li>
-<li>What lessons have we learned from <a class="link local" href="/notes/a5cace85-c257-4b0d-93ed-1d1fd8d9beb5/">sierra leone</a>, <a class="link local" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/">cote d&#39;ivore</a>, etc?</li>
-<li>State lead -&gt; how does this look in comparison to <a class="link local" href="/notes/db2cc264-a435-4715-8af6-905254c4a07a/">sudan</a>?</li>
-<li>What forms a community on a micro level? How do we define a community? Communities under DDR and SSR?</li>
-<li>
-<p>Communities -&gt; reintegration transforms between individual and communal based</p>
+</ul>
+</details></section><section class="block branch" id="r10-section-5"><details open=""><summary aria-label="1.4. Bring it together" data-title="Bring it together" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title">Bring it together</span></h3></header></summary><ul>
+<li dir="auto">Start by talking about how communities, not ideas are the center point for successful reintegrating of former fighters (nepal, namibia)</li>
+<li dir="auto">
+<p dir="auto">Talk about the current state of the PMF and how they are semi-state</p>
 <ul>
-<li>Also faction leaders</li>
-<li>How do these play in?</li>
+<li dir="auto">Talk about the religious/sectarian aspects of the PMF</li>
 </ul>
 </li>
-<li>use <a class="link local" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/">Simpson - War from the Ground Up</a></li>
+<li dir="auto">Talk about how communities impact reintegration programs</li>
+<li dir="auto">Answer how peacebuilding works now, and why it doesn&#39;t work, and where it&#39;s worked before</li>
+<li dir="auto">Dive into deeper comparative cases</li>
 </ul>
-<section class="block branch"><details open="" id="r10-section-7"><summary aria-label="1.5.1. Introduction" data-title="Introduction" data-number="1.5.1"><header><h4 class="tree-heading"><span class="taxon">1.5.1. </span><span class="section-title">Introduction</span></h4></header></summary><ul>
-<li>rise of daesh</li>
-<li>
-<p>PMF and their current status</p>
+</details></section><section class="block branch" id="r10-section-6"><details open=""><summary aria-label="1.5. Outline" data-title="Outline" data-number="1.5"><header><h3 class="tree-heading"><span class="taxon">1.5. </span><span class="section-title">Outline</span></h3></header></summary><ul>
+<li dir="auto">Clauswitz On War</li>
+<li dir="auto">DDR as a requirement for post-conflict statebuilding</li>
+<li dir="auto">
+<p dir="auto">Conceptualize the iraqi PMF issue as a dual countery insurgency one and a SSR/DDR one</p>
 <ul>
-<li>proxies, not proxies, etc</li>
+<li dir="auto">
+<p dir="auto">PMF&#39;s seen in sectarian caraiture</p>
+<ul>
+<li dir="auto">much more complicated, mosaic</li>
 </ul>
 </li>
-<li>militias in the middle east cite:alaaldin_rise_2019</li>
-<li>counter insurgency, <a class="link local" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/">Simpson - War from the Ground Up</a></li>
-<li>post-conflict state building via DDR and SSR, <a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/">Williams - Research Handbook on Post-Conflict Statebuilding</a></li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r10-section-8"><summary aria-label="1.5.2. Current Literature" data-title="Current Literature" data-number="1.5.2"><header><h4 class="tree-heading"><span class="taxon">1.5.2. </span><span class="section-title">Current Literature</span></h4></header></summary><ul>
-<li>Statebuilding</li>
-<li>Issues and comparative cases</li>
-<li>Treating counter insurgency as a means to an end</li>
-<li>
-<p>&#34;Sectarianism&#34; <a class="link local" href="/notes/91f18e55-0c3a-4aad-9b9b-08ddac831e5e/">Dodge - Bourdieu goes to Baghdad</a>, <a class="link local" href="/notes/025b5fbb-a8d1-4732-ab11-1dabd7bf0001/">Dodge - Rethinking Political Identities in Iraq After 2003</a></p>
-<ul>
-<li>comparative cases -&gt; hezbollah, KH</li>
 </ul>
 </li>
-<li>neoliberal framing of iraq, beyond 2003</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r10-section-9"><summary aria-label="1.5.3. Propose a structure and interpreation" data-title="Propose a structure and interpreation" data-number="1.5.3"><header><h4 class="tree-heading"><span class="taxon">1.5.3. </span><span class="section-title">Propose a structure and interpreation</span></h4></header></summary><ul>
-<li>move beyond interpreting this as a proxy</li>
-<li>
-<p>move beyond interpreting this as a sectarian lens</p>
+<li dir="auto">State lead reintegration on Iraq</li>
+<li dir="auto">What lessons have we learned from <a class="link local" href="/notes/a5cace85-c257-4b0d-93ed-1d1fd8d9beb5/" data-mention="a5cace85-c257-4b0d-93ed-1d1fd8d9beb5" title="sierra leone" id="ref-a5cace85-c257-4b0d-93ed-1d1fd8d9beb5-1">sierra leone</a>, <a class="link local" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/" data-mention="cda4df10-6a09-4a00-8666-9a6b5dfc49ec" title="cote d&#39;ivore" id="ref-cda4df10-6a09-4a00-8666-9a6b5dfc49ec-1">cote d&#39;ivore</a>, etc?</li>
+<li dir="auto">State lead -&gt; how does this look in comparison to <a class="link local" href="/notes/db2cc264-a435-4715-8af6-905254c4a07a/" data-mention="db2cc264-a435-4715-8af6-905254c4a07a" title="sudan" id="ref-db2cc264-a435-4715-8af6-905254c4a07a-1">sudan</a>?</li>
+<li dir="auto">What forms a community on a micro level? How do we define a community? Communities under DDR and SSR?</li>
+<li dir="auto">
+<p dir="auto">Communities -&gt; reintegration transforms between individual and communal based</p>
 <ul>
-<li>their entry into government unfortunately puts this in deeper sectarian lens, since scholars already tend ot see it in sectarian lens</li>
+<li dir="auto">Also faction leaders</li>
+<li dir="auto">How do these play in?</li>
 </ul>
 </li>
-<li>war as politics by other means</li>
-<li>
-<p>move into interpreting this as a specific realities</p>
+<li dir="auto">use <a class="link local" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/" data-mention="d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5" title="Simpson - War from the Ground Up" id="ref-d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5-1">Simpson - War from the Ground Up</a></li>
+</ul>
+<section class="block branch" id="r10-section-7"><details open=""><summary aria-label="1.5.1. Introduction" data-title="Introduction" data-number="1.5.1"><header><h4 class="tree-heading"><span class="taxon">1.5.1. </span><span class="section-title">Introduction</span></h4></header></summary><ul>
+<li dir="auto">rise of daesh</li>
+<li dir="auto">
+<p dir="auto">PMF and their current status</p>
 <ul>
-<li>what works for peacebuilding?</li>
-<li>what doesn&#39;t work for peacebuilding?</li>
-<li>state lead SSR?</li>
+<li dir="auto">proxies, not proxies, etc</li>
 </ul>
 </li>
-<li>rethinking them as potential destabilizers, as the often the case of the conflict reform</li>
+<li dir="auto">militias in the middle east cite:alaaldin_rise_2019</li>
+<li dir="auto">counter insurgency, <a class="link local" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/" data-mention="d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5" title="Simpson - War from the Ground Up" id="ref-d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5-2">Simpson - War from the Ground Up</a></li>
+<li dir="auto">post-conflict state building via DDR and SSR, <a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/" data-mention="f1b3f2d2-caac-457d-a302-dd223805b4e3" title="Williams - Research Handbook on Post-Conflict Statebuilding" id="ref-f1b3f2d2-caac-457d-a302-dd223805b4e3-1">Williams - Research Handbook on Post-Conflict Statebuilding</a></li>
+</ul>
+</details></section><section class="block branch" id="r10-section-8"><details open=""><summary aria-label="1.5.2. Current Literature" data-title="Current Literature" data-number="1.5.2"><header><h4 class="tree-heading"><span class="taxon">1.5.2. </span><span class="section-title">Current Literature</span></h4></header></summary><ul>
+<li dir="auto">Statebuilding</li>
+<li dir="auto">Issues and comparative cases</li>
+<li dir="auto">Treating counter insurgency as a means to an end</li>
+<li dir="auto">
+<p dir="auto">&#34;Sectarianism&#34; <a class="link local" href="/notes/91f18e55-0c3a-4aad-9b9b-08ddac831e5e/" data-mention="91f18e55-0c3a-4aad-9b9b-08ddac831e5e" title="Dodge - Bourdieu goes to Baghdad" id="ref-91f18e55-0c3a-4aad-9b9b-08ddac831e5e-1">Dodge - Bourdieu goes to Baghdad</a>, <a class="link local" href="/notes/025b5fbb-a8d1-4732-ab11-1dabd7bf0001/" data-mention="025b5fbb-a8d1-4732-ab11-1dabd7bf0001" title="Dodge - Rethinking Political Identities in Iraq After 2003" id="ref-025b5fbb-a8d1-4732-ab11-1dabd7bf0001-1">Dodge - Rethinking Political Identities in Iraq After 2003</a></p>
+<ul>
+<li dir="auto">comparative cases -&gt; hezbollah, KH</li>
+</ul>
+</li>
+<li dir="auto">neoliberal framing of iraq, beyond 2003</li>
+</ul>
+</details></section><section class="block branch" id="r10-section-9"><details open=""><summary aria-label="1.5.3. Propose a structure and interpreation" data-title="Propose a structure and interpreation" data-number="1.5.3"><header><h4 class="tree-heading"><span class="taxon">1.5.3. </span><span class="section-title">Propose a structure and interpreation</span></h4></header></summary><ul>
+<li dir="auto">move beyond interpreting this as a proxy</li>
+<li dir="auto">
+<p dir="auto">move beyond interpreting this as a sectarian lens</p>
+<ul>
+<li dir="auto">their entry into government unfortunately puts this in deeper sectarian lens, since scholars already tend ot see it in sectarian lens</li>
+</ul>
+</li>
+<li dir="auto">war as politics by other means</li>
+<li dir="auto">
+<p dir="auto">move into interpreting this as a specific realities</p>
+<ul>
+<li dir="auto">what works for peacebuilding?</li>
+<li dir="auto">what doesn&#39;t work for peacebuilding?</li>
+<li dir="auto">state lead SSR?</li>
+</ul>
+</li>
+<li dir="auto">rethinking them as potential destabilizers, as the often the case of the conflict reform</li>
 </ul>
 </details></section></details></section></details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">23</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">bosnia</a></li><li><a class="link local" href="/notes/1092ba8c-a5bf-45e3-81c4-2439e032debd/">colombia</a></li><li><a class="link local" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/">cote d&#39;ivore</a></li><li><a class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/">Dayon et al: Career Foreign Fighters</a></li><li><a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/">ddr</a></li><li><a class="link local" href="/notes/91f18e55-0c3a-4aad-9b9b-08ddac831e5e/">Dodge - Bourdieu goes to Baghdad</a></li><li><a class="link local" href="/notes/025b5fbb-a8d1-4732-ab11-1dabd7bf0001/">Dodge - Rethinking Political Identities in Iraq After 2003</a></li><li><a class="link local" href="/notes/de11b1de-9de7-4b29-a074-c962666085e1/">hezbollah</a></li><li><a class="link local" href="/notes/41916275-b19e-48af-90c7-ec4c38d7bada/">Hinnebusch - Identity and State Formation in Multi‐sectarian Societies</a></li><li><a class="link local" href="/notes/cc0efb92-1661-4a5a-be0d-46fb07d94241/">jurisprudence</a></li><li><a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/">maoist fighters in nepal</a></li><li><a class="link local" href="/notes/d00c1bfb-32f5-4bac-8660-c36d4883bcbf/">master&#39;s thesis</a></li><li><a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/">middle east</a></li><li><a class="link local" href="/notes/e48f6d7f-36eb-4f1e-8df6-35af238e024f/">muslim brotherhood</a></li><li><a class="link local" href="/notes/fe7cb59f-5b9b-4852-80a8-03bde16b9f41/">Nagel, Ferran - Politics of Religion and Nationalism</a></li><li><a class="link local" href="/notes/b7499357-d6dd-4419-b930-1338431aed56/">Pouligny - Peace Operations Seen From Below</a></li><li><a class="link local" href="/notes/fad07e42-4924-452a-a438-6f6dadfad1be/">problems and methods</a></li><li><a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/">religion</a></li><li><a class="link local" href="/notes/a5cace85-c257-4b0d-93ed-1d1fd8d9beb5/">sierra leone</a></li><li><a class="link local" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/">Simpson - War from the Ground Up</a></li><li><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li><li><a class="link local" href="/notes/db2cc264-a435-4715-8af6-905254c4a07a/">sudan</a></li><li><a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/">Williams - Research Handbook on Post-Conflict Statebuilding</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">23</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/" dir="auto">bosnia</a></li><li><a class="link local" href="/notes/1092ba8c-a5bf-45e3-81c4-2439e032debd/" dir="auto">colombia</a></li><li><a class="link local" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/" dir="auto">cote d&#39;ivore</a></li><li><a class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" dir="auto">Dayon et al: Career Foreign Fighters</a></li><li><a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/" dir="auto">ddr</a></li><li><a class="link local" href="/notes/91f18e55-0c3a-4aad-9b9b-08ddac831e5e/" dir="auto">Dodge - Bourdieu goes to Baghdad</a></li><li><a class="link local" href="/notes/025b5fbb-a8d1-4732-ab11-1dabd7bf0001/" dir="auto">Dodge - Rethinking Political Identities in Iraq After 2003</a></li><li><a class="link local" href="/notes/de11b1de-9de7-4b29-a074-c962666085e1/" dir="auto">hezbollah</a></li><li><a class="link local" href="/notes/41916275-b19e-48af-90c7-ec4c38d7bada/" dir="auto">Hinnebusch - Identity and State Formation in Multi‐sectarian Societies</a></li><li><a class="link local" href="/notes/cc0efb92-1661-4a5a-be0d-46fb07d94241/" dir="auto">jurisprudence</a></li><li><a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/" dir="auto">maoist fighters in nepal</a></li><li><a class="link local" href="/notes/d00c1bfb-32f5-4bac-8660-c36d4883bcbf/" dir="auto">master&#39;s thesis</a></li><li><a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/" dir="auto">middle east</a></li><li><a class="link local" href="/notes/e48f6d7f-36eb-4f1e-8df6-35af238e024f/" dir="auto">muslim brotherhood</a></li><li><a class="link local" href="/notes/fe7cb59f-5b9b-4852-80a8-03bde16b9f41/" dir="auto">Nagel, Ferran - Politics of Religion and Nationalism</a></li><li><a class="link local" href="/notes/b7499357-d6dd-4419-b930-1338431aed56/" dir="auto">Pouligny - Peace Operations Seen From Below</a></li><li><a class="link local" href="/notes/fad07e42-4924-452a-a438-6f6dadfad1be/" dir="auto">problems and methods</a></li><li><a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/" dir="auto">religion</a></li><li><a class="link local" href="/notes/a5cace85-c257-4b0d-93ed-1d1fd8d9beb5/" dir="auto">sierra leone</a></li><li><a class="link local" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/" dir="auto">Simpson - War from the Ground Up</a></li><li><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/" dir="auto">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li><li><a class="link local" href="/notes/db2cc264-a435-4715-8af6-905254c4a07a/" dir="auto">sudan</a></li><li><a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/" dir="auto">Williams - Research Handbook on Post-Conflict Statebuilding</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="Outline"><span class="taxon">1. </span>Outline</a></li><li class="toc-depth-1" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="Starting point: The Community as a system wrt Iraqi Militias"><span class="taxon">1.1. </span>Starting point: The Community as a system wrt Iraqi Militias</a></li><li class="toc-depth-1" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="Concept"><span class="taxon">1.2. </span>Concept</a></li><li class="toc-depth-1" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="Baselines"><span class="taxon">1.3. </span>Baselines</a></li><li class="toc-depth-1" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="Bring it together"><span class="taxon">1.4. </span>Bring it together</a></li><li class="toc-depth-1" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="Outline"><span class="taxon">1.5. </span>Outline</a></li><li class="toc-depth-2" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="Introduction"><span class="taxon">1.5.1. </span>Introduction</a></li><li class="toc-depth-2" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Current Literature"><span class="taxon">1.5.2. </span>Current Literature</a></li><li class="toc-depth-2" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Propose a structure and interpreation"><span class="taxon">1.5.3. </span>Propose a structure and interpreation</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="Outline"><span class="taxon">1. </span><bdi>Outline</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="Starting point: The Community as a system wrt Iraqi Militias"><span class="taxon">1.1. </span><bdi>Starting point: The Community as a system wrt Iraqi Militias</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="Concept"><span class="taxon">1.2. </span><bdi>Concept</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="Baselines"><span class="taxon">1.3. </span><bdi>Baselines</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="Bring it together"><span class="taxon">1.4. </span><bdi>Bring it together</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="Outline"><span class="taxon">1.5. </span><bdi>Outline</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="Introduction"><span class="taxon">1.5.1. </span><bdi>Introduction</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Current Literature"><span class="taxon">1.5.2. </span><bdi>Current Literature</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Propose a structure and interpreation"><span class="taxon">1.5.3. </span><bdi>Propose a structure and interpreation</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

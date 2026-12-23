@@ -1,117 +1,275 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>un and global governance lecture 4 · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>un and global governance lecture 4 · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">un and global governance lecture 4</span> <a class="slug" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/" title="2E747AB7-60C7-4EFC-AA31-FD8AB58DDD00" aria-label="Permanent link to un and global governance lecture 4">[2e747ab7]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/">UN and Global Governance</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="2e747ab7-60c7-4efc-aa31-fd8ab58ddd00">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">un and global governance lecture 4</span> <a class="slug" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/" title="2E747AB7-60C7-4EFC-AA31-FD8AB58DDD00" aria-label="Permanent link to un and global governance lecture 4">[2e747ab7]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/" data-mention="6377293c-2556-4797-9a2b-fed088e549ba" title="UN and Global Governance" dir="auto">UN and Global Governance</a></p>
 <ul>
-<li>Operational uncertainty</li>
-<li>
-<p>Overambitious mandates and underresourced</p>
+<li dir="auto">Operational uncertainty</li>
+<li dir="auto">
+<p dir="auto">Overambitious mandates and underresourced</p>
 <ul>
-<li>
-<p>Brahimi and HIPPO</p>
+<li dir="auto">
+<p dir="auto">Brahimi and HIPPO</p>
 <ul>
-<li>similar roles</li>
+<li dir="auto">similar roles</li>
 </ul>
 </li>
-<li>
-<p>long leads on budgeting process</p>
+<li dir="auto">
+<p dir="auto">long leads on budgeting process</p>
 <ul>
-<li>inflexibilty of budgeting process</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>Adamczyk - view of poc mandates wrt to force differ between UNSC and TCC</p>
-<ul>
-<li>penholder roles and uncertainty?</li>
-</ul>
-</li>
-<li>IOM - UNMISS were poorly coordinated</li>
-<li>
-<p><a class="link local" href="/notes/7f21e0ff-7a07-47b2-b37c-75c2ad210fcb/">Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations</a></p>
-<ul>
-<li>phaesd mandates</li>
-</ul>
-</li>
-<li><a class="link local" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/">Blocq: The Fog of UN Peacekeeping</a></li>
-<li>
-<p>is it possible to write a mandate process that is the actually aligned with the situation on the ground?</p>
-<ul>
-<li>tripe hatting -&gt; is this fundalmentally wrong?</li>
-</ul>
-</li>
-<li>instituional knowledge -&gt; is this fundalmentally lacking?</li>
-<li>how much is the idea of PoC a lipstick on a pig?</li>
-<li>
-<p>merger of equals</p>
-<ul>
-<li>merger of different departments without firing</li>
-<li>
-<p>complicated task of poc</p>
-<ul>
-<li>impossible to itemize all potential issues</li>
+<li dir="auto">inflexibilty of budgeting process</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>humanitarian space</p>
+<li dir="auto">
+<p dir="auto">Adamczyk - view of poc mandates wrt to force differ between UNSC and TCC</p>
 <ul>
-<li>when the UN enters the humanitarian space, what does that forclose?</li>
-<li>IOM report talked about how the UN as a place of support, but if the mandates are interpreted differently, what happens?</li>
+<li dir="auto">penholder roles and uncertainty?</li>
 </ul>
 </li>
-<li>how much does tcc influence have on the mandate?</li>
+<li dir="auto">IOM - UNMISS were poorly coordinated</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/7f21e0ff-7a07-47b2-b37c-75c2ad210fcb/" data-mention="7f21e0ff-7a07-47b2-b37c-75c2ad210fcb" title="Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations" id="ref-7f21e0ff-7a07-47b2-b37c-75c2ad210fcb-1">Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations</a></p>
+<ul>
+<li dir="auto">phaesd mandates</li>
 </ul>
-<section class="block branch"><details open="" id="r8-section-1"><summary aria-label="1. Regulatory Frameworks" data-title="Regulatory Frameworks" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Regulatory Frameworks</span></h2></header></summary><ul>
-<li>International Humanitarian Law</li>
-<li>UN Mandates</li>
+</li>
+<li dir="auto"><a class="link local" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/" data-mention="13dca783-fd1b-4c8a-9905-fe4daf8003a1" title="Blocq: The Fog of UN Peacekeeping" id="ref-13dca783-fd1b-4c8a-9905-fe4daf8003a1-1">Blocq: The Fog of UN Peacekeeping</a></li>
+<li dir="auto">
+<p dir="auto">is it possible to write a mandate process that is the actually aligned with the situation on the ground?</p>
+<ul>
+<li dir="auto">tripe hatting -&gt; is this fundalmentally wrong?</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r8-section-2"><summary aria-label="2. PKO roles" data-title="PKO roles" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">PKO roles</span></h2></header></summary><ul>
-<li>Local communities should be made aware of the mandate and role of PKO&#39;s</li>
-<li>tipping off gas is #1 crime</li>
+</li>
+<li dir="auto">instituional knowledge -&gt; is this fundalmentally lacking?</li>
+<li dir="auto">how much is the idea of PoC a lipstick on a pig?</li>
+<li dir="auto">
+<p dir="auto">merger of equals</p>
+<ul>
+<li dir="auto">merger of different departments without firing</li>
+<li dir="auto">
+<p dir="auto">complicated task of poc</p>
+<ul>
+<li dir="auto">impossible to itemize all potential issues</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r8-section-3"><summary aria-label="3. focus on civilian protection" data-title="focus on civilian protection" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">focus on civilian protection</span></h2></header></summary><ul>
-<li>1999 studies show 90% of deaths on civilians</li>
+</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r8-section-4"><summary aria-label="4. Range of POC Activities" data-title="Range of POC Activities" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Range of POC Activities</span></h2></header></summary><ol>
-<li>Protection through Political Process</li>
-<li>Protection from Physical Violence</li>
-<li>Establishing a protective environment</li>
+</li>
+<li dir="auto">
+<p dir="auto">humanitarian space</p>
+<ul>
+<li dir="auto">when the UN enters the humanitarian space, what does that forclose?</li>
+<li dir="auto">IOM report talked about how the UN as a place of support, but if the mandates are interpreted differently, what happens?</li>
+</ul>
+</li>
+<li dir="auto">how much does tcc influence have on the mandate?</li>
+</ul>
+<section class="block branch" id="r8-section-1"><details open=""><summary aria-label="1. Regulatory Frameworks" data-title="Regulatory Frameworks" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Regulatory Frameworks</span></h2></header></summary><ul>
+<li dir="auto">International Humanitarian Law</li>
+<li dir="auto">UN Mandates</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-2"><details open=""><summary aria-label="2. PKO roles" data-title="PKO roles" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">PKO roles</span></h2></header></summary><ul>
+<li dir="auto">Local communities should be made aware of the mandate and role of PKO&#39;s</li>
+<li dir="auto">tipping off gas is #1 crime</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-3"><details open=""><summary aria-label="3. focus on civilian protection" data-title="focus on civilian protection" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">focus on civilian protection</span></h2></header></summary><ul>
+<li dir="auto">1999 studies show 90% of deaths on civilians</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-4"><details open=""><summary aria-label="4. Range of POC Activities" data-title="Range of POC Activities" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Range of POC Activities</span></h2></header></summary><ol>
+<li dir="auto">Protection through Political Process</li>
+<li dir="auto">Protection from Physical Violence</li>
+<li dir="auto">Establishing a protective environment</li>
 </ol>
-</details></section><section class="block branch"><details open="" id="r8-section-5"><summary aria-label="5. Challenges" data-title="Challenges" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Challenges</span></h2></header></summary><ul>
-<li>Political diversity</li>
-<li>Reactive capability</li>
-<li>Unclear structures</li>
-<li>Weak command and control, bad troop interop</li>
-<li>Poor in house information and intel analysis</li>
-<li>Bad information sharing &lt;- airwars</li>
+</details></section><section class="block branch" id="r8-section-5"><details open=""><summary aria-label="5. Challenges" data-title="Challenges" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Challenges</span></h2></header></summary><ul>
+<li dir="auto">Political diversity</li>
+<li dir="auto">Reactive capability</li>
+<li dir="auto">Unclear structures</li>
+<li dir="auto">Weak command and control, bad troop interop</li>
+<li dir="auto">Poor in house information and intel analysis</li>
+<li dir="auto">Bad information sharing &lt;- airwars</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r8-section-6"><summary aria-label="6. Organization" data-title="Organization" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Organization</span></h2></header></summary><ul>
-<li>The triple hatting of the deupty SRSG (RC/HC) is very difficult</li>
-<li>The Deputy SRSG political controls UNPOL</li>
+</details></section><section class="block branch" id="r8-section-6"><details open=""><summary aria-label="6. Organization" data-title="Organization" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Organization</span></h2></header></summary><ul>
+<li dir="auto">The triple hatting of the deupty SRSG (RC/HC) is very difficult</li>
+<li dir="auto">The Deputy SRSG political controls UNPOL</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r8-section-7"><summary aria-label="7. Timeline for Deployments" data-title="Timeline for Deployments" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Timeline for Deployments</span></h2></header></summary><ul>
-<li>very long lag between troops promised and troops delivered</li>
-<li>
-<p>transition period happens as the troops go up</p>
+</details></section><section class="block branch" id="r8-section-7"><details open=""><summary aria-label="7. Timeline for Deployments" data-title="Timeline for Deployments" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Timeline for Deployments</span></h2></header></summary><ul>
+<li dir="auto">very long lag between troops promised and troops delivered</li>
+<li dir="auto">
+<p dir="auto">transition period happens as the troops go up</p>
 <ul>
-<li>expansion of civilian protection mandate recieve increasing more scruinty</li>
+<li dir="auto">expansion of civilian protection mandate recieve increasing more scruinty</li>
 </ul>
 </li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">5</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/a0e3feac-8cbb-433a-bcbc-eff5823a2993/">Adamcyzk: Twenty years of protection of civilians at the UN Security Council</a></li><li><a class="link local" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/">Blocq: The Fog of UN Peacekeeping</a></li><li><a class="link local" href="/notes/7f21e0ff-7a07-47b2-b37c-75c2ad210fcb/">Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations</a></li><li><a class="link local" href="/notes/58141efd-7bba-460e-a0b6-42081576b5db/">IOM: If We Leave We Are Killed</a></li><li><a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/">UN and Global Governance</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/">Blocq: The Fog of UN Peacekeeping</a></li><li><a class="link local" href="/notes/7f21e0ff-7a07-47b2-b37c-75c2ad210fcb/">Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations</a></li><li><a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/">UN and Global Governance</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-6377293c-2556-4797-9a2b-fed088e549ba">
+        
+        <div class="fold-label"><a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/" dir="auto">UN and Global Governance</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in UN and Global Governance"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/#ref-2e747ab7-60c7-4efc-aa31-fd8ab58ddd00-1">
+              
+              <span class="locator">§ 4  un and global governance lecture 4 <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a0e3feac-8cbb-433a-bcbc-eff5823a2993/" dir="auto">Adamcyzk: Twenty years of protection of civilians at the UN Security Council</a></li><li><a class="link local" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/" dir="auto">Blocq: The Fog of UN Peacekeeping</a></li><li><a class="link local" href="/notes/7f21e0ff-7a07-47b2-b37c-75c2ad210fcb/" dir="auto">Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations</a></li><li><a class="link local" href="/notes/58141efd-7bba-460e-a0b6-42081576b5db/" dir="auto">IOM: If We Leave We Are Killed</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/" dir="auto">Blocq: The Fog of UN Peacekeeping</a></li><li><a class="link local" href="/notes/7f21e0ff-7a07-47b2-b37c-75c2ad210fcb/" dir="auto">Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations</a></li><li><a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/" dir="auto">UN and Global Governance</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r8-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-1" title="Regulatory Frameworks"><span class="taxon">1. </span>Regulatory Frameworks</a></li><li class="toc-depth-0" data-target="r8-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-2" title="PKO roles"><span class="taxon">2. </span>PKO roles</a></li><li class="toc-depth-0" data-target="r8-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-3" title="focus on civilian protection"><span class="taxon">3. </span>focus on civilian protection</a></li><li class="toc-depth-0" data-target="r8-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-4" title="Range of POC Activities"><span class="taxon">4. </span>Range of POC Activities</a></li><li class="toc-depth-0" data-target="r8-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-5" title="Challenges"><span class="taxon">5. </span>Challenges</a></li><li class="toc-depth-0" data-target="r8-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-6" title="Organization"><span class="taxon">6. </span>Organization</a></li><li class="toc-depth-0" data-target="r8-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-7" title="Timeline for Deployments"><span class="taxon">7. </span>Timeline for Deployments</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r8-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-1" title="Regulatory Frameworks"><span class="taxon">1. </span><bdi>Regulatory Frameworks</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-2" title="PKO roles"><span class="taxon">2. </span><bdi>PKO roles</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-3" title="focus on civilian protection"><span class="taxon">3. </span><bdi>focus on civilian protection</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-4" title="Range of POC Activities"><span class="taxon">4. </span><bdi>Range of POC Activities</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-5" title="Challenges"><span class="taxon">5. </span><bdi>Challenges</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-6" title="Organization"><span class="taxon">6. </span><bdi>Organization</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-7" title="Timeline for Deployments"><span class="taxon">7. </span><bdi>Timeline for Deployments</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      <a href="#filed">Filed here 4</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">4</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.a0e3feac-8cbb-433a-bcbc-eff5823a2993" class="link local" href="/notes/a0e3feac-8cbb-433a-bcbc-eff5823a2993/" dir="auto">Adamcyzk: Twenty years of protection of civilians at the UN Security Council</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.13dca783-fd1b-4c8a-9905-fe4daf8003a1" class="link local" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/" dir="auto">Blocq: The Fog of UN Peacekeeping</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.7f21e0ff-7a07-47b2-b37c-75c2ad210fcb" class="link local" href="/notes/7f21e0ff-7a07-47b2-b37c-75c2ad210fcb/" dir="auto">Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.58141efd-7bba-460e-a0b6-42081576b5db" class="link local" href="/notes/58141efd-7bba-460e-a0b6-42081576b5db/" dir="auto">IOM: If We Leave We Are Killed</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

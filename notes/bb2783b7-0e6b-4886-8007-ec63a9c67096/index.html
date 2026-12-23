@@ -1,18 +1,180 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>islamic jurisprudence · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>islamic jurisprudence · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">islamic jurisprudence</span> <a class="slug" href="/notes/bb2783b7-0e6b-4886-8007-ec63a9c67096/" title="BB2783B7-0E6B-4886-8007-EC63A9C67096" aria-label="Permanent link to islamic jurisprudence">[bb2783b7]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/cc0efb92-1661-4a5a-be0d-46fb07d94241/">jurisprudence</a>, <a class="link local" href="/notes/5e5e8287-6677-468a-8b62-7aa634a3e5cc/">islam</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="bb2783b7-0e6b-4886-8007-ec63a9c67096">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">islamic jurisprudence</span> <a class="slug" href="/notes/bb2783b7-0e6b-4886-8007-ec63a9c67096/" title="BB2783B7-0E6B-4886-8007-EC63A9C67096" aria-label="Permanent link to islamic jurisprudence">[bb2783b7]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/cc0efb92-1661-4a5a-be0d-46fb07d94241/" data-mention="cc0efb92-1661-4a5a-be0d-46fb07d94241" title="jurisprudence" dir="auto">jurisprudence</a> · <a class="link local" href="/notes/5e5e8287-6677-468a-8b62-7aa634a3e5cc/" data-mention="5e5e8287-6677-468a-8b62-7aa634a3e5cc" title="islam" dir="auto">islam</a></p>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">24</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/9a2b4f6e-5773-4054-97bf-d4bf3f2ddd75/">abu ubyad</a></li><li><a class="link local" href="/notes/8b3e233d-7371-4e24-98fb-a98a8e7fb165/">al-Fadl: What Type of Law is Islamic Law</a></li><li><a class="link local" href="/notes/96da0009-d506-4d5e-968d-c45655ee5136/">al-shafi&#39;i</a></li><li><a class="link local" href="/notes/9cc2547a-e0dc-4836-8cdc-dc0edb38454c/">analogy and cognition</a></li><li><a class="link local" href="/notes/b64f6f20-78e6-4db5-9e53-a83213036b76/">Azam - Sexual Violation in Islamic Law</a></li><li><a class="link local" href="/notes/35bcb864-e558-4db1-9c8e-39d0e9bbe664/">fiqh</a></li><li><a class="link local" href="/notes/9c5bd69c-a677-4efd-828e-50abc522626f/">hanafi</a></li><li><a class="link local" href="/notes/aa226dfb-a4d4-437d-ba93-c310004e63a1/">hanbali</a></li><li><a class="link local" href="/notes/c1d6fb27-f122-45df-84f2-6abdf4de1160/">ibn al-hajj</a></li><li><a class="link local" href="/notes/7bfb01f9-cd51-47de-835d-984afbaf5688/">islamic jurisprudence lecture 11</a></li><li><a class="link local" href="/notes/6a9a7657-8c57-48b4-a4bf-8eb5505ba590/">islamic jurisprudence lecture 12</a></li><li><a class="link local" href="/notes/a659c51b-9eb5-4503-977b-5dd7c15ae093/">islamic jurisprudence lecture 13</a></li><li><a class="link local" href="/notes/9d4c01b9-516d-4da5-a653-ca71d8931f2a/">islamic jurisprudence lecture 3</a></li><li><a class="link local" href="/notes/da75099b-1555-4306-8277-752ad62bbc1a/">islamic jurisprudence lecture 5</a></li><li><a class="link local" href="/notes/8c963d22-302e-4941-8cfb-541d4c1aca29/">islamic jurisprudence lecture 7</a></li><li><a class="link local" href="/notes/4257b83a-e89b-4d0d-9a5c-c178246debf2/">islamic jurisprudence lecture 8</a></li><li><a class="link local" href="/notes/40c1e4d1-b02f-4f6b-8a61-9f71cbb0baac/">ismaili</a></li><li><a class="link local" href="/notes/d6e63144-da56-4125-aafa-13ae3decf7f5/">ja&#39;fari</a></li><li><a class="link local" href="/notes/c94c4326-2553-46cb-8ec5-6215d3b04de8/">khums</a></li><li><a class="link local" href="/notes/3c2da493-3258-4ac6-a0fb-60e5508b3931/">ma&#39;ruf</a></li><li><a class="link local" href="/notes/2273137a-7246-4b89-a704-252afcef2dba/">maliki</a></li><li><a class="link local" href="/notes/a6cfa0b8-6a55-4487-8c98-002dc102147f/">Sloan-White: Corporate Islam</a></li><li><a class="link local" href="/notes/ea2016b5-99eb-4226-9445-f1a5c764335d/">waqf</a></li><li><a class="link local" href="/notes/7c7f574a-e99d-4b01-b2c3-1f2181b7144f/">zaydi</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/5e5e8287-6677-468a-8b62-7aa634a3e5cc/">islam</a></li><li><a class="link local" href="/notes/cc0efb92-1661-4a5a-be0d-46fb07d94241/">jurisprudence</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-9cc2547a-e0dc-4836-8cdc-dc0edb38454c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/9cc2547a-e0dc-4836-8cdc-dc0edb38454c/" dir="auto">analogy and cognition</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in analogy and cognition"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/9cc2547a-e0dc-4836-8cdc-dc0edb38454c/#ref-bb2783b7-0e6b-4886-8007-ec63a9c67096-1">
+              <span class="excerpt" dir="auto">analogy in <mark>islamic jurisprudence</mark>, and how islamic jurists always used analoghy</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Filed here <span class="relation-count">23</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/9a2b4f6e-5773-4054-97bf-d4bf3f2ddd75/" dir="auto">abu ubyad</a></li><li><a class="link local" href="/notes/8b3e233d-7371-4e24-98fb-a98a8e7fb165/" dir="auto">al-Fadl: What Type of Law is Islamic Law</a></li><li><a class="link local" href="/notes/96da0009-d506-4d5e-968d-c45655ee5136/" dir="auto">al-shafi&#39;i</a></li><li><a class="link local" href="/notes/b64f6f20-78e6-4db5-9e53-a83213036b76/" dir="auto">Azam - Sexual Violation in Islamic Law</a></li><li><a class="link local" href="/notes/35bcb864-e558-4db1-9c8e-39d0e9bbe664/" dir="auto">fiqh</a></li><li><a class="link local" href="/notes/9c5bd69c-a677-4efd-828e-50abc522626f/" dir="auto">hanafi</a></li><li><a class="link local" href="/notes/aa226dfb-a4d4-437d-ba93-c310004e63a1/" dir="auto">hanbali</a></li><li><a class="link local" href="/notes/c1d6fb27-f122-45df-84f2-6abdf4de1160/" dir="auto">ibn al-hajj</a></li><li><a class="link local" href="/notes/7bfb01f9-cd51-47de-835d-984afbaf5688/" dir="auto">islamic jurisprudence lecture 11</a></li><li><a class="link local" href="/notes/6a9a7657-8c57-48b4-a4bf-8eb5505ba590/" dir="auto">islamic jurisprudence lecture 12</a></li><li><a class="link local" href="/notes/a659c51b-9eb5-4503-977b-5dd7c15ae093/" dir="auto">islamic jurisprudence lecture 13</a></li><li><a class="link local" href="/notes/9d4c01b9-516d-4da5-a653-ca71d8931f2a/" dir="auto">islamic jurisprudence lecture 3</a></li><li><a class="link local" href="/notes/da75099b-1555-4306-8277-752ad62bbc1a/" dir="auto">islamic jurisprudence lecture 5</a></li><li><a class="link local" href="/notes/8c963d22-302e-4941-8cfb-541d4c1aca29/" dir="auto">islamic jurisprudence lecture 7</a></li><li><a class="link local" href="/notes/4257b83a-e89b-4d0d-9a5c-c178246debf2/" dir="auto">islamic jurisprudence lecture 8</a></li><li><a class="link local" href="/notes/40c1e4d1-b02f-4f6b-8a61-9f71cbb0baac/" dir="auto">ismaili</a></li><li><a class="link local" href="/notes/d6e63144-da56-4125-aafa-13ae3decf7f5/" dir="auto">ja&#39;fari</a></li><li><a class="link local" href="/notes/c94c4326-2553-46cb-8ec5-6215d3b04de8/" dir="auto">khums</a></li><li><a class="link local" href="/notes/3c2da493-3258-4ac6-a0fb-60e5508b3931/" dir="auto">ma&#39;ruf</a></li><li><a class="link local" href="/notes/2273137a-7246-4b89-a704-252afcef2dba/" dir="auto">maliki</a></li><li><a class="link local" href="/notes/a6cfa0b8-6a55-4487-8c98-002dc102147f/" dir="auto">Sloan-White: Corporate Islam</a></li><li><a class="link local" href="/notes/ea2016b5-99eb-4226-9445-f1a5c764335d/" dir="auto">waqf</a></li><li><a class="link local" href="/notes/7c7f574a-e99d-4b01-b2c3-1f2181b7144f/" dir="auto">zaydi</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/5e5e8287-6677-468a-8b62-7aa634a3e5cc/" dir="auto">islam</a></li><li><a class="link local" href="/notes/cc0efb92-1661-4a5a-be0d-46fb07d94241/" dir="auto">jurisprudence</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Topic index</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      <a href="#filed">Filed here 23</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-b296a87c-d41f-4992-9f1e-abf6896b69db">
+        <summary><bdi>books</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-b296a87c-d41f-4992-9f1e-abf6896b69db.b64f6f20-78e6-4db5-9e53-a83213036b76" class="link local" href="/notes/b64f6f20-78e6-4db5-9e53-a83213036b76/" dir="auto">Azam - Sexual Violation in Islamic Law</a></li>
+        
+          <li><a id="with-b296a87c-d41f-4992-9f1e-abf6896b69db.a6cfa0b8-6a55-4487-8c98-002dc102147f" class="link local" href="/notes/a6cfa0b8-6a55-4487-8c98-002dc102147f/" dir="auto">Sloan-White: Corporate Islam</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">All of <bdi>books</bdi> →</a>
+      </details>
+      
+      <details id="with-9d4c01b9-516d-4da5-a653-ca71d8931f2a">
+        <summary><bdi>islamic jurisprudence lecture 3</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-9d4c01b9-516d-4da5-a653-ca71d8931f2a.a6cfa0b8-6a55-4487-8c98-002dc102147f" class="link local" href="/notes/a6cfa0b8-6a55-4487-8c98-002dc102147f/" dir="auto">Sloan-White: Corporate Islam</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/9d4c01b9-516d-4da5-a653-ca71d8931f2a/">All of <bdi>islamic jurisprudence lecture 3</bdi> →</a>
+      </details>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.8b3e233d-7371-4e24-98fb-a98a8e7fb165" class="link local" href="/notes/8b3e233d-7371-4e24-98fb-a98a8e7fb165/" dir="auto">al-Fadl: What Type of Law is Islamic Law</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+      <details id="with-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb">
+        <summary><bdi>people</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb.9a2b4f6e-5773-4054-97bf-d4bf3f2ddd75" class="link local" href="/notes/9a2b4f6e-5773-4054-97bf-d4bf3f2ddd75/" dir="auto">abu ubyad</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/">All of <bdi>people</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

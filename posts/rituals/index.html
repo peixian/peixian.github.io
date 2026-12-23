@@ -1,21 +1,210 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>rituals · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>rituals · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">rituals</span> <a class="slug" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/" title="5EE8C2F7-9DC7-4E39-B0B4-8638F1755EB4" aria-label="Permanent link to rituals">[5ee8c2f7]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/">religion</a></p>
-<section class="block branch"><details open="" id="r2-section-1"><summary aria-label="1. Catholic Pilgrimage to bosnia" data-title="Catholic Pilgrimage to bosnia" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Catholic Pilgrimage to <a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">bosnia</a></span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://en.m.wikipedia.org/wiki/Medjugorje" title="https://en.m.wikipedia.org/wiki/Medjugorje">en.m.wikipedia.org/wiki/Medjugorje</a></li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">rituals</span> <a class="slug" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/" title="5EE8C2F7-9DC7-4E39-B0B4-8638F1755EB4" aria-label="Permanent link to rituals">[5ee8c2f7]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/" data-mention="4d07a7f6-aa30-415e-b718-b82e4151a482" title="religion" id="ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">religion</a></p>
+<section class="block branch" id="r2-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Catholic Pilgrimage to <a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/" data-mention="4a892609-eef5-441d-92cd-0330210d954f" title="bosnia" id="ref-4a892609-eef5-441d-92cd-0330210d954f-1">bosnia</a></span></h2></header><details open=""><summary aria-label="1. Catholic Pilgrimage to bosnia" data-title="Catholic Pilgrimage to bosnia" data-number="1"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://en.m.wikipedia.org/wiki/Medjugorje" title="https://en.m.wikipedia.org/wiki/Medjugorje">en.m.wikipedia.org/wiki/Medjugorje</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">5</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/">Duara - The Crisis of Global Modernity</a></li><li><a class="link local" href="/notes/ffcfd06b-a9ed-4168-afaa-55275621f6d1/">Gauvain - Salafi Ritual Purity: In the Presence of God</a></li><li><a class="link local" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/">pilgrimage sites</a></li><li><a class="link local" href="/notes/4f61840d-e492-4e4e-80e0-cd599cb255cc/">Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku</a></li><li><a class="link local" href="/notes/ff3a13c5-f025-4b0d-90df-009606c91fd4/">ta&#39;ziyeh</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">bosnia</a></li><li><a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/">religion</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">5</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-bf9ce2a0-7f15-4176-8cd7-605dacb9188b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/" dir="auto">Duara - The Crisis of Global Modernity</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Duara - The Crisis of Global Modernity"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/#ref-5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4-1">
+              <span class="excerpt" dir="auto">Chinese communist literature now mentions how new <mark>rituals</mark> were created that were necessary for the formation of revolutionary citizens. &#34;Writers…</span>
+              <span class="locator">§ 1.1  china <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-ffcfd06b-a9ed-4168-afaa-55275621f6d1">
+        
+        <div class="fold-label"><a class="link local" href="/notes/ffcfd06b-a9ed-4168-afaa-55275621f6d1/" dir="auto">Gauvain - Salafi Ritual Purity: In the Presence of God</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Gauvain - Salafi Ritual Purity: In the Presence of God"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/ffcfd06b-a9ed-4168-afaa-55275621f6d1/#ref-5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4-1">
+              <span class="excerpt" dir="auto">books, <mark>rituals</mark>, islam</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-e208ca17-d191-4862-8621-15ce809d9119">
+        
+        <div class="fold-label"><a class="link local" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/" dir="auto">pilgrimage sites</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in pilgrimage sites"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/#ref-5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4-1">
+              <span class="excerpt" dir="auto">religion, <mark>rituals</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-4f61840d-e492-4e4e-80e0-cd599cb255cc">
+        
+        <div class="fold-label"><a class="link local" href="/notes/4f61840d-e492-4e4e-80e0-cd599cb255cc/" dir="auto">Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/4f61840d-e492-4e4e-80e0-cd599cb255cc/#ref-5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4-1">
+              <span class="excerpt" dir="auto"><mark>rituals</mark>, japan</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-ff3a13c5-f025-4b0d-90df-009606c91fd4">
+        
+        <div class="fold-label"><a class="link local" href="/notes/ff3a13c5-f025-4b0d-90df-009606c91fd4/" dir="auto">ta&#39;ziyeh</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in ta&#39;ziyeh"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/ff3a13c5-f025-4b0d-90df-009606c91fd4/#ref-5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4-1">
+              <span class="excerpt" dir="auto">shia, <mark>rituals</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/" dir="auto">bosnia</a></li><li><a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/" dir="auto">religion</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Catholic Pilgrimage to bosnia"><span class="taxon">1. </span>Catholic Pilgrimage to bosnia</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Catholic Pilgrimage to bosnia"><span class="taxon">1. </span><bdi>Catholic Pilgrimage to bosnia</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 5</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

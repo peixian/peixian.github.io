@@ -1,47 +1,251 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>rust · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>rust · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">rust</span> <a class="slug" href="/notes/91b1f808-c83b-4877-a9b6-22aaa464a2ec/" title="91B1F808-C83B-4877-A9B6-22AAA464A2EC" aria-label="Permanent link to rust">[91b1f808]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="91b1f808-c83b-4877-a9b6-22aaa464a2ec">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">rust</span> <a class="slug" href="/notes/91b1f808-c83b-4877-a9b6-22aaa464a2ec/" title="91B1F808-C83B-4877-A9B6-22AAA464A2EC" aria-label="Permanent link to rust">[91b1f808]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://rust-analyzer.github.io/blog/2020/04/20/first-release.html" title="https://rust-analyzer.github.io/blog/2020/04/20/first-release.html">rust-analyzer.github.io/blog/2020/04/20/first-release.html</a></li>
-<li><a class="link external bare-url" href="https://rust-unofficial.github.io/too-many-lists/" title="https://rust-unofficial.github.io/too-many-lists/">rust-unofficial.github.io/too-many-lists/</a></li>
-<li><a class="link external bare-url" href="https://leetcode.com/problemset/all/" title="https://leetcode.com/problemset/all/">leetcode.com/problemset/all/</a></li>
-<li><a class="link external bare-url" href="https://towardsdatascience.com/you-want-to-learn-rust-but-you-dont-know-where-to-start-fc826402d5ba" title="https://towardsdatascience.com/you-want-to-learn-rust-but-you-dont-know-where-to-start-fc826402d5ba">towardsdatascience.com/you-want-to-learn-rust-but-you-dont-know-where-to-start-fc826402d5ba</a></li>
-<li><a class="link external bare-url" href="https://doc.rust-lang.org/book/ch19-06-macros.html" title="https://doc.rust-lang.org/book/ch19-06-macros.html">doc.rust-lang.org/book/ch19-06-macros.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://rust-analyzer.github.io/blog/2020/04/20/first-release.html" title="https://rust-analyzer.github.io/blog/2020/04/20/first-release.html">rust-analyzer.github.io/blog/2020/04/20/first-release.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://rust-unofficial.github.io/too-many-lists/" title="https://rust-unofficial.github.io/too-many-lists/">rust-unofficial.github.io/too-many-lists/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://leetcode.com/problemset/all/" title="https://leetcode.com/problemset/all/">leetcode.com/problemset/all/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://towardsdatascience.com/you-want-to-learn-rust-but-you-dont-know-where-to-start-fc826402d5ba" title="https://towardsdatascience.com/you-want-to-learn-rust-but-you-dont-know-where-to-start-fc826402d5ba">towardsdatascience.com/you-want-to-learn-rust-but-you-dont-know-where-to-start-fc826402d5ba</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://doc.rust-lang.org/book/ch19-06-macros.html" title="https://doc.rust-lang.org/book/ch19-06-macros.html">doc.rust-lang.org/book/ch19-06-macros.html</a></li>
 </ul>
-<section class="block branch"><details open="" id="r6-section-1"><summary aria-label="1. tools" data-title="tools" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">tools</span></h2></header></summary><ul>
-<li>serde: <a class="link external bare-url" href="https://serde.rs/" title="https://serde.rs/">serde.rs/</a></li>
+<section class="block branch" id="r6-section-1"><details open=""><summary aria-label="1. tools" data-title="tools" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">tools</span></h2></header></summary><ul>
+<li dir="auto">serde: <a class="link external bare-url" href="https://serde.rs/" title="https://serde.rs/">serde.rs/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-2"><summary aria-label="2. Learning Rust" data-title="Learning Rust" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Learning Rust</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://news.ycombinator.com/item?id=12477211" title="https://news.ycombinator.com/item?id=12477211">news.ycombinator.com/item?id=12477211</a></li>
-<li><a class="link external bare-url" href="https://news.ycombinator.com/item?id=19077354" title="https://news.ycombinator.com/item?id=19077354">news.ycombinator.com/item?id=19077354</a></li>
-<li><a class="link external bare-url" href="https://news.ycombinator.com/item?id=19698598" title="https://news.ycombinator.com/item?id=19698598">news.ycombinator.com/item?id=19698598</a></li>
+</details></section><section class="block branch" id="r6-section-2"><details open=""><summary aria-label="2. Learning Rust" data-title="Learning Rust" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Learning Rust</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://news.ycombinator.com/item?id=12477211" title="https://news.ycombinator.com/item?id=12477211">news.ycombinator.com/item?id=12477211</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://news.ycombinator.com/item?id=19077354" title="https://news.ycombinator.com/item?id=19077354">news.ycombinator.com/item?id=19077354</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://news.ycombinator.com/item?id=19698598" title="https://news.ycombinator.com/item?id=19698598">news.ycombinator.com/item?id=19698598</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-3"><summary aria-label="3. Racer (auto-complete for rust in emacs)" data-title="Racer (auto-complete for rust in emacs)" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Racer (auto-complete for rust in emacs)</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/racer-rust/racer" title="https://github.com/racer-rust/racer">github.com/racer-rust/racer</a></li>
-<li>
-<p>As of Dec 19th, 2021, you need <code>nightly-2021-06-07</code>:</p>
+</details></section><section class="block branch" id="r6-section-3"><details open=""><summary aria-label="3. Racer (auto-complete for rust in emacs)" data-title="Racer (auto-complete for rust in emacs)" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Racer (auto-complete for rust in emacs)</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/racer-rust/racer" title="https://github.com/racer-rust/racer">github.com/racer-rust/racer</a></li>
+<li dir="auto">
+<p dir="auto">As of Dec 19th, 2021, you need <code>nightly-2021-06-07</code>:</p>
 <ul>
-<li><a class="link external bare-url" href="https://github.com/kurtlawrence/papyrus/issues/106" title="https://github.com/kurtlawrence/papyrus/issues/106">github.com/kurtlawrence/papyrus/issues/106</a></li>
-<li><a class="link external bare-url" href="https://github.com/racer-rust/racer/issues/1069" title="https://github.com/racer-rust/racer/issues/1069">github.com/racer-rust/racer/issues/1069</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/kurtlawrence/papyrus/issues/106" title="https://github.com/kurtlawrence/papyrus/issues/106">github.com/kurtlawrence/papyrus/issues/106</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/racer-rust/racer/issues/1069" title="https://github.com/racer-rust/racer/issues/1069">github.com/racer-rust/racer/issues/1069</a></li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-4"><summary aria-label="4. Lunatic" data-title="Lunatic" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Lunatic</span> <a class="slug" href="/notes/3bd6bee5-2b72-4739-add0-4e535f5d5cf7/" title="3BD6BEE5-2B72-4739-ADD0-4E535F5D5CF7" aria-label="Open this section on its own">[3bd6bee5]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/lunatic-solutions/lunatic" title="https://github.com/lunatic-solutions/lunatic">github.com/lunatic-solutions/lunatic</a></li>
-<li><a class="link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/">erlang</a> inspired rust substrate for <a class="link local" href="/notes/50f23c3b-b6ac-4724-be38-195471666683/">wasm</a></li>
+</details></section><section class="block branch" id="r6-section-4"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Lunatic</span> <a class="slug" href="/notes/3bd6bee5-2b72-4739-add0-4e535f5d5cf7/" title="3BD6BEE5-2B72-4739-ADD0-4E535F5D5CF7" aria-label="Open this section on its own">[3bd6bee5]</a></h2></header><details open="" data-context="/notes/3bd6bee5-2b72-4739-add0-4e535f5d5cf7/"><summary aria-label="4. Lunatic" data-title="Lunatic" data-number="4"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/lunatic-solutions/lunatic" title="https://github.com/lunatic-solutions/lunatic">github.com/lunatic-solutions/lunatic</a></li>
+<li dir="auto"><a class="link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/">erlang</a> inspired rust substrate for <a class="link local" href="/notes/50f23c3b-b6ac-4724-be38-195471666683/">wasm</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-5"><summary aria-label="5. Performance on Linux: https://justperf.dev/" data-title="Performance on Linux: https://justperf.dev/" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Performance on Linux: <a class="link external bare-url" href="https://justperf.dev/" title="https://justperf.dev/">justperf.dev/</a></span></h2></header></summary></details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">5</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/">erlang</a></li><li><a class="link local" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/">generative art</a></li><li><a class="link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/">open source commercialization</a></li><li><a class="link local" href="/notes/c983489e-a65a-4769-a0b7-998e4882586c/">rust guis</a></li><li><a class="link local" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/">Torchscript</a> <span class="index-context">in pytorch</span></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+</details></section><section class="block branch" id="r6-section-5"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Performance on Linux: <a class="link external bare-url" href="https://justperf.dev/" title="https://justperf.dev/">justperf.dev/</a></span></h2></header><details open=""><summary aria-label="5. Performance on Linux: https://justperf.dev/" data-title="Performance on Linux: https://justperf.dev/" data-number="5"></summary></details></section></div></section>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">4</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-cf577679-1813-4797-9a8c-4a20601b8f2f">
+        
+        <div class="fold-label"><a class="link local" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/" dir="auto">erlang</a> <span class="relation-count">2 mentions</span></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in erlang"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">
+              <span class="excerpt" dir="auto"><mark>rust</mark> bridge for erlang</span>
+              <span class="locator">§ 4  Rustler <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/cf577679-1813-4797-9a8c-4a20601b8f2f/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-2">
+              
+              <span class="locator">§ 12  rust Killing Senders by Sending Back Unexpected Responses <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-3503c025-162b-42e4-86a5-726ef5dd4388">
+        
+        <div class="fold-label"><a class="link local" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/" dir="auto">generative art</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in generative art"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">
+              <span class="excerpt" dir="auto">paytonturnage.gitbook.io/valora/gallery - <mark>rust</mark> based art</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-30615763-eb93-4016-bbd3-d2e0747e1970">
+        
+        <div class="fold-label"><a class="link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/" dir="auto">open source commercialization</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in open source commercialization"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">
+              <span class="excerpt" dir="auto">are the non-profit foundations (such as <mark>rust</mark>) the only way to go?</span>
+              <span class="locator">§ 1  https://kristoff.it/blog/the-open-source-game/ <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-608b68f7-dc64-4e88-af21-7962354e9758">
+        
+        <div class="fold-label"><a class="link local" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/" dir="auto">Torchscript</a> <span class="index-context">in <bdi>pytorch</bdi></span></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Torchscript"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/608b68f7-dc64-4e88-af21-7962354e9758/#ref-91b1f808-c83b-4877-a9b6-22aaa464a2ec-1">
+              
+              <span class="locator">§ 1  rust torchscript <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/c983489e-a65a-4769-a0b7-998e4882586c/" dir="auto">rust guis</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="tools"><span class="taxon">1. </span>tools</a></li><li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="Learning Rust"><span class="taxon">2. </span>Learning Rust</a></li><li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="Racer (auto-complete for rust in emacs)"><span class="taxon">3. </span>Racer (auto-complete for rust in emacs)</a></li><li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="Lunatic"><span class="taxon">4. </span>Lunatic</a></li><li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Performance on Linux: https://justperf.dev/"><span class="taxon">5. </span>Performance on Linux: https://justperf.dev/</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="tools"><span class="taxon">1. </span><bdi>tools</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="Learning Rust"><span class="taxon">2. </span><bdi>Learning Rust</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="Racer (auto-complete for rust in emacs)"><span class="taxon">3. </span><bdi>Racer (auto-complete for rust in emacs)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="Lunatic"><span class="taxon">4. </span><bdi>Lunatic</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Performance on Linux: https://justperf.dev/"><span class="taxon">5. </span><bdi>Performance on Linux: https://justperf.dev/</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 4</a>
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-46ae072b-7a5e-4a2d-92b9-896284d37c81">
+        <summary><bdi>gui</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-46ae072b-7a5e-4a2d-92b9-896284d37c81.c983489e-a65a-4769-a0b7-998e4882586c" class="link local" href="/notes/c983489e-a65a-4769-a0b7-998e4882586c/" dir="auto">rust guis</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/46ae072b-7a5e-4a2d-92b9-896284d37c81/">All of <bdi>gui</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

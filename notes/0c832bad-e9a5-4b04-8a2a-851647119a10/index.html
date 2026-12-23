@@ -1,65 +1,1018 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>computers · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>computers · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">computers</span> <a class="slug" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" title="0C832BAD-E9A5-4B04-8A2A-851647119A10" aria-label="Permanent link to computers">[0c832bad]</a></h1></header>
-<div id="note"><p><a class="link external bare-url" href="https://wiki.c2.com/?SufficientlySmartCompiler" title="https://wiki.c2.com/?SufficientlySmartCompiler">wiki.c2.com/?SufficientlySmartCompiler</a></p>
-<p>
-Tags: <a class="link local" href="/notes/173c5c8b-9d57-432d-9896-41db95a56ea7/">root</a></p>
-<section class="block branch"><details open="" id="r15-section-1"><summary aria-label="1. grad school professors" data-title="grad school professors" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title"><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">grad school</a> professors</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://software.imdea.org/~gotsman/" title="https://software.imdea.org/~gotsman/">software.imdea.org/~gotsman/</a></li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="0c832bad-e9a5-4b04-8a2a-851647119a10">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">computers</span> <a class="slug" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" title="0C832BAD-E9A5-4B04-8A2A-851647119A10" aria-label="Permanent link to computers">[0c832bad]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto"><a class="link external bare-url" href="https://wiki.c2.com/?SufficientlySmartCompiler" title="https://wiki.c2.com/?SufficientlySmartCompiler">wiki.c2.com/?SufficientlySmartCompiler</a></p>
+<p class="topics" dir="auto"><a href="/#backlink-0c832bad-e9a5-4b04-8a2a-851647119a10" class="link local start-return">‹ Starting points</a></p>
+<section class="block branch" id="r15-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title"><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/" data-mention="08700b30-6476-438a-a1cb-8452db3dea4f" title="grad school" id="ref-08700b30-6476-438a-a1cb-8452db3dea4f-1">grad school</a> professors</span></h2></header><details open=""><summary aria-label="1. grad school professors" data-title="grad school professors" data-number="1"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://software.imdea.org/~gotsman/" title="https://software.imdea.org/~gotsman/">software.imdea.org/~gotsman/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-2"><summary aria-label="2. Firmware" data-title="Firmware" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Firmware</span> <a class="slug" href="/notes/f2c19fe9-dabc-4e9a-aa91-4f27c5758317/" title="F2C19FE9-DABC-4E9A-AA91-4F27C5758317" aria-label="Open this section on its own">[f2c19fe9]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://osfc.io/archive-" title="https://osfc.io/archive-">osfc.io/archive-</a> open source firmware conference</li>
+</details></section><section class="block branch" id="r15-section-2"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Firmware</span> <a class="slug" href="/notes/f2c19fe9-dabc-4e9a-aa91-4f27c5758317/" title="F2C19FE9-DABC-4E9A-AA91-4F27C5758317" aria-label="Open this section on its own">[f2c19fe9]</a></h2></header><details open="" data-context="/notes/f2c19fe9-dabc-4e9a-aa91-4f27c5758317/"><summary aria-label="2. Firmware" data-title="Firmware" data-number="2"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://osfc.io/archive-" title="https://osfc.io/archive-">osfc.io/archive-</a> open source firmware conference</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-3"><summary aria-label="3. Laptop Manufacturers" data-title="Laptop Manufacturers" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Laptop Manufacturers</span></h2></header></summary><ul>
-<li>Clevo - company that manufactures white label laptops</li>
+</details></section><section class="block branch" id="r15-section-3"><details open=""><summary aria-label="3. Laptop Manufacturers" data-title="Laptop Manufacturers" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Laptop Manufacturers</span></h2></header></summary><ul>
+<li dir="auto">Clevo - company that manufactures white label laptops</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-4"><summary aria-label="4. History" data-title="History" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">History</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://mitpress.mit.edu/books/john-von-neumann-and-origins-modern-computing" title="https://mitpress.mit.edu/books/john-von-neumann-and-origins-modern-computing">mitpress.mit.edu/books/john-von-neumann-and-origins-modern-computing</a></li>
+</details></section><section class="block branch" id="r15-section-4"><details open=""><summary aria-label="4. History" data-title="History" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">History</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://mitpress.mit.edu/books/john-von-neumann-and-origins-modern-computing" title="https://mitpress.mit.edu/books/john-von-neumann-and-origins-modern-computing">mitpress.mit.edu/books/john-von-neumann-and-origins-modern-computing</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-5"><summary aria-label="5. Devlogs" data-title="Devlogs" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Devlogs</span> <a class="slug" href="/notes/5a99d9df-27d5-474a-8ca7-7acd3abf8566/" title="5A99D9DF-27D5-474A-8CA7-7ACD3ABF8566" aria-label="Open this section on its own">[5a99d9df]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://forums.tigsource.com/index.php?board=27.0" title="https://forums.tigsource.com/index.php?board=27.0">forums.tigsource.com/index.php?board=27.0</a></li>
+</details></section><section class="block branch" id="r15-section-5"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Devlogs</span> <a class="slug" href="/notes/5a99d9df-27d5-474a-8ca7-7acd3abf8566/" title="5A99D9DF-27D5-474A-8CA7-7ACD3ABF8566" aria-label="Open this section on its own">[5a99d9df]</a></h2></header><details open="" data-context="/notes/5a99d9df-27d5-474a-8ca7-7acd3abf8566/"><summary aria-label="5. Devlogs" data-title="Devlogs" data-number="5"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://forums.tigsource.com/index.php?board=27.0" title="https://forums.tigsource.com/index.php?board=27.0">forums.tigsource.com/index.php?board=27.0</a></li>
 </ul>
-<section class="block branch"><details open="" id="r15-section-6"><summary aria-label="5.1. Lucas Pope Devlogs" data-title="Lucas Pope Devlogs" data-number="5.1"><header><h3 class="tree-heading"><span class="taxon">5.1. </span><span class="section-title">Lucas Pope Devlogs</span></h3></header></summary><ul>
-<li><a class="link external bare-url" href="https://forums.tigsource.com/index.php?topic=40832.720" title="https://forums.tigsource.com/index.php?topic=40832.720">forums.tigsource.com/index.php?topic=40832.720</a></li>
-<li><a class="link external bare-url" href="https://forums.tigsource.com/index.php?topic=29750.700" title="https://forums.tigsource.com/index.php?topic=29750.700">forums.tigsource.com/index.php?topic=29750.700</a></li>
-<li><a class="link external bare-url" href="https://dukope.itch.io/mars-after-midnight/devlog/261758/mars-after-midnight" title="https://dukope.itch.io/mars-after-midnight/devlog/261758/mars-after-midnight">dukope.itch.io/mars-after-midnight/devlog/261758/mars-after-midnight</a></li>
+<section class="block branch" id="r15-section-6"><details open=""><summary aria-label="5.1. Lucas Pope Devlogs" data-title="Lucas Pope Devlogs" data-number="5.1"><header><h3 class="tree-heading"><span class="taxon">5.1. </span><span class="section-title">Lucas Pope Devlogs</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://forums.tigsource.com/index.php?topic=40832.720" title="https://forums.tigsource.com/index.php?topic=40832.720">forums.tigsource.com/index.php?topic=40832.720</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://forums.tigsource.com/index.php?topic=29750.700" title="https://forums.tigsource.com/index.php?topic=29750.700">forums.tigsource.com/index.php?topic=29750.700</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://dukope.itch.io/mars-after-midnight/devlog/261758/mars-after-midnight" title="https://dukope.itch.io/mars-after-midnight/devlog/261758/mars-after-midnight">dukope.itch.io/mars-after-midnight/devlog/261758/mars-after-midnight</a></li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r15-section-7"><summary aria-label="6. Non-von Neumann Architectures (books)" data-title="Non-von Neumann Architectures (books)" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Non-von Neumann Architectures (<a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a>)</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.goodreads.com/book/show/6033620-the-architecture-of-symbolic-computers" title="https://www.goodreads.com/book/show/6033620-the-architecture-of-symbolic-computers">www.goodreads.com/book/show/6033620-the-architecture-of-symbolic-computers</a></li>
-<li><a class="link external bare-url" href="https://users.ece.cmu.edu/~koopman/stack_computers/index.html" title="https://users.ece.cmu.edu/~koopman/stack_computers/index.html">users.ece.cmu.edu/~koopman/stack_computers/index.html</a></li>
+</details></section></details></section><section class="block branch" id="r15-section-7"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Non-von Neumann Architectures (<a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" id="ref-b296a87c-d41f-4992-9f1e-abf6896b69db-1">books</a>)</span></h2></header><details open=""><summary aria-label="6. Non-von Neumann Architectures (books)" data-title="Non-von Neumann Architectures (books)" data-number="6"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.goodreads.com/book/show/6033620-the-architecture-of-symbolic-computers" title="https://www.goodreads.com/book/show/6033620-the-architecture-of-symbolic-computers">www.goodreads.com/book/show/6033620-the-architecture-of-symbolic-computers</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://users.ece.cmu.edu/~koopman/stack_computers/index.html" title="https://users.ece.cmu.edu/~koopman/stack_computers/index.html">users.ece.cmu.edu/~koopman/stack_computers/index.html</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-8"><summary aria-label="7. talks" data-title="talks" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title"><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/">talks</a></span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.youtube.com/c/OpencomputeOrg/videos" title="https://www.youtube.com/c/OpencomputeOrg/videos">www.youtube.com/c/OpencomputeOrg/videos</a></li>
+</details></section><section class="block branch" id="r15-section-8"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title"><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" data-mention="f6bb188d-ba42-48aa-958e-21ce91dc147c" title="talks" id="ref-f6bb188d-ba42-48aa-958e-21ce91dc147c-1">talks</a></span></h2></header><details open=""><summary aria-label="7. talks" data-title="talks" data-number="7"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/c/OpencomputeOrg/videos" title="https://www.youtube.com/c/OpencomputeOrg/videos">www.youtube.com/c/OpencomputeOrg/videos</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-9"><summary aria-label="8. Infrastructures" data-title="Infrastructures" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Infrastructures</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://clui.org" title="https://clui.org">clui.org</a></li>
+</details></section><section class="block branch" id="r15-section-9"><details open=""><summary aria-label="8. Infrastructures" data-title="Infrastructures" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Infrastructures</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://clui.org" title="https://clui.org">clui.org</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-10"><summary aria-label="9. Hetzner Server Auctions" data-title="Hetzner Server Auctions" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Hetzner Server Auctions</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.hetzner.com/sb" title="https://www.hetzner.com/sb">www.hetzner.com/sb</a></li>
+</details></section><section class="block branch" id="r15-section-10"><details open=""><summary aria-label="9. Hetzner Server Auctions" data-title="Hetzner Server Auctions" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Hetzner Server Auctions</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.hetzner.com/sb" title="https://www.hetzner.com/sb">www.hetzner.com/sb</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-11"><summary aria-label="10. Books" data-title="Books" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Books</span></h2></header></summary><ul>
-<li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a> about quirky computers - <a class="link external bare-url" href="https://github.com/fogus/thunks/blob/main/reading/quirkeys.org" title="https://github.com/fogus/thunks/blob/main/reading/quirkeys.org">github.com/fogus/thunks/blob/main/reading/quirkeys.org</a></li>
-<li><a class="link external bare-url" href="https://www.mckusick.com/books.html" title="https://www.mckusick.com/books.html">www.mckusick.com/books.html</a></li>
+</details></section><section class="block branch" id="r15-section-11"><details open=""><summary aria-label="10. Books" data-title="Books" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Books</span></h2></header></summary><ul>
+<li dir="auto"><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" id="ref-b296a87c-d41f-4992-9f1e-abf6896b69db-2">books</a> about quirky computers - <a class="link external bare-url" href="https://github.com/fogus/thunks/blob/main/reading/quirkeys.org" title="https://github.com/fogus/thunks/blob/main/reading/quirkeys.org">github.com/fogus/thunks/blob/main/reading/quirkeys.org</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.mckusick.com/books.html" title="https://www.mckusick.com/books.html">www.mckusick.com/books.html</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-12"><summary aria-label="11. Mozilla" data-title="Mozilla" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">Mozilla</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/mozilla-services/syncstorage-rs/" title="https://github.com/mozilla-services/syncstorage-rs/">github.com/mozilla-services/syncstorage-rs/</a></li>
+</details></section><section class="block branch" id="r15-section-12"><details open=""><summary aria-label="11. Mozilla" data-title="Mozilla" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">Mozilla</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/mozilla-services/syncstorage-rs/" title="https://github.com/mozilla-services/syncstorage-rs/">github.com/mozilla-services/syncstorage-rs/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-13"><summary aria-label="12. Old terms" data-title="Old terms" data-number="12"><header><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Old terms</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Bastard_Operator_From_Hell" title="https://en.wikipedia.org/wiki/Bastard_Operator_From_Hell">en.wikipedia.org/wiki/Bastard_Operator_From_Hell</a></li>
+</details></section><section class="block branch" id="r15-section-13"><details open=""><summary aria-label="12. Old terms" data-title="Old terms" data-number="12"><header><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Old terms</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Bastard_Operator_From_Hell" title="https://en.wikipedia.org/wiki/Bastard_Operator_From_Hell">en.wikipedia.org/wiki/Bastard_Operator_From_Hell</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-14"><summary aria-label="13. Microservers" data-title="Microservers" data-number="13"><header><h2 class="tree-heading"><span class="taxon">13. </span><span class="section-title">Microservers</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://codeberg.org/actinomy/server-charms-workshop.git" title="https://codeberg.org/actinomy/server-charms-workshop.git">codeberg.org/actinomy/server-charms-workshop.git</a></li>
+</details></section><section class="block branch" id="r15-section-14"><details open=""><summary aria-label="13. Microservers" data-title="Microservers" data-number="13"><header><h2 class="tree-heading"><span class="taxon">13. </span><span class="section-title">Microservers</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://codeberg.org/actinomy/server-charms-workshop.git" title="https://codeberg.org/actinomy/server-charms-workshop.git">codeberg.org/actinomy/server-charms-workshop.git</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">194</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/641cd6c8-c20b-4648-b90e-22051c2704b0/">airbus 350 servers</a></li><li><a class="link local" href="/notes/2c626284-f74c-4110-83a7-ae07b6d0a451/">algorithms</a></li><li><a class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/">andrei kolmogorov</a></li><li><a class="link local" href="/notes/208ac046-90bf-4a74-9098-b04da08090c1/">assembly</a></li><li><a class="link local" href="/notes/452a6e27-9ba3-4fb1-9762-888e8bf05509/">audio detection</a></li><li><a class="link local" href="/notes/faeeed28-81ea-4209-b4dd-c56e9bd1673b/">awk</a></li><li><a class="link local" href="/notes/acee024c-7129-4b3c-b1bb-05514aedad22/">bash</a></li><li><a class="link local" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/">big data processing</a></li><li><a class="link local" href="/notes/9dbb8583-2a18-4c72-b750-4bfa5148032a/">blockchain</a></li><li><a class="link local" href="/notes/a2422d3e-5cc1-4879-85f1-e5492022caaa/">blogging platforms</a></li><li><a class="link local" href="/notes/71ffb3e8-2943-4136-b3cc-3e5b4f6de6d0/">blogs</a></li><li><a class="link local" href="/notes/ae74606a-c614-492a-b57f-a922d4507115/">build systems</a></li><li><a class="link local" href="/notes/bb4856ed-51b5-451f-88e8-014bc5f1cf39/">Bunz: School Will Never End: On Infantilization in Digital Environments</a></li><li><a class="link local" href="/notes/4b2a30a1-257d-43f3-9973-cda7502219e3/">bytecode</a></li><li><a class="link local" href="/notes/b188fe0e-140c-44c3-9280-490e2202cc17/">c/cpp shared resources</a></li><li><a class="link local" href="/notes/a4ebd239-45cc-4915-aab3-704f534e1141/">cache</a></li><li><a class="link local" href="/notes/fa7fc7ef-e2a8-4666-a9a0-2c48e0e1bdc1/">Card and DiNardo: Skill-Biased Technological Change and Rising Wage Inequality</a></li><li><a class="link local" href="/notes/cb6e08cc-beb9-4d02-9ca3-0b290e8ebe39/">cellular networks</a></li><li><a class="link local" href="/notes/d66f26e9-44aa-4706-ba51-68c8f6bc2908/">chips</a></li><li><a class="link local" href="/notes/8bf52c40-8f51-421c-8175-4cd1872983db/">chomsky grammar</a></li><li><a class="link local" href="/notes/b425f98e-6434-436a-a3d8-64104c12c24c/">claude code</a></li><li><a class="link local" href="/notes/7fcda347-c418-4a17-833c-723959c1b74f/">cli&#39;s</a></li><li><a class="link local" href="/notes/56477ac5-ec16-4502-b30f-7c0d37c13f64/">cloud</a></li><li><a class="link local" href="/notes/6b55e235-0f36-421a-88b8-92499b3255ff/">coding tools</a></li><li><a class="link local" href="/notes/e891f4c2-de95-4dba-ae5d-3286cf298435/">collusion rings</a></li><li><a class="link local" href="/notes/5b3fa555-7c9b-47b1-a463-983a682072fc/">compilers</a></li><li><a class="link local" href="/notes/2c8f05c3-2c98-4041-ba8f-f2919c7a6322/">complexity</a></li><li><a class="link local" href="/notes/7cebb199-2549-4fab-a527-9698e39a354a/">computer graphics</a></li><li><a class="link local" href="/notes/d48677b6-fb4e-4640-b7f9-af7b4ff90fa4/">computer science testability</a></li><li><a class="link local" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/">configuration langauges</a></li><li><a class="link local" href="/notes/18b93019-0f53-439d-a366-10d353be5a68/">control theory</a></li><li><a class="link local" href="/notes/a0c1eb6c-89b5-449e-9198-85c25815f159/">cpu</a></li><li><a class="link local" href="/notes/78ec6b84-928b-418d-9794-ef8221d8f71f/">cron</a></li><li><a class="link local" href="/notes/98976f6b-9e67-4331-8141-20d7136b5476/">crypto (for cryptography)</a></li><li><a class="link local" href="/notes/7beb5773-038f-4e16-9a97-7c5794403824/">data structures</a></li><li><a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/">Databases</a></li><li><a class="link local" href="/notes/7b0ddaa2-902c-44fb-99f6-f42222765b47/">date parsing</a></li><li><a class="link local" href="/notes/e7375d66-02db-4ec4-8891-bae0266d864e/">debuggers</a></li><li><a class="link local" href="/notes/09fffc39-ac44-4340-aed0-6886f4bd26cd/">dennard scaling</a></li><li><a class="link local" href="/notes/1dad3a38-1a1d-4337-91d0-62a89fb4e4fb/">displays</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">distributed systems</a></li><li><a class="link local" href="/notes/785ce7ef-2b5e-4324-8a50-6eb4834e95cf/">dma</a></li><li><a class="link local" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/">docker/containers</a></li><li><a class="link local" href="/notes/8324feae-a168-44fc-98af-a3652d947c37/">Domain Fronting in Signal Article</a></li><li><a class="link local" href="/notes/3df7694a-782a-4801-87dd-82d55e95f1ca/">double buffering</a></li><li><a class="link local" href="/notes/9a89319d-ec58-4836-a436-6bb0cf0270c8/">ebooks</a></li><li><a class="link local" href="/notes/13c09225-acc2-4a6d-903f-2c6359030c13/">eink</a></li><li><a class="link local" href="/notes/d669100c-6203-4458-a8f0-8a917513bb1e/">elixir</a></li><li><a class="link local" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/">emacs</a></li><li><a class="link local" href="/notes/4955d906-3b67-48cd-90d2-94c143421b89/">email</a></li><li><a class="link local" href="/notes/f5416479-dfaf-4b50-af6f-e64b08f83078/">Endianess</a></li><li><a class="link local" href="/notes/aa3ae23c-0429-4283-be39-e89d1e8d8524/">envoy</a></li><li><a class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/">etcd</a></li><li><a class="link local" href="/notes/7b29efa9-713e-460c-bb4a-c085065ca13b/">eva as an automatic religion</a></li><li><a class="link local" href="/notes/aad2a53c-316f-4281-80ed-705714c3ef71/">fever rss</a></li><li><a class="link local" href="/notes/cf0b03c9-020a-4d76-8ffc-a46587b03b4f/">file systems</a></li><li><a class="link local" href="/notes/991df321-7b0e-4282-b839-0548cf940cfb/">finance</a></li><li><a class="link local" href="/notes/13fdc832-48fd-4e13-a13e-3065e06aa873/">fish</a></li><li><a class="link local" href="/notes/c5e458f7-c0d5-49d1-9ce5-bee8ceb70c30/">foreign langugages vs programming languages</a></li><li><a class="link local" href="/notes/dcf8d543-265e-4077-9437-9c449ba6036d/">formal semantics</a></li><li><a class="link local" href="/notes/6703d5a7-cb3c-43e0-aa81-86d3bb027765/">frontend</a></li><li><a class="link local" href="/notes/f13dd9e4-3e7d-4034-9dee-ddf7972d90a0/">fsf</a></li><li><a class="link local" href="/notes/69bc902a-30d8-4b13-8eeb-50f5d656dd4f/">fuzzing</a></li><li><a class="link local" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/">generative art</a></li><li><a class="link local" href="/notes/25e178ec-3f5a-467b-a12e-213858df087d/">gephi</a></li><li><a class="link local" href="/notes/08d3feef-5967-458a-813e-3020ae80186a/">git</a></li><li><a class="link local" href="/notes/da7bb232-f3a1-4402-a8b2-41d23353e296/">gnu coreutils</a></li><li><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/">golang</a></li><li><a class="link local" href="/notes/1e8eb842-d6af-455a-a506-79555b1e9edd/">gpt3 test case generation</a></li><li><a class="link local" href="/notes/9cbc01a3-1eca-4dbc-b592-8cebee93bc1c/">gpu</a></li><li><a class="link local" href="/notes/4a3cd743-aa0a-44ff-a44f-4cb7c92fe3cb/">grafana 7.0</a></li><li><a class="link local" href="/notes/9f526296-3c6c-46ad-8896-a0f071aac26f/">graphql</a></li><li><a class="link local" href="/notes/f2e6b3ee-56cb-4d3f-9ce8-1290096efc0a/">greedy search</a></li><li><a class="link local" href="/notes/1459c115-a9fc-4d4b-82dd-44c58ab54987/">Gregg - BFP Performance Tools</a></li><li><a class="link local" href="/notes/c87d073b-2d29-4b6a-b850-7b5285c62e43/">gron</a></li><li><a class="link local" href="/notes/8993d4a6-7570-4cb5-8e46-14934ec81ae2/">gtk</a></li><li><a class="link local" href="/notes/46ae072b-7a5e-4a2d-92b9-896284d37c81/">gui</a></li><li><a class="link local" href="/notes/670b0ac3-a80d-4dbe-8b4f-7b1fb74a8da1/">halting problem</a></li><li><a class="link local" href="/notes/572ea03c-52da-4bc3-bfd5-bb73eb49042c/">hardware</a></li><li><a class="link local" href="/notes/fc27a8bf-dd03-4d36-8f67-2afc76ec237f/">haskell</a></li><li><a class="link local" href="/notes/c8b6065f-b363-4be6-a53e-3a2bb9f88b97/">hci</a></li><li><a class="link local" href="/notes/4a1e851c-fd6f-41ec-b3f0-c121b88ab9e4/">heaps</a></li><li><a class="link local" href="/notes/41841396-b9e0-4e93-81af-6371999b3b38/">http</a></li><li><a class="link local" href="/notes/4d99d1a7-7bef-4a2d-abca-47f3961575fd/">hugo</a></li><li><a class="link local" href="/notes/ce2c6c87-1652-4c2e-ab32-cff8de71b240/">images</a></li><li><a class="link local" href="/notes/a07603af-95cb-44f7-a19b-0b09c18c4470/">information theory</a></li><li><a class="link local" href="/notes/c574383f-c272-4b2d-a764-06bd320f7d38/">inifiband</a></li><li><a class="link local" href="/notes/1703a577-9e10-491f-baec-d0e0fee0aa47/">interrupt</a></li><li><a class="link local" href="/notes/640b0277-2ce8-4a2d-bf11-d03fcfd1e62a/">Janert - Feedback Control for Computer Systems</a></li><li><a class="link local" href="/notes/0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0/">java</a></li><li><a class="link local" href="/notes/f448290e-5b55-41fa-8d27-0817f50328c5/">javascript</a></li><li><a class="link local" href="/notes/354ef17f-3930-45ec-b25d-44bbdc58eb79/">json</a></li><li><a class="link local" href="/notes/de9ff48f-b8d4-436d-993b-c16f72a1d310/">judea pearl</a></li><li><a class="link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/">kafka</a></li><li><a class="link local" href="/notes/4b72bc93-ccf8-4260-875e-0371db7ed6a2/">Karp et al: The Organization of Computations for Uniform Recurrence Equations</a></li><li><a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/">kubernetes (k8s)</a></li><li><a class="link local" href="/notes/20f63b8f-7b08-4a2f-84d0-643cc44e1303/">kvms (keyboards and mice)</a></li><li><a class="link local" href="/notes/90d769ed-5d0b-4148-9200-8c99c97bb28c/">kyoto tycoon</a></li><li><a class="link local" href="/notes/d69f5d06-d5ae-420a-baeb-efd2590db07a/">Lamport: Time Clock and the Ordering of Distributed Systems</a></li><li><a class="link local" href="/notes/67b42a86-c78c-4a1a-9821-33be46d7f0d5/">Larson - An Elegant Puzzle: Systems of Engineering Management</a></li><li><a class="link local" href="/notes/78713096-875f-4e7c-a686-7966142183e1/">latex</a></li><li><a class="link local" href="/notes/df93df22-1750-4e9b-9e59-b98aadf5399a/">linting</a></li><li><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/">linux</a></li><li><a class="link local" href="/notes/f72a76dd-838d-485c-82e2-4259a17c8d3e/">lisp</a></li><li><a class="link local" href="/notes/a125d949-8fcf-4c14-9b71-08a49c78335c/">low latency</a></li><li><a class="link local" href="/notes/d9e875e0-4210-492f-83dd-16a12879f964/">macbook butterfly keyboard repair</a></li><li><a class="link local" href="/notes/8bfeb0a0-b877-4b13-bd1d-4dd9879a4ceb/">Mahsan et al: The Role Domain Expertise in User Trust and the Impact of First Impressions with Intelligent Systems</a></li><li><a class="link local" href="/notes/2a43bb2e-2837-4c28-8bd9-d48d49ff1b3c/">makefiles</a></li><li><a class="link local" href="/notes/fdfbfd94-8912-404c-ab4b-b95e1a0115f7/">mapping</a></li><li><a class="link local" href="/notes/5494dce7-baa6-4137-9665-5354116f1def/">market apis</a></li><li><a class="link local" href="/notes/3bd7f49f-4ff5-4576-82a1-bd28421bcb38/">mechanized proofs</a></li><li><a class="link local" href="/notes/c3754f81-9e25-4f54-bdce-4177071c3ac7/">Mitzenmacher: The Power of Two Random Choices: A Survey of Techniques and Results</a></li><li><a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/">ml</a></li><li><a class="link local" href="/notes/f51c8a99-a7b9-47bf-8b9f-196d2b9ad6a6/">monitoring</a></li><li><a class="link local" href="/notes/863fd3ef-a8d0-4989-8df5-f87a4ece3e0a/">moore&#39;s law</a></li><li><a class="link local" href="/notes/fa5b6a36-3875-459e-b249-e14f0dbfc6ab/">multicore ocaml</a></li><li><a class="link local" href="/notes/09afd1bb-06c5-475f-9b3e-5699e606d5bd/">mutex (locks)</a></li><li><a class="link local" href="/notes/851f079b-17d1-411f-988b-1248b5e0579d/">networks</a></li><li><a class="link local" href="/notes/ad9922f6-cd24-422c-801c-163726c35c40/">obscure features of jpeg</a></li><li><a class="link local" href="/notes/c73ef614-1d82-431f-a860-f571f7d9aa41/">open data kit</a></li><li><a class="link local" href="/notes/ae205ef3-0f38-4602-b1f1-7729b79b7a6f/">open source</a></li><li><a class="link local" href="/notes/e184e44e-c990-46d8-bf47-e5003380ab41/">openapi</a></li><li><a class="link local" href="/notes/9740b27d-0a5b-4e16-aa5d-ef061b0c37e5/">opensfm</a></li><li><a class="link local" href="/notes/b05008d3-364d-4c69-ae50-798ad2860551/">operating systems</a></li><li><a class="link local" href="/notes/1e6ee18d-330b-4d3b-a6c4-31f25a7e7729/">os x</a></li><li><a class="link local" href="/notes/21ee1de5-95bf-41b3-8ec1-0fe52c1436de/">payment processors</a></li><li><a class="link local" href="/notes/d4368257-7330-443d-b7e3-2de90a69020d/">pcre</a></li><li><a class="link local" href="/notes/be8016a2-2f0f-4c94-bb17-1d2be08ff164/">perjorative titles</a></li><li><a class="link local" href="/notes/dce0d2e2-aadf-48d5-b6a6-3952e2530a90/">philosphy of programming</a></li><li><a class="link local" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/">postgres</a></li><li><a class="link local" href="/notes/c46dd1a4-ad17-4c2b-aa1b-e848250847ab/">postmortems and outages</a></li><li><a class="link local" href="/notes/f6187e6b-8372-49a1-b880-0d0b0e490a45/">presentation tools</a></li><li><a class="link local" href="/notes/83bb7cf6-aab3-4619-b263-8c82cee75eb7/">pricing software</a></li><li><a class="link local" href="/notes/f2f13eae-7363-4665-861a-fed580cd22c1/">programming frameworks</a></li><li><a class="link local" href="/notes/5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b/">programming languages</a></li><li><a class="link local" href="/notes/db4fed23-ae08-4cf5-a252-3b1196ce52eb/">progressive-jpeg-pr</a></li><li><a class="link local" href="/notes/6de59e68-c767-4bb7-8d82-dd8d4aa8f742/">protobuf</a></li><li><a class="link local" href="/notes/4160986b-afee-4d2e-b2ef-264a43a75d91/">protocols</a></li><li><a class="link local" href="/notes/f159030b-524d-41ab-bf92-a7b1f598918d/">pxe boot</a></li><li><a class="link local" href="/notes/9217175f-ec79-4828-9a53-fd9f1fd8c09c/">python</a></li><li><a class="link local" href="/notes/933d61bb-5407-415e-8f46-e42d57302390/">quantum computing resource list</a></li><li><a class="link local" href="/notes/0a4c06b1-7e6f-46f1-93c0-8e3768f9bef2/">queueing theory</a></li><li><a class="link local" href="/notes/d83550dd-29a2-4fa2-b0e0-ab33853ebf58/">r</a></li><li><a class="link local" href="/notes/4d632873-d07e-4e7f-96c3-dcbdf0f8d509/">ragel</a></li><li><a class="link local" href="/notes/483eedfb-20b4-4b39-b5c3-a4d52f993464/">raid</a></li><li><a class="link local" href="/notes/c47113a8-3114-4274-b899-168ba1467a55/">ram (computer memory)</a></li><li><a class="link local" href="/notes/9ee3f3df-2e17-4f00-9c72-dbf79017af40/">ray tracing</a></li><li><a class="link local" href="/notes/4d9304f7-5a41-4c21-aa1a-6f7316f64ce3/">real time systems (rts)</a></li><li><a class="link local" href="/notes/7d815c05-c23b-40cb-807c-27e749c56c27/">redis</a></li><li><a class="link local" href="/notes/f444ae50-4a09-439e-8c4c-e41c8b8b1e6a/">refactoring</a></li><li><a class="link local" href="/notes/13e143c7-0b7f-4835-b1a4-56ae6b18c88d/">remarkable</a></li><li><a class="link local" href="/notes/45303402-d619-41cc-bfab-289b6847d389/">rfc&#39;s</a></li><li><a class="link local" href="/notes/e01ff835-475c-4de4-ba04-9c0e89f252b9/">robot36</a></li><li><a class="link local" href="/notes/af3276d0-7830-476f-8935-0182fed888ad/">runtimes</a></li><li><a class="link local" href="/notes/91b1f808-c83b-4877-a9b6-22aaa464a2ec/">rust</a></li><li><a class="link local" href="/notes/5a2320a9-6519-4daf-aeff-8078ecb4601b/">sample rate</a></li><li><a class="link local" href="/notes/72354552-57be-4a03-849c-df97979f13eb/">schedulers</a></li><li><a class="link local" href="/notes/107ffa8b-c556-4f32-a032-d0d978f6c615/">sdr</a></li><li><a class="link local" href="/notes/93a300c5-4788-4167-8da1-d366f8b2fe97/">sematech</a></li><li><a class="link local" href="/notes/9a39b427-d6e8-45b6-9f6a-073851f8010a/">sgx</a></li><li><a class="link local" href="/notes/3e0b9612-fc1c-486c-85c5-f1f6bb60e53a/">Shannon - A Mathematical Theory of Communication</a></li><li><a class="link local" href="/notes/9a7e312d-c659-4b63-8637-e048510a6929/">shell</a></li><li><a class="link local" href="/notes/4f4505b7-ea27-4755-b006-85797add1cdb/">simulation spiral of death</a></li><li><a class="link local" href="/notes/132ef7a9-9000-46ce-b88d-a04d2c254955/">source explorers</a></li><li><a class="link local" href="/notes/7ab8a2c8-564a-48e0-9543-657dce782b88/">sql</a></li><li><a class="link local" href="/notes/1436e8cf-513f-4ab5-884d-c9931dfc5005/">ssh-notes</a></li><li><a class="link local" href="/notes/2aaefe6a-3d1c-4ea0-8e33-ac48101a105b/">state machines</a></li><li><a class="link local" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/">storage</a></li><li><a class="link local" href="/notes/412147f6-53d6-4015-a2aa-fb3d691c9283/">string matching</a></li><li><a class="link local" href="/notes/a523e85d-aae7-4f1b-9600-259c4f34430e/">structured logs</a></li><li><a class="link local" href="/notes/fccc14b3-a87e-4a3c-953f-4ce7c4d51200/">submarine cable map</a></li><li><a class="link local" href="/notes/801641ca-8a4a-46fd-b90a-aff1b57086be/">svg</a></li><li><a class="link local" href="/notes/9097b554-4720-4aad-bfcf-937d480443f7/">swe tea</a></li><li><a class="link local" href="/notes/e7892b51-5d1c-4f65-9221-7b88a915827d/">syscalls</a></li><li><a class="link local" href="/notes/536a2e92-a8df-4c50-acfc-144169fca6b5/">tail call optimization</a></li><li><a class="link local" href="/notes/3b97bc35-0801-45c0-8621-3bdd6ae3b0b6/">telegraph cables</a></li><li><a class="link local" href="/notes/45ee0f09-7761-4287-85ca-ed88bf327e5f/">text boundary analysis</a></li><li><a class="link local" href="/notes/555c7385-6e2f-4f60-9034-4290ec9715be/">thinkpads</a></li><li><a class="link local" href="/notes/ce41f521-d44d-429a-8e8d-08fcafef6067/">thread building blocks</a></li><li><a class="link local" href="/notes/ddbc1c24-7435-4964-9669-575ec4411152/">twitter developer api</a></li><li><a class="link local" href="/notes/2aa1d9af-ac95-4f25-80bf-eac4b5473784/">usb</a></li><li><a class="link local" href="/notes/783536a9-294d-41c3-99d1-aea0c40b4e18/">valgrind</a></li><li><a class="link local" href="/notes/d63193af-b5a7-4e78-b4d6-dd1f1af0c146/">video games</a></li><li><a class="link local" href="/notes/dfc55298-bd21-48be-92be-7fcb7de4da18/">virtualization (VMs)</a></li><li><a class="link local" href="/notes/fa88e208-f69e-4e5c-91a0-2d745ae84bde/">visualization</a></li><li><a class="link local" href="/notes/8be92caa-0e26-4389-ab40-48cca3e5d373/">vps</a></li><li><a class="link local" href="/notes/50f23c3b-b6ac-4724-be38-195471666683/">wasm</a></li><li><a class="link local" href="/notes/883b29db-4bdf-4dd0-a615-02b1220889d1/">web</a></li><li><a class="link local" href="/notes/9edb758b-6c62-4e35-9e3f-938405e4c2fc/">windows</a></li><li><a class="link local" href="/notes/7ac2be54-02e8-4ab7-858b-2202f49236a1/">wkhtmltopdf</a></li><li><a class="link local" href="/notes/0092430d-facf-4690-aabc-d0b572d06e82/">wordpress</a></li><li><a class="link local" href="/notes/c20b3868-ab59-4712-a876-4793674b3d87/">writing tools</a></li><li><a class="link local" href="/notes/b23b463a-62d6-46b3-b583-2d794067aaa4/">wwan x1 carbon</a></li><li><a class="link local" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/">zotero</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></li><li><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">grad school</a></li><li><a class="link local" href="/notes/173c5c8b-9d57-432d-9896-41db95a56ea7/">root</a></li><li><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/">talks</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">32</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-092fd8bd-ad47-4447-9172-f373aef0b3d0">
+        
+        <div class="fold-label"><a class="link local" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/" dir="auto">big data processing</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in big data processing"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-71ffb3e8-2943-4136-b3cc-3e5b4f6de6d0">
+        
+        <div class="fold-label"><a class="link local" href="/notes/71ffb3e8-2943-4136-b3cc-3e5b4f6de6d0/" dir="auto">blogs</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in blogs"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/71ffb3e8-2943-4136-b3cc-3e5b4f6de6d0/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-ae74606a-c614-492a-b57f-a922d4507115">
+        
+        <div class="fold-label"><a class="link local" href="/notes/ae74606a-c614-492a-b57f-a922d4507115/" dir="auto">build systems</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in build systems"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/ae74606a-c614-492a-b57f-a922d4507115/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-bb4856ed-51b5-451f-88e8-014bc5f1cf39">
+        
+        <div class="fold-label"><a class="link local" href="/notes/bb4856ed-51b5-451f-88e8-014bc5f1cf39/" dir="auto">Bunz: School Will Never End: On Infantilization in Digital Environments</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Bunz: School Will Never End: On Infantilization in Digital Environments"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/bb4856ed-51b5-451f-88e8-014bc5f1cf39/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              <span class="excerpt" dir="auto">articles, <mark>computers</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-fa7fc7ef-e2a8-4666-a9a0-2c48e0e1bdc1">
+        
+        <div class="fold-label"><a class="link local" href="/notes/fa7fc7ef-e2a8-4666-a9a0-2c48e0e1bdc1/" dir="auto">Card and DiNardo: Skill-Biased Technological Change and Rising Wage Inequality</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Card and DiNardo: Skill-Biased Technological Change and Rising Wage Inequality"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/fa7fc7ef-e2a8-4666-a9a0-2c48e0e1bdc1/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              <span class="excerpt" dir="auto">Draws a correlation between skill-based technological change associated with new <mark>computers</mark>.</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-b425f98e-6434-436a-a3d8-64104c12c24c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/b425f98e-6434-436a-a3d8-64104c12c24c/" dir="auto">claude code</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in claude code"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/b425f98e-6434-436a-a3d8-64104c12c24c/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-e891f4c2-de95-4dba-ae5d-3286cf298435">
+        
+        <div class="fold-label"><a class="link local" href="/notes/e891f4c2-de95-4dba-ae5d-3286cf298435/" dir="auto">collusion rings</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in collusion rings"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/e891f4c2-de95-4dba-ae5d-3286cf298435/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              <span class="excerpt" dir="auto"><mark>computers</mark> science collusion rings where one paper gets accepted in exchange for others being…</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-1fcf33ee-84d1-44fc-a870-5341f5b2df55">
+        
+        <div class="fold-label"><a class="link local" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/" dir="auto">configuration langauges</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in configuration langauges"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/1fcf33ee-84d1-44fc-a870-5341f5b2df55/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-78ec6b84-928b-418d-9794-ef8221d8f71f">
+        
+        <div class="fold-label"><a class="link local" href="/notes/78ec6b84-928b-418d-9794-ef8221d8f71f/" dir="auto">cron</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in cron"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/78ec6b84-928b-418d-9794-ef8221d8f71f/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-7beb5773-038f-4e16-9a97-7c5794403824">
+        
+        <div class="fold-label"><a class="link local" href="/notes/7beb5773-038f-4e16-9a97-7c5794403824/" dir="auto">data structures</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in data structures"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/7beb5773-038f-4e16-9a97-7c5794403824/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-1dad3a38-1a1d-4337-91d0-62a89fb4e4fb">
+        
+        <div class="fold-label"><a class="link local" href="/notes/1dad3a38-1a1d-4337-91d0-62a89fb4e4fb/" dir="auto">displays</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in displays"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/1dad3a38-1a1d-4337-91d0-62a89fb4e4fb/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-f5416479-dfaf-4b50-af6f-e64b08f83078">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f5416479-dfaf-4b50-af6f-e64b08f83078/" dir="auto">Endianess</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Endianess"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f5416479-dfaf-4b50-af6f-e64b08f83078/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-7b29efa9-713e-460c-bb4a-c085065ca13b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/7b29efa9-713e-460c-bb4a-c085065ca13b/" dir="auto">eva as an automatic religion</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in eva as an automatic religion"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/7b29efa9-713e-460c-bb4a-c085065ca13b/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              <span class="excerpt" dir="auto">religion, drafts, <mark>computers</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-aad2a53c-316f-4281-80ed-705714c3ef71">
+        
+        <div class="fold-label"><a class="link local" href="/notes/aad2a53c-316f-4281-80ed-705714c3ef71/" dir="auto">fever rss</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in fever rss"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/aad2a53c-316f-4281-80ed-705714c3ef71/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-991df321-7b0e-4282-b839-0548cf940cfb">
+        
+        <div class="fold-label"><a class="link local" href="/notes/991df321-7b0e-4282-b839-0548cf940cfb/" dir="auto">finance</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in finance"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/991df321-7b0e-4282-b839-0548cf940cfb/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">§ 5  computers <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-3503c025-162b-42e4-86a5-726ef5dd4388">
+        
+        <div class="fold-label"><a class="link local" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/" dir="auto">generative art</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in generative art"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/3503c025-162b-42e4-86a5-726ef5dd4388/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-640b0277-2ce8-4a2d-bf11-d03fcfd1e62a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/640b0277-2ce8-4a2d-bf11-d03fcfd1e62a/" dir="auto">Janert - Feedback Control for Computer Systems</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Janert - Feedback Control for Computer Systems"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/640b0277-2ce8-4a2d-bf11-d03fcfd1e62a/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              <span class="excerpt" dir="auto">books, <mark>computers</mark>, control theory</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-de9ff48f-b8d4-436d-993b-c16f72a1d310">
+        
+        <div class="fold-label"><a class="link local" href="/notes/de9ff48f-b8d4-436d-993b-c16f72a1d310/" dir="auto">judea pearl</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in judea pearl"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/de9ff48f-b8d4-436d-993b-c16f72a1d310/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              <span class="excerpt" dir="auto">people, <mark>computers</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-67b42a86-c78c-4a1a-9821-33be46d7f0d5">
+        
+        <div class="fold-label"><a class="link local" href="/notes/67b42a86-c78c-4a1a-9821-33be46d7f0d5/" dir="auto">Larson - An Elegant Puzzle: Systems of Engineering Management</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Larson - An Elegant Puzzle: Systems of Engineering Management"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/67b42a86-c78c-4a1a-9821-33be46d7f0d5/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              <span class="excerpt" dir="auto">books, career advice, <mark>computers</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-2a43bb2e-2837-4c28-8bd9-d48d49ff1b3c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/2a43bb2e-2837-4c28-8bd9-d48d49ff1b3c/" dir="auto">makefiles</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in makefiles"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/2a43bb2e-2837-4c28-8bd9-d48d49ff1b3c/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-09afd1bb-06c5-475f-9b3e-5699e606d5bd">
+        
+        <div class="fold-label"><a class="link local" href="/notes/09afd1bb-06c5-475f-9b3e-5699e606d5bd/" dir="auto">mutex (locks)</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in mutex (locks)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/09afd1bb-06c5-475f-9b3e-5699e606d5bd/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-c46dd1a4-ad17-4c2b-aa1b-e848250847ab">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c46dd1a4-ad17-4c2b-aa1b-e848250847ab/" dir="auto">postmortems and outages</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in postmortems and outages"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c46dd1a4-ad17-4c2b-aa1b-e848250847ab/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-af3276d0-7830-476f-8935-0182fed888ad">
+        
+        <div class="fold-label"><a class="link local" href="/notes/af3276d0-7830-476f-8935-0182fed888ad/" dir="auto">runtimes</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in runtimes"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/af3276d0-7830-476f-8935-0182fed888ad/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-72354552-57be-4a03-849c-df97979f13eb">
+        
+        <div class="fold-label"><a class="link local" href="/notes/72354552-57be-4a03-849c-df97979f13eb/" dir="auto">schedulers</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in schedulers"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/72354552-57be-4a03-849c-df97979f13eb/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-132ef7a9-9000-46ce-b88d-a04d2c254955">
+        
+        <div class="fold-label"><a class="link local" href="/notes/132ef7a9-9000-46ce-b88d-a04d2c254955/" dir="auto">source explorers</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in source explorers"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/132ef7a9-9000-46ce-b88d-a04d2c254955/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              <span class="excerpt" dir="auto"><mark>computers</mark>, coding tools</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-00df33a8-c997-49fc-97b2-8f7429e55bf6">
+        
+        <div class="fold-label"><a class="link local" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/" dir="auto">storage</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in storage"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-9097b554-4720-4aad-bfcf-937d480443f7">
+        
+        <div class="fold-label"><a class="link local" href="/notes/9097b554-4720-4aad-bfcf-937d480443f7/" dir="auto">swe tea</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in swe tea"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/9097b554-4720-4aad-bfcf-937d480443f7/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-783536a9-294d-41c3-99d1-aea0c40b4e18">
+        
+        <div class="fold-label"><a class="link local" href="/notes/783536a9-294d-41c3-99d1-aea0c40b4e18/" dir="auto">valgrind</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in valgrind"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/783536a9-294d-41c3-99d1-aea0c40b4e18/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d63193af-b5a7-4e78-b4d6-dd1f1af0c146">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d63193af-b5a7-4e78-b4d6-dd1f1af0c146/" dir="auto">video games</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in video games"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d63193af-b5a7-4e78-b4d6-dd1f1af0c146/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-50f23c3b-b6ac-4724-be38-195471666683">
+        
+        <div class="fold-label"><a class="link local" href="/notes/50f23c3b-b6ac-4724-be38-195471666683/" dir="auto">wasm</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in wasm"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/50f23c3b-b6ac-4724-be38-195471666683/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-9edb758b-6c62-4e35-9e3f-938405e4c2fc">
+        
+        <div class="fold-label"><a class="link local" href="/notes/9edb758b-6c62-4e35-9e3f-938405e4c2fc/" dir="auto">windows</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in windows"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/9edb758b-6c62-4e35-9e3f-938405e4c2fc/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-7ac2be54-02e8-4ab7-858b-2202f49236a1">
+        
+        <div class="fold-label"><a class="link local" href="/notes/7ac2be54-02e8-4ab7-858b-2202f49236a1/" dir="auto">wkhtmltopdf</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in wkhtmltopdf"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/7ac2be54-02e8-4ab7-858b-2202f49236a1/#ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Filed here <span class="relation-count">162</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/641cd6c8-c20b-4648-b90e-22051c2704b0/" dir="auto">airbus 350 servers</a></li><li><a class="link local" href="/notes/2c626284-f74c-4110-83a7-ae07b6d0a451/" dir="auto">algorithms</a></li><li><a class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a></li><li><a class="link local" href="/notes/208ac046-90bf-4a74-9098-b04da08090c1/" dir="auto">assembly</a></li><li><a class="link local" href="/notes/452a6e27-9ba3-4fb1-9762-888e8bf05509/" dir="auto">audio detection</a></li><li><a class="link local" href="/notes/faeeed28-81ea-4209-b4dd-c56e9bd1673b/" dir="auto">awk</a></li><li><a class="link local" href="/notes/acee024c-7129-4b3c-b1bb-05514aedad22/" dir="auto">bash</a></li><li><a class="link local" href="/notes/9dbb8583-2a18-4c72-b750-4bfa5148032a/" dir="auto">blockchain</a></li><li><a class="link local" href="/notes/a2422d3e-5cc1-4879-85f1-e5492022caaa/" dir="auto">blogging platforms</a></li><li><a class="link local" href="/notes/4b2a30a1-257d-43f3-9973-cda7502219e3/" dir="auto">bytecode</a></li><li><a class="link local" href="/notes/b188fe0e-140c-44c3-9280-490e2202cc17/" dir="auto">c/cpp shared resources</a></li><li><a class="link local" href="/notes/a4ebd239-45cc-4915-aab3-704f534e1141/" dir="auto">cache</a></li><li><a class="link local" href="/notes/cb6e08cc-beb9-4d02-9ca3-0b290e8ebe39/" dir="auto">cellular networks</a></li><li><a class="link local" href="/notes/d66f26e9-44aa-4706-ba51-68c8f6bc2908/" dir="auto">chips</a></li><li><a class="link local" href="/notes/8bf52c40-8f51-421c-8175-4cd1872983db/" dir="auto">chomsky grammar</a></li><li><a class="link local" href="/notes/7fcda347-c418-4a17-833c-723959c1b74f/" dir="auto">cli&#39;s</a></li><li><a class="link local" href="/notes/56477ac5-ec16-4502-b30f-7c0d37c13f64/" dir="auto">cloud</a></li><li><a class="link local" href="/notes/6b55e235-0f36-421a-88b8-92499b3255ff/" dir="auto">coding tools</a></li><li><a class="link local" href="/notes/5b3fa555-7c9b-47b1-a463-983a682072fc/" dir="auto">compilers</a></li><li><a class="link local" href="/notes/2c8f05c3-2c98-4041-ba8f-f2919c7a6322/" dir="auto">complexity</a></li><li><a class="link local" href="/notes/7cebb199-2549-4fab-a527-9698e39a354a/" dir="auto">computer graphics</a></li><li><a class="link local" href="/notes/d48677b6-fb4e-4640-b7f9-af7b4ff90fa4/" dir="auto">computer science testability</a></li><li><a class="link local" href="/notes/18b93019-0f53-439d-a366-10d353be5a68/" dir="auto">control theory</a></li><li><a class="link local" href="/notes/a0c1eb6c-89b5-449e-9198-85c25815f159/" dir="auto">cpu</a></li><li><a class="link local" href="/notes/98976f6b-9e67-4331-8141-20d7136b5476/" dir="auto">crypto (for cryptography)</a></li><li><a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/" dir="auto">Databases</a></li><li><a class="link local" href="/notes/7b0ddaa2-902c-44fb-99f6-f42222765b47/" dir="auto">date parsing</a></li><li><a class="link local" href="/notes/e7375d66-02db-4ec4-8891-bae0266d864e/" dir="auto">debuggers</a></li><li><a class="link local" href="/notes/09fffc39-ac44-4340-aed0-6886f4bd26cd/" dir="auto">dennard scaling</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></li><li><a class="link local" href="/notes/785ce7ef-2b5e-4324-8a50-6eb4834e95cf/" dir="auto">dma</a></li><li><a class="link local" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/" dir="auto">docker/containers</a></li><li><a class="link local" href="/notes/8324feae-a168-44fc-98af-a3652d947c37/" dir="auto">Domain Fronting in Signal Article</a></li><li><a class="link local" href="/notes/3df7694a-782a-4801-87dd-82d55e95f1ca/" dir="auto">double buffering</a></li><li><a class="link local" href="/notes/9a89319d-ec58-4836-a436-6bb0cf0270c8/" dir="auto">ebooks</a></li><li><a class="link local" href="/notes/13c09225-acc2-4a6d-903f-2c6359030c13/" dir="auto">eink</a></li><li><a class="link local" href="/notes/d669100c-6203-4458-a8f0-8a917513bb1e/" dir="auto">elixir</a></li><li><a class="link local" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/" dir="auto">emacs</a></li><li><a class="link local" href="/notes/4955d906-3b67-48cd-90d2-94c143421b89/" dir="auto">email</a></li><li><a class="link local" href="/notes/aa3ae23c-0429-4283-be39-e89d1e8d8524/" dir="auto">envoy</a></li><li><a class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" dir="auto">etcd</a></li><li><a class="link local" href="/notes/cf0b03c9-020a-4d76-8ffc-a46587b03b4f/" dir="auto">file systems</a></li><li><a class="link local" href="/notes/13fdc832-48fd-4e13-a13e-3065e06aa873/" dir="auto">fish</a></li><li><a class="link local" href="/notes/c5e458f7-c0d5-49d1-9ce5-bee8ceb70c30/" dir="auto">foreign langugages vs programming languages</a></li><li><a class="link local" href="/notes/dcf8d543-265e-4077-9437-9c449ba6036d/" dir="auto">formal semantics</a></li><li><a class="link local" href="/notes/6703d5a7-cb3c-43e0-aa81-86d3bb027765/" dir="auto">frontend</a></li><li><a class="link local" href="/notes/f13dd9e4-3e7d-4034-9dee-ddf7972d90a0/" dir="auto">fsf</a></li><li><a class="link local" href="/notes/69bc902a-30d8-4b13-8eeb-50f5d656dd4f/" dir="auto">fuzzing</a></li><li><a class="link local" href="/notes/25e178ec-3f5a-467b-a12e-213858df087d/" dir="auto">gephi</a></li><li><a class="link local" href="/notes/08d3feef-5967-458a-813e-3020ae80186a/" dir="auto">git</a></li><li><a class="link local" href="/notes/da7bb232-f3a1-4402-a8b2-41d23353e296/" dir="auto">gnu coreutils</a></li><li><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" dir="auto">golang</a></li><li><a class="link local" href="/notes/1e8eb842-d6af-455a-a506-79555b1e9edd/" dir="auto">gpt3 test case generation</a></li><li><a class="link local" href="/notes/9cbc01a3-1eca-4dbc-b592-8cebee93bc1c/" dir="auto">gpu</a></li><li><a class="link local" href="/notes/4a3cd743-aa0a-44ff-a44f-4cb7c92fe3cb/" dir="auto">grafana 7.0</a></li><li><a class="link local" href="/notes/9f526296-3c6c-46ad-8896-a0f071aac26f/" dir="auto">graphql</a></li><li><a class="link local" href="/notes/f2e6b3ee-56cb-4d3f-9ce8-1290096efc0a/" dir="auto">greedy search</a></li><li><a class="link local" href="/notes/1459c115-a9fc-4d4b-82dd-44c58ab54987/" dir="auto">Gregg - BFP Performance Tools</a></li><li><a class="link local" href="/notes/c87d073b-2d29-4b6a-b850-7b5285c62e43/" dir="auto">gron</a></li><li><a class="link local" href="/notes/8993d4a6-7570-4cb5-8e46-14934ec81ae2/" dir="auto">gtk</a></li><li><a class="link local" href="/notes/46ae072b-7a5e-4a2d-92b9-896284d37c81/" dir="auto">gui</a></li><li><a class="link local" href="/notes/670b0ac3-a80d-4dbe-8b4f-7b1fb74a8da1/" dir="auto">halting problem</a></li><li><a class="link local" href="/notes/572ea03c-52da-4bc3-bfd5-bb73eb49042c/" dir="auto">hardware</a></li><li><a class="link local" href="/notes/fc27a8bf-dd03-4d36-8f67-2afc76ec237f/" dir="auto">haskell</a></li><li><a class="link local" href="/notes/c8b6065f-b363-4be6-a53e-3a2bb9f88b97/" dir="auto">hci</a></li><li><a class="link local" href="/notes/4a1e851c-fd6f-41ec-b3f0-c121b88ab9e4/" dir="auto">heaps</a></li><li><a class="link local" href="/notes/41841396-b9e0-4e93-81af-6371999b3b38/" dir="auto">http</a></li><li><a class="link local" href="/notes/4d99d1a7-7bef-4a2d-abca-47f3961575fd/" dir="auto">hugo</a></li><li><a class="link local" href="/notes/ce2c6c87-1652-4c2e-ab32-cff8de71b240/" dir="auto">images</a></li><li><a class="link local" href="/notes/a07603af-95cb-44f7-a19b-0b09c18c4470/" dir="auto">information theory</a></li><li><a class="link local" href="/notes/c574383f-c272-4b2d-a764-06bd320f7d38/" dir="auto">inifiband</a></li><li><a class="link local" href="/notes/1703a577-9e10-491f-baec-d0e0fee0aa47/" dir="auto">interrupt</a></li><li><a class="link local" href="/notes/0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0/" dir="auto">java</a></li><li><a class="link local" href="/notes/f448290e-5b55-41fa-8d27-0817f50328c5/" dir="auto">javascript</a></li><li><a class="link local" href="/notes/354ef17f-3930-45ec-b25d-44bbdc58eb79/" dir="auto">json</a></li><li><a class="link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/" dir="auto">kafka</a></li><li><a class="link local" href="/notes/4b72bc93-ccf8-4260-875e-0371db7ed6a2/" dir="auto">Karp et al: The Organization of Computations for Uniform Recurrence Equations</a></li><li><a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" dir="auto">kubernetes (k8s)</a></li><li><a class="link local" href="/notes/20f63b8f-7b08-4a2f-84d0-643cc44e1303/" dir="auto">kvms (keyboards and mice)</a></li><li><a class="link local" href="/notes/90d769ed-5d0b-4148-9200-8c99c97bb28c/" dir="auto">kyoto tycoon</a></li><li><a class="link local" href="/notes/d69f5d06-d5ae-420a-baeb-efd2590db07a/" dir="auto">Lamport: Time Clock and the Ordering of Distributed Systems</a></li><li><a class="link local" href="/notes/78713096-875f-4e7c-a686-7966142183e1/" dir="auto">latex</a></li><li><a class="link local" href="/notes/df93df22-1750-4e9b-9e59-b98aadf5399a/" dir="auto">linting</a></li><li><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" dir="auto">linux</a></li><li><a class="link local" href="/notes/f72a76dd-838d-485c-82e2-4259a17c8d3e/" dir="auto">lisp</a></li><li><a class="link local" href="/notes/a125d949-8fcf-4c14-9b71-08a49c78335c/" dir="auto">low latency</a></li><li><a class="link local" href="/notes/d9e875e0-4210-492f-83dd-16a12879f964/" dir="auto">macbook butterfly keyboard repair</a></li><li><a class="link local" href="/notes/8bfeb0a0-b877-4b13-bd1d-4dd9879a4ceb/" dir="auto">Mahsan et al: The Role Domain Expertise in User Trust and the Impact of First Impressions with Intelligent Systems</a></li><li><a class="link local" href="/notes/fdfbfd94-8912-404c-ab4b-b95e1a0115f7/" dir="auto">mapping</a></li><li><a class="link local" href="/notes/5494dce7-baa6-4137-9665-5354116f1def/" dir="auto">market apis</a></li><li><a class="link local" href="/notes/3bd7f49f-4ff5-4576-82a1-bd28421bcb38/" dir="auto">mechanized proofs</a></li><li><a class="link local" href="/notes/c3754f81-9e25-4f54-bdce-4177071c3ac7/" dir="auto">Mitzenmacher: The Power of Two Random Choices: A Survey of Techniques and Results</a></li><li><a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" dir="auto">ml</a></li><li><a class="link local" href="/notes/f51c8a99-a7b9-47bf-8b9f-196d2b9ad6a6/" dir="auto">monitoring</a></li><li><a class="link local" href="/notes/863fd3ef-a8d0-4989-8df5-f87a4ece3e0a/" dir="auto">moore&#39;s law</a></li><li><a class="link local" href="/notes/fa5b6a36-3875-459e-b249-e14f0dbfc6ab/" dir="auto">multicore ocaml</a></li><li><a class="link local" href="/notes/851f079b-17d1-411f-988b-1248b5e0579d/" dir="auto">networks</a></li><li><a class="link local" href="/notes/ad9922f6-cd24-422c-801c-163726c35c40/" dir="auto">obscure features of jpeg</a></li><li><a class="link local" href="/notes/c73ef614-1d82-431f-a860-f571f7d9aa41/" dir="auto">open data kit</a></li><li><a class="link local" href="/notes/ae205ef3-0f38-4602-b1f1-7729b79b7a6f/" dir="auto">open source</a></li><li><a class="link local" href="/notes/e184e44e-c990-46d8-bf47-e5003380ab41/" dir="auto">openapi</a></li><li><a class="link local" href="/notes/9740b27d-0a5b-4e16-aa5d-ef061b0c37e5/" dir="auto">opensfm</a></li><li><a class="link local" href="/notes/b05008d3-364d-4c69-ae50-798ad2860551/" dir="auto">operating systems</a></li><li><a class="link local" href="/notes/1e6ee18d-330b-4d3b-a6c4-31f25a7e7729/" dir="auto">os x</a></li><li><a class="link local" href="/notes/21ee1de5-95bf-41b3-8ec1-0fe52c1436de/" dir="auto">payment processors</a></li><li><a class="link local" href="/notes/d4368257-7330-443d-b7e3-2de90a69020d/" dir="auto">pcre</a></li><li><a class="link local" href="/notes/be8016a2-2f0f-4c94-bb17-1d2be08ff164/" dir="auto">perjorative titles</a></li><li><a class="link local" href="/notes/dce0d2e2-aadf-48d5-b6a6-3952e2530a90/" dir="auto">philosphy of programming</a></li><li><a class="link local" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/" dir="auto">postgres</a></li><li><a class="link local" href="/notes/f6187e6b-8372-49a1-b880-0d0b0e490a45/" dir="auto">presentation tools</a></li><li><a class="link local" href="/notes/83bb7cf6-aab3-4619-b263-8c82cee75eb7/" dir="auto">pricing software</a></li><li><a class="link local" href="/notes/f2f13eae-7363-4665-861a-fed580cd22c1/" dir="auto">programming frameworks</a></li><li><a class="link local" href="/notes/5717ac93-7d2f-4e0b-bb2d-fd5c09fe4a9b/" dir="auto">programming languages</a></li><li><a class="link local" href="/notes/db4fed23-ae08-4cf5-a252-3b1196ce52eb/" dir="auto">progressive-jpeg-pr</a></li><li><a class="link local" href="/notes/6de59e68-c767-4bb7-8d82-dd8d4aa8f742/" dir="auto">protobuf</a></li><li><a class="link local" href="/notes/4160986b-afee-4d2e-b2ef-264a43a75d91/" dir="auto">protocols</a></li><li><a class="link local" href="/notes/f159030b-524d-41ab-bf92-a7b1f598918d/" dir="auto">pxe boot</a></li><li><a class="link local" href="/notes/9217175f-ec79-4828-9a53-fd9f1fd8c09c/" dir="auto">python</a></li><li><a class="link local" href="/notes/933d61bb-5407-415e-8f46-e42d57302390/" dir="auto">quantum computing resource list</a></li><li><a class="link local" href="/notes/0a4c06b1-7e6f-46f1-93c0-8e3768f9bef2/" dir="auto">queueing theory</a></li><li><a class="link local" href="/notes/d83550dd-29a2-4fa2-b0e0-ab33853ebf58/" dir="auto">r</a></li><li><a class="link local" href="/notes/4d632873-d07e-4e7f-96c3-dcbdf0f8d509/" dir="auto">ragel</a></li><li><a class="link local" href="/notes/483eedfb-20b4-4b39-b5c3-a4d52f993464/" dir="auto">raid</a></li><li><a class="link local" href="/notes/c47113a8-3114-4274-b899-168ba1467a55/" dir="auto">ram (computer memory)</a></li><li><a class="link local" href="/notes/9ee3f3df-2e17-4f00-9c72-dbf79017af40/" dir="auto">ray tracing</a></li><li><a class="link local" href="/notes/4d9304f7-5a41-4c21-aa1a-6f7316f64ce3/" dir="auto">real time systems (rts)</a></li><li><a class="link local" href="/notes/7d815c05-c23b-40cb-807c-27e749c56c27/" dir="auto">redis</a></li><li><a class="link local" href="/notes/f444ae50-4a09-439e-8c4c-e41c8b8b1e6a/" dir="auto">refactoring</a></li><li><a class="link local" href="/notes/13e143c7-0b7f-4835-b1a4-56ae6b18c88d/" dir="auto">remarkable</a></li><li><a class="link local" href="/notes/45303402-d619-41cc-bfab-289b6847d389/" dir="auto">rfc&#39;s</a></li><li><a class="link local" href="/notes/e01ff835-475c-4de4-ba04-9c0e89f252b9/" dir="auto">robot36</a></li><li><a class="link local" href="/notes/91b1f808-c83b-4877-a9b6-22aaa464a2ec/" dir="auto">rust</a></li><li><a class="link local" href="/notes/5a2320a9-6519-4daf-aeff-8078ecb4601b/" dir="auto">sample rate</a></li><li><a class="link local" href="/notes/107ffa8b-c556-4f32-a032-d0d978f6c615/" dir="auto">sdr</a></li><li><a class="link local" href="/notes/93a300c5-4788-4167-8da1-d366f8b2fe97/" dir="auto">sematech</a></li><li><a class="link local" href="/notes/9a39b427-d6e8-45b6-9f6a-073851f8010a/" dir="auto">sgx</a></li><li><a class="link local" href="/notes/3e0b9612-fc1c-486c-85c5-f1f6bb60e53a/" dir="auto">Shannon - A Mathematical Theory of Communication</a></li><li><a class="link local" href="/notes/9a7e312d-c659-4b63-8637-e048510a6929/" dir="auto">shell</a></li><li><a class="link local" href="/notes/4f4505b7-ea27-4755-b006-85797add1cdb/" dir="auto">simulation spiral of death</a></li><li><a class="link local" href="/notes/7ab8a2c8-564a-48e0-9543-657dce782b88/" dir="auto">sql</a></li><li><a class="link local" href="/notes/1436e8cf-513f-4ab5-884d-c9931dfc5005/" dir="auto">ssh-notes</a></li><li><a class="link local" href="/notes/2aaefe6a-3d1c-4ea0-8e33-ac48101a105b/" dir="auto">state machines</a></li><li><a class="link local" href="/notes/412147f6-53d6-4015-a2aa-fb3d691c9283/" dir="auto">string matching</a></li><li><a class="link local" href="/notes/a523e85d-aae7-4f1b-9600-259c4f34430e/" dir="auto">structured logs</a></li><li><a class="link local" href="/notes/fccc14b3-a87e-4a3c-953f-4ce7c4d51200/" dir="auto">submarine cable map</a></li><li><a class="link local" href="/notes/801641ca-8a4a-46fd-b90a-aff1b57086be/" dir="auto">svg</a></li><li><a class="link local" href="/notes/e7892b51-5d1c-4f65-9221-7b88a915827d/" dir="auto">syscalls</a></li><li><a class="link local" href="/notes/536a2e92-a8df-4c50-acfc-144169fca6b5/" dir="auto">tail call optimization</a></li><li><a class="link local" href="/notes/3b97bc35-0801-45c0-8621-3bdd6ae3b0b6/" dir="auto">telegraph cables</a></li><li><a class="link local" href="/notes/45ee0f09-7761-4287-85ca-ed88bf327e5f/" dir="auto">text boundary analysis</a></li><li><a class="link local" href="/notes/555c7385-6e2f-4f60-9034-4290ec9715be/" dir="auto">thinkpads</a></li><li><a class="link local" href="/notes/ce41f521-d44d-429a-8e8d-08fcafef6067/" dir="auto">thread building blocks</a></li><li><a class="link local" href="/notes/ddbc1c24-7435-4964-9669-575ec4411152/" dir="auto">twitter developer api</a></li><li><a class="link local" href="/notes/2aa1d9af-ac95-4f25-80bf-eac4b5473784/" dir="auto">usb</a></li><li><a class="link local" href="/notes/dfc55298-bd21-48be-92be-7fcb7de4da18/" dir="auto">virtualization (VMs)</a></li><li><a class="link local" href="/notes/fa88e208-f69e-4e5c-91a0-2d745ae84bde/" dir="auto">visualization</a></li><li><a class="link local" href="/notes/8be92caa-0e26-4389-ab40-48cca3e5d373/" dir="auto">vps</a></li><li><a class="link local" href="/notes/883b29db-4bdf-4dd0-a615-02b1220889d1/" dir="auto">web</a></li><li><a class="link local" href="/notes/0092430d-facf-4690-aabc-d0b572d06e82/" dir="auto">wordpress</a></li><li><a class="link local" href="/notes/c20b3868-ab59-4712-a876-4793674b3d87/" dir="auto">writing tools</a></li><li><a class="link local" href="/notes/b23b463a-62d6-46b3-b583-2d794067aaa4/" dir="auto">wwan x1 carbon</a></li><li><a class="link local" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/" dir="auto">zotero</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" dir="auto">books</a></li><li><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/" dir="auto">grad school</a></li><li><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" dir="auto">talks</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r15-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-1" title="grad school professors"><span class="taxon">1. </span>grad school professors</a></li><li class="toc-depth-0" data-target="r15-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-2" title="Firmware"><span class="taxon">2. </span>Firmware</a></li><li class="toc-depth-0" data-target="r15-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-3" title="Laptop Manufacturers"><span class="taxon">3. </span>Laptop Manufacturers</a></li><li class="toc-depth-0" data-target="r15-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-4" title="History"><span class="taxon">4. </span>History</a></li><li class="toc-depth-0" data-target="r15-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-5" title="Devlogs"><span class="taxon">5. </span>Devlogs</a></li><li class="toc-depth-1" data-target="r15-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-6" title="Lucas Pope Devlogs"><span class="taxon">5.1. </span>Lucas Pope Devlogs</a></li><li class="toc-depth-0" data-target="r15-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-7" title="Non-von Neumann Architectures (books)"><span class="taxon">6. </span>Non-von Neumann Architectures (books)</a></li><li class="toc-depth-0" data-target="r15-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-8" title="talks"><span class="taxon">7. </span>talks</a></li><li class="toc-depth-0" data-target="r15-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-9" title="Infrastructures"><span class="taxon">8. </span>Infrastructures</a></li><li class="toc-depth-0" data-target="r15-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-10" title="Hetzner Server Auctions"><span class="taxon">9. </span>Hetzner Server Auctions</a></li><li class="toc-depth-0" data-target="r15-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-11" title="Books"><span class="taxon">10. </span>Books</a></li><li class="toc-depth-0" data-target="r15-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-12" title="Mozilla"><span class="taxon">11. </span>Mozilla</a></li><li class="toc-depth-0" data-target="r15-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-13" title="Old terms"><span class="taxon">12. </span>Old terms</a></li><li class="toc-depth-0" data-target="r15-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-14" title="Microservers"><span class="taxon">13. </span>Microservers</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r15-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-1" title="grad school professors"><span class="taxon">1. </span><bdi>grad school professors</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-2" title="Firmware"><span class="taxon">2. </span><bdi>Firmware</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-3" title="Laptop Manufacturers"><span class="taxon">3. </span><bdi>Laptop Manufacturers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-4" title="History"><span class="taxon">4. </span><bdi>History</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-5" title="Devlogs"><span class="taxon">5. </span><bdi>Devlogs</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-6" title="Lucas Pope Devlogs"><span class="taxon">5.1. </span><bdi>Lucas Pope Devlogs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-7" title="Non-von Neumann Architectures (books)"><span class="taxon">6. </span><bdi>Non-von Neumann Architectures (books)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-8" title="talks"><span class="taxon">7. </span><bdi>talks</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-9" title="Infrastructures"><span class="taxon">8. </span><bdi>Infrastructures</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-10" title="Hetzner Server Auctions"><span class="taxon">9. </span><bdi>Hetzner Server Auctions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-11" title="Books"><span class="taxon">10. </span><bdi>Books</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-12" title="Mozilla"><span class="taxon">11. </span><bdi>Mozilla</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-13" title="Old terms"><span class="taxon">12. </span><bdi>Old terms</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-14" title="Microservers"><span class="taxon">13. </span><bdi>Microservers</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 32</a>
+      <a href="#filed">Filed here 162</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062">
+        <summary><bdi>math</bdi><span class="relation-count">5</span></summary>
+        <ol>
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.45d20e51-f38e-4a83-8db1-db8442811e30" class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.a07603af-95cb-44f7-a19b-0b09c18c4470" class="link local" href="/notes/a07603af-95cb-44f7-a19b-0b09c18c4470/" dir="auto">information theory</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.3bd7f49f-4ff5-4576-82a1-bd28421bcb38" class="link local" href="/notes/3bd7f49f-4ff5-4576-82a1-bd28421bcb38/" dir="auto">mechanized proofs</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.ac49be54-789a-45ae-8838-70611529b1ef" class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" dir="auto">ml</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.3e0b9612-fc1c-486c-85c5-f1f6bb60e53a" class="link local" href="/notes/3e0b9612-fc1c-486c-85c5-f1f6bb60e53a/" dir="auto">Shannon - A Mathematical Theory of Communication</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/">All of <bdi>math</bdi> →</a>
+      </details>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">4</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.4b72bc93-ccf8-4260-875e-0371db7ed6a2" class="link local" href="/notes/4b72bc93-ccf8-4260-875e-0371db7ed6a2/" dir="auto">Karp et al: The Organization of Computations for Uniform Recurrence Equations</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.d69f5d06-d5ae-420a-baeb-efd2590db07a" class="link local" href="/notes/d69f5d06-d5ae-420a-baeb-efd2590db07a/" dir="auto">Lamport: Time Clock and the Ordering of Distributed Systems</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.8bfeb0a0-b877-4b13-bd1d-4dd9879a4ceb" class="link local" href="/notes/8bfeb0a0-b877-4b13-bd1d-4dd9879a4ceb/" dir="auto">Mahsan et al: The Role Domain Expertise in User Trust and the Impact of First Impressions with Intelligent Systems</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.3e0b9612-fc1c-486c-85c5-f1f6bb60e53a" class="link local" href="/notes/3e0b9612-fc1c-486c-85c5-f1f6bb60e53a/" dir="auto">Shannon - A Mathematical Theory of Communication</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+      <details id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d">
+        <summary><bdi>articles</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d.c5e458f7-c0d5-49d1-9ce5-bee8ceb70c30" class="link local" href="/notes/c5e458f7-c0d5-49d1-9ce5-bee8ceb70c30/" dir="auto">foreign langugages vs programming languages</a></li>
+        
+          <li><a id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d.ad9922f6-cd24-422c-801c-163726c35c40" class="link local" href="/notes/ad9922f6-cd24-422c-801c-163726c35c40/" dir="auto">obscure features of jpeg</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">All of <bdi>articles</bdi> →</a>
+      </details>
+      
+      <details id="with-991df321-7b0e-4282-b839-0548cf940cfb">
+        <summary><bdi>finance</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-991df321-7b0e-4282-b839-0548cf940cfb.5494dce7-baa6-4137-9665-5354116f1def" class="link local" href="/notes/5494dce7-baa6-4137-9665-5354116f1def/" dir="auto">market apis</a></li>
+        
+          <li><a id="with-991df321-7b0e-4282-b839-0548cf940cfb.21ee1de5-95bf-41b3-8ec1-0fe52c1436de" class="link local" href="/notes/21ee1de5-95bf-41b3-8ec1-0fe52c1436de/" dir="auto">payment processors</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/991df321-7b0e-4282-b839-0548cf940cfb/">All of <bdi>finance</bdi> →</a>
+      </details>
+      
+      <details id="with-ab300662-3e3e-4452-a29d-468522b35c3e">
+        <summary><bdi>languages/linguistics</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-ab300662-3e3e-4452-a29d-468522b35c3e.8bf52c40-8f51-421c-8175-4cd1872983db" class="link local" href="/notes/8bf52c40-8f51-421c-8175-4cd1872983db/" dir="auto">chomsky grammar</a></li>
+        
+          <li><a id="with-ab300662-3e3e-4452-a29d-468522b35c3e.c5e458f7-c0d5-49d1-9ce5-bee8ceb70c30" class="link local" href="/notes/c5e458f7-c0d5-49d1-9ce5-bee8ceb70c30/" dir="auto">foreign langugages vs programming languages</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ab300662-3e3e-4452-a29d-468522b35c3e/">All of <bdi>languages/linguistics</bdi> →</a>
+      </details>
+      
+      <details id="with-2c626284-f74c-4110-83a7-ae07b6d0a451">
+        <summary><bdi>algorithms</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-2c626284-f74c-4110-83a7-ae07b6d0a451.f2e6b3ee-56cb-4d3f-9ce8-1290096efc0a" class="link local" href="/notes/f2e6b3ee-56cb-4d3f-9ce8-1290096efc0a/" dir="auto">greedy search</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/2c626284-f74c-4110-83a7-ae07b6d0a451/">All of <bdi>algorithms</bdi> →</a>
+      </details>
+      
+      <details id="with-b88caa25-6019-44e6-9ac5-b54c5bb96929">
+        <summary><bdi>avionics</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-b88caa25-6019-44e6-9ac5-b54c5bb96929.641cd6c8-c20b-4648-b90e-22051c2704b0" class="link local" href="/notes/641cd6c8-c20b-4648-b90e-22051c2704b0/" dir="auto">airbus 350 servers</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/b88caa25-6019-44e6-9ac5-b54c5bb96929/">All of <bdi>avionics</bdi> →</a>
+      </details>
+      
+      <details id="with-b296a87c-d41f-4992-9f1e-abf6896b69db">
+        <summary><bdi>books</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-b296a87c-d41f-4992-9f1e-abf6896b69db.1459c115-a9fc-4d4b-82dd-44c58ab54987" class="link local" href="/notes/1459c115-a9fc-4d4b-82dd-44c58ab54987/" dir="auto">Gregg - BFP Performance Tools</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">All of <bdi>books</bdi> →</a>
+      </details>
+      
+      <details id="with-0b24ace2-dacc-4086-8207-1f66c255c01f">
+        <summary><bdi>bpf</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-0b24ace2-dacc-4086-8207-1f66c255c01f.1459c115-a9fc-4d4b-82dd-44c58ab54987" class="link local" href="/notes/1459c115-a9fc-4d4b-82dd-44c58ab54987/" dir="auto">Gregg - BFP Performance Tools</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0b24ace2-dacc-4086-8207-1f66c255c01f/">All of <bdi>bpf</bdi> →</a>
+      </details>
+      
+      <details id="with-d66f26e9-44aa-4706-ba51-68c8f6bc2908">
+        <summary><bdi>chips</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-d66f26e9-44aa-4706-ba51-68c8f6bc2908.93a300c5-4788-4167-8da1-d366f8b2fe97" class="link local" href="/notes/93a300c5-4788-4167-8da1-d366f8b2fe97/" dir="auto">sematech</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/d66f26e9-44aa-4706-ba51-68c8f6bc2908/">All of <bdi>chips</bdi> →</a>
+      </details>
+      
+      <details id="with-9c061a51-c534-41ad-9088-f1be1e5aad70">
+        <summary><bdi>chomsky</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-9c061a51-c534-41ad-9088-f1be1e5aad70.8bf52c40-8f51-421c-8175-4cd1872983db" class="link local" href="/notes/8bf52c40-8f51-421c-8175-4cd1872983db/" dir="auto">chomsky grammar</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/9c061a51-c534-41ad-9088-f1be1e5aad70/">All of <bdi>chomsky</bdi> →</a>
+      </details>
+      
+      <details id="with-5b3fa555-7c9b-47b1-a463-983a682072fc">
+        <summary><bdi>compilers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-5b3fa555-7c9b-47b1-a463-983a682072fc.4d632873-d07e-4e7f-96c3-dcbdf0f8d509" class="link local" href="/notes/4d632873-d07e-4e7f-96c3-dcbdf0f8d509/" dir="auto">ragel</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/5b3fa555-7c9b-47b1-a463-983a682072fc/">All of <bdi>compilers</bdi> →</a>
+      </details>
+      
+      <details id="with-4d8f680d-3043-42f2-8635-12ee3f560c8b">
+        <summary><bdi>Databases</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-4d8f680d-3043-42f2-8635-12ee3f560c8b.1076478c-ba87-4c59-bf16-93eb1832cfcc" class="link local" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/" dir="auto">postgres</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/">All of <bdi>Databases</bdi> →</a>
+      </details>
+      
+      <details id="with-60e89de2-2826-4c7f-9df6-69a0c00f11a2">
+        <summary><bdi>distributed systems</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-60e89de2-2826-4c7f-9df6-69a0c00f11a2.a0a37a5e-a266-46b3-8148-d7a40a5f1f78" class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" dir="auto">kubernetes (k8s)</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">All of <bdi>distributed systems</bdi> →</a>
+      </details>
+      
+      <details id="with-bf94e285-63e1-47ac-b228-2359842f79c7">
+        <summary><bdi>drafts</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-bf94e285-63e1-47ac-b228-2359842f79c7.d48677b6-fb4e-4640-b7f9-af7b4ff90fa4" class="link local" href="/notes/d48677b6-fb4e-4640-b7f9-af7b4ff90fa4/" dir="auto">computer science testability</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">All of <bdi>drafts</bdi> →</a>
+      </details>
+      
+      <details id="with-85cce0eb-e358-4a63-a947-423cf92d79a2">
+        <summary><bdi>economics</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-85cce0eb-e358-4a63-a947-423cf92d79a2.83bb7cf6-aab3-4619-b263-8c82cee75eb7" class="link local" href="/notes/83bb7cf6-aab3-4619-b263-8c82cee75eb7/" dir="auto">pricing software</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/85cce0eb-e358-4a63-a947-423cf92d79a2/">All of <bdi>economics</bdi> →</a>
+      </details>
+      
+      <details id="with-08700b30-6476-438a-a1cb-8452db3dea4f">
+        <summary><bdi>grad school</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-08700b30-6476-438a-a1cb-8452db3dea4f.ccb1d7c2-7514-4350-a59e-cf2d523b4c63" class="link local" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/" dir="auto">zotero</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">All of <bdi>grad school</bdi> →</a>
+      </details>
+      
+      <details id="with-572ea03c-52da-4bc3-bfd5-bb73eb49042c">
+        <summary><bdi>hardware</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-572ea03c-52da-4bc3-bfd5-bb73eb49042c.d66f26e9-44aa-4706-ba51-68c8f6bc2908" class="link local" href="/notes/d66f26e9-44aa-4706-ba51-68c8f6bc2908/" dir="auto">chips</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/572ea03c-52da-4bc3-bfd5-bb73eb49042c/">All of <bdi>hardware</bdi> →</a>
+      </details>
+      
+      <details id="with-c8b6065f-b363-4be6-a53e-3a2bb9f88b97">
+        <summary><bdi>hci</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-c8b6065f-b363-4be6-a53e-3a2bb9f88b97.8bfeb0a0-b877-4b13-bd1d-4dd9879a4ceb" class="link local" href="/notes/8bfeb0a0-b877-4b13-bd1d-4dd9879a4ceb/" dir="auto">Mahsan et al: The Role Domain Expertise in User Trust and the Impact of First Impressions with Intelligent Systems</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/c8b6065f-b363-4be6-a53e-3a2bb9f88b97/">All of <bdi>hci</bdi> →</a>
+      </details>
+      
+      <details id="with-354ef17f-3930-45ec-b25d-44bbdc58eb79">
+        <summary><bdi>json</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-354ef17f-3930-45ec-b25d-44bbdc58eb79.c87d073b-2d29-4b6a-b850-7b5285c62e43" class="link local" href="/notes/c87d073b-2d29-4b6a-b850-7b5285c62e43/" dir="auto">gron</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/354ef17f-3930-45ec-b25d-44bbdc58eb79/">All of <bdi>json</bdi> →</a>
+      </details>
+      
+      <details id="with-9a4127a0-2ea8-46b9-a0c2-da6bb24b1405">
+        <summary><bdi>k/v stores</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-9a4127a0-2ea8-46b9-a0c2-da6bb24b1405.0227c046-09bb-4c99-9b36-47e447fc7489" class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" dir="auto">etcd</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/9a4127a0-2ea8-46b9-a0c2-da6bb24b1405/">All of <bdi>k/v stores</bdi> →</a>
+      </details>
+      
+      <details id="with-863fd3ef-a8d0-4989-8df5-f87a4ece3e0a">
+        <summary><bdi>moore&#39;s law</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-863fd3ef-a8d0-4989-8df5-f87a4ece3e0a.09fffc39-ac44-4340-aed0-6886f4bd26cd" class="link local" href="/notes/09fffc39-ac44-4340-aed0-6886f4bd26cd/" dir="auto">dennard scaling</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/863fd3ef-a8d0-4989-8df5-f87a4ece3e0a/">All of <bdi>moore&#39;s law</bdi> →</a>
+      </details>
+      
+      <details id="with-851f079b-17d1-411f-988b-1248b5e0579d">
+        <summary><bdi>networks</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-851f079b-17d1-411f-988b-1248b5e0579d.8324feae-a168-44fc-98af-a3652d947c37" class="link local" href="/notes/8324feae-a168-44fc-98af-a3652d947c37/" dir="auto">Domain Fronting in Signal Article</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/851f079b-17d1-411f-988b-1248b5e0579d/">All of <bdi>networks</bdi> →</a>
+      </details>
+      
+      <details id="with-48350662-53e9-4a91-9adb-2bc9dfea6098">
+        <summary><bdi>nlp</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-48350662-53e9-4a91-9adb-2bc9dfea6098.1e8eb842-d6af-455a-a506-79555b1e9edd" class="link local" href="/notes/1e8eb842-d6af-455a-a506-79555b1e9edd/" dir="auto">gpt3 test case generation</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/">All of <bdi>nlp</bdi> →</a>
+      </details>
+      
+      <details id="with-ad9922f6-cd24-422c-801c-163726c35c40">
+        <summary><bdi>obscure features of jpeg</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-ad9922f6-cd24-422c-801c-163726c35c40.db4fed23-ae08-4cf5-a252-3b1196ce52eb" class="link local" href="/notes/db4fed23-ae08-4cf5-a252-3b1196ce52eb/" dir="auto">progressive-jpeg-pr</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ad9922f6-cd24-422c-801c-163726c35c40/">All of <bdi>obscure features of jpeg</bdi> →</a>
+      </details>
+      
+      <details id="with-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb">
+        <summary><bdi>people</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb.45d20e51-f38e-4a83-8db1-db8442811e30" class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/">All of <bdi>people</bdi> →</a>
+      </details>
+      
+      <details id="with-a75e8675-6fa2-427f-ac64-64d3f4dee1f1">
+        <summary><bdi>philosophy of science</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-a75e8675-6fa2-427f-ac64-64d3f4dee1f1.dce0d2e2-aadf-48d5-b6a6-3952e2530a90" class="link local" href="/notes/dce0d2e2-aadf-48d5-b6a6-3952e2530a90/" dir="auto">philosphy of programming</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/a75e8675-6fa2-427f-ac64-64d3f4dee1f1/">All of <bdi>philosophy of science</bdi> →</a>
+      </details>
+      
+      <details id="with-bf68b582-1ec9-4ddb-bfca-ab4a42aabf0b">
+        <summary><bdi>probability</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-bf68b582-1ec9-4ddb-bfca-ab4a42aabf0b.c3754f81-9e25-4f54-bdce-4177071c3ac7" class="link local" href="/notes/c3754f81-9e25-4f54-bdce-4177071c3ac7/" dir="auto">Mitzenmacher: The Power of Two Random Choices: A Survey of Techniques and Results</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/bf68b582-1ec9-4ddb-bfca-ab4a42aabf0b/">All of <bdi>probability</bdi> →</a>
+      </details>
+      
+      <details id="with-85b58094-76cd-470d-ad88-2676c2d2a605">
+        <summary><bdi>sociology</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-85b58094-76cd-470d-ad88-2676c2d2a605.18b93019-0f53-439d-a366-10d353be5a68" class="link local" href="/notes/18b93019-0f53-439d-a366-10d353be5a68/" dir="auto">control theory</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/85b58094-76cd-470d-ad88-2676c2d2a605/">All of <bdi>sociology</bdi> →</a>
+      </details>
+      
+      <details id="with-00df33a8-c997-49fc-97b2-8f7429e55bf6">
+        <summary><bdi>storage</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-00df33a8-c997-49fc-97b2-8f7429e55bf6.cf0b03c9-020a-4d76-8ffc-a46587b03b4f" class="link local" href="/notes/cf0b03c9-020a-4d76-8ffc-a46587b03b4f/" dir="auto">file systems</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/">All of <bdi>storage</bdi> →</a>
+      </details>
+      
+      <details id="with-d51d4006-2f02-4305-bbef-5edefdcfd334">
+        <summary><bdi>writing</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-d51d4006-2f02-4305-bbef-5edefdcfd334.c20b3868-ab59-4712-a876-4793674b3d87" class="link local" href="/notes/c20b3868-ab59-4712-a876-4793674b3d87/" dir="auto">writing tools</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/d51d4006-2f02-4305-bbef-5edefdcfd334/">All of <bdi>writing</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

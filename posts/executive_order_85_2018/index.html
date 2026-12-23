@@ -1,107 +1,295 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>executive order 85 (2018) · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>executive order 85 (2018) · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">executive order 85 (2018)</span> <a class="slug" href="/notes/f643ce85-de07-4f56-b49e-8439d1479b34/" title="F643CE85-DE07-4F56-B49E-8439D1479B34" aria-label="Permanent link to executive order 85 (2018)">[f643ce85]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/adfae0cb-d584-4ce9-9965-4e76c474546e/">hashd al-shaabi (PMF)</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="f643ce85-de07-4f56-b49e-8439d1479b34">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">executive order 85 (2018)</span> <a class="slug" href="/notes/f643ce85-de07-4f56-b49e-8439d1479b34/" title="F643CE85-DE07-4F56-B49E-8439D1479B34" aria-label="Permanent link to executive order 85 (2018)">[f643ce85]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/adfae0cb-d584-4ce9-9965-4e76c474546e/" data-mention="adfae0cb-d584-4ce9-9965-4e76c474546e" title="hashd al-shaabi (PMF)" dir="auto">hashd al-shaabi (PMF)</a></p>
 <ul>
-<li>Most specific, still only 3 pages long</li>
+<li dir="auto">Most specific, still only 3 pages long</li>
 </ul>
-<section class="block branch"><details open="" id="r2-section-1"><summary aria-label="1. Elements" data-title="Elements" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Elements</span></h2></header></summary><ul>
-<li>
-<p>Definition of a unique rank system - distinguishes between &#34;fighter&#34; and &#34;volunteer&#34;</p>
+<section class="block branch" id="r2-section-1"><details open=""><summary aria-label="1. Elements" data-title="Elements" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Elements</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Definition of a unique rank system - distinguishes between &#34;fighter&#34; and &#34;volunteer&#34;</p>
 <ul>
-<li>this is how the pmf remains culturally unique</li>
-</ul>
-</li>
-<li>
-<p>Organizational structure - article 2</p>
-<ul>
-<li>
-<p>provides for two deputy chairs, commanders of regions, commanders of formations, commanders of fighting forces, commanders of combat groups, commanders of combat detachments, commanders of combat-subgroups, volunteers, civilians, and religious</p>
-<ul>
-<li>none directly map to the division-level, making it difficult to interpret the parlimentary procedures of appointment</li>
+<li dir="auto">this is how the pmf remains culturally unique</li>
 </ul>
 </li>
+<li dir="auto">
+<p dir="auto">Organizational structure - article 2</p>
+<ul>
+<li dir="auto">
+<p dir="auto">provides for two deputy chairs, commanders of regions, commanders of formations, commanders of fighting forces, commanders of combat groups, commanders of combat detachments, commanders of combat-subgroups, volunteers, civilians, and religious</p>
+<ul>
+<li dir="auto">none directly map to the division-level, making it difficult to interpret the parlimentary procedures of appointment</li>
 </ul>
 </li>
-<li>
-<p>uniform and insignia</p>
-<ul>
-<li>article 2</li>
-<li>never been strictly observed</li>
 </ul>
 </li>
-<li>
-<p>conditions of service - article 2</p>
+<li dir="auto">
+<p dir="auto">uniform and insignia</p>
 <ul>
-<li>
-<p>must be</p>
-<ul>
-<li>iraqi</li>
-<li>18-25 for technical branches, 18-30 for other branches</li>
-<li>good character and sound reputation</li>
-<li>physical fitness and health</li>
-<li>not be convincted of any felony, dishonarble misdemor, terorrism offense, or crime against the state&#39;s domestic or foreign security</li>
-<li>must possess at least an elementary school education</li>
+<li dir="auto">article 2</li>
+<li dir="auto">never been strictly observed</li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/4f59d34b-7839-4fa8-a61f-97bce0e62359/">iraqi prime minister</a> can also exempt legal conditions for those who fought against <a class="link local" href="/notes/d565ee03-b588-489c-bdb7-dacd67fa5f8a/">islamic state (is/isis/isil)</a> for &gt; 1 year</li>
+<li dir="auto">
+<p dir="auto">conditions of service - article 2</p>
+<ul>
+<li dir="auto">
+<p dir="auto">must be</p>
+<ul>
+<li dir="auto">iraqi</li>
+<li dir="auto">18-25 for technical branches, 18-30 for other branches</li>
+<li dir="auto">good character and sound reputation</li>
+<li dir="auto">physical fitness and health</li>
+<li dir="auto">not be convincted of any felony, dishonarble misdemor, terorrism offense, or crime against the state&#39;s domestic or foreign security</li>
+<li dir="auto">must possess at least an elementary school education</li>
 </ul>
 </li>
-<li>
-<p>demobilization of ineligible personnel - article 3</p>
-<ul>
-<li>people not meeting criteria will be absorbed as part of civilian employees</li>
-<li>similar to civil works program?</li>
-<li>lack of membership vetting has lead to basically 0 demobiliation</li>
+<li dir="auto"><a class="link local" href="/notes/4f59d34b-7839-4fa8-a61f-97bce0e62359/" data-mention="4f59d34b-7839-4fa8-a61f-97bce0e62359" title="iraqi prime minister" id="ref-4f59d34b-7839-4fa8-a61f-97bce0e62359-1">iraqi prime minister</a> can also exempt legal conditions for those who fought against <a class="link local" href="/notes/d565ee03-b588-489c-bdb7-dacd67fa5f8a/" data-mention="d565ee03-b588-489c-bdb7-dacd67fa5f8a" title="islamic state (is/isis/isil)" id="ref-d565ee03-b588-489c-bdb7-dacd67fa5f8a-1">islamic state (is/isis/isil)</a> for &gt; 1 year</li>
 </ul>
 </li>
-<li>
-<p>promotion, pay, and access to professional military education - article 4</p>
+<li dir="auto">
+<p dir="auto">demobilization of ineligible personnel - article 3</p>
 <ul>
-<li>
-<p>stipulated &#34;financial compensation equal to that of their equivialents in the Defense Ministry&#34;</p>
-<ul>
-<li>2019 - pay is 1.1 million dinars, or 923 a month</li>
+<li dir="auto">people not meeting criteria will be absorbed as part of civilian employees</li>
+<li dir="auto">similar to civil works program?</li>
+<li dir="auto">lack of membership vetting has lead to basically 0 demobiliation</li>
 </ul>
 </li>
-<li>promoted under Military Service and Retirement Law No. 3 of 2010</li>
-<li>also have some budget to allocate for military colleges and academies</li>
+<li dir="auto">
+<p dir="auto">promotion, pay, and access to professional military education - article 4</p>
+<ul>
+<li dir="auto">
+<p dir="auto">stipulated &#34;financial compensation equal to that of their equivialents in the Defense Ministry&#34;</p>
+<ul>
+<li dir="auto">2019 - pay is 1.1 million dinars, or 923 a month</li>
 </ul>
 </li>
-<li>
-<p>hashd commision chair powers - article 5</p>
-<ul>
-<li>chair only has powers delegated by the <a class="link local" href="/notes/4f59d34b-7839-4fa8-a61f-97bce0e62359/">iraqi prime minister</a></li>
+<li dir="auto">promoted under Military Service and Retirement Law No. 3 of 2010</li>
+<li dir="auto">also have some budget to allocate for military colleges and academies</li>
 </ul>
 </li>
-<li>
-<p>hashd authorities to be consistent with iraqi laws - article 6</p>
+<li dir="auto">
+<p dir="auto">hashd commision chair powers - article 5</p>
 <ul>
-<li>
-<p>Other laws apply:</p>
+<li dir="auto">chair only has powers delegated by the <a class="link local" href="/notes/4f59d34b-7839-4fa8-a61f-97bce0e62359/" data-mention="4f59d34b-7839-4fa8-a61f-97bce0e62359" title="iraqi prime minister" id="ref-4f59d34b-7839-4fa8-a61f-97bce0e62359-2">iraqi prime minister</a></li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">hashd authorities to be consistent with iraqi laws - article 6</p>
 <ul>
-<li><a class="link local" href="/notes/ba95f4c3-8a90-4fb5-8419-7495f23f2d3e/">military service and retirement law no. 3 (2010)</a></li>
-<li>Military Penal Code Law No. 19 of 2007</li>
-<li>Military Penal Trials Law No. 22 of 2016</li>
-<li>Civil Service Law No. 24 of 1960 (amended)</li>
-<li>Unified Retirement Law No. 9 of 2014</li>
-<li>State and Public Sector Employees Salaries Law No. 22 of 2008 (amended)</li>
+<li dir="auto">
+<p dir="auto">Other laws apply:</p>
+<ul>
+<li dir="auto"><a class="link local" href="/notes/ba95f4c3-8a90-4fb5-8419-7495f23f2d3e/" data-mention="ba95f4c3-8a90-4fb5-8419-7495f23f2d3e" title="military service and retirement law no. 3 (2010)" id="ref-ba95f4c3-8a90-4fb5-8419-7495f23f2d3e-1">military service and retirement law no. 3 (2010)</a></li>
+<li dir="auto">Military Penal Code Law No. 19 of 2007</li>
+<li dir="auto">Military Penal Trials Law No. 22 of 2016</li>
+<li dir="auto">Civil Service Law No. 24 of 1960 (amended)</li>
+<li dir="auto">Unified Retirement Law No. 9 of 2014</li>
+<li dir="auto">State and Public Sector Employees Salaries Law No. 22 of 2008 (amended)</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">5</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/">Alaaldin et al: The Rise and the Future of Militias in the MENA Region</a></li><li><a class="link local" href="/notes/0ae7d45a-da37-40ae-a5cd-aeb6694e810d/">Knight et al - Honored, Not Contained</a></li><li><a class="link local" href="/notes/8975c122-7589-444f-8e13-5180f6af5c49/">legal basis of the hashd</a></li><li><a class="link local" href="/notes/1b67b157-e442-4f2b-bddd-e4b715adbe5a/">organizational structure of the hashd</a></li><li><a class="link local" href="/notes/5849199a-a21b-43ed-88b2-744229dae29d/">rights of hashd members</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/adfae0cb-d584-4ce9-9965-4e76c474546e/">hashd al-shaabi (PMF)</a></li><li><a class="link local" href="/notes/4f59d34b-7839-4fa8-a61f-97bce0e62359/">iraqi prime minister</a></li><li><a class="link local" href="/notes/d565ee03-b588-489c-bdb7-dacd67fa5f8a/">islamic state (is/isis/isil)</a></li><li><a class="link local" href="/notes/ba95f4c3-8a90-4fb5-8419-7495f23f2d3e/">military service and retirement law no. 3 (2010)</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">5</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-c45d52e5-30ca-44dc-8b1a-b1e3cd77e247">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/" dir="auto">Alaaldin et al: The Rise and the Future of Militias in the MENA Region</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Alaaldin et al: The Rise and the Future of Militias in the MENA Region"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/#ref-f643ce85-de07-4f56-b49e-8439d1479b34-1">
+              <span class="excerpt" dir="auto">new decree in march 2018 (<mark>executive order 85 (2018)</mark>)</span>
+              <span class="locator">§ 5.1  The hashd al-shaabi (PMF): an assessment <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-0ae7d45a-da37-40ae-a5cd-aeb6694e810d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/0ae7d45a-da37-40ae-a5cd-aeb6694e810d/" dir="auto">Knight et al - Honored, Not Contained</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Knight et al - Honored, Not Contained"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/0ae7d45a-da37-40ae-a5cd-aeb6694e810d/#ref-f643ce85-de07-4f56-b49e-8439d1479b34-1">
+              <span class="excerpt" dir="auto"><mark>executive order 85 (2018)</mark>, executive order 237 (2019)</span>
+              <span class="locator">§ 1.1  Recommendations <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-8975c122-7589-444f-8e13-5180f6af5c49">
+        
+        <div class="fold-label"><a class="link local" href="/notes/8975c122-7589-444f-8e13-5180f6af5c49/" dir="auto">legal basis of the hashd</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in legal basis of the hashd"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/8975c122-7589-444f-8e13-5180f6af5c49/#ref-f643ce85-de07-4f56-b49e-8439d1479b34-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-1b67b157-e442-4f2b-bddd-e4b715adbe5a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/1b67b157-e442-4f2b-bddd-e4b715adbe5a/" dir="auto">organizational structure of the hashd</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in organizational structure of the hashd"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/1b67b157-e442-4f2b-bddd-e4b715adbe5a/#ref-f643ce85-de07-4f56-b49e-8439d1479b34-1">
+              <span class="excerpt" dir="auto"><mark>executive order 85 (2018)</mark> specifies two deputy/vice chairs</span>
+              <span class="locator">§ 1  National Leadership <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5849199a-a21b-43ed-88b2-744229dae29d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5849199a-a21b-43ed-88b2-744229dae29d/" dir="auto">rights of hashd members</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in rights of hashd members"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5849199a-a21b-43ed-88b2-744229dae29d/#ref-f643ce85-de07-4f56-b49e-8439d1479b34-1">
+              <span class="excerpt" dir="auto"><mark>executive order 85 (2018)</mark> was the clearest statement of rights</span>
+              <span class="locator">§ 5  Military Service and Retirement Rights <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/adfae0cb-d584-4ce9-9965-4e76c474546e/" dir="auto">hashd al-shaabi (PMF)</a></li><li><a class="link local" href="/notes/4f59d34b-7839-4fa8-a61f-97bce0e62359/" dir="auto">iraqi prime minister</a></li><li><a class="link local" href="/notes/d565ee03-b588-489c-bdb7-dacd67fa5f8a/" dir="auto">islamic state (is/isis/isil)</a></li><li><a class="link local" href="/notes/ba95f4c3-8a90-4fb5-8419-7495f23f2d3e/" dir="auto">military service and retirement law no. 3 (2010)</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Elements"><span class="taxon">1. </span>Elements</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Elements"><span class="taxon">1. </span><bdi>Elements</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 5</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

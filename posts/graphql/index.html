@@ -1,46 +1,144 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>graphql · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>graphql · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">graphql</span> <a class="slug" href="/notes/9f526296-3c6c-46ad-8896-a0f071aac26f/" title="9F526296-3C6C-46AD-8896-A0F071AAC26F" aria-label="Permanent link to graphql">[9f526296]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="9f526296-3c6c-46ad-8896-a0f071aac26f">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">graphql</span> <a class="slug" href="/notes/9f526296-3c6c-46ad-8896-a0f071aac26f/" title="9F526296-3C6C-46AD-8896-A0F071AAC26F" aria-label="Permanent link to graphql">[9f526296]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://hasura.io/learn/" title="https://hasura.io/learn/">hasura.io/learn/</a></li>
-<li><a class="link external bare-url" href="https://hasura.io/blog/remote-joins-a-graphql-api-to-join-database-and-other-data-sources/" title="https://hasura.io/blog/remote-joins-a-graphql-api-to-join-database-and-other-data-sources/">hasura.io/blog/remote-joins-a-graphql-api-to-join-database-and-other-data-sources/</a></li>
-<li><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/">golang</a> - <a class="link external bare-url" href="https://gqlgen.com/" title="https://gqlgen.com/">gqlgen.com/</a></li>
-<li>does it just move the query to the client side? fetching information from calls, and works by bypassing the REST -&gt; SQL translation</li>
-<li>
-<p>server implementation of graphql -&gt; authorization, efficient, cache results?</p>
+<li dir="auto"><a class="link external bare-url" href="https://hasura.io/learn/" title="https://hasura.io/learn/">hasura.io/learn/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://hasura.io/blog/remote-joins-a-graphql-api-to-join-database-and-other-data-sources/" title="https://hasura.io/blog/remote-joins-a-graphql-api-to-join-database-and-other-data-sources/">hasura.io/blog/remote-joins-a-graphql-api-to-join-database-and-other-data-sources/</a></li>
+<li dir="auto"><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" data-mention="5129b53f-6d64-4b38-8e86-77f598696a3a" title="golang" id="ref-5129b53f-6d64-4b38-8e86-77f598696a3a-1">golang</a> - <a class="link external bare-url" href="https://gqlgen.com/" title="https://gqlgen.com/">gqlgen.com/</a></li>
+<li dir="auto">does it just move the query to the client side? fetching information from calls, and works by bypassing the REST -&gt; SQL translation</li>
+<li dir="auto">
+<p dir="auto">server implementation of graphql -&gt; authorization, efficient, cache results?</p>
 <ul>
-<li>
-<p>FB&#39;s graphql stack</p>
+<li dir="auto">
+<p dir="auto">FB&#39;s graphql stack</p>
 <ul>
-<li>authentication happens by reusing a viewer which is then passed around like a</li>
+<li dir="auto">authentication happens by reusing a viewer which is then passed around like a</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Batching" data-title="Batching" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Batching</span></h2></header></summary><ul>
-<li>
-<p>Implemented in <code>DataLoader</code>: <a class="link external bare-url" href="https://github.com/graphql/dataloader" title="https://github.com/graphql/dataloader">github.com/graphql/dataloader</a></p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Batching" data-title="Batching" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Batching</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Implemented in <code>DataLoader</code>: <a class="link external bare-url" href="https://github.com/graphql/dataloader" title="https://github.com/graphql/dataloader">github.com/graphql/dataloader</a></p>
 <ul>
-<li>Issues a batch request by watching multiple requests together</li>
+<li dir="auto">Issues a batch request by watching multiple requests together</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Caching" data-title="Caching" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Caching</span></h2></header></summary><ul>
-<li>Uses a globally unique cache key and a refetch identifier</li>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Caching" data-title="Caching" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Caching</span></h2></header></summary><ul>
+<li dir="auto">Uses a globally unique cache key and a refetch identifier</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/">golang</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" dir="auto">golang</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Batching"><span class="taxon">1. </span>Batching</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Caching"><span class="taxon">2. </span>Caching</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Batching"><span class="taxon">1. </span><bdi>Batching</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Caching"><span class="taxon">2. </span><bdi>Caching</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

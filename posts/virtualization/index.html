@@ -1,155 +1,213 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>virtualization (VMs) · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>virtualization (VMs) · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">virtualization (VMs)</span> <a class="slug" href="/notes/dfc55298-bd21-48be-92be-7fcb7de4da18/" title="DFC55298-BD21-48BE-92BE-7FCB7DE4DA18" aria-label="Permanent link to virtualization (VMs)">[dfc55298]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="dfc55298-bd21-48be-92be-7fcb7de4da18">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">virtualization (VMs)</span> <a class="slug" href="/notes/dfc55298-bd21-48be-92be-7fcb7de4da18/" title="DFC55298-BD21-48BE-92BE-7FCB7DE4DA18" aria-label="Permanent link to virtualization (VMs)">[dfc55298]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://github.com/firecracker-microvm/firecracker/" title="https://github.com/firecracker-microvm/firecracker/">github.com/firecracker-microvm/firecracker/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/firecracker-microvm/firecracker/" title="https://github.com/firecracker-microvm/firecracker/">github.com/firecracker-microvm/firecracker/</a></li>
 </ul>
-<section class="block branch"><details open="" id="r10-section-1"><summary aria-label="1. KVM (kernel virtual machine)" data-title="KVM (kernel virtual machine)" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">KVM (kernel virtual machine)</span> <a class="slug" href="/notes/7730fe1c-b365-423d-93ee-568ff631cd4a/" title="7730FE1C-B365-423D-93EE-568FF631CD4A" aria-label="Open this section on its own">[7730fe1c]</a></h2></header></summary><ul>
-<li><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/">linux</a> based virtualization, they work together</li>
-<li><a class="link external bare-url" href="https://www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace" title="https://www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace">www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace</a></li>
-<li><a class="link external bare-url" href="https://www.redhat.com/en/blog/journey-vhost-users-realm" title="https://www.redhat.com/en/blog/journey-vhost-users-realm">www.redhat.com/en/blog/journey-vhost-users-realm</a></li>
+<section class="block branch" id="r10-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">KVM (kernel virtual machine)</span> <a class="slug" href="/notes/7730fe1c-b365-423d-93ee-568ff631cd4a/" title="7730FE1C-B365-423D-93EE-568FF631CD4A" aria-label="Open this section on its own">[7730fe1c]</a></h2></header><details open="" data-context="/notes/7730fe1c-b365-423d-93ee-568ff631cd4a/"><summary aria-label="1. KVM (kernel virtual machine)" data-title="KVM (kernel virtual machine)" data-number="1"></summary><ul>
+<li dir="auto"><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/">linux</a> based virtualization, they work together</li>
+<li dir="auto"><a class="link external bare-url" href="https://www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace" title="https://www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace">www.redhat.com/en/blog/all-you-need-know-about-kvm-userspace</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.redhat.com/en/blog/journey-vhost-users-realm" title="https://www.redhat.com/en/blog/journey-vhost-users-realm">www.redhat.com/en/blog/journey-vhost-users-realm</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-2"><summary aria-label="2. QEMU" data-title="QEMU" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">QEMU</span> <a class="slug" href="/notes/820a832d-9c02-4226-939c-e84758d2e8fc/" title="820A832D-9C02-4226-939C-E84758D2E8FC" aria-label="Open this section on its own">[820a832d]</a></h2></header></summary><section class="block branch"><details open="" id="r10-section-3"><summary aria-label="2.1. qcow2/3" data-title="qcow2/3" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">qcow2/3</span></h3></header></summary><ul>
-<li>Virtual filesystems for QEMU</li>
+</details></section><section class="block branch" id="r10-section-2"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">QEMU</span> <a class="slug" href="/notes/820a832d-9c02-4226-939c-e84758d2e8fc/" title="820A832D-9C02-4226-939C-E84758D2E8FC" aria-label="Open this section on its own">[820a832d]</a></h2></header><details open="" data-context="/notes/820a832d-9c02-4226-939c-e84758d2e8fc/"><summary aria-label="2. QEMU" data-title="QEMU" data-number="2"></summary><section class="block branch" id="r10-section-3"><details open=""><summary aria-label="2.1. qcow2/3" data-title="qcow2/3" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">qcow2/3</span></h3></header></summary><ul>
+<li dir="auto">Virtual filesystems for QEMU</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-4"><summary aria-label="2.2. Hot Plug Memory" data-title="Hot Plug Memory" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Hot Plug Memory</span></h3></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/qemu/qemu/blob/db596ae19040574e41d086e78469014191d7d7fc/docs/memory-hotplug.tx11t" title="https://github.com/qemu/qemu/blob/db596ae19040574e41d086e78469014191d7d7fc/docs/memory-hotplug.tx11t">github.com/qemu/qemu/blob/db596ae19040574e41d086e78469014191d7d7fc/docs/memory-hotplug.tx11t</a></li>
+</details></section><section class="block branch" id="r10-section-4"><details open=""><summary aria-label="2.2. Hot Plug Memory" data-title="Hot Plug Memory" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Hot Plug Memory</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/qemu/qemu/blob/db596ae19040574e41d086e78469014191d7d7fc/docs/memory-hotplug.tx11t" title="https://github.com/qemu/qemu/blob/db596ae19040574e41d086e78469014191d7d7fc/docs/memory-hotplug.tx11t">github.com/qemu/qemu/blob/db596ae19040574e41d086e78469014191d7d7fc/docs/memory-hotplug.tx11t</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-5"><summary aria-label="2.3. Replacements" data-title="Replacements" data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">Replacements</span></h3></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/Solo5/solo5" title="https://github.com/Solo5/solo5">github.com/Solo5/solo5</a></li>
+</details></section><section class="block branch" id="r10-section-5"><details open=""><summary aria-label="2.3. Replacements" data-title="Replacements" data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">Replacements</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/Solo5/solo5" title="https://github.com/Solo5/solo5">github.com/Solo5/solo5</a></li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r10-section-6"><summary aria-label="3. Xen" data-title="Xen" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Xen</span> <a class="slug" href="/notes/69f17142-7c59-4e02-be92-2ef5ab8d1f1d/" title="69F17142-7C59-4E02-BE92-2EF5AB8D1F1D" aria-label="Open this section on its own">[69f17142]</a></h2></header></summary><ul>
-<li>
-<p>Why is it important to provide timers?</p>
+</details></section></details></section><section class="block branch" id="r10-section-6"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Xen</span> <a class="slug" href="/notes/69f17142-7c59-4e02-be92-2ef5ab8d1f1d/" title="69F17142-7C59-4E02-BE92-2EF5AB8D1F1D" aria-label="Open this section on its own">[69f17142]</a></h2></header><details open="" data-context="/notes/69f17142-7c59-4e02-be92-2ef5ab8d1f1d/"><summary aria-label="3. Xen" data-title="Xen" data-number="3"></summary><ul>
+<li dir="auto">
+<p dir="auto">Why is it important to provide timers?</p>
 <ul>
-<li>Because OS&#39;s aren&#39;t used to being preempted! We want to provide the OS real timers so they can do actual things</li>
-<li>Timing estimates, for example from TCP</li>
+<li dir="auto">Because OS&#39;s aren&#39;t used to being preempted! We want to provide the OS real timers so they can do actual things</li>
+<li dir="auto">Timing estimates, for example from TCP</li>
 </ul>
 </li>
-<li>
-<p>Hypervisors are meant to be tiny, has direct machine access</p>
+<li dir="auto">
+<p dir="auto">Hypervisors are meant to be tiny, has direct machine access</p>
 <ul>
-<li>Hypervisor control node actually runs as a VM</li>
+<li dir="auto">Hypervisor control node actually runs as a VM</li>
 </ul>
 </li>
-<li>IO rings, similar to <a class="link local" href="/notes/29f203c0-2570-4133-a8d8-e06a2f2556aa/">io_uring</a></li>
-<li>
-<p>Changes made to make virtualization easier</p>
+<li dir="auto">IO rings, similar to <a class="link local" href="/notes/29f203c0-2570-4133-a8d8-e06a2f2556aa/">io_uring</a></li>
+<li dir="auto">
+<p dir="auto">Changes made to make virtualization easier</p>
 <ul>
-<li>Guest OS runs at 1, which works nicely for CPU x86 priv rings</li>
-<li>
-<p>when the guest starts to run and gets scheduled, it communicates with the hypervisor to register a set of addresses</p>
+<li dir="auto">Guest OS runs at 1, which works nicely for CPU x86 priv rings</li>
+<li dir="auto">
+<p dir="auto">when the guest starts to run and gets scheduled, it communicates with the hypervisor to register a set of addresses</p>
 <ul>
-<li>When there&#39;s a syscall, jump to this part in the OS</li>
+<li dir="auto">When there&#39;s a syscall, jump to this part in the OS</li>
 </ul>
 </li>
-<li>
-<p>GuestOSs have realtime and virtual time</p>
+<li dir="auto">
+<p dir="auto">GuestOSs have realtime and virtual time</p>
 <ul>
-<li>real time for congestion</li>
-<li>virtual time for when you get descheduled</li>
+<li dir="auto">real time for congestion</li>
+<li dir="auto">virtual time for when you get descheduled</li>
 </ul>
 </li>
-<li>Hypercalls manages guests to the OS</li>
+<li dir="auto">Hypercalls manages guests to the OS</li>
 </ul>
 </li>
-<li>
-<p>Paging</p>
+<li dir="auto">
+<p dir="auto">Paging</p>
 <ul>
-<li>Virtualizing the MMU is very difficult, since the MMU is allowed to walk the page tables</li>
-<li>
-<p>Xen allows the guest to maintain its own page tables, but Xen checks all modifications to the page tables</p>
+<li dir="auto">Virtualizing the MMU is very difficult, since the MMU is allowed to walk the page tables</li>
+<li dir="auto">
+<p dir="auto">Xen allows the guest to maintain its own page tables, but Xen checks all modifications to the page tables</p>
 <ul>
-<li>Software managed TLB or TLB with address space modifiers, but x86 doesn&#39;t have this</li>
+<li dir="auto">Software managed TLB or TLB with address space modifiers, but x86 doesn&#39;t have this</li>
 </ul>
 </li>
-<li>everyone manages their own page tables</li>
-<li>minimized involvement for xen</li>
-<li>So Xen lives in the unused memory space</li>
-<li>
-<p>When guest operating systems creates tables, they create the table ds with address space, any memory that&#39;s required is part of that address space</p>
+<li dir="auto">everyone manages their own page tables</li>
+<li dir="auto">minimized involvement for xen</li>
+<li dir="auto">So Xen lives in the unused memory space</li>
+<li dir="auto">
+<p dir="auto">When guest operating systems creates tables, they create the table ds with address space, any memory that&#39;s required is part of that address space</p>
 <ul>
-<li>when they register the page table with xen, then it&#39;s read only</li>
-<li>Xen does recieves updates, it can batch em</li>
+<li dir="auto">when they register the page table with xen, then it&#39;s read only</li>
+<li dir="auto">Xen does recieves updates, it can batch em</li>
 </ul>
 </li>
-<li>Guest runs at 1</li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r10-section-7"><summary aria-label="4. Other Execution Environments" data-title="Other Execution Environments" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Other Execution Environments</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://buildsoftwaresystems.com/post/guide-to-execution-environments/" title="https://buildsoftwaresystems.com/post/guide-to-execution-environments/">buildsoftwaresystems.com/post/guide-to-execution-environments/</a></li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r10-section-8"><summary aria-label="5. KVM" data-title="KVM" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">KVM</span></h2></header></summary><ul>
-<li>
-<p>What really is KVM anyways?</p>
-<ul>
-<li><a class="link local" href="/notes/7aa79a42-9a70-4d29-a1ff-cc6e2e4d5196/">ioctl (Devices)</a> interface (VMM &lt;&gt; KVM)</li>
-<li>vm/vcpu creation</li>
-<li>VM exists and reentry</li>
-<li>memory manager</li>
-<li>interrupt/iohandling flow</li>
-<li>timers!</li>
-</ul>
-</li>
-<li>KVM first started in Linux 2.6.20 (2007 edition)</li>
-<li>Any process can create a guest, a guest is memory and vcpus, with in kernel emulated devices, user space emulated devices, etc</li>
-<li>
-<p><a class="link local" href="/notes/a0c1eb6c-89b5-449e-9198-85c25815f159/">cpu</a> Arches</p>
-<ul>
-<li>Every supported arch has a CPU guest mode</li>
-<li>x86 is VMX root/non-root (Intel VT-x) SVM (AMD-V)</li>
-<li>ARM is vHE vs nVHE</li>
-<li>RISC-V: hypervisor extension (VS/VU modes)</li>
-<li>
-<p>Generally the pattern is, run on guest until you hit a trap, then exit ot the host</p>
-<ul>
-<li>trap being priveleaged instruction, IO access, interrupts, page faults</li>
+<li dir="auto">Guest runs at 1</li>
 </ul>
 </li>
 </ul>
+</details></section><section class="block branch" id="r10-section-7"><details open=""><summary aria-label="4. Other Execution Environments" data-title="Other Execution Environments" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Other Execution Environments</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://buildsoftwaresystems.com/post/guide-to-execution-environments/" title="https://buildsoftwaresystems.com/post/guide-to-execution-environments/">buildsoftwaresystems.com/post/guide-to-execution-environments/</a></li>
+</ul>
+</details></section><section class="block branch" id="r10-section-8"><details open=""><summary aria-label="5. KVM" data-title="KVM" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">KVM</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">What really is KVM anyways?</p>
+<ul>
+<li dir="auto"><a class="link local" href="/notes/7aa79a42-9a70-4d29-a1ff-cc6e2e4d5196/" data-mention="7aa79a42-9a70-4d29-a1ff-cc6e2e4d5196" title="ioctl (Devices)" id="ref-7aa79a42-9a70-4d29-a1ff-cc6e2e4d5196-1">ioctl (Devices)</a> interface (VMM &lt;&gt; KVM)</li>
+<li dir="auto">vm/vcpu creation</li>
+<li dir="auto">VM exists and reentry</li>
+<li dir="auto">memory manager</li>
+<li dir="auto">interrupt/iohandling flow</li>
+<li dir="auto">timers!</li>
+</ul>
 </li>
-<li>Generally you want to poll /dev/kvm, then the VM fd, then the vcpu fd</li>
-<li>
-<p>Lifecycle</p>
+<li dir="auto">KVM first started in Linux 2.6.20 (2007 edition)</li>
+<li dir="auto">Any process can create a guest, a guest is memory and vcpus, with in kernel emulated devices, user space emulated devices, etc</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/a0c1eb6c-89b5-449e-9198-85c25815f159/" data-mention="a0c1eb6c-89b5-449e-9198-85c25815f159" title="cpu" id="ref-a0c1eb6c-89b5-449e-9198-85c25815f159-1">cpu</a> Arches</p>
+<ul>
+<li dir="auto">Every supported arch has a CPU guest mode</li>
+<li dir="auto">x86 is VMX root/non-root (Intel VT-x) SVM (AMD-V)</li>
+<li dir="auto">ARM is vHE vs nVHE</li>
+<li dir="auto">RISC-V: hypervisor extension (VS/VU modes)</li>
+<li dir="auto">
+<p dir="auto">Generally the pattern is, run on guest until you hit a trap, then exit ot the host</p>
+<ul>
+<li dir="auto">trap being priveleaged instruction, IO access, interrupts, page faults</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">Generally you want to poll /dev/kvm, then the VM fd, then the vcpu fd</li>
+<li dir="auto">
+<p dir="auto">Lifecycle</p>
 <ol>
-<li><code>open(&#34;/dev/kvm&#34;)</code> to get the list of avaiabilities, such as checking the API version and extnesions, then use <code>KVM_CREATE_VM</code> to get the fd for thE VM. Then we mmap host memory and do <code>KVM_SET_USER_MEMORY_REGION</code></li>
-<li>The vpcu fd mmaps the <code>kvm_run</code> page, which sets <code>KVM_SET_REGS (RIP, RSP)</code>, <code>KVM_SET_SREGS</code> (CR* and EFER) then <code>KVM_SET_CPUID2</code>, and finally we can spawn host threads</li>
-<li>Normal guest -&gt; trap -&gt; handle trap -&gt; re-enter loop</li>
-<li>Teardown is done by signaling to the vCPU threads, then closing the various FDs</li>
+<li dir="auto"><code>open(&#34;/dev/kvm&#34;)</code> to get the list of avaiabilities, such as checking the API version and extnesions, then use <code>KVM_CREATE_VM</code> to get the fd for thE VM. Then we mmap host memory and do <code>KVM_SET_USER_MEMORY_REGION</code></li>
+<li dir="auto">The vpcu fd mmaps the <code>kvm_run</code> page, which sets <code>KVM_SET_REGS (RIP, RSP)</code>, <code>KVM_SET_SREGS</code> (CR* and EFER) then <code>KVM_SET_CPUID2</code>, and finally we can spawn host threads</li>
+<li dir="auto">Normal guest -&gt; trap -&gt; handle trap -&gt; re-enter loop</li>
+<li dir="auto">Teardown is done by signaling to the vCPU threads, then closing the various FDs</li>
 </ol>
 </li>
-<li>
-<p>Exits</p>
+<li dir="auto">
+<p dir="auto">Exits</p>
 <ul>
-<li>IO exists are common</li>
-<li>MMIO exists, such as memory mapped devices</li>
-<li>In kernel fast path has various things</li>
-<li>And virtio can write various doorbells</li>
+<li dir="auto">IO exists are common</li>
+<li dir="auto">MMIO exists, such as memory mapped devices</li>
+<li dir="auto">In kernel fast path has various things</li>
+<li dir="auto">And virtio can write various doorbells</li>
 </ul>
 </li>
-<li>
-<p>Memory Slots!</p>
+<li dir="auto">
+<p dir="auto">Memory Slots!</p>
 <ul>
-<li>We need to map the guest physical address space into the host virtual address space (VMM)</li>
-<li>
-<p>So we typically have 4 slots:</p>
+<li dir="auto">We need to map the guest physical address space into the host virtual address space (VMM)</li>
+<li dir="auto">
+<p dir="auto">So we typically have 4 slots:</p>
 <ul>
-<li>Slot 3: PCI MMIO device memory is <code>mmap region 3</code>, with <code>userspace_addr[3]</code></li>
-<li>Slot 2: High ram -&gt; <code>mmap region 2</code></li>
-<li>Slot 1: Low ram -&gt; <code>mmap region 1</code></li>
-<li>Slot 0: Real mode: first 64k</li>
+<li dir="auto">Slot 3: PCI MMIO device memory is <code>mmap region 3</code>, with <code>userspace_addr[3]</code></li>
+<li dir="auto">Slot 2: High ram -&gt; <code>mmap region 2</code></li>
+<li dir="auto">Slot 1: Low ram -&gt; <code>mmap region 1</code></li>
+<li dir="auto">Slot 0: Real mode: first 64k</li>
 </ul>
 </li>
 </ul>
@@ -204,62 +262,140 @@ Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">
      as_id  → 0 = normal, 1 = SMM shadow memory (x86 only)
 </pre>
 <ul>
-<li>
-<p>Which means we then arrive at three address layers: the Guest Virtual Addres (GVA), the Guest Physical Address (GPA), and the Host Physical Address (HPA)</p>
+<li dir="auto">
+<p dir="auto">Which means we then arrive at three address layers: the Guest Virtual Addres (GVA), the Guest Physical Address (GPA), and the Host Physical Address (HPA)</p>
 <ul>
-<li>
-<p>So the hardware has to walk on both levels when a TLB miss happens (GVA -&gt; [guest PT walk] -&gt; GPA -&gt; [EPT walk] -&gt; HPA)</p>
+<li dir="auto">
+<p dir="auto">So the hardware has to walk on both levels when a TLB miss happens (GVA -&gt; [guest PT walk] -&gt; GPA -&gt; [EPT walk] -&gt; HPA)</p>
 <ul>
-<li>AMD uses NPT (Nested Page Tables instead of Extended Page Tables)</li>
-<li>ARM uses Stage-2 page tables</li>
-<li>RISC-V uses G-stage page tables</li>
+<li dir="auto">AMD uses NPT (Nested Page Tables instead of Extended Page Tables)</li>
+<li dir="auto">ARM uses Stage-2 page tables</li>
+<li dir="auto">RISC-V uses G-stage page tables</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Timers!</p>
+<li dir="auto">
+<p dir="auto">Timers!</p>
 <ul>
-<li>Timers are tricky because the guest OS needs precise timers, but we can deschedule the vCPU. So we need to emulate timers without breaking guest time.</li>
-<li>We have hardware supported timers, which the hardware fires directly into the VM. This allows for no VM exists on ARM64/RISC-V</li>
-<li>
-<p>But sometimes we have to fallback to software timers, where the guest writes a comparator -&gt; vm exists -&gt; KVM programs the hrtimer</p>
+<li dir="auto">Timers are tricky because the guest OS needs precise timers, but we can deschedule the vCPU. So we need to emulate timers without breaking guest time.</li>
+<li dir="auto">We have hardware supported timers, which the hardware fires directly into the VM. This allows for no VM exists on ARM64/RISC-V</li>
+<li dir="auto">
+<p dir="auto">But sometimes we have to fallback to software timers, where the guest writes a comparator -&gt; vm exists -&gt; KVM programs the hrtimer</p>
 <ul>
-<li>hrtimer fires -&gt; the KVM injects virtual interrupts -&gt; VM exits</li>
-<li>This is <strong>TWO</strong> exits per cycle</li>
-<li>
-<p>We can also block. Where the guest halts, the vCPU stops, and the HW timer can&#39;t fire.</p>
+<li dir="auto">hrtimer fires -&gt; the KVM injects virtual interrupts -&gt; VM exits</li>
+<li dir="auto">This is <strong>TWO</strong> exits per cycle</li>
+<li dir="auto">
+<p dir="auto">We can also block. Where the guest halts, the vCPU stops, and the HW timer can&#39;t fire.</p>
 <ul>
-<li>So KVM then starts a backup hrtimer to wake it</li>
+<li dir="auto">So KVM then starts a backup hrtimer to wake it</li>
 </ul>
 </li>
-<li>There&#39;s always some form of offset timekeeping so that the guest sees a consistent virtual time</li>
+<li dir="auto">There&#39;s always some form of offset timekeeping so that the guest sees a consistent virtual time</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>IO</p>
+<li dir="auto">
+<p dir="auto">IO</p>
 <ul>
-<li>When a guest accesses a device register, the guest reads/writes unampped GPAs, which causes a VM exit, and exits to userspace, triggering <a class="link local" href="/notes/820a832d-9c02-4226-939c-e84758d2e8fc/">QEMU</a></li>
-<li>In certain situations we have kernel shortcuts, such as ioeventfd and irqfd.</li>
-<li>The key is to avoid hitting QEMU, which is very slow</li>
+<li dir="auto">When a guest accesses a device register, the guest reads/writes unampped GPAs, which causes a VM exit, and exits to userspace, triggering <a class="link local" href="/notes/820a832d-9c02-4226-939c-e84758d2e8fc/" data-mention="820a832d-9c02-4226-939c-e84758d2e8fc" title="QEMU" id="ref-820a832d-9c02-4226-939c-e84758d2e8fc-1">QEMU</a></li>
+<li dir="auto">In certain situations we have kernel shortcuts, such as ioeventfd and irqfd.</li>
+<li dir="auto">The key is to avoid hitting QEMU, which is very slow</li>
 </ul>
 </li>
-<li>
-<p>Interrupts</p>
+<li dir="auto">
+<p dir="auto">Interrupts</p>
 <ul>
-<li>IRQCHIP is userspace, emualted in VMM (QEMU), which registers a VM exit</li>
-<li>KVM acceleration is handled in the kernel. This prevents an exits to space.</li>
-<li>Sometimes we can signal directly to HW from the guest</li>
+<li dir="auto">IRQCHIP is userspace, emualted in VMM (QEMU), which registers a VM exit</li>
+<li dir="auto">KVM acceleration is handled in the kernel. This prevents an exits to space.</li>
+<li dir="auto">Sometimes we can signal directly to HW from the guest</li>
 </ul>
 </li>
-<li><code>ioeventfd</code> and <code>irqfd</code> act as dorbells and interrupt injections</li>
+<li dir="auto"><code>ioeventfd</code> and <code>irqfd</code> act as dorbells and interrupt injections</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-9"><summary aria-label="6. VMMs" data-title="VMMs" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">VMMs</span></h2></header></summary><ul>
-<li>VMMs create and manage vms with the help of the hypervisor, such as kvmtool, qemu-kvm, crosvm, cloud-hypervisor</li>
+</details></section><section class="block branch" id="r10-section-9"><details open=""><summary aria-label="6. VMMs" data-title="VMMs" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">VMMs</span></h2></header></summary><ul>
+<li dir="auto">VMMs create and manage vms with the help of the hypervisor, such as kvmtool, qemu-kvm, crosvm, cloud-hypervisor</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/1bfa6d76-7c2e-4891-b320-899cd46a7995/">ganeti</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/a0c1eb6c-89b5-449e-9198-85c25815f159/">cpu</a></li><li><a class="link local" href="/notes/7aa79a42-9a70-4d29-a1ff-cc6e2e4d5196/">ioctl (Devices)</a> <span class="index-context">in linux</span></li><li><a class="link local" href="/notes/820a832d-9c02-4226-939c-e84758d2e8fc/">QEMU</a> <span class="index-context">in virtualization (VMs)</span></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-1bfa6d76-7c2e-4891-b320-899cd46a7995">
+        
+        <div class="fold-label"><a class="link local" href="/notes/1bfa6d76-7c2e-4891-b320-899cd46a7995/" dir="auto">ganeti</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in ganeti"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/1bfa6d76-7c2e-4891-b320-899cd46a7995/#ref-dfc55298-bd21-48be-92be-7fcb7de4da18-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/a0c1eb6c-89b5-449e-9198-85c25815f159/" dir="auto">cpu</a></li><li><a class="link local" href="/notes/7aa79a42-9a70-4d29-a1ff-cc6e2e4d5196/" dir="auto">ioctl (Devices)</a> <span class="index-context">in <bdi>linux</bdi></span></li><li><a class="link local" href="/notes/820a832d-9c02-4226-939c-e84758d2e8fc/" dir="auto">QEMU</a> <span class="index-context">in <bdi>virtualization (VMs)</bdi></span></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="KVM (kernel virtual machine)"><span class="taxon">1. </span>KVM (kernel virtual machine)</a></li><li class="toc-depth-0" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="QEMU"><span class="taxon">2. </span>QEMU</a></li><li class="toc-depth-1" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="qcow2/3"><span class="taxon">2.1. </span>qcow2/3</a></li><li class="toc-depth-1" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="Hot Plug Memory"><span class="taxon">2.2. </span>Hot Plug Memory</a></li><li class="toc-depth-1" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="Replacements"><span class="taxon">2.3. </span>Replacements</a></li><li class="toc-depth-0" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="Xen"><span class="taxon">3. </span>Xen</a></li><li class="toc-depth-0" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="Other Execution Environments"><span class="taxon">4. </span>Other Execution Environments</a></li><li class="toc-depth-0" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="KVM"><span class="taxon">5. </span>KVM</a></li><li class="toc-depth-0" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="VMMs"><span class="taxon">6. </span>VMMs</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="KVM (kernel virtual machine)"><span class="taxon">1. </span><bdi>KVM (kernel virtual machine)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="QEMU"><span class="taxon">2. </span><bdi>QEMU</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="qcow2/3"><span class="taxon">2.1. </span><bdi>qcow2/3</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="Hot Plug Memory"><span class="taxon">2.2. </span><bdi>Hot Plug Memory</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="Replacements"><span class="taxon">2.3. </span><bdi>Replacements</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="Xen"><span class="taxon">3. </span><bdi>Xen</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="Other Execution Environments"><span class="taxon">4. </span><bdi>Other Execution Environments</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="KVM"><span class="taxon">5. </span><bdi>KVM</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="VMMs"><span class="taxon">6. </span><bdi>VMMs</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

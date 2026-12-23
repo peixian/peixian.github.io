@@ -1,125 +1,234 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Lockman - Contending Visions of the Middle East · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Lockman - Contending Visions of the Middle East · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Lockman - Contending Visions of the Middle East</span> <a class="slug" href="/notes/e522a6e0-f023-4a6c-a0a0-6d9c9e0bfa64/" title="E522A6E0-F023-4A6C-A0A0-6D9C9E0BFA64" aria-label="Permanent link to Lockman - Contending Visions of the Middle East">[e522a6e0]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/">middle east</a>, <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="e522a6e0-f023-4a6c-a0a0-6d9c9e0bfa64">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Lockman - Contending Visions of the Middle East</span> <a class="slug" href="/notes/e522a6e0-f023-4a6c-a0a0-6d9c9e0bfa64/" title="E522A6E0-F023-4A6C-A0A0-6D9C9E0BFA64" aria-label="Permanent link to Lockman - Contending Visions of the Middle East">[e522a6e0]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/" data-mention="c61c3fe4-06c6-4621-818b-503e36e83b7c" title="middle east" dir="auto">middle east</a> · <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" dir="auto">books</a></p>
 <ul>
-<li>Middle east studies has had many people contend over it</li>
-<li>Beginnings rooted in the study in &#34;Ancient Greece&#34;</li>
-<li>Linking between Athens and US/Britian is to distort history by projecting our own conceptions onto the past</li>
-<li>The idea that &#34;Asian&#34; countries were ruled by tyrants and people were servile is very old, barbarians at the gate</li>
-<li>Roman legacies were pronouced, especially as the empire split</li>
-<li>Word of god often used to justify the large-scale enslavement and European conquest</li>
-<li>European writers tended to see muslims in ethnic rather than religious views</li>
-<li>Crusades were largely bludgeoning as well</li>
-<li>&#34;Knowing the enemy&#34; became big in the middle ages, for revival purposes</li>
-<li>Ibn Sina, Ibn Rushd, Maimonides all read arabic</li>
-<li>
-<p>Perceptions of the Ottomans as in perpetual decline</p>
+<li dir="auto">Middle east studies has had many people contend over it</li>
+<li dir="auto">Beginnings rooted in the study in &#34;Ancient Greece&#34;</li>
+<li dir="auto">Linking between Athens and US/Britian is to distort history by projecting our own conceptions onto the past</li>
+<li dir="auto">The idea that &#34;Asian&#34; countries were ruled by tyrants and people were servile is very old, barbarians at the gate</li>
+<li dir="auto">Roman legacies were pronouced, especially as the empire split</li>
+<li dir="auto">Word of god often used to justify the large-scale enslavement and European conquest</li>
+<li dir="auto">European writers tended to see muslims in ethnic rather than religious views</li>
+<li dir="auto">Crusades were largely bludgeoning as well</li>
+<li dir="auto">&#34;Knowing the enemy&#34; became big in the middle ages, for revival purposes</li>
+<li dir="auto">Ibn Sina, Ibn Rushd, Maimonides all read arabic</li>
+<li dir="auto">
+<p dir="auto">Perceptions of the Ottomans as in perpetual decline</p>
 <ul>
-<li>Ottoman law, society, and statecraft were seen as despotic</li>
+<li dir="auto">Ottoman law, society, and statecraft were seen as despotic</li>
 </ul>
 </li>
-<li>The west saw the east as a place to define what the west was</li>
-<li>
-<p>Spread of empire brought about cultural orietnialism, such as eroticized and titillating drawings of Muslims</p>
+<li dir="auto">The west saw the east as a place to define what the west was</li>
+<li dir="auto">
+<p dir="auto">Spread of empire brought about cultural orietnialism, such as eroticized and titillating drawings of Muslims</p>
 <ul>
-<li>Akin to modern fetishism of Muslim women/KRG women</li>
+<li dir="auto">Akin to modern fetishism of Muslim women/KRG women</li>
 </ul>
 </li>
-<li>
-<p>Marx bought into this as well, the economic basis for despotism was characteristic of Asian societies</p>
+<li dir="auto">
+<p dir="auto">Marx bought into this as well, the economic basis for despotism was characteristic of Asian societies</p>
 <ul>
-<li>&#34;Indian society has no history at all&#34;</li>
-<li>Also saw colonialism as a necessary and progressive factor in human history</li>
+<li dir="auto">&#34;Indian society has no history at all&#34;</li>
+<li dir="auto">Also saw colonialism as a necessary and progressive factor in human history</li>
 </ul>
 </li>
-<li>American large influences on middle east studies via foundations following WWII, in light of the cold war</li>
-<li>
-<p>First strains were largely orientalist, it took islam as a coherent civilization that was static and unchanging</p>
+<li dir="auto">American large influences on middle east studies via foundations following WWII, in light of the cold war</li>
+<li dir="auto">
+<p dir="auto">First strains were largely orientalist, it took islam as a coherent civilization that was static and unchanging</p>
 <ul>
-<li>Concepts of an &#34;Arab mind&#34; or &#34;Muslim mind&#34;</li>
+<li dir="auto">Concepts of an &#34;Arab mind&#34; or &#34;Muslim mind&#34;</li>
 </ul>
 </li>
-<li>
-<p>Followed by strong strains of modernization theory (1950&#39;s 1970&#39;s)</p>
+<li dir="auto">
+<p dir="auto">Followed by strong strains of modernization theory (1950&#39;s 1970&#39;s)</p>
 <ul>
-<li>
-<p>Failure of modernization theory with lebanese civil war</p>
+<li dir="auto">
+<p dir="auto">Failure of modernization theory with lebanese civil war</p>
 <ul>
-<li>Disillusionment with government work</li>
+<li dir="auto">Disillusionment with government work</li>
 </ul>
 </li>
-<li>Shortage of people with language skills in government</li>
-<li>Modernization theory saw local elites playing a crucial role in introducing change into societies (like the Shah)</li>
+<li dir="auto">Shortage of people with language skills in government</li>
+<li dir="auto">Modernization theory saw local elites playing a crucial role in introducing change into societies (like the Shah)</li>
 </ul>
 </li>
-<li>Orientialism drew a sharp line between Islam and the West, modernization theory drew sharp divide between tradition and modernity, two different stages in one human evolution</li>
-<li>Turmoil started w/ Abdel-Malek&#39;s Egypt: Military Society</li>
-<li>
-<p>Modernization theory&#39;s failures in Latin America made it suspect</p>
+<li dir="auto">Orientialism drew a sharp line between Islam and the West, modernization theory drew sharp divide between tradition and modernity, two different stages in one human evolution</li>
+<li dir="auto">Turmoil started w/ Abdel-Malek&#39;s Egypt: Military Society</li>
+<li dir="auto">
+<p dir="auto">Modernization theory&#39;s failures in Latin America made it suspect</p>
 <ul>
-<li>Seminal article &#34;Sociology of Development and Underdevelopment of Society&#34;</li>
-<li>Showed that there were greater benefits to breaking out of capitalist investment system</li>
+<li dir="auto">Seminal article &#34;Sociology of Development and Underdevelopment of Society&#34;</li>
+<li dir="auto">Showed that there were greater benefits to breaking out of capitalist investment system</li>
 </ul>
 </li>
-<li>Vietnam War&#39;s breakdown of US consensus</li>
-<li>Rereadings of history followed</li>
-<li>Islamism&#39;s rise posed a problem for modernization theory</li>
+<li dir="auto">Vietnam War&#39;s breakdown of US consensus</li>
+<li dir="auto">Rereadings of history followed</li>
+<li dir="auto">Islamism&#39;s rise posed a problem for modernization theory</li>
 </ul>
-<section class="block branch"><details open="" id="r4-section-1"><summary aria-label="1. Orientialism" data-title="Orientialism" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Orientialism</span></h2></header></summary><ul>
-<li>
-<p>Argued with a focult conception</p>
+<section class="block branch" id="r4-section-1"><details open=""><summary aria-label="1. Orientialism" data-title="Orientialism" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Orientialism</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Argued with a focult conception</p>
 <ul>
-<li>what we take to be truth is in fact always really the product of a certain way of depicting or representing reality, of a certain “discourse” – a structured system of meaning which shapes what we perceive, think and do.</li>
-<li>Rather, he saw power as an inherent feature of all human social relations, and moreover as productive: it was in the matrices of the power relations that permeated social relations that discourses, practices and institutions were generated, including even our own subjective sense of ourselves, rooted in the modern notion that we are largely autonomous, self-governing, rational individuals.</li>
+<li dir="auto">what we take to be truth is in fact always really the product of a certain way of depicting or representing reality, of a certain “discourse” – a structured system of meaning which shapes what we perceive, think and do.</li>
+<li dir="auto">Rather, he saw power as an inherent feature of all human social relations, and moreover as productive: it was in the matrices of the power relations that permeated social relations that discourses, practices and institutions were generated, including even our own subjective sense of ourselves, rooted in the modern notion that we are largely autonomous, self-governing, rational individuals.</li>
 </ul>
 </li>
-<li>
-<p>For Said, orientalism was a discourse in that it was a language used to describe and build the concept of the west</p>
+<li dir="auto">
+<p dir="auto">For Said, orientalism was a discourse in that it was a language used to describe and build the concept of the west</p>
 <ul>
-<li>This Western representation of the Orient was predicated on the assumption that “East” and “West” were radically and irreducibly different, and (using primarily philological methods) drew on presumably authoritative texts to produce and sustain certain ideas about the Orient, among them Oriental despotism and Oriental sensuality.</li>
+<li dir="auto">This Western representation of the Orient was predicated on the assumption that “East” and “West” were radically and irreducibly different, and (using primarily philological methods) drew on presumably authoritative texts to produce and sustain certain ideas about the Orient, among them Oriental despotism and Oriental sensuality.</li>
 </ul>
 </li>
-<li>Asked us how we represent other cultures, what are the forms of knowledge production?</li>
-<li>Does not actually lambast the field, but asks us to look at the recieved wisdom</li>
-<li>&#34;In part, Clifford argued, the problem lay in Said’s effort to derive Orientalism as a discourse, in Foucault’s sense, from his inventory of Orientalism as a tradition, relying heavily on a survey of literary and scholarly texts.&#34;</li>
+<li dir="auto">Asked us how we represent other cultures, what are the forms of knowledge production?</li>
+<li dir="auto">Does not actually lambast the field, but asks us to look at the recieved wisdom</li>
+<li dir="auto">&#34;In part, Clifford argued, the problem lay in Said’s effort to derive Orientalism as a discourse, in Foucault’s sense, from his inventory of Orientalism as a tradition, relying heavily on a survey of literary and scholarly texts.&#34;</li>
 </ul>
-<section class="block branch"><details open="" id="r4-section-2"><summary aria-label="1.1. Poststructuralism and &#34;linguistic turn&#34;" data-title="Poststructuralism and &#34;linguistic turn&#34;" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Poststructuralism and &#34;linguistic turn&#34;</span></h3></header></summary><ul>
-<li>Said brought Foucault&#39;s approach to new intellectual terrain</li>
-<li>&#34;Nonetheless, the “invasion” of French theory in various forms in the 1970s and 1980s certainly stimulated vigorous intellectual debates and important developments in many ﬁelds.&#34;</li>
-<li>The linguistic turn refers to not specific languages, but that langauge (any coherent and structured meaning-bearing system, from actual human langauges to social customs and etc, provided the best metaphor for social relations).</li>
+<section class="block branch" id="r4-section-2"><details open=""><summary aria-label="1.1. Poststructuralism and &#34;linguistic turn&#34;" data-title="Poststructuralism and &#34;linguistic turn&#34;" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Poststructuralism and &#34;linguistic turn&#34;</span></h3></header></summary><ul>
+<li dir="auto">Said brought Foucault&#39;s approach to new intellectual terrain</li>
+<li dir="auto">&#34;Nonetheless, the “invasion” of French theory in various forms in the 1970s and 1980s certainly stimulated vigorous intellectual debates and important developments in many ﬁelds.&#34;</li>
+<li dir="auto">The linguistic turn refers to not specific languages, but that langauge (any coherent and structured meaning-bearing system, from actual human langauges to social customs and etc, provided the best metaphor for social relations).</li>
 </ul>
 <blockquote>
-<p>as a self-contained system of “signs” whose meanings are determined by their relations to each other, rather than by their relation to some “transcendental” or extralinguistic object or subject . . . Such a commitment would seem to imply that language not only shapes experienced reality but constitutes it, that different languages create different, discontinuous, and incommensurable worlds, that the creation of meaning is impersonal, operating “behind the backs” of language users whose linguistic actions can merely exemplify the rules and procedures of languages they inhabit but do not control, that all specialized language usages in a culture (scientiﬁc, poetic, philosophical, historical) are similarly determined by and constitutive of their putative objects.</p>
+<p dir="auto">as a self-contained system of “signs” whose meanings are determined by their relations to each other, rather than by their relation to some “transcendental” or extralinguistic object or subject . . . Such a commitment would seem to imply that language not only shapes experienced reality but constitutes it, that different languages create different, discontinuous, and incommensurable worlds, that the creation of meaning is impersonal, operating “behind the backs” of language users whose linguistic actions can merely exemplify the rules and procedures of languages they inhabit but do not control, that all specialized language usages in a culture (scientiﬁc, poetic, philosophical, historical) are similarly determined by and constitutive of their putative objects.</p>
 </blockquote>
 <ul>
-<li>The understanding of the lingustic turn meant that scholarship had to determine how these systems of meaning governed people</li>
-<li>
-<p>Also implied there was no access to a fixed reality, that scholars should study how the nexus of knowledge are formed</p>
+<li dir="auto">The understanding of the lingustic turn meant that scholarship had to determine how these systems of meaning governed people</li>
+<li dir="auto">
+<p dir="auto">Also implied there was no access to a fixed reality, that scholars should study how the nexus of knowledge are formed</p>
 <blockquote>
-<p>This meant, among other things, abandoning the idea of “experience” as denoting what human beings purportedly learn from their encounters with the real world, since there were no such encounters that were not already and always mediated, structured, ﬁltered by some discourse. What an individual or group “learned” from some “experience” – for example, of exploitation or oppression – depended crucially on the discourse which structured how that experience was made sense of.</p>
+<p dir="auto">This meant, among other things, abandoning the idea of “experience” as denoting what human beings purportedly learn from their encounters with the real world, since there were no such encounters that were not already and always mediated, structured, ﬁltered by some discourse. What an individual or group “learned” from some “experience” – for example, of exploitation or oppression – depended crucially on the discourse which structured how that experience was made sense of.</p>
 </blockquote>
 </li>
-<li></li>
+<li dir="auto"></li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r4-section-3"><summary aria-label="2. After Orientialism" data-title="After Orientialism" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">After Orientialism</span></h2></header></summary><ul>
-<li>Islamism&#39;s new rise</li>
-<li>Field&#39;s gone off into many directions</li>
-<li>Right wingers lament the unstructuring of the field from government policy</li>
-<li>large rise of think tank institutions</li>
-<li>MESA&#39;s rise</li>
+</details></section></details></section><section class="block branch" id="r4-section-3"><details open=""><summary aria-label="2. After Orientialism" data-title="After Orientialism" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">After Orientialism</span></h2></header></summary><ul>
+<li dir="auto">Islamism&#39;s new rise</li>
+<li dir="auto">Field&#39;s gone off into many directions</li>
+<li dir="auto">Right wingers lament the unstructuring of the field from government policy</li>
+<li dir="auto">large rise of think tank institutions</li>
+<li dir="auto">MESA&#39;s rise</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></li><li><a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/">middle east</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">2</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/ac66b7a2-b94e-41c7-81f6-e379c1b00b6a/" dir="auto">Adalet - Hotels and Highways</a> <span class="index-context" dir="auto">books · middle east</span></li>
+  
+    <li><a class="link local" href="/notes/99981776-ee2f-405b-8346-433bf45688b6/" dir="auto">Meeker - A Nation of Empire</a> <span class="index-context" dir="auto">books · middle east</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" dir="auto">books</a></li><li><a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/" dir="auto">middle east</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Orientialism"><span class="taxon">1. </span>Orientialism</a></li><li class="toc-depth-1" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Poststructuralism and &#34;linguistic turn&#34;"><span class="taxon">1.1. </span>Poststructuralism and &#34;linguistic turn&#34;</a></li><li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="After Orientialism"><span class="taxon">2. </span>After Orientialism</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Orientialism"><span class="taxon">1. </span><bdi>Orientialism</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Poststructuralism and &#34;linguistic turn&#34;"><span class="taxon">1.1. </span><bdi>Poststructuralism and &#34;linguistic turn&#34;</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="After Orientialism"><span class="taxon">2. </span><bdi>After Orientialism</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

@@ -1,140 +1,272 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>k/v stores · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>k/v stores · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">k/v stores</span> <a class="slug" href="/notes/9a4127a0-2ea8-46b9-a0c2-da6bb24b1405/" title="9A4127A0-2EA8-46B9-A0C2-DA6BB24B1405" aria-label="Permanent link to k/v stores">[9a4127a0]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/">Databases</a></p>
-<section class="block branch"><details open="" id="r10-section-1"><summary aria-label="1. RocksDB" data-title="RocksDB" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">RocksDB</span> <a class="slug" href="/notes/0601014d-70e8-49a1-bc80-539b71887d75/" title="0601014D-70E8-49A1-BC80-539B71887D75" aria-label="Open this section on its own">[0601014d]</a></h2></header></summary><ul>
-<li>Dong, Siying, Andrew Kryczka, Yanqin Jin, and Michael Stumm. “RocksDB: Evolution of Development Priorities in a Key-Value Store Serving Large-Scale Applications.” ACM Transactions on Storage 17, no. 4 (2021): 1–32. <a class="link external bare-url" href="https://doi.org/10.1145/3483840" title="https://doi.org/10.1145/3483840">doi.org/10.1145/3483840</a>.</li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="9a4127a0-2ea8-46b9-a0c2-da6bb24b1405">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">k/v stores</span> <a class="slug" href="/notes/9a4127a0-2ea8-46b9-a0c2-da6bb24b1405/" title="9A4127A0-2EA8-46B9-A0C2-DA6BB24B1405" aria-label="Permanent link to k/v stores">[9a4127a0]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/" data-mention="4d8f680d-3043-42f2-8635-12ee3f560c8b" title="Databases" dir="auto">Databases</a></p>
+<section class="block branch" id="r10-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">RocksDB</span> <a class="slug" href="/notes/0601014d-70e8-49a1-bc80-539b71887d75/" title="0601014D-70E8-49A1-BC80-539B71887D75" aria-label="Open this section on its own">[0601014d]</a></h2></header><details open="" data-context="/notes/0601014d-70e8-49a1-bc80-539b71887d75/"><summary aria-label="1. RocksDB" data-title="RocksDB" data-number="1"></summary><ul>
+<li dir="auto">Dong, Siying, Andrew Kryczka, Yanqin Jin, and Michael Stumm. “RocksDB: Evolution of Development Priorities in a Key-Value Store Serving Large-Scale Applications.” ACM Transactions on Storage 17, no. 4 (2021): 1–32. <a class="link external bare-url" href="https://doi.org/10.1145/3483840" title="https://doi.org/10.1145/3483840">doi.org/10.1145/3483840</a>.</li>
 </ul>
-<section class="block branch"><details open="" id="r10-section-2"><summary aria-label="1.1. MyRocks" data-title="MyRocks" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">MyRocks</span></h3></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.youtube.com/watch?v=Lxbb_7q8iRo" title="https://www.youtube.com/watch?v=Lxbb_7q8iRo">www.youtube.com/watch?v=Lxbb_7q8iRo</a></li>
-<li>Better SSD efficiency</li>
-<li>Better space efficiency</li>
-<li>
-<p>&#34;if you fit the entire working set in ram, you have too much ram?&#34;</p>
+<section class="block branch" id="r10-section-2"><details open=""><summary aria-label="1.1. MyRocks" data-title="MyRocks" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">MyRocks</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=Lxbb_7q8iRo" title="https://www.youtube.com/watch?v=Lxbb_7q8iRo">www.youtube.com/watch?v=Lxbb_7q8iRo</a></li>
+<li dir="auto">Better SSD efficiency</li>
+<li dir="auto">Better space efficiency</li>
+<li dir="auto">
+<p dir="auto">&#34;if you fit the entire working set in ram, you have too much ram?&#34;</p>
 <ul>
-<li>If all working set is in RAM, then you&#39;re not being efficient with your ram</li>
-<li>What if we are writing back pages with one bit change? Terrible write amplification, only rows in LSM trees</li>
-<li>Are you trying to read keys that don&#39;t exist? B-trees have this issue</li>
+<li dir="auto">If all working set is in RAM, then you&#39;re not being efficient with your ram</li>
+<li dir="auto">What if we are writing back pages with one bit change? Terrible write amplification, only rows in LSM trees</li>
+<li dir="auto">Are you trying to read keys that don&#39;t exist? B-trees have this issue</li>
 </ul>
 </li>
-<li>
-<p>LSM tree is more space efficient than b-trees</p>
+<li dir="auto">
+<p dir="auto">LSM tree is more space efficient than b-trees</p>
 <ul>
-<li>wasting 1/3rd to 1/2 of the pool, but 10% with LSM tree. How?</li>
+<li dir="auto">wasting 1/3rd to 1/2 of the pool, but 10% with LSM tree. How?</li>
 </ul>
 </li>
-<li>Better write efficiency is that you use less space so less write efficiency</li>
-<li>Secondary indices?</li>
-<li>
-<p>RocksDB is very hard to tune</p>
+<li dir="auto">Better write efficiency is that you use less space so less write efficiency</li>
+<li dir="auto">Secondary indices?</li>
+<li dir="auto">
+<p dir="auto">RocksDB is very hard to tune</p>
 <ul>
-<li><code>rocksdb_block_cache_size</code></li>
-<li><code>rocksdb_max_background_compactions</code></li>
+<li dir="auto"><code>rocksdb_block_cache_size</code></li>
+<li dir="auto"><code>rocksdb_max_background_compactions</code></li>
 </ul>
 </li>
-<li>Uncommitted changes are buffered in memory by myrocks for tx&#39;s</li>
-<li>Performance</li>
+<li dir="auto">Uncommitted changes are buffered in memory by myrocks for tx&#39;s</li>
+<li dir="auto">Performance</li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/5486a678b220a63c9e999c7c5b18934b.png" alt="2025-12-07_16-14-47_screenshot.png" width="1730" height="928"/></p>
-</details></section></details></section><section class="block branch"><details open="" id="r10-section-3"><summary aria-label="2. SpeedDB - https://github.com/speedb-io/speedb" data-title="SpeedDB - https://github.com/speedb-io/speedb" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">SpeedDB - <a class="link external bare-url" href="https://github.com/speedb-io/speedb" title="https://github.com/speedb-io/speedb">github.com/speedb-io/speedb</a></span></h2></header></summary></details></section><section class="block branch"><details open="" id="r10-section-4"><summary aria-label="3. ZippyDB" data-title="ZippyDB" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">ZippyDB</span> <a class="slug" href="/notes/6acf9ab7-e628-4d41-bd5b-06bc66ada12a/" title="6ACF9AB7-E628-4D41-BD5B-06BC66ADA12A" aria-label="Open this section on its own">[6acf9ab7]</a></h2></header></summary><p><img loading="lazy" decoding="async" src="/assets/252e4c0024d148e9af1c5275684ad163.png" alt="2024-02-10_17-50-47_screenshot.png" width="1374" height="912"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/5486a678b220a63c9e999c7c5b18934b.png" alt="2025-12-07_16-14-47_screenshot.png" width="1730" height="928"/></p>
+</details></section></details></section><section class="block branch" id="r10-section-3"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">SpeedDB - <a class="link external bare-url" href="https://github.com/speedb-io/speedb" title="https://github.com/speedb-io/speedb">github.com/speedb-io/speedb</a></span></h2></header><details open=""><summary aria-label="2. SpeedDB - https://github.com/speedb-io/speedb" data-title="SpeedDB - https://github.com/speedb-io/speedb" data-number="2"></summary></details></section><section class="block branch" id="r10-section-4"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">ZippyDB</span> <a class="slug" href="/notes/6acf9ab7-e628-4d41-bd5b-06bc66ada12a/" title="6ACF9AB7-E628-4D41-BD5B-06BC66ADA12A" aria-label="Open this section on its own">[6acf9ab7]</a></h2></header><details open="" data-context="/notes/6acf9ab7-e628-4d41-bd5b-06bc66ada12a/"><summary aria-label="3. ZippyDB" data-title="ZippyDB" data-number="3"></summary><p dir="auto"><img loading="lazy" decoding="async" src="/assets/252e4c0024d148e9af1c5275684ad163.png" alt="2024-02-10_17-50-47_screenshot.png" width="1374" height="912"/></p>
 <ul>
-<li>Build on RocksDB, but less management</li>
-<li>Generic KV store, supports snapshot reads and partial read/write</li>
-<li>
-<p>Snapshot reads</p>
+<li dir="auto">Build on RocksDB, but less management</li>
+<li dir="auto">Generic KV store, supports snapshot reads and partial read/write</li>
+<li dir="auto">
+<p dir="auto">Snapshot reads</p>
 <ul>
-<li>cheap operation that uses snapshot handlers to perform multiple reads</li>
-<li>
-<p>basically RCU, but if you read while a write is happening the read goes to a snapshot</p>
+<li dir="auto">cheap operation that uses snapshot handlers to perform multiple reads</li>
+<li dir="auto">
+<p dir="auto">basically RCU, but if you read while a write is happening the read goes to a snapshot</p>
 <ul>
-<li>handles versions, whereas RCU doesn&#39;t handle versions</li>
-<li>also uses a cleaner or garbage collector or sweeper, whereas RCU places the burden on the writer</li>
+<li dir="auto">handles versions, whereas RCU doesn&#39;t handle versions</li>
+<li dir="auto">also uses a cleaner or garbage collector or sweeper, whereas RCU places the burden on the writer</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Data can be replicated either with <a class="link local" href="/notes/d9ad286e-b3c1-435d-a315-387486be8e7b/">gossip protocols</a> or <a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/">paxos</a>, although usually there&#39;s a master</p>
+<li dir="auto">
+<p dir="auto">Data can be replicated either with <a class="link local" href="/notes/d9ad286e-b3c1-435d-a315-387486be8e7b/">gossip protocols</a> or <a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/">paxos</a>, although usually there&#39;s a master</p>
 <ul>
-<li>specific read only replicas called followers are occasionally added for high volume reads</li>
+<li dir="auto">specific read only replicas called followers are occasionally added for high volume reads</li>
 </ul>
 </li>
-<li>
-<p>Divides times into small epocs, each epoc zippy assigns a primary replica, that is the paxos leader</p>
+<li dir="auto">
+<p dir="auto">Divides times into small epocs, each epoc zippy assigns a primary replica, that is the paxos leader</p>
 <ul>
-<li>Allows clients to choose which consistency level they come into (same as Spanner)</li>
-<li>Consistent reading -&gt; clients go to the current primary of the shard</li>
-<li>Stale information -&gt; can go to a replica</li>
-<li>Also allows for read-your-writes with a hash that signals to the replicas to manually update</li>
+<li dir="auto">Allows clients to choose which consistency level they come into (same as Spanner)</li>
+<li dir="auto">Consistent reading -&gt; clients go to the current primary of the shard</li>
+<li dir="auto">Stale information -&gt; can go to a replica</li>
+<li dir="auto">Also allows for read-your-writes with a hash that signals to the replicas to manually update</li>
 </ul>
 </li>
-<li>
-<p>Has a data shuttle, which basically tiers it into Primary -&gt; Secondary -&gt; Follower, on per shard basis</p>
+<li dir="auto">
+<p dir="auto">Has a data shuttle, which basically tiers it into Primary -&gt; Secondary -&gt; Follower, on per shard basis</p>
 <ul>
-<li>A shard is a box</li>
+<li dir="auto">A shard is a box</li>
 </ul>
 </li>
-<li>Shard management service is the orchestrator, and tells each shard what they own, master that runs over the control plane</li>
-<li>Store is based on top of <a class="link local" href="/notes/0601014d-70e8-49a1-bc80-539b71887d75/">RocksDB</a></li>
+<li dir="auto">Shard management service is the orchestrator, and tells each shard what they own, master that runs over the control plane</li>
+<li dir="auto">Store is based on top of <a class="link local" href="/notes/0601014d-70e8-49a1-bc80-539b71887d75/">RocksDB</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-5"><summary aria-label="4. SILT Design -&gt; From Cassandra/dynamo" data-title="SILT Design -&gt; From Cassandra/dynamo" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">SILT Design -&gt; From <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a>/dynamo</span></h2></header></summary><ul>
-<li>Scalable Index Large Table, that internally uses multiple stores</li>
-<li><span class="org-math" data-display="false" data-tex="read amplification = {data read from storage}/{data read by application}">$read amplification = {data read from storage}/{data read by application}$</span></li>
-<li><span class="org-math" data-display="false" data-tex="write amplification = {data written to storage}/{data written by application}">$write amplification = {data written to storage}/{data written by application}$</span></li>
+</details></section><section class="block branch" id="r10-section-5"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">SILT Design -&gt; From <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" data-mention="5e6d1746-a542-4380-961e-1d323a5f1601" title="Cassandra" id="ref-5e6d1746-a542-4380-961e-1d323a5f1601-1">Cassandra</a>/dynamo</span></h2></header><details open=""><summary aria-label="4. SILT Design -&gt; From Cassandra/dynamo" data-title="SILT Design -&gt; From Cassandra/dynamo" data-number="4"></summary><ul>
+<li dir="auto">Scalable Index Large Table, that internally uses multiple stores</li>
+<li dir="auto"><span class="org-math" data-display="false" data-tex="read amplification = {data read from storage}/{data read by application}">$read amplification = {data read from storage}/{data read by application}$</span></li>
+<li dir="auto"><span class="org-math" data-display="false" data-tex="write amplification = {data written to storage}/{data written by application}">$write amplification = {data written to storage}/{data written by application}$</span></li>
 </ul>
-<section class="block branch"><details open="" id="r10-section-6"><summary aria-label="4.1. Note which things we can put in RAM vs Storage" data-title="Note which things we can put in RAM vs Storage" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Note which things we can put in RAM vs Storage</span></h3></header></summary><ul>
-<li>
-<p>RAM: index and filter, filters, index</p>
+<section class="block branch" id="r10-section-6"><details open=""><summary aria-label="4.1. Note which things we can put in RAM vs Storage" data-title="Note which things we can put in RAM vs Storage" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Note which things we can put in RAM vs Storage</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">RAM: index and filter, filters, index</p>
 <ul>
-<li><code>PUT</code> and <code>DELETE</code> are both managed here</li>
+<li dir="auto"><code>PUT</code> and <code>DELETE</code> are both managed here</li>
 </ul>
 </li>
-<li>Storage: log, hash tables, sorted things</li>
+<li dir="auto">Storage: log, hash tables, sorted things</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-7"><summary aria-label="4.2. Looking up logs via In Memory Hash Table" data-title="Looking up logs via In Memory Hash Table" data-number="4.2"><header><h3 class="tree-heading"><span class="taxon">4.2. </span><span class="section-title">Looking up logs via In Memory Hash Table</span></h3></header></summary><ul>
-<li>Write friendly store will append all <code>PUT</code> and <code>DELETE</code> into an in-storage log which makes the writing process fast, incoming requests are recorded as a write ahead log</li>
-<li>Keep an in memory hash table that maps keys to their offset in the log, each entry in the hash table is added right after a successful entry in the in-storage log</li>
-<li>
-<p>Use a partial-key cuckoo hashing</p>
+</details></section><section class="block branch" id="r10-section-7"><details open=""><summary aria-label="4.2. Looking up logs via In Memory Hash Table" data-title="Looking up logs via In Memory Hash Table" data-number="4.2"><header><h3 class="tree-heading"><span class="taxon">4.2. </span><span class="section-title">Looking up logs via In Memory Hash Table</span></h3></header></summary><ul>
+<li dir="auto">Write friendly store will append all <code>PUT</code> and <code>DELETE</code> into an in-storage log which makes the writing process fast, incoming requests are recorded as a write ahead log</li>
+<li dir="auto">Keep an in memory hash table that maps keys to their offset in the log, each entry in the hash table is added right after a successful entry in the in-storage log</li>
+<li dir="auto">
+<p dir="auto">Use a partial-key cuckoo hashing</p>
 <ul>
-<li>Use part of the key, cuckoo hashing requires two ahsh functions, each of which map to two candidate buckets in the hash table.</li>
-<li>
-<p>Inserting/deleting a key:</p>
+<li dir="auto">Use part of the key, cuckoo hashing requires two ahsh functions, each of which map to two candidate buckets in the hash table.</li>
+<li dir="auto">
+<p dir="auto">Inserting/deleting a key:</p>
 <ol>
-<li>compute buckets <code>h1(K1)</code> and <code>h2(K1)</code>, and check if one or both or none of the two buckets are empty</li>
-<li>If at least one bucket is empty, insert it into the bucket</li>
-<li>If both buckets are occupied, move or create a new table</li>
+<li dir="auto">compute buckets <code>h1(K1)</code> and <code>h2(K1)</code>, and check if one or both or none of the two buckets are empty</li>
+<li dir="auto">If at least one bucket is empty, insert it into the bucket</li>
+<li dir="auto">If both buckets are occupied, move or create a new table</li>
 </ol>
 </li>
-<li>
-<p>Doing a get:</p>
+<li dir="auto">
+<p dir="auto">Doing a get:</p>
 <ol>
-<li>if we do a get, look it up in the hash table. If there&#39;s nothing in the hash table, go to the intermediary stores</li>
+<li dir="auto">if we do a get, look it up in the hash table. If there&#39;s nothing in the hash table, go to the intermediary stores</li>
 </ol>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-8"><summary aria-label="4.3. Intemediary Stores" data-title="Intemediary Stores" data-number="4.3"><header><h3 class="tree-heading"><span class="taxon">4.3. </span><span class="section-title">Intemediary Stores</span></h3></header></summary><ul>
-<li>When the write-friendly store is full, it needs to create a new instance for further insertions</li>
+</details></section><section class="block branch" id="r10-section-8"><details open=""><summary aria-label="4.3. Intemediary Stores" data-title="Intemediary Stores" data-number="4.3"><header><h3 class="tree-heading"><span class="taxon">4.3. </span><span class="section-title">Intemediary Stores</span></h3></header></summary><ul>
+<li dir="auto">When the write-friendly store is full, it needs to create a new instance for further insertions</li>
 </ul>
-<p></p>
+<p dir="auto"></p>
 <ul>
-<li>Similar to before, GETS can just use the hash table except it&#39;s compacted for retrivals</li>
+<li dir="auto">Similar to before, GETS can just use the hash table except it&#39;s compacted for retrivals</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-9"><summary aria-label="4.4. Memory Efficient Store" data-title="Memory Efficient Store" data-number="4.4"><header><h3 class="tree-heading"><span class="taxon">4.4. </span><span class="section-title">Memory Efficient Store</span></h3></header></summary><ul>
+</details></section><section class="block branch" id="r10-section-9"><details open=""><summary aria-label="4.4. Memory Efficient Store" data-title="Memory Efficient Store" data-number="4.4"><header><h3 class="tree-heading"><span class="taxon">4.4. </span><span class="section-title">Memory Efficient Store</span></h3></header></summary><ul>
 </ul>
 </details></section></details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/">etcd</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a></li><li><a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/">Databases</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" dir="auto">etcd</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" dir="auto">Cassandra</a></li><li><a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/" dir="auto">Databases</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="RocksDB"><span class="taxon">1. </span>RocksDB</a></li><li class="toc-depth-1" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="MyRocks"><span class="taxon">1.1. </span>MyRocks</a></li><li class="toc-depth-0" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="SpeedDB - https://github.com/speedb-io/speedb"><span class="taxon">2. </span>SpeedDB - https://github.com/speedb-io/speedb</a></li><li class="toc-depth-0" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="ZippyDB"><span class="taxon">3. </span>ZippyDB</a></li><li class="toc-depth-0" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="SILT Design -&gt; From Cassandra/dynamo"><span class="taxon">4. </span>SILT Design -&gt; From Cassandra/dynamo</a></li><li class="toc-depth-1" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="Note which things we can put in RAM vs Storage"><span class="taxon">4.1. </span>Note which things we can put in RAM vs Storage</a></li><li class="toc-depth-1" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="Looking up logs via In Memory Hash Table"><span class="taxon">4.2. </span>Looking up logs via In Memory Hash Table</a></li><li class="toc-depth-1" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Intemediary Stores"><span class="taxon">4.3. </span>Intemediary Stores</a></li><li class="toc-depth-1" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Memory Efficient Store"><span class="taxon">4.4. </span>Memory Efficient Store</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="RocksDB"><span class="taxon">1. </span><bdi>RocksDB</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="MyRocks"><span class="taxon">1.1. </span><bdi>MyRocks</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="SpeedDB - https://github.com/speedb-io/speedb"><span class="taxon">2. </span><bdi>SpeedDB - https://github.com/speedb-io/speedb</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="ZippyDB"><span class="taxon">3. </span><bdi>ZippyDB</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="SILT Design -&gt; From Cassandra/dynamo"><span class="taxon">4. </span><bdi>SILT Design -&gt; From Cassandra/dynamo</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="Note which things we can put in RAM vs Storage"><span class="taxon">4.1. </span><bdi>Note which things we can put in RAM vs Storage</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="Looking up logs via In Memory Hash Table"><span class="taxon">4.2. </span><bdi>Looking up logs via In Memory Hash Table</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Intemediary Stores"><span class="taxon">4.3. </span><bdi>Intemediary Stores</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Memory Efficient Store"><span class="taxon">4.4. </span><bdi>Memory Efficient Store</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-0c832bad-e9a5-4b04-8a2a-851647119a10">
+        <summary><bdi>computers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-0c832bad-e9a5-4b04-8a2a-851647119a10.0227c046-09bb-4c99-9b36-47e447fc7489" class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" dir="auto">etcd</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">All of <bdi>computers</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

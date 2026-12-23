@@ -1,133 +1,275 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>sterio and levy: social cohesion and inclusivity · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>sterio and levy: social cohesion and inclusivity · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">sterio and levy: social cohesion and inclusivity</span> <a class="slug" href="/notes/34e6a6d9-abe4-4a67-8105-c92f994c7f66/" title="34E6A6D9-ABE4-4A67-8105-C92F994C7F66" aria-label="Permanent link to sterio and levy: social cohesion and inclusivity">[34e6a6d9]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/">Williams - Research Handbook on Post-Conflict Statebuilding</a></p>
-<section class="block branch"><details open="" id="r13-section-1"><summary aria-label="1. Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy" data-title="Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy</span></h2></header></summary><ul>
-<li>
-<p>Defined as</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="34e6a6d9-abe4-4a67-8105-c92f994c7f66">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">sterio and levy: social cohesion and inclusivity</span> <a class="slug" href="/notes/34e6a6d9-abe4-4a67-8105-c92f994c7f66/" title="34E6A6D9-ABE4-4A67-8105-C92F994C7F66" aria-label="Permanent link to sterio and levy: social cohesion and inclusivity">[34e6a6d9]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/" data-mention="f1b3f2d2-caac-457d-a302-dd223805b4e3" title="Williams - Research Handbook on Post-Conflict Statebuilding" dir="auto">Williams - Research Handbook on Post-Conflict Statebuilding</a></p>
+<section class="block branch" id="r13-section-1"><details open=""><summary aria-label="1. Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy" data-title="Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Defined as</p>
 <blockquote>
-<p>The complexity &amp; multidimensionality of the force, or &#34;glue&#34; that holds a society together and enables its members to predicibly develop</p>
+<p dir="auto">The complexity &amp; multidimensionality of the force, or &#34;glue&#34; that holds a society together and enables its members to predicibly develop</p>
 </blockquote>
 </li>
-<li><a class="link local" href="/notes/d6f35f23-0181-44c6-91d3-035fb61df96a/">un development program (UNDP)</a> and <a class="link local" href="/notes/24f2b63f-678b-4654-bac7-c8c80cc77ec9/">search for common ground program</a></li>
-<li>
-<p>why?</p>
+<li dir="auto"><a class="link local" href="/notes/d6f35f23-0181-44c6-91d3-035fb61df96a/" data-mention="d6f35f23-0181-44c6-91d3-035fb61df96a" title="un development program (UNDP)" id="ref-d6f35f23-0181-44c6-91d3-035fb61df96a-1">un development program (UNDP)</a> and <a class="link local" href="/notes/24f2b63f-678b-4654-bac7-c8c80cc77ec9/" data-mention="24f2b63f-678b-4654-bac7-c8c80cc77ec9" title="search for common ground program" id="ref-24f2b63f-678b-4654-bac7-c8c80cc77ec9-1">search for common ground program</a></li>
+<li dir="auto">
+<p dir="auto">why?</p>
 <ul>
-<li>
-<p>can rebuild what has been torn apart</p>
+<li dir="auto">
+<p dir="auto">can rebuild what has been torn apart</p>
 <ul>
-<li>most post-conflict socities have a high level of mistrust, described in <a class="link local" href="/notes/5915e4d5-6f4f-4b64-b435-dca3fd99c50f/">Kalyvas - The Logic of Violence in Civil War</a></li>
+<li dir="auto">most post-conflict socities have a high level of mistrust, described in <a class="link local" href="/notes/5915e4d5-6f4f-4b64-b435-dca3fd99c50f/" data-mention="5915e4d5-6f4f-4b64-b435-dca3fd99c50f" title="Kalyvas - The Logic of Violence in Civil War" id="ref-5915e4d5-6f4f-4b64-b435-dca3fd99c50f-1">Kalyvas - The Logic of Violence in Civil War</a></li>
 </ul>
 </li>
-<li>
-<p>ensures vulnerable populations no longer face harm</p>
+<li dir="auto">
+<p dir="auto">ensures vulnerable populations no longer face harm</p>
 <ul>
-<li>without social cohesion programs, these groups may get sidelined</li>
+<li dir="auto">without social cohesion programs, these groups may get sidelined</li>
 </ul>
 </li>
-<li>prevents future conflicts</li>
-<li>supports &amp; rebuilds local capacity</li>
-<li>new opportunities to bring in groups that were marginalized before</li>
+<li dir="auto">prevents future conflicts</li>
+<li dir="auto">supports &amp; rebuilds local capacity</li>
+<li dir="auto">new opportunities to bring in groups that were marginalized before</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r13-section-2"><summary aria-label="1.1. Three Approaches" data-title="Three Approaches" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Three Approaches</span></h3></header></summary><section class="block branch"><details open="" id="r13-section-3"><summary aria-label="1.1.1. Community Driven" data-title="Community Driven" data-number="1.1.1"><header><h4 class="tree-heading"><span class="taxon">1.1.1. </span><span class="section-title">Community Driven</span></h4></header></summary><ul>
-<li>Focuses on democratization towards local groups and partipation of communities</li>
-<li>Community driven reconstruction (CDR) - focuses on rebuilding infrastructure</li>
-<li>Community driven development (CDD) - focuses on improving existing infrastructure</li>
-<li>Both hope to address root of conflict</li>
+<section class="block branch" id="r13-section-2"><details open=""><summary aria-label="1.1. Three Approaches" data-title="Three Approaches" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Three Approaches</span></h3></header></summary><section class="block branch" id="r13-section-3"><details open=""><summary aria-label="1.1.1. Community Driven" data-title="Community Driven" data-number="1.1.1"><header><h4 class="tree-heading"><span class="taxon">1.1.1. </span><span class="section-title">Community Driven</span></h4></header></summary><ul>
+<li dir="auto">Focuses on democratization towards local groups and partipation of communities</li>
+<li dir="auto">Community driven reconstruction (CDR) - focuses on rebuilding infrastructure</li>
+<li dir="auto">Community driven development (CDD) - focuses on improving existing infrastructure</li>
+<li dir="auto">Both hope to address root of conflict</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-4"><summary aria-label="1.1.2. Social Acculturalization" data-title="Social Acculturalization" data-number="1.1.2"><header><h4 class="tree-heading"><span class="taxon">1.1.2. </span><span class="section-title">Social Acculturalization</span></h4></header></summary><blockquote>
-<p>Social processes that occur in a context in which newcomers and members of the host culture are in contact with each other… and must in one form or another adapt to their new cultural environment</p>
+</details></section><section class="block branch" id="r13-section-4"><details open=""><summary aria-label="1.1.2. Social Acculturalization" data-title="Social Acculturalization" data-number="1.1.2"><header><h4 class="tree-heading"><span class="taxon">1.1.2. </span><span class="section-title">Social Acculturalization</span></h4></header></summary><blockquote>
+<p dir="auto">Social processes that occur in a context in which newcomers and members of the host culture are in contact with each other… and must in one form or another adapt to their new cultural environment</p>
 </blockquote>
 <ul>
-<li>Includes separation &amp; marginalization vs assimlation vs reintegration</li>
-<li>Most literature focuses on the processes of voluntary reintegration</li>
+<li dir="auto">Includes separation &amp; marginalization vs assimlation vs reintegration</li>
+<li dir="auto">Most literature focuses on the processes of voluntary reintegration</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-5"><summary aria-label="1.1.3. Education" data-title="Education" data-number="1.1.3"><header><h4 class="tree-heading"><span class="taxon">1.1.3. </span><span class="section-title">Education</span></h4></header></summary><ul>
-<li>
-<p>Education can exasterbate or alleivate social inequalities or marginalization of groups</p>
+</details></section><section class="block branch" id="r13-section-5"><details open=""><summary aria-label="1.1.3. Education" data-title="Education" data-number="1.1.3"><header><h4 class="tree-heading"><span class="taxon">1.1.3. </span><span class="section-title">Education</span></h4></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Education can exasterbate or alleivate social inequalities or marginalization of groups</p>
 <ul>
-<li>Killing of mother tongue</li>
-<li>Ethnic divisions such as those in <a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/">rwanda</a> or <a class="link local" href="/notes/75596edc-4243-41a7-a85a-8bc334c2048c/">burundi</a></li>
-<li>Can also expose, teach, and find common national identity</li>
+<li dir="auto">Killing of mother tongue</li>
+<li dir="auto">Ethnic divisions such as those in <a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/" data-mention="c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb" title="rwanda" id="ref-c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb-1">rwanda</a> or <a class="link local" href="/notes/75596edc-4243-41a7-a85a-8bc334c2048c/" data-mention="75596edc-4243-41a7-a85a-8bc334c2048c" title="burundi" id="ref-75596edc-4243-41a7-a85a-8bc334c2048c-1">burundi</a></li>
+<li dir="auto">Can also expose, teach, and find common national identity</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-6"><summary aria-label="1.1.4. Reconciliation in Total" data-title="Reconciliation in Total" data-number="1.1.4"><header><h4 class="tree-heading"><span class="taxon">1.1.4. </span><span class="section-title">Reconciliation in Total</span></h4></header></summary><ul>
-<li>Grassroots and middle range (actors who have power by network and not by position such as religious leaders, community leaders, businesspeople, etc) are most effective here</li>
+</details></section><section class="block branch" id="r13-section-6"><details open=""><summary aria-label="1.1.4. Reconciliation in Total" data-title="Reconciliation in Total" data-number="1.1.4"><header><h4 class="tree-heading"><span class="taxon">1.1.4. </span><span class="section-title">Reconciliation in Total</span></h4></header></summary><ul>
+<li dir="auto">Grassroots and middle range (actors who have power by network and not by position such as religious leaders, community leaders, businesspeople, etc) are most effective here</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r13-section-7"><summary aria-label="1.2. Common Challenges" data-title="Common Challenges" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">Common Challenges</span></h3></header></summary><ul>
-<li>
-<p>Marginalized communities</p>
+</details></section></details></section><section class="block branch" id="r13-section-7"><details open=""><summary aria-label="1.2. Common Challenges" data-title="Common Challenges" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">Common Challenges</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Marginalized communities</p>
 <ul>
-<li>Youth and women are often not considered, or are considered mere stage props</li>
+<li dir="auto">Youth and women are often not considered, or are considered mere stage props</li>
 </ul>
 </li>
-<li>
-<p>Conflict created communities</p>
+<li dir="auto">
+<p dir="auto">Conflict created communities</p>
 <ul>
-<li>Refugees, IDPs and ex-combatants</li>
-<li>New identities may have formed during conflict and is hard to break</li>
+<li dir="auto">Refugees, IDPs and ex-combatants</li>
+<li dir="auto">New identities may have formed during conflict and is hard to break</li>
 </ul>
 </li>
-<li>
-<p>Enduring divisions</p>
+<li dir="auto">
+<p dir="auto">Enduring divisions</p>
 <ul>
-<li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">bosnia</a> -&gt; communities did not want to go back to their old locations where they would be an ethnic minority</li>
-<li><a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/">rwanda</a> -&gt; completely shattered social fabric</li>
+<li dir="auto"><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/" data-mention="4a892609-eef5-441d-92cd-0330210d954f" title="bosnia" id="ref-4a892609-eef5-441d-92cd-0330210d954f-1">bosnia</a> -&gt; communities did not want to go back to their old locations where they would be an ethnic minority</li>
+<li dir="auto"><a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/" data-mention="c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb" title="rwanda" id="ref-c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb-2">rwanda</a> -&gt; completely shattered social fabric</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-8"><summary aria-label="1.3. Case Studies" data-title="Case Studies" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">Case Studies</span></h3></header></summary><section class="block branch"><details open="" id="r13-section-9"><summary aria-label="1.3.1. nepal" data-title="nepal" data-number="1.3.1"><header><h4 class="tree-heading"><span class="taxon">1.3.1. </span><span class="section-title"><a class="link local" href="/notes/bbfdedec-51a6-4d99-bd64-f690d1ee8f67/">nepal</a></span></h4></header></summary><ul>
-<li>social cohesion &amp; democratic partipation program in 2016 led by <a class="link local" href="/notes/d6f35f23-0181-44c6-91d3-035fb61df96a/">un development program (UNDP)</a></li>
-<li>also found that violence in communities ended up brining them together, potential group violence coping mechanisms</li>
+</details></section><section class="block branch" id="r13-section-8"><details open=""><summary aria-label="1.3. Case Studies" data-title="Case Studies" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">Case Studies</span></h3></header></summary><section class="block branch" id="r13-section-9"><header class="fold-label"><h4 class="tree-heading"><span class="taxon">1.3.1. </span><span class="section-title"><a class="link local" href="/notes/bbfdedec-51a6-4d99-bd64-f690d1ee8f67/" data-mention="bbfdedec-51a6-4d99-bd64-f690d1ee8f67" title="nepal" id="ref-bbfdedec-51a6-4d99-bd64-f690d1ee8f67-1">nepal</a></span></h4></header><details open=""><summary aria-label="1.3.1. nepal" data-title="nepal" data-number="1.3.1"></summary><ul>
+<li dir="auto">social cohesion &amp; democratic partipation program in 2016 led by <a class="link local" href="/notes/d6f35f23-0181-44c6-91d3-035fb61df96a/" data-mention="d6f35f23-0181-44c6-91d3-035fb61df96a" title="un development program (UNDP)" id="ref-d6f35f23-0181-44c6-91d3-035fb61df96a-2">un development program (UNDP)</a></li>
+<li dir="auto">also found that violence in communities ended up brining them together, potential group violence coping mechanisms</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-10"><summary aria-label="1.3.2. cambodia" data-title="cambodia" data-number="1.3.2"><header><h4 class="tree-heading"><span class="taxon">1.3.2. </span><span class="section-title"><a class="link local" href="/notes/f5ee30fc-caad-4d58-8ac6-087e4060e7b1/">cambodia</a></span></h4></header></summary><ul>
-<li><a class="link local" href="/notes/581693ea-42e1-4903-9144-0d88b4012241/">khmer rouge</a></li>
-<li>only family bonds remained</li>
-<li>minimal progress has been made in fostering social cohesion</li>
-<li>existing programs have largely been top down</li>
-<li>2013 study found that cambodians continue to rely on family bonds</li>
+</details></section><section class="block branch" id="r13-section-10"><header class="fold-label"><h4 class="tree-heading"><span class="taxon">1.3.2. </span><span class="section-title"><a class="link local" href="/notes/f5ee30fc-caad-4d58-8ac6-087e4060e7b1/" data-mention="f5ee30fc-caad-4d58-8ac6-087e4060e7b1" title="cambodia" id="ref-f5ee30fc-caad-4d58-8ac6-087e4060e7b1-1">cambodia</a></span></h4></header><details open=""><summary aria-label="1.3.2. cambodia" data-title="cambodia" data-number="1.3.2"></summary><ul>
+<li dir="auto"><a class="link local" href="/notes/581693ea-42e1-4903-9144-0d88b4012241/" data-mention="581693ea-42e1-4903-9144-0d88b4012241" title="khmer rouge" id="ref-581693ea-42e1-4903-9144-0d88b4012241-1">khmer rouge</a></li>
+<li dir="auto">only family bonds remained</li>
+<li dir="auto">minimal progress has been made in fostering social cohesion</li>
+<li dir="auto">existing programs have largely been top down</li>
+<li dir="auto">2013 study found that cambodians continue to rely on family bonds</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-11"><summary aria-label="1.3.3. nigeria" data-title="nigeria" data-number="1.3.3"><header><h4 class="tree-heading"><span class="taxon">1.3.3. </span><span class="section-title"><a class="link local" href="/notes/afef9fa6-b022-46f4-ae2b-de70ce370215/">nigeria</a></span></h4></header></summary><ul>
-<li><a class="link local" href="/notes/e2d6aa8c-685b-4e47-8b74-4ea04aa5c52e/">2009 niger river delta insurgency</a></li>
-<li>programs run by both civil society and IOs</li>
-<li>muslim/christian divide looms large</li>
-<li>IOs lack meaningful partnerships with civil society groups</li>
+</details></section><section class="block branch" id="r13-section-11"><header class="fold-label"><h4 class="tree-heading"><span class="taxon">1.3.3. </span><span class="section-title"><a class="link local" href="/notes/afef9fa6-b022-46f4-ae2b-de70ce370215/" data-mention="afef9fa6-b022-46f4-ae2b-de70ce370215" title="nigeria" id="ref-afef9fa6-b022-46f4-ae2b-de70ce370215-1">nigeria</a></span></h4></header><details open=""><summary aria-label="1.3.3. nigeria" data-title="nigeria" data-number="1.3.3"></summary><ul>
+<li dir="auto"><a class="link local" href="/notes/e2d6aa8c-685b-4e47-8b74-4ea04aa5c52e/" data-mention="e2d6aa8c-685b-4e47-8b74-4ea04aa5c52e" title="2009 niger river delta insurgency" id="ref-e2d6aa8c-685b-4e47-8b74-4ea04aa5c52e-1">2009 niger river delta insurgency</a></li>
+<li dir="auto">programs run by both civil society and IOs</li>
+<li dir="auto">muslim/christian divide looms large</li>
+<li dir="auto">IOs lack meaningful partnerships with civil society groups</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r13-section-12"><summary aria-label="1.4. Best Practices" data-title="Best Practices" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title">Best Practices</span></h3></header></summary><ul>
-<li>
-<p>Aim for multiple level/cross cutting approaches</p>
+</details></section></details></section><section class="block branch" id="r13-section-12"><details open=""><summary aria-label="1.4. Best Practices" data-title="Best Practices" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title">Best Practices</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Aim for multiple level/cross cutting approaches</p>
 <ul>
-<li>Not just the people it targets, programs should try to bring in multiple sectors</li>
+<li dir="auto">Not just the people it targets, programs should try to bring in multiple sectors</li>
 </ul>
 </li>
-<li>
-<p>Value openness and flexibility</p>
+<li dir="auto">
+<p dir="auto">Value openness and flexibility</p>
 <ul>
-<li>Hard to establish baseline metrics</li>
+<li dir="auto">Hard to establish baseline metrics</li>
 </ul>
 </li>
-<li>
-<p>Build and take advantage of local capacity</p>
+<li dir="auto">
+<p dir="auto">Build and take advantage of local capacity</p>
 <ul>
-<li>Always identify local capacity where it exists</li>
+<li dir="auto">Always identify local capacity where it exists</li>
 </ul>
 </li>
-<li>Aim for inclusivity</li>
+<li dir="auto">Aim for inclusivity</li>
 </ul>
 </details></section></details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/">Williams - Research Handbook on Post-Conflict Statebuilding</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">12</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/e2d6aa8c-685b-4e47-8b74-4ea04aa5c52e/">2009 niger river delta insurgency</a></li><li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">bosnia</a></li><li><a class="link local" href="/notes/75596edc-4243-41a7-a85a-8bc334c2048c/">burundi</a></li><li><a class="link local" href="/notes/f5ee30fc-caad-4d58-8ac6-087e4060e7b1/">cambodia</a></li><li><a class="link local" href="/notes/5915e4d5-6f4f-4b64-b435-dca3fd99c50f/">Kalyvas - The Logic of Violence in Civil War</a></li><li><a class="link local" href="/notes/581693ea-42e1-4903-9144-0d88b4012241/">khmer rouge</a></li><li><a class="link local" href="/notes/bbfdedec-51a6-4d99-bd64-f690d1ee8f67/">nepal</a></li><li><a class="link local" href="/notes/afef9fa6-b022-46f4-ae2b-de70ce370215/">nigeria</a></li><li><a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/">rwanda</a></li><li><a class="link local" href="/notes/24f2b63f-678b-4654-bac7-c8c80cc77ec9/">search for common ground program</a></li><li><a class="link local" href="/notes/d6f35f23-0181-44c6-91d3-035fb61df96a/">un development program (UNDP)</a></li><li><a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/">Williams - Research Handbook on Post-Conflict Statebuilding</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-f1b3f2d2-caac-457d-a302-dd223805b4e3">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/" dir="auto">Williams - Research Handbook on Post-Conflict Statebuilding</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Williams - Research Handbook on Post-Conflict Statebuilding"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/#ref-34e6a6d9-abe4-4a67-8105-c92f994c7f66-1">
+              
+              <span class="locator">§ 2.1  sterio and levy: social cohesion and inclusivity <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">12</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e2d6aa8c-685b-4e47-8b74-4ea04aa5c52e/" dir="auto">2009 niger river delta insurgency</a></li><li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/" dir="auto">bosnia</a></li><li><a class="link local" href="/notes/75596edc-4243-41a7-a85a-8bc334c2048c/" dir="auto">burundi</a></li><li><a class="link local" href="/notes/f5ee30fc-caad-4d58-8ac6-087e4060e7b1/" dir="auto">cambodia</a></li><li><a class="link local" href="/notes/5915e4d5-6f4f-4b64-b435-dca3fd99c50f/" dir="auto">Kalyvas - The Logic of Violence in Civil War</a></li><li><a class="link local" href="/notes/581693ea-42e1-4903-9144-0d88b4012241/" dir="auto">khmer rouge</a></li><li><a class="link local" href="/notes/bbfdedec-51a6-4d99-bd64-f690d1ee8f67/" dir="auto">nepal</a></li><li><a class="link local" href="/notes/afef9fa6-b022-46f4-ae2b-de70ce370215/" dir="auto">nigeria</a></li><li><a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/" dir="auto">rwanda</a></li><li><a class="link local" href="/notes/24f2b63f-678b-4654-bac7-c8c80cc77ec9/" dir="auto">search for common ground program</a></li><li><a class="link local" href="/notes/d6f35f23-0181-44c6-91d3-035fb61df96a/" dir="auto">un development program (UNDP)</a></li><li><a class="link local" href="/notes/f1b3f2d2-caac-457d-a302-dd223805b4e3/" dir="auto">Williams - Research Handbook on Post-Conflict Statebuilding</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r13-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-1" title="Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy"><span class="taxon">1. </span>Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy</a></li><li class="toc-depth-1" data-target="r13-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-2" title="Three Approaches"><span class="taxon">1.1. </span>Three Approaches</a></li><li class="toc-depth-2" data-target="r13-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-3" title="Community Driven"><span class="taxon">1.1.1. </span>Community Driven</a></li><li class="toc-depth-2" data-target="r13-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-4" title="Social Acculturalization"><span class="taxon">1.1.2. </span>Social Acculturalization</a></li><li class="toc-depth-2" data-target="r13-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-5" title="Education"><span class="taxon">1.1.3. </span>Education</a></li><li class="toc-depth-2" data-target="r13-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-6" title="Reconciliation in Total"><span class="taxon">1.1.4. </span>Reconciliation in Total</a></li><li class="toc-depth-1" data-target="r13-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-7" title="Common Challenges"><span class="taxon">1.2. </span>Common Challenges</a></li><li class="toc-depth-1" data-target="r13-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-8" title="Case Studies"><span class="taxon">1.3. </span>Case Studies</a></li><li class="toc-depth-2" data-target="r13-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-9" title="nepal"><span class="taxon">1.3.1. </span>nepal</a></li><li class="toc-depth-2" data-target="r13-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-10" title="cambodia"><span class="taxon">1.3.2. </span>cambodia</a></li><li class="toc-depth-2" data-target="r13-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-11" title="nigeria"><span class="taxon">1.3.3. </span>nigeria</a></li><li class="toc-depth-1" data-target="r13-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-12" title="Best Practices"><span class="taxon">1.4. </span>Best Practices</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r13-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-1" title="Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy"><span class="taxon">1. </span><bdi>Social Cohesion &amp; Inclusivity - Ailena Sterio &amp; Jessica C. Levy</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-2" title="Three Approaches"><span class="taxon">1.1. </span><bdi>Three Approaches</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-3" title="Community Driven"><span class="taxon">1.1.1. </span><bdi>Community Driven</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-4" title="Social Acculturalization"><span class="taxon">1.1.2. </span><bdi>Social Acculturalization</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-5" title="Education"><span class="taxon">1.1.3. </span><bdi>Education</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-6" title="Reconciliation in Total"><span class="taxon">1.1.4. </span><bdi>Reconciliation in Total</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-7" title="Common Challenges"><span class="taxon">1.2. </span><bdi>Common Challenges</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-8" title="Case Studies"><span class="taxon">1.3. </span><bdi>Case Studies</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-9" title="nepal"><span class="taxon">1.3.1. </span><bdi>nepal</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-10" title="cambodia"><span class="taxon">1.3.2. </span><bdi>cambodia</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-11" title="nigeria"><span class="taxon">1.3.3. </span><bdi>nigeria</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-12" title="Best Practices"><span class="taxon">1.4. </span><bdi>Best Practices</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

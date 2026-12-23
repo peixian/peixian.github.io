@@ -1,93 +1,167 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Future of the Middle East Talk · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Future of the Middle East Talk · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Future of the Middle East Talk</span> <a class="slug" href="/notes/7c9c02d7-129d-4d6d-863e-7b454814bea0/" title="7C9C02D7-129D-4D6D-863E-7B454814BEA0" aria-label="Permanent link to Future of the Middle East Talk">[7c9c02d7]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/">talks</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="7c9c02d7-129d-4d6d-863e-7b454814bea0">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Future of the Middle East Talk</span> <a class="slug" href="/notes/7c9c02d7-129d-4d6d-863e-7b454814bea0/" title="7C9C02D7-129D-4D6D-863E-7B454814BEA0" aria-label="Permanent link to Future of the Middle East Talk">[7c9c02d7]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" data-mention="f6bb188d-ba42-48aa-958e-21ce91dc147c" title="talks" dir="auto">talks</a></p>
+<p dir="auto">
 Toby Dodge/Ranj Alaadin</p>
 <ul>
-<li>Protest movements demanding a specific unitary state</li>
-<li>overwheming security sort</li>
-<li>large outcomes on what is being sought</li>
-<li>empowerment of local governments</li>
-<li>
-<p>powersharing agreements</p>
+<li dir="auto">Protest movements demanding a specific unitary state</li>
+<li dir="auto">overwheming security sort</li>
+<li dir="auto">large outcomes on what is being sought</li>
+<li dir="auto">empowerment of local governments</li>
+<li dir="auto">
+<p dir="auto">powersharing agreements</p>
 <ul>
-<li>
-<p>compartive politics has addressed how power sharing arrangements promote certain outcomes</p>
+<li dir="auto">
+<p dir="auto">compartive politics has addressed how power sharing arrangements promote certain outcomes</p>
 <ul>
-<li>inconclusive</li>
+<li dir="auto">inconclusive</li>
 </ul>
 </li>
-<li>does power sharing increase gridlock or elite collusion</li>
-<li>what are the different variaties of power sharing (split executive, electoral systems, etc)</li>
-<li>
-<p>lebanon</p>
+<li dir="auto">does power sharing increase gridlock or elite collusion</li>
+<li dir="auto">what are the different variaties of power sharing (split executive, electoral systems, etc)</li>
+<li dir="auto">
+<p dir="auto">lebanon</p>
 <ul>
-<li>
-<p>local govs have great deal of responsbiltiy, but are deeply dependant</p>
+<li dir="auto">
+<p dir="auto">local govs have great deal of responsbiltiy, but are deeply dependant</p>
 <ul>
-<li>responsbility with autonomy</li>
-<li>aka local govs works when closer to multi-party regime</li>
-<li>closes the room on reformist regimes</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>discussion of change is largely presumed by foreign intervention</li>
-</ul>
-</li>
-<li>
-<p>ariel ahram</p>
-<ul>
-<li>security devolution</li>
-<li>is this an manifestation of one kind of a larger breaking of the state?</li>
-<li>schooling/sanitation/etc</li>
-<li>resilance of societies</li>
-<li>
-<p><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/">yemen</a> -&gt; weaknest, most vulnerable</p>
-<ul>
-<li>
-<p>yemenis still believe the monopolgy of the state as a symbol2</p>
-<ul>
-<li>polling in yemen</li>
-</ul>
-</li>
-<li>SSR challenges -&gt; states are not evaporating normatively even if they are decrepit</li>
-<li>bargins will have to be struck with the shadow of the state attached to it</li>
+<li dir="auto">responsbility with autonomy</li>
+<li dir="auto">aka local govs works when closer to multi-party regime</li>
+<li dir="auto">closes the room on reformist regimes</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>joseph bahout</p>
-<ul>
-<li>tensions of pan-arabism and individual state</li>
-<li>what is the identity of the state?</li>
+<li dir="auto">discussion of change is largely presumed by foreign intervention</li>
 </ul>
 </li>
-<li>
-<p>linda robinson</p>
+<li dir="auto">
+<p dir="auto">ariel ahram</p>
 <ul>
-<li>
-<p>minimalist view - stablization projects of post-isis, UNDP involved in ensuring local voices (provicinal led and local council council setup)</p>
+<li dir="auto">security devolution</li>
+<li dir="auto">is this an manifestation of one kind of a larger breaking of the state?</li>
+<li dir="auto">schooling/sanitation/etc</li>
+<li dir="auto">resilance of societies</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/" data-mention="87825e0d-cf52-42bd-ac39-4eac4b565ea3" title="yemen" id="ref-87825e0d-cf52-42bd-ac39-4eac4b565ea3-1">yemen</a> -&gt; weaknest, most vulnerable</p>
 <ul>
-<li><a class="link local" href="/notes/b480a462-5180-4a3b-929f-3b2f388074aa/">ninewa</a> - provicinal governor has been removed</li>
+<li dir="auto">
+<p dir="auto">yemenis still believe the monopolgy of the state as a symbol2</p>
+<ul>
+<li dir="auto">polling in yemen</li>
+</ul>
+</li>
+<li dir="auto">SSR challenges -&gt; states are not evaporating normatively even if they are decrepit</li>
+<li dir="auto">bargins will have to be struck with the shadow of the state attached to it</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">joseph bahout</p>
+<ul>
+<li dir="auto">tensions of pan-arabism and individual state</li>
+<li dir="auto">what is the identity of the state?</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">linda robinson</p>
+<ul>
+<li dir="auto">
+<p dir="auto">minimalist view - stablization projects of post-isis, UNDP involved in ensuring local voices (provicinal led and local council council setup)</p>
+<ul>
+<li dir="auto"><a class="link local" href="/notes/b480a462-5180-4a3b-929f-3b2f388074aa/" data-mention="b480a462-5180-4a3b-929f-3b2f388074aa" title="ninewa" id="ref-b480a462-5180-4a3b-929f-3b2f388074aa-1">ninewa</a> - provicinal governor has been removed</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b480a462-5180-4a3b-929f-3b2f388074aa/">ninewa</a></li><li><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/">talks</a></li><li><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/">yemen</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b480a462-5180-4a3b-929f-3b2f388074aa/" dir="auto">ninewa</a></li><li><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" dir="auto">talks</a></li><li><a class="link local" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/" dir="auto">yemen</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

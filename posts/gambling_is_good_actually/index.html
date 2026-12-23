@@ -1,72 +1,147 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>gambling is good actually · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>gambling is good actually · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">gambling is good actually</span> <a class="slug" href="/notes/318a60d3-af51-4e71-94e3-c520018f51c1/" title="318A60D3-AF51-4E71-94E3-C520018F51C1" aria-label="Permanent link to gambling is good actually">[318a60d3]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/">personal</a></p>
-<p><img loading="lazy" decoding="async" src="/assets/72bc00921239b609e49a25262cf5cd1c.png" alt="file:2023-08-26_14-54-43_screenshot.png" width="1288" height="1284"/></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="318a60d3-af51-4e71-94e3-c520018f51c1">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">gambling is good actually</span> <a class="slug" href="/notes/318a60d3-af51-4e71-94e3-c520018f51c1/" title="318A60D3-AF51-4E71-94E3-C520018F51C1" aria-label="Permanent link to gambling is good actually">[318a60d3]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/" data-mention="caff2018-7c24-402e-9528-464a87d2dc39" title="personal" id="ref-caff2018-7c24-402e-9528-464a87d2dc39-1">personal</a></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/72bc00921239b609e49a25262cf5cd1c.png" alt="file:2023-08-26_14-54-43_screenshot.png" width="1288" height="1284"/></p>
+<p dir="auto">
 Gambling is what makes us human. In this era of intense bureaucratization, what happens is that gambles are the last holes of freedom afforded to us.</p>
 <ul>
-<li>This is why technology is interesting, because it holds the same revolutionary potential as well as enforcement of bureaucracy</li>
-<li>China is example, technology acts as both a centralizing work of technology, but also nevertheless provides a form of potentiality because the government is incessantly afraid of it</li>
-<li>
-<p>Bureaucracy, <a class="link local" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/">Mitchel: Economentality</a>, statistics as the language and priestwork of the modern world</p>
+<li dir="auto">This is why technology is interesting, because it holds the same revolutionary potential as well as enforcement of bureaucracy</li>
+<li dir="auto">China is example, technology acts as both a centralizing work of technology, but also nevertheless provides a form of potentiality because the government is incessantly afraid of it</li>
+<li dir="auto">
+<p dir="auto">Bureaucracy, <a class="link local" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/" data-mention="a36df8a8-3e7f-4d06-8f79-9f1e15b61a80" title="Mitchel: Economentality" id="ref-a36df8a8-3e7f-4d06-8f79-9f1e15b61a80-1">Mitchel: Economentality</a>, statistics as the language and priestwork of the modern world</p>
 <ul>
-<li>Enchantments of Mammon</li>
-<li><a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/">development theory</a></li>
+<li dir="auto">Enchantments of Mammon</li>
+<li dir="auto"><a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/" data-mention="7516c9d2-c858-4b4f-8608-4610982b233b" title="development theory" id="ref-7516c9d2-c858-4b4f-8608-4610982b233b-1">development theory</a></li>
 </ul>
 </li>
-<li>Violence inflicted is much greater in bureaucracies, police violence, insurance, DMV, etc</li>
-<li>
-<p>States of exception as found to end</p>
+<li dir="auto">Violence inflicted is much greater in bureaucracies, police violence, insurance, DMV, etc</li>
+<li dir="auto">
+<p dir="auto">States of exception as found to end</p>
 <ul>
-<li>&#34;Are you going to live your life one adventure to the next?&#34;</li>
-<li>&#34;Macau is a state of exception&#34;</li>
-<li>
-<p>Both true, but that&#39;s why there&#39;s revolutionary potential</p>
+<li dir="auto">&#34;Are you going to live your life one adventure to the next?&#34;</li>
+<li dir="auto">&#34;Macau is a state of exception&#34;</li>
+<li dir="auto">
+<p dir="auto">Both true, but that&#39;s why there&#39;s revolutionary potential</p>
 <ul>
-<li>Paris commune 2 months after stable government</li>
+<li dir="auto">Paris commune 2 months after stable government</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>Psychopass - circumscribing of human potential</li>
-<li>This is what makes us human, that in the same revolution (turn) that could make everything go to shit, is the same drive that gives us freedom</li>
-<li>
-<p>Crisis of modernity</p>
+<li dir="auto">Psychopass - circumscribing of human potential</li>
+<li dir="auto">This is what makes us human, that in the same revolution (turn) that could make everything go to shit, is the same drive that gives us freedom</li>
+<li dir="auto">
+<p dir="auto">Crisis of modernity</p>
 <ul>
-<li>Personal crisis too, what is to be done?</li>
+<li dir="auto">Personal crisis too, what is to be done?</li>
 </ul>
 </li>
-<li>Solitary as the worst form of punishment, because it removes all gambles</li>
-<li>Technological determinism (flying cars, etc) has been swept away, but the traditional reaction is to be saddened, but I would say what has happened to tech is a good time. Technological determinism has been swept away in terms of technological <em>potential</em>, we no longer worry about flying cars or whatever, but technology has offered us a gift that the entire past of the left has never been able to achieve: a form of communication outside of the bureaucracy</li>
+<li dir="auto">Solitary as the worst form of punishment, because it removes all gambles</li>
+<li dir="auto">Technological determinism (flying cars, etc) has been swept away, but the traditional reaction is to be saddened, but I would say what has happened to tech is a good time. Technological determinism has been swept away in terms of technological <em>potential</em>, we no longer worry about flying cars or whatever, but technology has offered us a gift that the entire past of the left has never been able to achieve: a form of communication outside of the bureaucracy</li>
 </ul>
-<p>One thing that I&#39;ve been struggling with for quite a while as a software guy is: &#34;what&#39;s next?&#34; In some ways, software engineering is this ever churning grinder, where you sacrifice yourself for a chance to turn the crank. On the other hand, it&#39;s the most exhilerating ride I&#39;ve ever had. In some ways, it&#39;s the most perfect gamble, because what happens in software is that you always strive to tilt the odds in your favor, but in the end, it&#39;s almost always margin.</p>
-<p>
+<p dir="auto">One thing that I&#39;ve been struggling with for quite a while as a software guy is: &#34;what&#39;s next?&#34; In some ways, software engineering is this ever churning grinder, where you sacrifice yourself for a chance to turn the crank. On the other hand, it&#39;s the most exhilerating ride I&#39;ve ever had. In some ways, it&#39;s the most perfect gamble, because what happens in software is that you always strive to tilt the odds in your favor, but in the end, it&#39;s almost always margin.</p>
+<p dir="auto">
 Modernity is plagued by an overeager sense of bureaucratization, we&#39;re all trapped by Fisherian capitalism, where ever expanding markets have wrapped themselves around us, with nearly no way out. The Graeberian call to action is to poke holes in the current reality, because that is where we&#39;ll find our freedom. I think they&#39;re both right, but I would take it one step further: gambling is what makes us human.</p>
-<p>
+<p dir="auto">
 To take a step back, I want to describe my time in Iraq. Iraq holds such a grip on my conception of reality because it&#39;s the first place I&#39;ve ever lived in where the &#34;normal&#34; rules had been twisted into a completely unrecongizable form. Coming from south east Asia, I was already well versed with the conceptions of neoliberalism, and no depraved neoliberal and competitive SEA is. When I started my time in the states, it was different, but still felt like everyone obeyed the same neoliberal physics, the gravitational waves of money still worked the same, just with a few numbers tweaked.</p>
-<p>
+<p dir="auto">
 Arriving in Iraq, basically everything was twisted on its head. Iraqi Kurdistan is a deeply third world neoliberal hellscape, comporable to SEA, but south Iraq was nothing of the sort. Sure, there were aspects about it, especially when in relation to interactions from the government, but it was simply the first place I had ever lived where the government was only ever spoken about in theory, and never acted. And yet, in this absense of government, the Iraqi conception of generosity (karaam and ghieera) were indictive of where the society had gone
 . And I honestly believe it is because it is one of the last places where religion has not been circumscribed into its own world.</p>
-<p>
+<p dir="auto">
 It&#39;s an easy cop-out to say that we&#39;re enchanted by Mammon and greed, like some of my fellow travelers would say. But it&#39;s even more easy to align yourself to this idea of bureaucratic management, to pen yourself into a job that has no risks.</p>
-<p>
+<p dir="auto">
 To me, there&#39;s two risks: the risk of ascending the mountain top, and the risk of leaving it all. To climb the mountain would be to, in the most serious of terms, git gud. One should strive to reach to the highest summit, to reach for ever more, to gamble all that you&#39;ve done. The other solution is to risk it all by <em>seeking</em> out zones of exception, finding zones where you can surivive, and hop from one adventure to another.</p>
-<p>
+<p dir="auto">
 They&#39;re both fundalmental gambles, and both require you to put your skin in the game. What it does <strong>not</strong> allow for is for you to detach, both these things demand your full attention, and a full understanding of what we&#39;re living for.</p>
-<p>
+<p dir="auto">
 I just want to know, if I am flesh and bone, and if I&#39;m fully grown or still growing, the great elision from humanities perspective that mathematics and statistics are the same, and the great blurring of statistics/economics/humanity</p>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/">development theory</a></li><li><a class="link local" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/">Mitchel: Economentality</a></li><li><a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/">personal</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/" dir="auto">development theory</a></li><li><a class="link local" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/" dir="auto">Mitchel: Economentality</a></li><li><a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/" dir="auto">personal</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

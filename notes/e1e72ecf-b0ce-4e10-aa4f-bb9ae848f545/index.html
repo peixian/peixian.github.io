@@ -1,98 +1,157 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>i cache is all you need · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>i cache is all you need · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">i cache is all you need</span> <a class="slug" href="/notes/e1e72ecf-b0ce-4e10-aa4f-bb9ae848f545/" title="E1E72ECF-B0CE-4E10-AA4F-BB9AE848F545" aria-label="Permanent link to i cache is all you need">[e1e72ecf]</a></h1></header>
-<div id="note"><p><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="e1e72ecf-b0ce-4e10-aa4f-bb9ae848f545">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">i cache is all you need</span> <a class="slug" href="/notes/e1e72ecf-b0ce-4e10-aa4f-bb9ae848f545/" title="E1E72ECF-B0CE-4E10-AA4F-BB9AE848F545" aria-label="Permanent link to i cache is all you need">[e1e72ecf]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto"><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" data-mention="bf94e285-63e1-47ac-b228-2359842f79c7" title="drafts" id="ref-bf94e285-63e1-47ac-b228-2359842f79c7-1">drafts</a></p>
 <ul>
-<li>BOLT, FDO, PGO, Propeller, tell you specifically it&#39;s frontend stalls that matter</li>
-<li>
-<p>We really want to be careful of frontend stalls, since i-cache stalls prevent the CPU from doing useful information</p>
+<li dir="auto">BOLT, FDO, PGO, Propeller, tell you specifically it&#39;s frontend stalls that matter</li>
+<li dir="auto">
+<p dir="auto">We really want to be careful of frontend stalls, since i-cache stalls prevent the CPU from doing useful information</p>
 <ul>
-<li>Frontend is responible for fetching and decoding instructions</li>
-<li>Responsible for executing instructions</li>
+<li dir="auto">Frontend is responible for fetching and decoding instructions</li>
+<li dir="auto">Responsible for executing instructions</li>
 </ul>
 </li>
-<li>Code layout matters for the icache</li>
-<li>
-<p>Two types of optimizations really matter</p>
+<li dir="auto">Code layout matters for the icache</li>
+<li dir="auto">
+<p dir="auto">Two types of optimizations really matter</p>
 <ul>
-<li>Inlining (frees up the icache)</li>
-<li>Indirect call promotion</li>
+<li dir="auto">Inlining (frees up the icache)</li>
+<li dir="auto">Indirect call promotion</li>
 </ul>
 </li>
-<li>CPU needs to fetch instructions from memory, and if the required instruction is not in the i-cache, the frontend must wait for it to be retrieved (hundreds of cycles)</li>
-<li>
-<p>Instruction TLB</p>
+<li dir="auto">CPU needs to fetch instructions from memory, and if the required instruction is not in the i-cache, the frontend must wait for it to be retrieved (hundreds of cycles)</li>
+<li dir="auto">
+<p dir="auto">Instruction TLB</p>
 <ul>
-<li>I-tlb miss occurs when you need to force a page walk? But how does this work</li>
+<li dir="auto">I-tlb miss occurs when you need to force a page walk? But how does this work</li>
 </ul>
 </li>
-<li>
-<p>frontend work can&#39;t be parallelized, if you&#39;re waiting on d-cache info, you can do something else, but the frontend stalls means icache is stuck and can&#39;t feed uOps</p>
+<li dir="auto">
+<p dir="auto">frontend work can&#39;t be parallelized, if you&#39;re waiting on d-cache info, you can do something else, but the frontend stalls means icache is stuck and can&#39;t feed uOps</p>
 <ul>
-<li>
-<p>Backend can do out of order execution, by looking ahead and finding stuff that doesn&#39;t require the missing data</p>
+<li dir="auto">
+<p dir="auto">Backend can do out of order execution, by looking ahead and finding stuff that doesn&#39;t require the missing data</p>
 <ul>
-<li>How?</li>
+<li dir="auto">How?</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>But how does L1 d-cache vs L1 i-cache work?</p>
+<li dir="auto">
+<p dir="auto">But how does L1 d-cache vs L1 i-cache work?</p>
 <ul>
-<li>Switft is icache heavy because of indrection?</li>
-<li>
-<p>Harvard architecture</p>
+<li dir="auto">Switft is icache heavy because of indrection?</li>
+<li dir="auto">
+<p dir="auto">Harvard architecture</p>
 <ul>
-<li>I-tlb vs D-tlb</li>
-<li>How would you tell this in perf?</li>
+<li dir="auto">I-tlb vs D-tlb</li>
+<li dir="auto">How would you tell this in perf?</li>
 </ul>
 </li>
-<li>L2 TLB is unified</li>
+<li dir="auto">L2 TLB is unified</li>
 </ul>
 </li>
-<li>BOLT&#39;ing and propeller and lightning bolt</li>
-<li>Zero cost inling is not actually zero cost (see memcmp vs memcpy)</li>
+<li dir="auto">BOLT&#39;ing and propeller and lightning bolt</li>
+<li dir="auto">Zero cost inling is not actually zero cost (see memcmp vs memcpy)</li>
 </ul>
-<section class="block branch"><details open="" id="r4-section-1"><summary aria-label="1. Outline" data-title="Outline" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Outline</span></h2></header></summary><ol>
-<li>i-cache as bottleneck</li>
-<li>why frontend stalls are uniquebad</li>
-<li>FDO was great but annoying workflow</li>
-<li>
-<p>LBR with perf</p>
+<section class="block branch" id="r4-section-1"><details open=""><summary aria-label="1. Outline" data-title="Outline" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Outline</span></h2></header></summary><ol>
+<li dir="auto">i-cache as bottleneck</li>
+<li dir="auto">why frontend stalls are uniquebad</li>
+<li dir="auto">FDO was great but annoying workflow</li>
+<li dir="auto">
+<p dir="auto">LBR with perf</p>
 <ol>
-<li>You can slice every part of the LBR buffalo, use the in and out BB for CFR, cycles for how long you&#39;re spending there</li>
+<li dir="auto">You can slice every part of the LBR buffalo, use the in and out BB for CFR, cycles for how long you&#39;re spending there</li>
 </ol>
 </li>
-<li>
-<p>Decompilation fuzziness</p>
+<li dir="auto">
+<p dir="auto">Decompilation fuzziness</p>
 <ol>
-<li>Inling destroys source CFG</li>
-<li>We need to reconstruct a bunch of stuff</li>
-<li>
-<p>Bolt internally uses MC</p>
+<li dir="auto">Inling destroys source CFG</li>
+<li dir="auto">We need to reconstruct a bunch of stuff</li>
+<li dir="auto">
+<p dir="auto">Bolt internally uses MC</p>
 <ol>
-<li>AutoFDO goes address -&gt; DWARF -&gt; source -&gt; recomp</li>
-<li>BOLT goes address -&gt; MC disasembly -&gt; binary CFG -&gt; rewrite</li>
+<li dir="auto">AutoFDO goes address -&gt; DWARF -&gt; source -&gt; recomp</li>
+<li dir="auto">BOLT goes address -&gt; MC disasembly -&gt; binary CFG -&gt; rewrite</li>
 </ol>
 </li>
-<li>Question about over optimization? Can we merge optimizations?</li>
+<li dir="auto">Question about over optimization? Can we merge optimizations?</li>
 </ol>
 </li>
-<li>Apply profile where it was collected with BOLT</li>
-<li>Linker?</li>
-<li>Profile data as universal currency?</li>
+<li dir="auto">Apply profile where it was collected with BOLT</li>
+<li dir="auto">Linker?</li>
+<li dir="auto">Profile data as universal currency?</li>
 </ol>
-</details></section><section class="block branch"><details open="" id="r4-section-2"><summary aria-label="2. Draft" data-title="Draft" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Draft</span></h2></header></summary><p>We&#39;ve been doing a series of papers on PGO, specifically modern PGO as it relates to binary layout optimization. I&#39;ve been calling it the &#34;Xinliang series&#34;, mostly because Xinliang David Li has been the throughline for all of these papers. The papers are<sup class="footnote-reference"><a id="r4-footnote-reference-1" href="#r4-footnote-1">1</a></sup>:</p>
+</details></section><section class="block branch" id="r4-section-2"><details open=""><summary aria-label="2. Draft" data-title="Draft" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Draft</span></h2></header></summary><p dir="auto">We&#39;ve been doing a series of papers on PGO, specifically modern PGO as it relates to binary layout optimization. I&#39;ve been calling it the &#34;Xinliang series&#34;, mostly because Xinliang David Li has been the throughline for all of these papers. The papers are<sup class="footnote-reference"><a id="r4-footnote-reference-1" href="#r4-footnote-1">1</a></sup>:</p>
 <div class="src src-text">
 <div class="highlight">
 <pre> - Li, David Xinliang, Raksit Ashok, and Robert Hundt. “Lightweight Feedback-Directed Cross-Module Optimization.” Proceedings of the 8th Annual IEEE/ACM International Symposium on Code Generation and Optimization, April 24, 2010, 53–61. https://doi.org/10.1145/1772954.1772964.
@@ -104,67 +163,109 @@
 </pre>
 </div>
 </div>
-<p>
+<p dir="auto">
 The most applicable paper in this block to the working programmer will be the BOLT paper, since you can literally run <code>llvm-bolt</code> on your binary and see if you get a performance increase. The propeller paper is also quite good, but requires you to exist in the hermetic build world, which might be too big of a lift.</p>
-<p>
+<p dir="auto">
 This block of papers was pretty critical to helping me build up an understanding of how important CPU stalls matter, and how poorly optimized our binaries (and data!) are for CPUs. This block also really helped me build up a good understanding of the differences between i-cache and d-cache in practice.</p>
-<p>
+<p dir="auto">
 Critically, we (developers) tend to think about algorithmic complexity or d-cache locality, and we even sometimes insert software prefetching for data in order to mitigate this issue. However, if we think about the CPU, the data fetching happens on the backend of the CPU, which has out of order execution<sup class="footnote-reference"><a id="r4-footnote-reference-2" href="#r4-footnote-2">2</a></sup>. You can wait for one block of data and fetch another one most of the time, assuming you&#39;re not doing a ton of pointer chasing and have sufficient independent work in the instruction window. However, instructions must be decoded on the frontend, which means that if you stall on fetching instructions, your CPU is definitely not doing anything.</p>
-<p>
+<p dir="auto">
 In other words, the frontend is significant more exposed to i-cache misses. And if the frontend gets stalled, the backend doesn&#39;t even get any instructions to process at all. We have fun stuff like <code>__builtin_prefetch</code> and <code>PREFETCHT0</code> to give the hardware a head start on a d-cache miss, but none of this exists for i-caches.</p>
-<p>
+<p dir="auto">
 The datacenter tax paper<sup class="footnote-reference"><a id="r4-footnote-reference-3" href="#r4-footnote-3">3</a></sup> critically tells us:</p>
-<p><img loading="lazy" decoding="async" src="/assets/0535fc2f9727f94b397f8b85967ac8d7.png" alt="2026-02-21_19-31-52_screenshot.png" width="1120" height="398"/></p>
-<p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/0535fc2f9727f94b397f8b85967ac8d7.png" alt="2026-02-21_19-31-52_screenshot.png" width="1120" height="398"/></p>
+<p dir="auto">
 This makes sense, given how uniquely bad frontend stalls are.</p>
-<p>
+<p dir="auto">
 The fix seems relatively simple but getting to it seems quite difficult. One way that we can improve i-cache locality is that we simply have all the hot instructions in memory sit next to the other hot instructions in memory, so that the cache line coverage of hot instructions is higher. But since the cache loads a chunk of memory, we need to make sure that chunk of memory is arranged properly. And for instructions, that means that we need to arrange our binary layout.</p>
-<p>
+<p dir="auto">
 At compile time, however, we only have some basic heuristics to guide us on which instructions in the binary are going to be hot. Which then means that we need to go look into getting information at runtime about which instructions are hot.</p>
-<p>
+<p dir="auto">
 The classical way of solving this has been with FDO, where we instrument the binary with special functions to collect data on which sections of the binary are hot. However, this presents the same issue that ASAN has, where we now have to produce a separate binary, feed it through the same deployment pipeline, and do everything in there. Also the act of producing this special binary means that the same profile data may not actually be reusable for the &#34;real&#34; binary later on. Reusability of profiles and quality of profiles remains an issue in this space. </p>
-<p>
+<p dir="auto">
 So then AutoFDO came around, and began utilizing the Last Branch Record (LBR) that started being shipped with new CPUs<sup class="footnote-reference"><a id="r4-footnote-reference-4" href="#r4-footnote-4">4</a></sup>, we had a new way of checking which instructions were hot. The LBR captures information about which basic blocks are getting executed, specifically:</p>
 <ul>
-<li>the number of cycles spent in the basic block</li>
-<li>which basic block lead <strong>into</strong> the current block</li>
-<li>which basic block is going <strong>out</strong> of the current block</li>
+<li dir="auto">the number of cycles spent in the basic block</li>
+<li dir="auto">which basic block lead <strong>into</strong> the current block</li>
+<li dir="auto">which basic block is going <strong>out</strong> of the current block</li>
 </ul>
-<p>This lets us sample the actual production binary with negibile overhead, and doesn&#39;t require us to do a whole separate build step. <code>perf record</code> and we&#39;re good to go!</p>
-<p>
+<p dir="auto">This lets us sample the actual production binary with negibile overhead, and doesn&#39;t require us to do a whole separate build step. <code>perf record</code> and we&#39;re good to go!</p>
+<p dir="auto">
 The AsmDB and the BOLT paper both talk about using this information to rebuild a control flow graph, since if you know which chuck of instructions are going in and out of the CPU, you can start counting which paths are particularly hot.</p>
-<p>
+<p dir="auto">
 The APT-GET paper attempts to use every part of the buffalo by using the cycle counter to show that in theory, we could use it to inform an instruction prefetcher, similar to <code>__builtin_prefetch</code>.</p>
-</details></section><section class="block branch"><details open="" id="r4-section-3"><summary aria-label="3. Footnotes" data-title="Footnotes" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section><div class="footnotes">
+</details></section><section class="block branch" id="r4-section-3"><details open=""><summary aria-label="3. Footnotes" data-title="Footnotes" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section><div class="footnotes">
 <hr class="footnotes-separatator"/>
 <div class="footnote-definitions">
 <div class="footnote-definition">
-<sup id="r4-footnote-1"><a href="#r4-footnote-reference-1">1</a></sup>
+<sup id="r4-footnote-1"><a href="#r4-footnote-reference-1" aria-label="Return to reference 1 for footnote 1">1</a></sup>
 <div class="footnote-body">
-<p>My SWE tea notes on this block are at <a class="link external bare-url" href="https://wiki.malloc.dog/posts/swe_tea/#pgo-block-1-2026" title="https://wiki.malloc.dog/posts/swe_tea/#pgo-block-1-2026">wiki.malloc.dog/posts/swe_tea/#pgo-block-1-2026</a></p>
+<p dir="auto">My SWE tea notes on this block are at <a class="link external bare-url" href="https://wiki.malloc.dog/posts/swe_tea/#pgo-block-1-2026" title="https://wiki.malloc.dog/posts/swe_tea/#pgo-block-1-2026">wiki.malloc.dog/posts/swe_tea/#pgo-block-1-2026</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r4-footnote-2"><a href="#r4-footnote-reference-2">2</a></sup>
+<sup id="r4-footnote-2"><a href="#r4-footnote-reference-2" aria-label="Return to reference 1 for footnote 2">2</a></sup>
 <div class="footnote-body">
-<p>Matt Godbolt&#39;s <a class="link external" href="https://www.youtube.com/watch?v=BVVNtG5dgks">Skylake Deep Dive</a> is a great intro to CPU frontends and backends.</p>
+<p dir="auto">Matt Godbolt&#39;s <a class="link external" href="https://www.youtube.com/watch?v=BVVNtG5dgks">Skylake Deep Dive</a> is a great intro to CPU frontends and backends.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r4-footnote-3"><a href="#r4-footnote-reference-3">3</a></sup>
+<sup id="r4-footnote-3"><a href="#r4-footnote-reference-3" aria-label="Return to reference 1 for footnote 3">3</a></sup>
 <div class="footnote-body">
-<p>Kanev, Svilen, Juan Pablo Darago, Kim Hazelwood, et al. “Profiling a Warehouse-Scale Computer.” Proceedings of the 42nd Annual International Symposium on Computer Architecture, June 13, 2015, 158–69. <a class="link external bare-url" href="https://doi.org/10.1145/2749469.2750392" title="https://doi.org/10.1145/2749469.2750392">doi.org/10.1145/2749469.2750392</a>.</p>
+<p dir="auto">Kanev, Svilen, Juan Pablo Darago, Kim Hazelwood, et al. “Profiling a Warehouse-Scale Computer.” Proceedings of the 42nd Annual International Symposium on Computer Architecture, June 13, 2015, 158–69. <a class="link external bare-url" href="https://doi.org/10.1145/2749469.2750392" title="https://doi.org/10.1145/2749469.2750392">doi.org/10.1145/2749469.2750392</a>.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r4-footnote-4"><a href="#r4-footnote-reference-4">4</a></sup>
+<sup id="r4-footnote-4"><a href="#r4-footnote-reference-4" aria-label="Return to reference 1 for footnote 4">4</a></sup>
 <div class="footnote-body">
-<p>Or maybe it was the other way around, desire for better FDO influenced CPU manufacturers to allow the LBR to be polled </p>
+<p dir="auto">Or maybe it was the other way around, desire for better FDO influenced CPU manufacturers to allow the LBR to be polled </p>
 </div>
 </div>
 </div>
 </div>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" dir="auto">drafts</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Outline"><span class="taxon">1. </span>Outline</a></li><li class="toc-depth-0" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Draft"><span class="taxon">2. </span>Draft</a></li><li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="Footnotes"><span class="taxon">3. </span>Footnotes</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Outline"><span class="taxon">1. </span><bdi>Outline</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Draft"><span class="taxon">2. </span><bdi>Draft</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="Footnotes"><span class="taxon">3. </span><bdi>Footnotes</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

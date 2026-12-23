@@ -1,74 +1,194 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>chinese science statistics · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>chinese science statistics · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">chinese science statistics</span> <a class="slug" href="/notes/d46394ee-46fe-4fd2-8a0b-eafd4eeb8210/" title="D46394EE-46FE-4FD2-8A0B-EAFD4EEB8210" aria-label="Permanent link to chinese science statistics">[d46394ee]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="d46394ee-46fe-4fd2-8a0b-eafd4eeb8210">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">chinese science statistics</span> <a class="slug" href="/notes/d46394ee-46fe-4fd2-8a0b-eafd4eeb8210/" title="D46394EE-46FE-4FD2-8A0B-EAFD4EEB8210" aria-label="Permanent link to chinese science statistics">[d46394ee]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" data-mention="2a85e866-79d8-4271-acfd-90914338ae18" title="episteme" dir="auto">episteme</a></p>
 <ul>
-<li>
-<p>how do citiations differ?</p>
+<li dir="auto">
+<p dir="auto">how do citiations differ?</p>
 <ul>
-<li><a class="link external bare-url" href="https://akjournals.com/view/journals/11192/60/3/article-p385.xml" title="https://akjournals.com/view/journals/11192/60/3/article-p385.xml">akjournals.com/view/journals/11192/60/3/article-p385.xml</a></li>
-<li><a class="link external bare-url" href="https://asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/asi.20475?casa_token=NUrJGeSZhBsAAAAA:tWGtPWw9y661wlCtOYCipgtxS_AJszkQqyzOpFqipPzwpk_RqYpHA34No1E53p1bl4Ggr1QxqX3_cGw" title="https://asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/asi.20475?casa_token=NUrJGeSZhBsAAAAA:tWGtPWw9y661wlCtOYCipgtxS_AJszkQqyzOpFqipPzwpk_RqYpHA34No1E53p1bl4Ggr1QxqX3_cGw">asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/asi.20475?casa_token=NUrJGeSZhBsAAAAA:tWGtPWw9y661wlCtOYCipgtxS_AJszkQqyzOpFqipPzwpk_RqYpHA34No1E53p1bl4Ggr1QxqX3_cGw</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://akjournals.com/view/journals/11192/60/3/article-p385.xml" title="https://akjournals.com/view/journals/11192/60/3/article-p385.xml">akjournals.com/view/journals/11192/60/3/article-p385.xml</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/asi.20475?casa_token=NUrJGeSZhBsAAAAA:tWGtPWw9y661wlCtOYCipgtxS_AJszkQqyzOpFqipPzwpk_RqYpHA34No1E53p1bl4Ggr1QxqX3_cGw" title="https://asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/asi.20475?casa_token=NUrJGeSZhBsAAAAA:tWGtPWw9y661wlCtOYCipgtxS_AJszkQqyzOpFqipPzwpk_RqYpHA34No1E53p1bl4Ggr1QxqX3_cGw">asistdl.onlinelibrary.wiley.com/doi/abs/10.1002/asi.20475?casa_token=NUrJGeSZhBsAAAAA:tWGtPWw9y661wlCtOYCipgtxS_AJszkQqyzOpFqipPzwpk_RqYpHA34No1E53p1bl4Ggr1QxqX3_cGw</a></li>
 </ul>
 </li>
-<li>
-<p>raw satistics</p>
+<li dir="auto">
+<p dir="auto">raw satistics</p>
 <ul>
-<li><a class="link external bare-url" href="http://www.stats.gov.cn/tjsj/ndsj/2020/indexeh.htm" title="http://www.stats.gov.cn/tjsj/ndsj/2020/indexeh.htm">www.stats.gov.cn/tjsj/ndsj/2020/indexeh.htm</a></li>
+<li dir="auto"><a class="link external bare-url" href="http://www.stats.gov.cn/tjsj/ndsj/2020/indexeh.htm" title="http://www.stats.gov.cn/tjsj/ndsj/2020/indexeh.htm">www.stats.gov.cn/tjsj/ndsj/2020/indexeh.htm</a></li>
 </ul>
 </li>
-<li>
-<p>young scientists:</p>
+<li dir="auto">
+<p dir="auto">young scientists:</p>
 <ul>
-<li><a class="link external bare-url" href="https://www-cambridge-org.proxy.library.nyu.edu/core/journals/china-quarterly/article/chinas-new-scientific-elite-distinguished-young-scientists-the-research-environment-and-hopes-for-chinese-science/23EB23562E28C9A1A2AE1963EA32581C" title="https://www-cambridge-org.proxy.library.nyu.edu/core/journals/china-quarterly/article/chinas-new-scientific-elite-distinguished-young-scientists-the-research-environment-and-hopes-for-chinese-science/23EB23562E28C9A1A2AE1963EA32581C">www-cambridge-org.proxy.library.nyu.edu/core/journals/china-quarterly/article/chinas-new-scientific-elite-distinguished-young-scientists-the-research-environment-and-hopes-for-chinese-science/23EB23562E28C9A1A2AE1963EA32581C</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www-cambridge-org.proxy.library.nyu.edu/core/journals/china-quarterly/article/chinas-new-scientific-elite-distinguished-young-scientists-the-research-environment-and-hopes-for-chinese-science/23EB23562E28C9A1A2AE1963EA32581C" title="https://www-cambridge-org.proxy.library.nyu.edu/core/journals/china-quarterly/article/chinas-new-scientific-elite-distinguished-young-scientists-the-research-environment-and-hopes-for-chinese-science/23EB23562E28C9A1A2AE1963EA32581C">www-cambridge-org.proxy.library.nyu.edu/core/journals/china-quarterly/article/chinas-new-scientific-elite-distinguished-young-scientists-the-research-environment-and-hopes-for-chinese-science/23EB23562E28C9A1A2AE1963EA32581C</a></li>
 </ul>
 </li>
-<li>
-<p>changes in biomedical research as a result</p>
+<li dir="auto">
+<p dir="auto">changes in biomedical research as a result</p>
 <ul>
-<li><a class="link external bare-url" href="https://link-springer-com.proxy.library.nyu.edu/article/10.1186/1742-7622-5-19" title="https://link-springer-com.proxy.library.nyu.edu/article/10.1186/1742-7622-5-19">link-springer-com.proxy.library.nyu.edu/article/10.1186/1742-7622-5-19</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://link-springer-com.proxy.library.nyu.edu/article/10.1186/1742-7622-5-19" title="https://link-springer-com.proxy.library.nyu.edu/article/10.1186/1742-7622-5-19">link-springer-com.proxy.library.nyu.edu/article/10.1186/1742-7622-5-19</a></li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r2-section-1"><summary aria-label="1. thoughts" data-title="thoughts" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">thoughts</span></h2></header></summary><ul>
-<li>does different utilization of citation metrics matter?</li>
-<li>
-<p><a class="link local" href="/notes/b52c319a-be07-47c4-addd-0fc3489be472/">asian development bank</a></p>
+<section class="block branch" id="r2-section-1"><details open=""><summary aria-label="1. thoughts" data-title="thoughts" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">thoughts</span></h2></header></summary><ul>
+<li dir="auto">does different utilization of citation metrics matter?</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/b52c319a-be07-47c4-addd-0fc3489be472/" data-mention="b52c319a-be07-47c4-addd-0fc3489be472" title="asian development bank" id="ref-b52c319a-be07-47c4-addd-0fc3489be472-1">asian development bank</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://www.adb.org/publications/asian-development-outlook-2020-innovation-asia" title="https://www.adb.org/publications/asian-development-outlook-2020-innovation-asia">www.adb.org/publications/asian-development-outlook-2020-innovation-asia</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.adb.org/publications/asian-development-outlook-2020-innovation-asia" title="https://www.adb.org/publications/asian-development-outlook-2020-innovation-asia">www.adb.org/publications/asian-development-outlook-2020-innovation-asia</a></li>
 </ul>
 </li>
-<li>pig in python approach, is there a bulge bracket of young scientists?</li>
-<li>
-<p>higher ed</p>
+<li dir="auto">pig in python approach, is there a bulge bracket of young scientists?</li>
+<li dir="auto">
+<p dir="auto">higher ed</p>
 <ul>
-<li><a class="link external bare-url" href="https://play.google.com/store/books/details?id=TuEZBAAAQBAJ&amp;rdid=book-TuEZBAAAQBAJ&amp;rdot=1&amp;source=gbs_vpt_read&amp;pcampaignid=books_booksearch_viewport" title="https://play.google.com/store/books/details?id=TuEZBAAAQBAJ&amp;rdid=book-TuEZBAAAQBAJ&amp;rdot=1&amp;source=gbs_vpt_read&amp;pcampaignid=books_booksearch_viewport">play.google.com/store/books/details?id=TuEZBAAAQBAJ&amp;rdid=book-TuEZBAAAQBAJ&amp;rdot=1&amp;source=gbs_vpt_read&amp;pcampaignid=books_booksearch_viewport</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://play.google.com/store/books/details?id=TuEZBAAAQBAJ&amp;rdid=book-TuEZBAAAQBAJ&amp;rdot=1&amp;source=gbs_vpt_read&amp;pcampaignid=books_booksearch_viewport" title="https://play.google.com/store/books/details?id=TuEZBAAAQBAJ&amp;rdid=book-TuEZBAAAQBAJ&amp;rdot=1&amp;source=gbs_vpt_read&amp;pcampaignid=books_booksearch_viewport">play.google.com/store/books/details?id=TuEZBAAAQBAJ&amp;rdid=book-TuEZBAAAQBAJ&amp;rdot=1&amp;source=gbs_vpt_read&amp;pcampaignid=books_booksearch_viewport</a></li>
 </ul>
 </li>
-<li>
-<p><a class="link local" href="/notes/730bef7e-12ca-4147-8039-ef4ff34af6ae/">g20</a></p>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/730bef7e-12ca-4147-8039-ef4ff34af6ae/" data-mention="730bef7e-12ca-4147-8039-ef4ff34af6ae" title="g20" id="ref-730bef7e-12ca-4147-8039-ef4ff34af6ae-1">g20</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://nces.ed.gov/pubs2016/2016100.pdf" title="https://nces.ed.gov/pubs2016/2016100.pdf">nces.ed.gov/pubs2016/2016100.pdf</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://nces.ed.gov/pubs2016/2016100.pdf" title="https://nces.ed.gov/pubs2016/2016100.pdf">nces.ed.gov/pubs2016/2016100.pdf</a></li>
 </ul>
 </li>
-<li>
-<p>comparisons with japan?</p>
+<li dir="auto">
+<p dir="auto">comparisons with japan?</p>
 <ul>
-<li><a class="link external bare-url" href="https://www.mckinsey.com/business-functions/operations/our-insights/a-new-era-for-industrial-rnd-in-japan#" title="https://www.mckinsey.com/business-functions/operations/our-insights/a-new-era-for-industrial-rnd-in-japan#">www.mckinsey.com/business-functions/operations/our-insights/a-new-era-for-industrial-rnd-in-japan#</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.mckinsey.com/business-functions/operations/our-insights/a-new-era-for-industrial-rnd-in-japan#" title="https://www.mckinsey.com/business-functions/operations/our-insights/a-new-era-for-industrial-rnd-in-japan#">www.mckinsey.com/business-functions/operations/our-insights/a-new-era-for-industrial-rnd-in-japan#</a></li>
 </ul>
 </li>
-<li><a class="link external bare-url" href="https://www.sciencedirect.com/science/article/pii/S0048733320300639" title="https://www.sciencedirect.com/science/article/pii/S0048733320300639">www.sciencedirect.com/science/article/pii/S0048733320300639</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.sciencedirect.com/science/article/pii/S0048733320300639" title="https://www.sciencedirect.com/science/article/pii/S0048733320300639">www.sciencedirect.com/science/article/pii/S0048733320300639</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/d43d63f1-c8fa-4230-a6e1-1331e97e4778/">Braben - Scientific Freedom: The Elixir of Civilization</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b52c319a-be07-47c4-addd-0fc3489be472/">asian development bank</a></li><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></li><li><a class="link local" href="/notes/730bef7e-12ca-4147-8039-ef4ff34af6ae/">g20</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-d43d63f1-c8fa-4230-a6e1-1331e97e4778">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d43d63f1-c8fa-4230-a6e1-1331e97e4778/" dir="auto">Braben - Scientific Freedom: The Elixir of Civilization</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Braben - Scientific Freedom: The Elixir of Civilization"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d43d63f1-c8fa-4230-a6e1-1331e97e4778/#ref-d46394ee-46fe-4fd2-8a0b-eafd4eeb8210-1">
+              <span class="excerpt" dir="auto">china? empowering younger researchers? <mark>chinese science statistics</mark></span>
+              <span class="locator">§ 3.1  Discussion <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b52c319a-be07-47c4-addd-0fc3489be472/" dir="auto">asian development bank</a></li><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" dir="auto">episteme</a></li><li><a class="link local" href="/notes/730bef7e-12ca-4147-8039-ef4ff34af6ae/" dir="auto">g20</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="thoughts"><span class="taxon">1. </span>thoughts</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="thoughts"><span class="taxon">1. </span><bdi>thoughts</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

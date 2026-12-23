@@ -1,149 +1,207 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>reading books article · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>reading books article · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">reading books article</span> <a class="slug" href="/notes/e8b80724-75b2-43e6-940d-30ba9bec0beb/" title="E8B80724-75B2-43E6-940D-30BA9BEC0BEB" aria-label="Permanent link to reading books article">[e8b80724]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="e8b80724-75b2-43e6-940d-30ba9bec0beb">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">reading books article</span> <a class="slug" href="/notes/e8b80724-75b2-43e6-940d-30ba9bec0beb/" title="E8B80724-75B2-43E6-940D-30BA9BEC0BEB" aria-label="Permanent link to reading books article">[e8b80724]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" data-mention="bf94e285-63e1-47ac-b228-2359842f79c7" title="drafts" dir="auto">drafts</a></p>
 <ul>
-<li>inspired by <a class="link external bare-url" href="https://commoncog.com/blog/lessons-learnt-from-reading-51-books-in-2018/" title="https://commoncog.com/blog/lessons-learnt-from-reading-51-books-in-2018/">commoncog.com/blog/lessons-learnt-from-reading-51-books-in-2018/</a></li>
-<li>didn&#39;t think that blogging about reading was a thing</li>
-<li>
-<p>2017: <a class="link external bare-url" href="https://www.goodreads.com/user/year_in_books/2017/64912470" title="https://www.goodreads.com/user/year_in_books/2017/64912470">www.goodreads.com/user/year_in_books/2017/64912470</a></p>
+<li dir="auto">inspired by <a class="link external bare-url" href="https://commoncog.com/blog/lessons-learnt-from-reading-51-books-in-2018/" title="https://commoncog.com/blog/lessons-learnt-from-reading-51-books-in-2018/">commoncog.com/blog/lessons-learnt-from-reading-51-books-in-2018/</a></li>
+<li dir="auto">didn&#39;t think that blogging about reading was a thing</li>
+<li dir="auto">
+<p dir="auto">2017: <a class="link external bare-url" href="https://www.goodreads.com/user/year_in_books/2017/64912470" title="https://www.goodreads.com/user/year_in_books/2017/64912470">www.goodreads.com/user/year_in_books/2017/64912470</a></p>
 <ul>
-<li>35 books</li>
-<li>
-<p>most impactful book: <a class="link external bare-url" href="https://www.goodreads.com/book/show/35710804-the-field-study-handbook" title="https://www.goodreads.com/book/show/35710804-the-field-study-handbook">www.goodreads.com/book/show/35710804-the-field-study-handbook</a></p>
+<li dir="auto">35 books</li>
+<li dir="auto">
+<p dir="auto">most impactful book: <a class="link external bare-url" href="https://www.goodreads.com/book/show/35710804-the-field-study-handbook" title="https://www.goodreads.com/book/show/35710804-the-field-study-handbook">www.goodreads.com/book/show/35710804-the-field-study-handbook</a></p>
 <ul>
-<li>I liked it because it was good inspiration, which sounds vapid, but is the truth</li>
+<li dir="auto">I liked it because it was good inspiration, which sounds vapid, but is the truth</li>
 </ul>
 </li>
-<li>
-<p>book I didn&#39;t even remember I read: <a class="link external bare-url" href="https://www.goodreads.com/book/show/31119360-typewriters-bombs-jellyfish" title="https://www.goodreads.com/book/show/31119360-typewriters-bombs-jellyfish">www.goodreads.com/book/show/31119360-typewriters-bombs-jellyfish</a></p>
+<li dir="auto">
+<p dir="auto">book I didn&#39;t even remember I read: <a class="link external bare-url" href="https://www.goodreads.com/book/show/31119360-typewriters-bombs-jellyfish" title="https://www.goodreads.com/book/show/31119360-typewriters-bombs-jellyfish">www.goodreads.com/book/show/31119360-typewriters-bombs-jellyfish</a></p>
 <ul>
-<li>honestly can&#39;t recall a single essay out of this book</li>
+<li dir="auto">honestly can&#39;t recall a single essay out of this book</li>
 </ul>
 </li>
-<li>
-<p>books I liked</p>
+<li dir="auto">
+<p dir="auto">books I liked</p>
 <ul>
-<li>
-<p><a class="link external bare-url" href="https://www.goodreads.com/book/show/17454723-no-good-men-among-the-living" title="https://www.goodreads.com/book/show/17454723-no-good-men-among-the-living">www.goodreads.com/book/show/17454723-no-good-men-among-the-living</a></p>
+<li dir="auto">
+<p dir="auto"><a class="link external bare-url" href="https://www.goodreads.com/book/show/17454723-no-good-men-among-the-living" title="https://www.goodreads.com/book/show/17454723-no-good-men-among-the-living">www.goodreads.com/book/show/17454723-no-good-men-among-the-living</a></p>
 <ul>
-<li>very touching, good piece of war reporting</li>
+<li dir="auto">very touching, good piece of war reporting</li>
 </ul>
 </li>
-<li>
-<p><a class="link external bare-url" href="https://www.goodreads.com/book/show/32714239-twitter-and-tear-gas" title="https://www.goodreads.com/book/show/32714239-twitter-and-tear-gas">www.goodreads.com/book/show/32714239-twitter-and-tear-gas</a></p>
+<li dir="auto">
+<p dir="auto"><a class="link external bare-url" href="https://www.goodreads.com/book/show/32714239-twitter-and-tear-gas" title="https://www.goodreads.com/book/show/32714239-twitter-and-tear-gas">www.goodreads.com/book/show/32714239-twitter-and-tear-gas</a></p>
 <ul>
-<li>somewhat kicked off my interest in the middle east</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>2018: <a class="link external bare-url" href="https://www.goodreads.com/user/year_in_books/2018/64912470" title="https://www.goodreads.com/user/year_in_books/2018/64912470">www.goodreads.com/user/year_in_books/2018/64912470</a></p>
-<ul>
-<li>58 books</li>
-<li>
-<p>most impactful book: <a class="link external bare-url" href="https://www.goodreads.com/book/show/36723066-brothers-of-the-gun" title="https://www.goodreads.com/book/show/36723066-brothers-of-the-gun">www.goodreads.com/book/show/36723066-brothers-of-the-gun</a>, <a class="link external bare-url" href="https://www.goodreads.com/book/show/27403373-judas" title="https://www.goodreads.com/book/show/27403373-judas">www.goodreads.com/book/show/27403373-judas</a>, <a class="link external bare-url" href="https://www.goodreads.com/book/show/34329421-the-shell" title="https://www.goodreads.com/book/show/34329421-the-shell">www.goodreads.com/book/show/34329421-the-shell</a></p>
-<ul>
-<li>brothers of a gun was a solidifying moment for me about the middle east</li>
-<li>judas is a weird but very interesting novel, although I don&#39;t recall much of it, deserves a reread</li>
-<li>the shell is a scary book, flip side of syria</li>
-</ul>
-</li>
-<li>
-<p>book I didn&#39;t even remember I read: …most of the books honestly</p>
-<ul>
-<li>This year I mostly spent reading and jamming through a variety of books, from Aftershocks to a Biography of the Quran to Becoming Fluent</li>
-</ul>
-</li>
-<li>
-<p>books I liked: <a class="link external bare-url" href="https://www.goodreads.com/book/show/38820047-killing-commendatore" title="https://www.goodreads.com/book/show/38820047-killing-commendatore">www.goodreads.com/book/show/38820047-killing-commendatore</a>, <a class="link external bare-url" href="https://www.goodreads.com/book/show/25716554-the-master-and-margarita" title="https://www.goodreads.com/book/show/25716554-the-master-and-margarita">www.goodreads.com/book/show/25716554-the-master-and-margarita</a></p>
-<ul>
-<li>Murakami fan, of course I would like it</li>
-<li>Master and Margarita is a delight</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>2019: <a class="link external bare-url" href="https://www.goodreads.com/user/year_in_books/2019/64912470" title="https://www.goodreads.com/user/year_in_books/2019/64912470">www.goodreads.com/user/year_in_books/2019/64912470</a></p>
-<ul>
-<li>28 books</li>
-<li>
-<p>most impactful book: <a class="link external bare-url" href="https://www.goodreads.com/book/show/1633.Getting_Things_Done" title="https://www.goodreads.com/book/show/1633.Getting_Things_Done">www.goodreads.com/book/show/1633.Getting_Things_Done</a></p>
-<ul>
-<li>hate that this book is so effective, I really didn&#39;t want to become one of those people that adopts it</li>
-</ul>
-</li>
-<li>
-<p>book I didn&#39;t even realize I read: <a class="link external bare-url" href="https://www.goodreads.com/book/show/98418.Literature_from_the_Axis_of_Evil_" title="https://www.goodreads.com/book/show/98418.Literature_from_the_Axis_of_Evil_">www.goodreads.com/book/show/98418.Literature_from_the_Axis_of_Evil_</a></p>
-<ul>
-<li>seem to recall this was interesting but have completely forgotten about it</li>
-</ul>
-</li>
-<li>
-<p>books I liked: <a class="link external bare-url" href="https://www.goodreads.com/book/show/17656566-the-locust-effect" title="https://www.goodreads.com/book/show/17656566-the-locust-effect">www.goodreads.com/book/show/17656566-the-locust-effect</a>, <a class="link external bare-url" href="https://www.goodreads.com/book/show/23012836-the-great-war-for-civilisation" title="https://www.goodreads.com/book/show/23012836-the-great-war-for-civilisation">www.goodreads.com/book/show/23012836-the-great-war-for-civilisation</a></p>
-<ul>
-<li>locust effect presented an obvious-but-interesting thesis</li>
-<li>
-<p>fisk&#39;s book is interesting for people who are interested in the middle east, it&#39;s a massive book and he&#39;s a crank now, but written when he wasn&#39;t a crank</p>
-<ul>
-<li>chewed through most of this in amman</li>
+<li dir="auto">somewhat kicked off my interest in the middle east</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>2020:
+<li dir="auto">
+<p dir="auto">2018: <a class="link external bare-url" href="https://www.goodreads.com/user/year_in_books/2018/64912470" title="https://www.goodreads.com/user/year_in_books/2018/64912470">www.goodreads.com/user/year_in_books/2018/64912470</a></p>
+<ul>
+<li dir="auto">58 books</li>
+<li dir="auto">
+<p dir="auto">most impactful book: <a class="link external bare-url" href="https://www.goodreads.com/book/show/36723066-brothers-of-the-gun" title="https://www.goodreads.com/book/show/36723066-brothers-of-the-gun">www.goodreads.com/book/show/36723066-brothers-of-the-gun</a>, <a class="link external bare-url" href="https://www.goodreads.com/book/show/27403373-judas" title="https://www.goodreads.com/book/show/27403373-judas">www.goodreads.com/book/show/27403373-judas</a>, <a class="link external bare-url" href="https://www.goodreads.com/book/show/34329421-the-shell" title="https://www.goodreads.com/book/show/34329421-the-shell">www.goodreads.com/book/show/34329421-the-shell</a></p>
+<ul>
+<li dir="auto">brothers of a gun was a solidifying moment for me about the middle east</li>
+<li dir="auto">judas is a weird but very interesting novel, although I don&#39;t recall much of it, deserves a reread</li>
+<li dir="auto">the shell is a scary book, flip side of syria</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">book I didn&#39;t even remember I read: …most of the books honestly</p>
+<ul>
+<li dir="auto">This year I mostly spent reading and jamming through a variety of books, from Aftershocks to a Biography of the Quran to Becoming Fluent</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">books I liked: <a class="link external bare-url" href="https://www.goodreads.com/book/show/38820047-killing-commendatore" title="https://www.goodreads.com/book/show/38820047-killing-commendatore">www.goodreads.com/book/show/38820047-killing-commendatore</a>, <a class="link external bare-url" href="https://www.goodreads.com/book/show/25716554-the-master-and-margarita" title="https://www.goodreads.com/book/show/25716554-the-master-and-margarita">www.goodreads.com/book/show/25716554-the-master-and-margarita</a></p>
+<ul>
+<li dir="auto">Murakami fan, of course I would like it</li>
+<li dir="auto">Master and Margarita is a delight</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">2019: <a class="link external bare-url" href="https://www.goodreads.com/user/year_in_books/2019/64912470" title="https://www.goodreads.com/user/year_in_books/2019/64912470">www.goodreads.com/user/year_in_books/2019/64912470</a></p>
+<ul>
+<li dir="auto">28 books</li>
+<li dir="auto">
+<p dir="auto">most impactful book: <a class="link external bare-url" href="https://www.goodreads.com/book/show/1633.Getting_Things_Done" title="https://www.goodreads.com/book/show/1633.Getting_Things_Done">www.goodreads.com/book/show/1633.Getting_Things_Done</a></p>
+<ul>
+<li dir="auto">hate that this book is so effective, I really didn&#39;t want to become one of those people that adopts it</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">book I didn&#39;t even realize I read: <a class="link external bare-url" href="https://www.goodreads.com/book/show/98418.Literature_from_the_Axis_of_Evil_" title="https://www.goodreads.com/book/show/98418.Literature_from_the_Axis_of_Evil_">www.goodreads.com/book/show/98418.Literature_from_the_Axis_of_Evil_</a></p>
+<ul>
+<li dir="auto">seem to recall this was interesting but have completely forgotten about it</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">books I liked: <a class="link external bare-url" href="https://www.goodreads.com/book/show/17656566-the-locust-effect" title="https://www.goodreads.com/book/show/17656566-the-locust-effect">www.goodreads.com/book/show/17656566-the-locust-effect</a>, <a class="link external bare-url" href="https://www.goodreads.com/book/show/23012836-the-great-war-for-civilisation" title="https://www.goodreads.com/book/show/23012836-the-great-war-for-civilisation">www.goodreads.com/book/show/23012836-the-great-war-for-civilisation</a></p>
+<ul>
+<li dir="auto">locust effect presented an obvious-but-interesting thesis</li>
+<li dir="auto">
+<p dir="auto">fisk&#39;s book is interesting for people who are interested in the middle east, it&#39;s a massive book and he&#39;s a crank now, but written when he wasn&#39;t a crank</p>
+<ul>
+<li dir="auto">chewed through most of this in amman</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">2020:
 still working through it, but I&#39;m on track for 52 books.</p>
 <ul>
-<li>
-<p>favorite book so far: <a class="link local" href="/notes/9675feba-a78e-4de1-83cf-e04d66c221af/">Taking Smart Notes</a></p>
+<li dir="auto">
+<p dir="auto">favorite book so far: <a class="link local" href="/notes/9675feba-a78e-4de1-83cf-e04d66c221af/" data-mention="9675feba-a78e-4de1-83cf-e04d66c221af" title="Soren - Taking Smart Notes" id="ref-9675feba-a78e-4de1-83cf-e04d66c221af-1">Taking Smart Notes</a></p>
 <ul>
-<li>inspired me to start writing more and keeping more notes</li>
+<li dir="auto">inspired me to start writing more and keeping more notes</li>
 </ul>
 </li>
-<li>
-<p>mostly inspired by a class on the post-ottoman near east</p>
+<li dir="auto">
+<p dir="auto">mostly inspired by a class on the post-ottoman near east</p>
 <ul>
-<li>a book a week mandated for a class is a great motivator</li>
+<li dir="auto">a book a week mandated for a class is a great motivator</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Lessons learned:</p>
+<li dir="auto">
+<p dir="auto">Lessons learned:</p>
 <ul>
-<li>
-<p>Don&#39;t really believe in passive reading anymore</p>
+<li dir="auto">
+<p dir="auto">Don&#39;t really believe in passive reading anymore</p>
 <ul>
-<li>2018 was my most active year and I barely recall reading it</li>
-<li>passive reading is great for soaking up general knowledge, but I feel like I could&#39;ve read a series of wikipedia articles and gotten the same effect</li>
+<li dir="auto">2018 was my most active year and I barely recall reading it</li>
+<li dir="auto">passive reading is great for soaking up general knowledge, but I feel like I could&#39;ve read a series of wikipedia articles and gotten the same effect</li>
 </ul>
 </li>
-<li>
-<p>take reading seriously</p>
+<li dir="auto">
+<p dir="auto">take reading seriously</p>
 <ul>
-<li>don&#39;t just consume books anywhere</li>
-<li>I consume low grade articles in line and spare times</li>
-<li>
-<p>book reading is sacred, which means <strong>actively</strong> planning for it</p>
+<li dir="auto">don&#39;t just consume books anywhere</li>
+<li dir="auto">I consume low grade articles in line and spare times</li>
+<li dir="auto">
+<p dir="auto">book reading is sacred, which means <strong>actively</strong> planning for it</p>
 <ul>
-<li>I&#39;m lucky in that I rarely have other obligations on weekends</li>
+<li dir="auto">I&#39;m lucky in that I rarely have other obligations on weekends</li>
 </ul>
 </li>
 </ul>
@@ -152,6 +210,22 @@ still working through it, but I&#39;m on track for 52 books.</p>
 </li>
 </ul>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></li><li><a class="link local" href="/notes/9675feba-a78e-4de1-83cf-e04d66c221af/">Soren - Taking Smart Notes</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" dir="auto">drafts</a></li><li><a class="link local" href="/notes/9675feba-a78e-4de1-83cf-e04d66c221af/" dir="auto">Soren - Taking Smart Notes</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

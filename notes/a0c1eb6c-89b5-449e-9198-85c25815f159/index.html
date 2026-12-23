@@ -1,91 +1,250 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>cpu · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>cpu · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">cpu</span> <a class="slug" href="/notes/a0c1eb6c-89b5-449e-9198-85c25815f159/" title="A0C1EB6C-89B5-449E-9198-85C25815F159" aria-label="Permanent link to cpu">[a0c1eb6c]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="a0c1eb6c-89b5-449e-9198-85c25815f159">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">cpu</span> <a class="slug" href="/notes/a0c1eb6c-89b5-449e-9198-85c25815f159/" title="A0C1EB6C-89B5-449E-9198-85C25815F159" aria-label="Permanent link to cpu">[a0c1eb6c]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://travisdowns.github.io/blog/2021/06/17/rip-zero-opt.html" title="https://travisdowns.github.io/blog/2021/06/17/rip-zero-opt.html">travisdowns.github.io/blog/2021/06/17/rip-zero-opt.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://travisdowns.github.io/blog/2021/06/17/rip-zero-opt.html" title="https://travisdowns.github.io/blog/2021/06/17/rip-zero-opt.html">travisdowns.github.io/blog/2021/06/17/rip-zero-opt.html</a></li>
 </ul>
-<section class="block branch"><details open="" id="r13-section-1"><summary aria-label="1. TLBs" data-title="TLBs" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">TLBs</span></h2></header></summary><ul>
-<li>In normal multiprocessors, each CPU has it&#39;s own TLB, usually some split of small entries and big entries</li>
+<section class="block branch" id="r13-section-1"><details open=""><summary aria-label="1. TLBs" data-title="TLBs" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">TLBs</span></h2></header></summary><ul>
+<li dir="auto">In normal multiprocessors, each CPU has it&#39;s own TLB, usually some split of small entries and big entries</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-2"><summary aria-label="2. Branch Predictions" data-title="Branch Predictions" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Branch Predictions</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.youtube.com/watch?v=nczJ58WvtYo&amp;sttick=0" title="https://www.youtube.com/watch?v=nczJ58WvtYo&amp;sttick=0">www.youtube.com/watch?v=nczJ58WvtYo&amp;sttick=0</a></li>
+</details></section><section class="block branch" id="r13-section-2"><details open=""><summary aria-label="2. Branch Predictions" data-title="Branch Predictions" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Branch Predictions</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=nczJ58WvtYo&amp;sttick=0" title="https://www.youtube.com/watch?v=nczJ58WvtYo&amp;sttick=0">www.youtube.com/watch?v=nczJ58WvtYo&amp;sttick=0</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-3"><summary aria-label="3. SPARC" data-title="SPARC" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">SPARC</span> <a class="slug" href="/notes/8f219dc8-328e-4a5d-b55a-19a4f0c4fafa/" title="8F219DC8-328E-4A5D-B55A-19A4F0C4FAFA" aria-label="Open this section on its own">[8f219dc8]</a></h2></header></summary></details></section><section class="block branch"><details open="" id="r13-section-4"><summary aria-label="4. Registers" data-title="Registers" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Registers</span></h2></header></summary><ul>
-<li>Nowadays, all registers can be used as general purpose registers</li>
-<li>RBP is used as a general purpose one, with RSP taking the role as a frame pointer. RIP is still in the stack memory region for each function call</li>
-<li><code>info registers</code> in gdb</li>
-<li>Constants are encoded in instructions, but arbitrary values are retrieved from memory</li>
-<li>Goto is a <code>JMP</code></li>
-<li>Function calls are <code>CALL</code></li>
-<li>When a function is called from a caller, the callee needs to make room for local variables. In 64bit x86, usually the first six arguments are passed in registers</li>
-<li>Then it saves the base pointer into RBP, and then sets up the new base ptr</li>
+</details></section><section class="block branch" id="r13-section-3"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">SPARC</span> <a class="slug" href="/notes/8f219dc8-328e-4a5d-b55a-19a4f0c4fafa/" title="8F219DC8-328E-4A5D-B55A-19A4F0C4FAFA" aria-label="Open this section on its own">[8f219dc8]</a></h2></header><details open="" data-context="/notes/8f219dc8-328e-4a5d-b55a-19a4f0c4fafa/"><summary aria-label="3. SPARC" data-title="SPARC" data-number="3"></summary></details></section><section class="block branch" id="r13-section-4"><details open=""><summary aria-label="4. Registers" data-title="Registers" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Registers</span></h2></header></summary><ul>
+<li dir="auto">Nowadays, all registers can be used as general purpose registers</li>
+<li dir="auto">RBP is used as a general purpose one, with RSP taking the role as a frame pointer. RIP is still in the stack memory region for each function call</li>
+<li dir="auto"><code>info registers</code> in gdb</li>
+<li dir="auto">Constants are encoded in instructions, but arbitrary values are retrieved from memory</li>
+<li dir="auto">Goto is a <code>JMP</code></li>
+<li dir="auto">Function calls are <code>CALL</code></li>
+<li dir="auto">When a function is called from a caller, the callee needs to make room for local variables. In 64bit x86, usually the first six arguments are passed in registers</li>
+<li dir="auto">Then it saves the base pointer into RBP, and then sets up the new base ptr</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-5"><summary aria-label="5. Cache Lines" data-title="Cache Lines" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Cache Lines</span></h2></header></summary><ul>
-<li>
-<p><a class="link external bare-url" href="https://lore.kernel.org/netdev/20231129072756.3684495-2-lixiaoyan@google.com/" title="https://lore.kernel.org/netdev/20231129072756.3684495-2-lixiaoyan@google.com/">lore.kernel.org/netdev/20231129072756.3684495-2-lixiaoyan@google.com/</a></p>
+</details></section><section class="block branch" id="r13-section-5"><details open=""><summary aria-label="5. Cache Lines" data-title="Cache Lines" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Cache Lines</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto"><a class="link external bare-url" href="https://lore.kernel.org/netdev/20231129072756.3684495-2-lixiaoyan@google.com/" title="https://lore.kernel.org/netdev/20231129072756.3684495-2-lixiaoyan@google.com/">lore.kernel.org/netdev/20231129072756.3684495-2-lixiaoyan@google.com/</a></p>
 <ul>
-<li>Aligning structs in TCP gives a ton of improvements!</li>
+<li dir="auto">Aligning structs in TCP gives a ton of improvements!</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r13-section-6"><summary aria-label="5.1. Types of Caches" data-title="Types of Caches" data-number="5.1"><header><h3 class="tree-heading"><span class="taxon">5.1. </span><span class="section-title">Types of Caches</span></h3></header></summary><section class="block branch"><details open="" id="r13-section-7"><summary aria-label="5.1.1. Direct Mapped Cache" data-title="Direct Mapped Cache" data-number="5.1.1"><header><h4 class="tree-heading"><span class="taxon">5.1.1. </span><span class="section-title">Direct Mapped Cache</span></h4></header></summary><ul>
-<li>Like consistent hashing, each memory address is used to map a block to a specific cache line</li>
-<li>both provide deterministic mapping</li>
+<section class="block branch" id="r13-section-6"><details open=""><summary aria-label="5.1. Types of Caches" data-title="Types of Caches" data-number="5.1"><header><h3 class="tree-heading"><span class="taxon">5.1. </span><span class="section-title">Types of Caches</span></h3></header></summary><section class="block branch" id="r13-section-7"><details open=""><summary aria-label="5.1.1. Direct Mapped Cache" data-title="Direct Mapped Cache" data-number="5.1.1"><header><h4 class="tree-heading"><span class="taxon">5.1.1. </span><span class="section-title">Direct Mapped Cache</span></h4></header></summary><ul>
+<li dir="auto">Like consistent hashing, each memory address is used to map a block to a specific cache line</li>
+<li dir="auto">both provide deterministic mapping</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-8"><summary aria-label="5.1.2. Fully Associative Cache" data-title="Fully Associative Cache" data-number="5.1.2"><header><h4 class="tree-heading"><span class="taxon">5.1.2. </span><span class="section-title">Fully Associative Cache</span></h4></header></summary><ul>
-<li>Memory can be stored in any cache line, but we need to search to find it</li>
+</details></section><section class="block branch" id="r13-section-8"><details open=""><summary aria-label="5.1.2. Fully Associative Cache" data-title="Fully Associative Cache" data-number="5.1.2"><header><h4 class="tree-heading"><span class="taxon">5.1.2. </span><span class="section-title">Fully Associative Cache</span></h4></header></summary><ul>
+<li dir="auto">Memory can be stored in any cache line, but we need to search to find it</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-9"><summary aria-label="5.1.3. Set Associative" data-title="Set Associative" data-number="5.1.3"><header><h4 class="tree-heading"><span class="taxon">5.1.3. </span><span class="section-title">Set Associative</span></h4></header></summary><ul>
-<li>Memory address is used to determine the set, and the data can be placed in any block within the set</li>
+</details></section><section class="block branch" id="r13-section-9"><details open=""><summary aria-label="5.1.3. Set Associative" data-title="Set Associative" data-number="5.1.3"><header><h4 class="tree-heading"><span class="taxon">5.1.3. </span><span class="section-title">Set Associative</span></h4></header></summary><ul>
+<li dir="auto">Memory address is used to determine the set, and the data can be placed in any block within the set</li>
 </ul>
-</details></section></details></section></details></section><section class="block branch"><details open="" id="r13-section-10"><summary aria-label="6. Load-Linked and Store-Conditional (LL/SC)" data-title="Load-Linked and Store-Conditional (LL/SC)" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Load-Linked and Store-Conditional (LL/SC)</span></h2></header></summary><ul>
-<li>Pair of instructions used in concurrent programming</li>
-<li>Achieves syncronization without locks</li>
-<li>Load-Linked - reads the current value from memory location and &#34;links&#34; it, typically by marking the address in a special way within the processor</li>
-<li>Store-Conditional - attempts to write a new value to the memory location that was read by LL. Write will only succeed if the location has not been udpated since LL was executed</li>
+</details></section></details></section></details></section><section class="block branch" id="r13-section-10"><details open=""><summary aria-label="6. Load-Linked and Store-Conditional (LL/SC)" data-title="Load-Linked and Store-Conditional (LL/SC)" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Load-Linked and Store-Conditional (LL/SC)</span></h2></header></summary><ul>
+<li dir="auto">Pair of instructions used in concurrent programming</li>
+<li dir="auto">Achieves syncronization without locks</li>
+<li dir="auto">Load-Linked - reads the current value from memory location and &#34;links&#34; it, typically by marking the address in a special way within the processor</li>
+<li dir="auto">Store-Conditional - attempts to write a new value to the memory location that was read by LL. Write will only succeed if the location has not been udpated since LL was executed</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-11"><summary aria-label="7. Skylake" data-title="Skylake" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Skylake</span></h2></header></summary><ul>
-<li>
-<p><a class="link external bare-url" href="https://www.youtube.com/watch?v=BVVNtG5dgks" title="https://www.youtube.com/watch?v=BVVNtG5dgks">www.youtube.com/watch?v=BVVNtG5dgks</a></p>
+</details></section><section class="block branch" id="r13-section-11"><details open=""><summary aria-label="7. Skylake" data-title="Skylake" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Skylake</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=BVVNtG5dgks" title="https://www.youtube.com/watch?v=BVVNtG5dgks">www.youtube.com/watch?v=BVVNtG5dgks</a></p>
 <ul>
-<li>frontend</li>
+<li dir="auto">frontend</li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/4b56c7520efb90c467e9e65826872a05.png" alt="2026-02-01_16-41-11_screenshot.png" width="2944" height="992"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/4b56c7520efb90c467e9e65826872a05.png" alt="2026-02-01_16-41-11_screenshot.png" width="2944" height="992"/></p>
 <ul>
-<li>Predecoder can do uOp fusion</li>
-<li>
-<p>Decoder &#34;steering&#34; can happen here, we need a decoder because we need to convert from crazy x86 instructions into uOps</p>
+<li dir="auto">Predecoder can do uOp fusion</li>
+<li dir="auto">
+<p dir="auto">Decoder &#34;steering&#34; can happen here, we need a decoder because we need to convert from crazy x86 instructions into uOps</p>
 <ul>
-<li>
-<p>Parallelism</p>
-<p><img loading="lazy" decoding="async" src="/assets/dd472a6a5a73508af5cd004957cafac9.png" alt="2026-02-01_16-54-57_screenshot.png" width="1632" height="972"/></p>
+<li dir="auto">
+<p dir="auto">Parallelism</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/dd472a6a5a73508af5cd004957cafac9.png" alt="2026-02-01_16-54-57_screenshot.png" width="1632" height="972"/></p>
 </li>
 </ul>
 </li>
-<li>backend</li>
+<li dir="auto">backend</li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/24f9497dc1783489673190c4a078a6d2.png" alt="2026-02-01_16-42-11_screenshot.png" width="1468" height="466"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/24f9497dc1783489673190c4a078a6d2.png" alt="2026-02-01_16-42-11_screenshot.png" width="1468" height="466"/></p>
 <ul>
-<li>retire and post retire</li>
+<li dir="auto">retire and post retire</li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/5bf88da7b9d8c65fe5e7c41f5f040dae.png" alt="2026-02-01_16-42-28_screenshot.png" width="1320" height="544"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/5bf88da7b9d8c65fe5e7c41f5f040dae.png" alt="2026-02-01_16-42-28_screenshot.png" width="1320" height="544"/></p>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-12"><summary aria-label="8. LoongArch" data-title="LoongArch" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">LoongArch</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://areweloongyet.com/en/" title="https://areweloongyet.com/en/">areweloongyet.com/en/</a></li>
+</details></section><section class="block branch" id="r13-section-12"><details open=""><summary aria-label="8. LoongArch" data-title="LoongArch" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">LoongArch</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://areweloongyet.com/en/" title="https://areweloongyet.com/en/">areweloongyet.com/en/</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/851f079b-17d1-411f-988b-1248b5e0579d/">networks</a></li><li><a class="link local" href="/notes/dfc55298-bd21-48be-92be-7fcb7de4da18/">virtualization (VMs)</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-851f079b-17d1-411f-988b-1248b5e0579d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/851f079b-17d1-411f-988b-1248b5e0579d/" dir="auto">networks</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in networks"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/851f079b-17d1-411f-988b-1248b5e0579d/#ref-a0c1eb6c-89b5-449e-9198-85c25815f159-1">
+              
+              <span class="locator">§ 5  Cache Line optimization for cpu <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-dfc55298-bd21-48be-92be-7fcb7de4da18">
+        
+        <div class="fold-label"><a class="link local" href="/notes/dfc55298-bd21-48be-92be-7fcb7de4da18/" dir="auto">virtualization (VMs)</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in virtualization (VMs)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/dfc55298-bd21-48be-92be-7fcb7de4da18/#ref-a0c1eb6c-89b5-449e-9198-85c25815f159-1">
+              <span class="excerpt" dir="auto"><mark>cpu</mark> Arches</span>
+              <span class="locator">§ 5  KVM <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r13-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-1" title="TLBs"><span class="taxon">1. </span>TLBs</a></li><li class="toc-depth-0" data-target="r13-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-2" title="Branch Predictions"><span class="taxon">2. </span>Branch Predictions</a></li><li class="toc-depth-0" data-target="r13-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-3" title="SPARC"><span class="taxon">3. </span>SPARC</a></li><li class="toc-depth-0" data-target="r13-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-4" title="Registers"><span class="taxon">4. </span>Registers</a></li><li class="toc-depth-0" data-target="r13-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-5" title="Cache Lines"><span class="taxon">5. </span>Cache Lines</a></li><li class="toc-depth-1" data-target="r13-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-6" title="Types of Caches"><span class="taxon">5.1. </span>Types of Caches</a></li><li class="toc-depth-2" data-target="r13-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-7" title="Direct Mapped Cache"><span class="taxon">5.1.1. </span>Direct Mapped Cache</a></li><li class="toc-depth-2" data-target="r13-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-8" title="Fully Associative Cache"><span class="taxon">5.1.2. </span>Fully Associative Cache</a></li><li class="toc-depth-2" data-target="r13-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-9" title="Set Associative"><span class="taxon">5.1.3. </span>Set Associative</a></li><li class="toc-depth-0" data-target="r13-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-10" title="Load-Linked and Store-Conditional (LL/SC)"><span class="taxon">6. </span>Load-Linked and Store-Conditional (LL/SC)</a></li><li class="toc-depth-0" data-target="r13-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-11" title="Skylake"><span class="taxon">7. </span>Skylake</a></li><li class="toc-depth-0" data-target="r13-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-12" title="LoongArch"><span class="taxon">8. </span>LoongArch</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r13-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-1" title="TLBs"><span class="taxon">1. </span><bdi>TLBs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-2" title="Branch Predictions"><span class="taxon">2. </span><bdi>Branch Predictions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-3" title="SPARC"><span class="taxon">3. </span><bdi>SPARC</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-4" title="Registers"><span class="taxon">4. </span><bdi>Registers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-5" title="Cache Lines"><span class="taxon">5. </span><bdi>Cache Lines</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-6" title="Types of Caches"><span class="taxon">5.1. </span><bdi>Types of Caches</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-7" title="Direct Mapped Cache"><span class="taxon">5.1.1. </span><bdi>Direct Mapped Cache</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-8" title="Fully Associative Cache"><span class="taxon">5.1.2. </span><bdi>Fully Associative Cache</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r13-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-9" title="Set Associative"><span class="taxon">5.1.3. </span><bdi>Set Associative</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-10" title="Load-Linked and Store-Conditional (LL/SC)"><span class="taxon">6. </span><bdi>Load-Linked and Store-Conditional (LL/SC)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-11" title="Skylake"><span class="taxon">7. </span><bdi>Skylake</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-12" title="LoongArch"><span class="taxon">8. </span><bdi>LoongArch</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

@@ -1,107 +1,233 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>programming kubernetes chapter 2 - kube api server · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>programming kubernetes chapter 2 - kube api server · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">programming kubernetes chapter 2 - kube api server</span> <a class="slug" href="/notes/43939030-00ae-4438-a9ea-b6bd8a6b39fa/" title="43939030-00AE-4438-A9EA-B6BD8A6B39FA" aria-label="Permanent link to programming kubernetes chapter 2 - kube api server">[43939030]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/">hausenblas - programming kubernetes</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="43939030-00ae-4438-a9ea-b6bd8a6b39fa">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">programming kubernetes chapter 2 - kube api server</span> <a class="slug" href="/notes/43939030-00ae-4438-a9ea-b6bd8a6b39fa/" title="43939030-00AE-4438-A9EA-B6BD8A6B39FA" aria-label="Permanent link to programming kubernetes chapter 2 - kube api server">[43939030]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" data-mention="565a859a-81c4-493b-83c9-cb96d65c479b" title="hausenblas - programming kubernetes" dir="auto">hausenblas - programming kubernetes</a></p>
+<p dir="auto">
 Kube API basics</p>
 <ul>
-<li>
-<p>Core responsbilities</p>
+<li dir="auto">
+<p dir="auto">Core responsbilities</p>
 <ul>
-<li>serve the Kube API -&gt; reading/manipluating state, usually in etcd</li>
-<li>proxy cluster components</li>
+<li dir="auto">serve the Kube API -&gt; reading/manipluating state, usually in etcd</li>
+<li dir="auto">proxy cluster components</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r5-section-1"><summary aria-label="1. HTTP Interface" data-title="HTTP Interface" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">HTTP Interface</span></h2></header></summary><p><a class="link local" href="/notes/41841396-b9e0-4e93-81af-6371999b3b38/">http</a> interface provides 4 structures:</p>
+<section class="block branch" id="r5-section-1"><details open=""><summary aria-label="1. HTTP Interface" data-title="HTTP Interface" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">HTTP Interface</span></h2></header></summary><p dir="auto"><a class="link local" href="/notes/41841396-b9e0-4e93-81af-6371999b3b38/" data-mention="41841396-b9e0-4e93-81af-6371999b3b38" title="http" id="ref-41841396-b9e0-4e93-81af-6371999b3b38-1">http</a> interface provides 4 structures:</p>
 <ol>
-<li>
-<p>Kinds</p>
+<li dir="auto">
+<p dir="auto">Kinds</p>
 <ul>
-<li>Type of entity, each object has a kind</li>
-<li>
-<p>usually 3 categories of kinds</p>
+<li dir="auto">Type of entity, each object has a kind</li>
+<li dir="auto">
+<p dir="auto">usually 3 categories of kinds</p>
 <ol>
-<li>objects -&gt; a persistent entity within the system</li>
-<li>lists -&gt; 1 or more kinds</li>
-<li>special purpose -&gt; for special actions, like status</li>
+<li dir="auto">objects -&gt; a persistent entity within the system</li>
+<li dir="auto">lists -&gt; 1 or more kinds</li>
+<li dir="auto">special purpose -&gt; for special actions, like status</li>
 </ol>
 </li>
 </ul>
 </li>
-<li>
-<p>API Group</p>
+<li dir="auto">
+<p dir="auto">API Group</p>
 <ul>
-<li>collection of kinds that are logically related</li>
-<li>like <code>/apis/core</code></li>
+<li dir="auto">collection of kinds that are logically related</li>
+<li dir="auto">like <code>/apis/core</code></li>
 </ul>
 </li>
-<li>
-<p>Version</p>
+<li dir="auto">
+<p dir="auto">Version</p>
 <ul>
-<li>each API group can (and likely does) exist as multiple versions</li>
-<li>All objects are either in one API version or none</li>
+<li dir="auto">each API group can (and likely does) exist as multiple versions</li>
+<li dir="auto">All objects are either in one API version or none</li>
 </ul>
 </li>
-<li>
-<p>Resource</p>
+<li dir="auto">
+<p dir="auto">Resource</p>
 <ul>
-<li>
-<p>lowercase, plural word that identifies a set of HTTP endpoints</p>
+<li dir="auto">
+<p dir="auto">lowercase, plural word that identifies a set of HTTP endpoints</p>
 <ul>
-<li>usually sends and receives a single kind</li>
-<li>can have subrouses, usually implemented with custom HTTP protocols like <a class="link local" href="/notes/853ef83b-71ab-4b99-a19a-f3c72fdab838/">websockets</a></li>
+<li dir="auto">usually sends and receives a single kind</li>
+<li dir="auto">can have subrouses, usually implemented with custom HTTP protocols like <a class="link local" href="/notes/853ef83b-71ab-4b99-a19a-f3c72fdab838/" data-mention="853ef83b-71ab-4b99-a19a-f3c72fdab838" title="websockets" id="ref-853ef83b-71ab-4b99-a19a-f3c72fdab838-1">websockets</a></li>
 </ul>
 </li>
-<li>always corresponds to an HTTP path</li>
+<li dir="auto">always corresponds to an HTTP path</li>
 </ul>
 </li>
 </ol>
-</details></section><section class="block branch"><details open="" id="r5-section-2"><summary aria-label="2. GVR and GVK" data-title="GVR and GVK" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">GVR and GVK</span></h2></header></summary><ul>
-<li>
-<p>Group Version Resource (GVR)</p>
+</details></section><section class="block branch" id="r5-section-2"><details open=""><summary aria-label="2. GVR and GVK" data-title="GVR and GVK" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">GVR and GVK</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Group Version Resource (GVR)</p>
 <ul>
-<li>Uniquely identifies a HTTP path</li>
+<li dir="auto">Uniquely identifies a HTTP path</li>
 </ul>
 </li>
-<li>
-<p>Group Version Kind (GVK)</p>
+<li dir="auto">
+<p dir="auto">Group Version Kind (GVK)</p>
 <ul>
-<li>what a GVR returns</li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r5-section-3"><summary aria-label="3. Special Notes" data-title="Special Notes" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Special Notes</span></h2></header></summary><ul>
-<li><code>api/v1</code> exists outside of <code>apis</code> as a legacy holdover, should be <code>apis/core/v1</code></li>
-<li>cluster wide entities have different values, such as <code>/metrics</code>, <code>/logs</code>, and <code>/healthz</code></li>
-<li>
-<p>specs vs status</p>
-<ul>
-<li>specifications - desired state for a resource</li>
-<li>status - observed state for a resource</li>
+<li dir="auto">what a GVR returns</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-4"><summary aria-label="4. API server internals" data-title="API server internals" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">API server internals</span></h2></header></summary><p>Each API group has a specific handler, and there are 6 different phases internally</p>
+</details></section><section class="block branch" id="r5-section-3"><details open=""><summary aria-label="3. Special Notes" data-title="Special Notes" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Special Notes</span></h2></header></summary><ul>
+<li dir="auto"><code>api/v1</code> exists outside of <code>apis</code> as a legacy holdover, should be <code>apis/core/v1</code></li>
+<li dir="auto">cluster wide entities have different values, such as <code>/metrics</code>, <code>/logs</code>, and <code>/healthz</code></li>
+<li dir="auto">
+<p dir="auto">specs vs status</p>
+<ul>
+<li dir="auto">specifications - desired state for a resource</li>
+<li dir="auto">status - observed state for a resource</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r5-section-4"><details open=""><summary aria-label="4. API server internals" data-title="API server internals" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">API server internals</span></h2></header></summary><p dir="auto">Each API group has a specific handler, and there are 6 different phases internally</p>
 <ol>
-<li>Entry</li>
-<li>Authn/authz</li>
-<li>mutation admission -&gt; this is where the incoming request can be transformed</li>
-<li>schema validation</li>
-<li>validating admission -&gt; large part of the validation logic</li>
-<li>etcd</li>
+<li dir="auto">Entry</li>
+<li dir="auto">Authn/authz</li>
+<li dir="auto">mutation admission -&gt; this is where the incoming request can be transformed</li>
+<li dir="auto">schema validation</li>
+<li dir="auto">validating admission -&gt; large part of the validation logic</li>
+<li dir="auto">etcd</li>
 </ol>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/">hausenblas - programming kubernetes</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/">hausenblas - programming kubernetes</a></li><li><a class="link local" href="/notes/41841396-b9e0-4e93-81af-6371999b3b38/">http</a></li><li><a class="link local" href="/notes/853ef83b-71ab-4b99-a19a-f3c72fdab838/">websockets</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-565a859a-81c4-493b-83c9-cb96d65c479b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" dir="auto">hausenblas - programming kubernetes</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in hausenblas - programming kubernetes"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/#ref-43939030-00ae-4438-a9ea-b6bd8a6b39fa-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" dir="auto">hausenblas - programming kubernetes</a></li><li><a class="link local" href="/notes/41841396-b9e0-4e93-81af-6371999b3b38/" dir="auto">http</a></li><li><a class="link local" href="/notes/853ef83b-71ab-4b99-a19a-f3c72fdab838/" dir="auto">websockets</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="HTTP Interface"><span class="taxon">1. </span>HTTP Interface</a></li><li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="GVR and GVK"><span class="taxon">2. </span>GVR and GVK</a></li><li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Special Notes"><span class="taxon">3. </span>Special Notes</a></li><li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="API server internals"><span class="taxon">4. </span>API server internals</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="HTTP Interface"><span class="taxon">1. </span><bdi>HTTP Interface</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="GVR and GVK"><span class="taxon">2. </span><bdi>GVR and GVK</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Special Notes"><span class="taxon">3. </span><bdi>Special Notes</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="API server internals"><span class="taxon">4. </span><bdi>API server internals</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

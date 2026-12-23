@@ -1,39 +1,97 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>elixir · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>elixir · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">elixir</span> <a class="slug" href="/notes/d669100c-6203-4458-a8f0-8a917513bb1e/" title="D669100C-6203-4458-A8F0-8A917513BB1E" aria-label="Permanent link to elixir">[d669100c]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="d669100c-6203-4458-a8f0-8a917513bb1e">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">elixir</span> <a class="slug" href="/notes/d669100c-6203-4458-a8f0-8a917513bb1e/" title="D669100C-6203-4458-A8F0-8A917513BB1E" aria-label="Permanent link to elixir">[d669100c]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://elixirforum.com/" title="https://elixirforum.com/">elixirforum.com/</a></li>
-<li><a class="link external bare-url" href="https://elixir.bootlin.com/linux/latest/ident/lock_kernel" title="https://elixir.bootlin.com/linux/latest/ident/lock_kernel">elixir.bootlin.com/linux/latest/ident/lock_kernel</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://elixirforum.com/" title="https://elixirforum.com/">elixirforum.com/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://elixir.bootlin.com/linux/latest/ident/lock_kernel" title="https://elixir.bootlin.com/linux/latest/ident/lock_kernel">elixir.bootlin.com/linux/latest/ident/lock_kernel</a></li>
 </ul>
-<section class="block branch"><details open="" id="r22-section-1"><summary aria-label="1. GenStage" data-title="GenStage" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">GenStage</span></h2></header></summary><p>GenStage (<a class="link external bare-url" href="https://github.com/elixir-lang/gen_stage)" title="https://github.com/elixir-lang/gen_stage)">github.com/elixir-lang/gen_stage)</a> acts similarly to genevent, although provides a different set of primitives</p>
-</details></section><section class="block branch"><details open="" id="r22-section-2"><summary aria-label="2. Conventions" data-title="Conventions" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Conventions</span></h2></header></summary><ul>
-<li>folders under <code>/lib/&lt;application_name&gt;</code></li>
+<section class="block branch" id="r22-section-1"><details open=""><summary aria-label="1. GenStage" data-title="GenStage" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">GenStage</span></h2></header></summary><p dir="auto">GenStage (<a class="link external bare-url" href="https://github.com/elixir-lang/gen_stage)" title="https://github.com/elixir-lang/gen_stage)">github.com/elixir-lang/gen_stage)</a> acts similarly to genevent, although provides a different set of primitives</p>
+</details></section><section class="block branch" id="r22-section-2"><details open=""><summary aria-label="2. Conventions" data-title="Conventions" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Conventions</span></h2></header></summary><ul>
+<li dir="auto">folders under <code>/lib/&lt;application_name&gt;</code></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-3"><summary aria-label="3. Projects" data-title="Projects" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Projects</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://getoban.pro/" title="https://getoban.pro/">getoban.pro/</a></li>
-<li><a class="link external bare-url" href="https://livebook.dev/" title="https://livebook.dev/">livebook.dev/</a></li>
+</details></section><section class="block branch" id="r22-section-3"><details open=""><summary aria-label="3. Projects" data-title="Projects" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Projects</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://getoban.pro/" title="https://getoban.pro/">getoban.pro/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://livebook.dev/" title="https://livebook.dev/">livebook.dev/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-4"><summary aria-label="4. Prometheus Metrics" data-title="Prometheus Metrics" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Prometheus Metrics</span></h2></header></summary><ul>
-<li>
-<p><code>@counter</code> -&gt; Adds a prometheus metric</p>
+</details></section><section class="block branch" id="r22-section-4"><details open=""><summary aria-label="4. Prometheus Metrics" data-title="Prometheus Metrics" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Prometheus Metrics</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto"><code>@counter</code> -&gt; Adds a prometheus metric</p>
 <ul>
-<li><a class="link external bare-url" href="https://hexdocs.pm/prometheus_ex/Prometheus.Metric.html" title="https://hexdocs.pm/prometheus_ex/Prometheus.Metric.html">hexdocs.pm/prometheus_ex/Prometheus.Metric.html</a></li>
-<li>
-<p>Usage</p>
+<li dir="auto"><a class="link external bare-url" href="https://hexdocs.pm/prometheus_ex/Prometheus.Metric.html" title="https://hexdocs.pm/prometheus_ex/Prometheus.Metric.html">hexdocs.pm/prometheus_ex/Prometheus.Metric.html</a></li>
+<li dir="auto">
+<p dir="auto">Usage</p>
 <ul>
-<li>
-<p>declare a counter with</p>
+<li dir="auto">
+<p dir="auto">declare a counter with</p>
 <div class="src src-elixir">
 <div class="highlight">
 <pre>  @counter [name: :name,
@@ -43,8 +101,8 @@ Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">
 </div>
 </div>
 </li>
-<li>
-<p>increment a counter with</p>
+<li dir="auto">
+<p dir="auto">increment a counter with</p>
 <div class="src src-elixir">
 <div class="highlight">
 <pre>  Counter.inc([name: :name, labels: [label1, label2]])
@@ -57,68 +115,279 @@ Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-5"><summary aria-label="5. Platforms" data-title="Platforms" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Platforms</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://gigalixir.com/" title="https://gigalixir.com/">gigalixir.com/</a></li>
+</details></section><section class="block branch" id="r22-section-5"><details open=""><summary aria-label="5. Platforms" data-title="Platforms" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Platforms</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://gigalixir.com/" title="https://gigalixir.com/">gigalixir.com/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-6"><summary aria-label="6. exmagick issues with Apple M1 chip:" data-title="exmagick issues with Apple M1 chip:" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title"><code>exmagick</code> issues with Apple M1 chip:</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://githubmemory.com/repo/Xerpa/exmagick/issues/16" title="https://githubmemory.com/repo/Xerpa/exmagick/issues/16">githubmemory.com/repo/Xerpa/exmagick/issues/16</a></li>
+</details></section><section class="block branch" id="r22-section-6"><details open=""><summary aria-label="6. exmagick issues with Apple M1 chip:" data-title="exmagick issues with Apple M1 chip:" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title"><code>exmagick</code> issues with Apple M1 chip:</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://githubmemory.com/repo/Xerpa/exmagick/issues/16" title="https://githubmemory.com/repo/Xerpa/exmagick/issues/16">githubmemory.com/repo/Xerpa/exmagick/issues/16</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-7"><summary aria-label="7. asdf Support" data-title="asdf Support" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title"><code>asdf</code> Support</span></h2></header></summary><ul>
-<li>Prebuild binary list <a class="link external bare-url" href="https://bobs-list.kobrakai.de/elixir" title="https://bobs-list.kobrakai.de/elixir">bobs-list.kobrakai.de/elixir</a></li>
+</details></section><section class="block branch" id="r22-section-7"><details open=""><summary aria-label="7. asdf Support" data-title="asdf Support" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title"><code>asdf</code> Support</span></h2></header></summary><ul>
+<li dir="auto">Prebuild binary list <a class="link external bare-url" href="https://bobs-list.kobrakai.de/elixir" title="https://bobs-list.kobrakai.de/elixir">bobs-list.kobrakai.de/elixir</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-8"><summary aria-label="8. ETS" data-title="ETS" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">ETS</span></h2></header></summary><ul>
-<li>Concurrent table: <a class="link external bare-url" href="https://www.openmymind.net/Learning-Elixir-ETS/" title="https://www.openmymind.net/Learning-Elixir-ETS/">www.openmymind.net/Learning-Elixir-ETS/</a></li>
+</details></section><section class="block branch" id="r22-section-8"><details open=""><summary aria-label="8. ETS" data-title="ETS" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">ETS</span></h2></header></summary><ul>
+<li dir="auto">Concurrent table: <a class="link external bare-url" href="https://www.openmymind.net/Learning-Elixir-ETS/" title="https://www.openmymind.net/Learning-Elixir-ETS/">www.openmymind.net/Learning-Elixir-ETS/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-9"><summary aria-label="9. Trees - https://www.erlang.org/doc/man/gb_trees.html" data-title="Trees - https://www.erlang.org/doc/man/gb_trees.html" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Trees - <a class="link external bare-url" href="https://www.erlang.org/doc/man/gb_trees.html" title="https://www.erlang.org/doc/man/gb_trees.html">www.erlang.org/doc/man/gb_trees.html</a></span></h2></header></summary></details></section><section class="block branch"><details open="" id="r22-section-10"><summary aria-label="10. Time Zones" data-title="Time Zones" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Time Zones</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://hexdocs.pm/timex/3.2.0/Timex.Timezone.html#content" title="https://hexdocs.pm/timex/3.2.0/Timex.Timezone.html#content">hexdocs.pm/timex/3.2.0/Timex.Timezone.html#content</a></li>
-<li><a class="link external bare-url" href="https://elixirforum.com/t/format-a-datetime-using-strftime-with-the-offset-calculated-in-the-hours/41811" title="https://elixirforum.com/t/format-a-datetime-using-strftime-with-the-offset-calculated-in-the-hours/41811">elixirforum.com/t/format-a-datetime-using-strftime-with-the-offset-calculated-in-the-hours/41811</a></li>
-<li><a class="link external bare-url" href="https://hexdocs.pm/elixir/main/DateTime.html#shift_zone!/3" title="https://hexdocs.pm/elixir/main/DateTime.html#shift_zone!/3">hexdocs.pm/elixir/main/DateTime.html#shift_zone!/3</a></li>
-<li><a class="link external bare-url" href="https://github.com/lau/tzdata" title="https://github.com/lau/tzdata">github.com/lau/tzdata</a></li>
-<li><a class="link external bare-url" href="https://github.com/mathieuprog/tz" title="https://github.com/mathieuprog/tz">github.com/mathieuprog/tz</a></li>
+</details></section><section class="block branch" id="r22-section-9"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Trees - <a class="link external bare-url" href="https://www.erlang.org/doc/man/gb_trees.html" title="https://www.erlang.org/doc/man/gb_trees.html">www.erlang.org/doc/man/gb_trees.html</a></span></h2></header><details open=""><summary aria-label="9. Trees - https://www.erlang.org/doc/man/gb_trees.html" data-title="Trees - https://www.erlang.org/doc/man/gb_trees.html" data-number="9"></summary></details></section><section class="block branch" id="r22-section-10"><details open=""><summary aria-label="10. Time Zones" data-title="Time Zones" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Time Zones</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://hexdocs.pm/timex/3.2.0/Timex.Timezone.html#content" title="https://hexdocs.pm/timex/3.2.0/Timex.Timezone.html#content">hexdocs.pm/timex/3.2.0/Timex.Timezone.html#content</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://elixirforum.com/t/format-a-datetime-using-strftime-with-the-offset-calculated-in-the-hours/41811" title="https://elixirforum.com/t/format-a-datetime-using-strftime-with-the-offset-calculated-in-the-hours/41811">elixirforum.com/t/format-a-datetime-using-strftime-with-the-offset-calculated-in-the-hours/41811</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://hexdocs.pm/elixir/main/DateTime.html#shift_zone!/3" title="https://hexdocs.pm/elixir/main/DateTime.html#shift_zone!/3">hexdocs.pm/elixir/main/DateTime.html#shift_zone!/3</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/lau/tzdata" title="https://github.com/lau/tzdata">github.com/lau/tzdata</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/mathieuprog/tz" title="https://github.com/mathieuprog/tz">github.com/mathieuprog/tz</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-11"><summary aria-label="11. Benchmarking" data-title="Benchmarking" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">Benchmarking</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/bencheeorg/benchee" title="https://github.com/bencheeorg/benchee">github.com/bencheeorg/benchee</a></li>
-<li><a class="link external bare-url" href="https://github.com/michalmuskala/jason#benchmarks" title="https://github.com/michalmuskala/jason#benchmarks">github.com/michalmuskala/jason#benchmarks</a></li>
+</details></section><section class="block branch" id="r22-section-11"><details open=""><summary aria-label="11. Benchmarking" data-title="Benchmarking" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">Benchmarking</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/bencheeorg/benchee" title="https://github.com/bencheeorg/benchee">github.com/bencheeorg/benchee</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/michalmuskala/jason#benchmarks" title="https://github.com/michalmuskala/jason#benchmarks">github.com/michalmuskala/jason#benchmarks</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-12"><summary aria-label="12. Monitoring for elixir" data-title="Monitoring for elixir" data-number="12"><header><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Monitoring for elixir</span> <a class="slug" href="/notes/9bfbc347-fddf-47e3-84d2-2c76557126ec/" title="9BFBC347-FDDF-47E3-84D2-2C76557126EC" aria-label="Open this section on its own">[9bfbc347]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications" title="https://github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications">github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications</a></li>
-<li><a class="link external bare-url" href="https://github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications" title="https://github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications">github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications</a></li>
+</details></section><section class="block branch" id="r22-section-12"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Monitoring for elixir</span> <a class="slug" href="/notes/9bfbc347-fddf-47e3-84d2-2c76557126ec/" title="9BFBC347-FDDF-47E3-84D2-2C76557126EC" aria-label="Open this section on its own">[9bfbc347]</a></h2></header><details open="" data-context="/notes/9bfbc347-fddf-47e3-84d2-2c76557126ec/"><summary aria-label="12. Monitoring for elixir" data-title="Monitoring for elixir" data-number="12"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications" title="https://github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications">github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications" title="https://github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications">github.com/infinityoneframework/etop#etop---a-unix-like-top-library-for-elixir-applications</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-13"><summary aria-label="13. Elixir Nodes" data-title="Elixir Nodes" data-number="13"><header><h2 class="tree-heading"><span class="taxon">13. </span><span class="section-title">Elixir Nodes</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://railsware.com/blog/interconnecting-elixir-nodes/" title="https://railsware.com/blog/interconnecting-elixir-nodes/">railsware.com/blog/interconnecting-elixir-nodes/</a></li>
+</details></section><section class="block branch" id="r22-section-13"><details open=""><summary aria-label="13. Elixir Nodes" data-title="Elixir Nodes" data-number="13"><header><h2 class="tree-heading"><span class="taxon">13. </span><span class="section-title">Elixir Nodes</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://railsware.com/blog/interconnecting-elixir-nodes/" title="https://railsware.com/blog/interconnecting-elixir-nodes/">railsware.com/blog/interconnecting-elixir-nodes/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-14"><summary aria-label="14. parser combinators" data-title="parser combinators" data-number="14"><header><h2 class="tree-heading"><span class="taxon">14. </span><span class="section-title"><a class="link local" href="/notes/e2b82f76-33e1-414e-92cf-d9db06333728/">parser combinators</a></span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://hexdocs.pm/nimble_parsec/NimbleParsec.html" title="https://hexdocs.pm/nimble_parsec/NimbleParsec.html">hexdocs.pm/nimble_parsec/NimbleParsec.html</a></li>
-<li><a class="link external bare-url" href="https://github.com/dashbitco/nimble_options" title="https://github.com/dashbitco/nimble_options">github.com/dashbitco/nimble_options</a></li>
-<li><a class="link external bare-url" href="https://github.com/dashbitco/nimble_parsec/blob/master/examples/simple_language.exs" title="https://github.com/dashbitco/nimble_parsec/blob/master/examples/simple_language.exs">github.com/dashbitco/nimble_parsec/blob/master/examples/simple_language.exs</a></li>
+</details></section><section class="block branch" id="r22-section-14"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">14. </span><span class="section-title"><a class="link local" href="/notes/e2b82f76-33e1-414e-92cf-d9db06333728/" data-mention="e2b82f76-33e1-414e-92cf-d9db06333728" title="parser combinators" id="ref-e2b82f76-33e1-414e-92cf-d9db06333728-1">parser combinators</a></span></h2></header><details open=""><summary aria-label="14. parser combinators" data-title="parser combinators" data-number="14"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://hexdocs.pm/nimble_parsec/NimbleParsec.html" title="https://hexdocs.pm/nimble_parsec/NimbleParsec.html">hexdocs.pm/nimble_parsec/NimbleParsec.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/dashbitco/nimble_options" title="https://github.com/dashbitco/nimble_options">github.com/dashbitco/nimble_options</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/dashbitco/nimble_parsec/blob/master/examples/simple_language.exs" title="https://github.com/dashbitco/nimble_parsec/blob/master/examples/simple_language.exs">github.com/dashbitco/nimble_parsec/blob/master/examples/simple_language.exs</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-15"><summary aria-label="15. Streams" data-title="Streams" data-number="15"><header><h2 class="tree-heading"><span class="taxon">15. </span><span class="section-title">Streams</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://bartoszgorka.com/elixir-enum-vs-stream" title="https://bartoszgorka.com/elixir-enum-vs-stream">bartoszgorka.com/elixir-enum-vs-stream</a></li>
+</details></section><section class="block branch" id="r22-section-15"><details open=""><summary aria-label="15. Streams" data-title="Streams" data-number="15"><header><h2 class="tree-heading"><span class="taxon">15. </span><span class="section-title">Streams</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://bartoszgorka.com/elixir-enum-vs-stream" title="https://bartoszgorka.com/elixir-enum-vs-stream">bartoszgorka.com/elixir-enum-vs-stream</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-16"><summary aria-label="16. schedulers" data-title="schedulers" data-number="16"><header><h2 class="tree-heading"><span class="taxon">16. </span><span class="section-title"><a class="link local" href="/notes/72354552-57be-4a03-849c-df97979f13eb/">schedulers</a></span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://fly.io/blog/carving-the-scheduler-out-of-our-orchestrator/" title="https://fly.io/blog/carving-the-scheduler-out-of-our-orchestrator/">fly.io/blog/carving-the-scheduler-out-of-our-orchestrator/</a></li>
+</details></section><section class="block branch" id="r22-section-16"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">16. </span><span class="section-title"><a class="link local" href="/notes/72354552-57be-4a03-849c-df97979f13eb/" data-mention="72354552-57be-4a03-849c-df97979f13eb" title="schedulers" id="ref-72354552-57be-4a03-849c-df97979f13eb-1">schedulers</a></span></h2></header><details open=""><summary aria-label="16. schedulers" data-title="schedulers" data-number="16"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://fly.io/blog/carving-the-scheduler-out-of-our-orchestrator/" title="https://fly.io/blog/carving-the-scheduler-out-of-our-orchestrator/">fly.io/blog/carving-the-scheduler-out-of-our-orchestrator/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-17"><summary aria-label="17. Liveview" data-title="Liveview" data-number="17"><header><h2 class="tree-heading"><span class="taxon">17. </span><span class="section-title">Liveview</span> <a class="slug" href="/notes/ca2a6625-e96e-4b41-86f9-4a9c6259ab19/" title="CA2A6625-E96E-4B41-86F9-4A9C6259AB19" aria-label="Open this section on its own">[ca2a6625]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://fly.io/phoenix-files/a-liveview-is-a-process/" title="https://fly.io/phoenix-files/a-liveview-is-a-process/">fly.io/phoenix-files/a-liveview-is-a-process/</a></li>
+</details></section><section class="block branch" id="r22-section-17"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">17. </span><span class="section-title">Liveview</span> <a class="slug" href="/notes/ca2a6625-e96e-4b41-86f9-4a9c6259ab19/" title="CA2A6625-E96E-4B41-86F9-4A9C6259AB19" aria-label="Open this section on its own">[ca2a6625]</a></h2></header><details open="" data-context="/notes/ca2a6625-e96e-4b41-86f9-4a9c6259ab19/"><summary aria-label="17. Liveview" data-title="Liveview" data-number="17"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://fly.io/phoenix-files/a-liveview-is-a-process/" title="https://fly.io/phoenix-files/a-liveview-is-a-process/">fly.io/phoenix-files/a-liveview-is-a-process/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-18"><summary aria-label="18. Connection Pool (DBPool)" data-title="Connection Pool (DBPool)" data-number="18"><header><h2 class="tree-heading"><span class="taxon">18. </span><span class="section-title">Connection Pool (<code>DBPool</code>)</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://jumpwire.io/blog/dbconnection-pooling-deep-dive" title="https://jumpwire.io/blog/dbconnection-pooling-deep-dive">jumpwire.io/blog/dbconnection-pooling-deep-dive</a></li>
+</details></section><section class="block branch" id="r22-section-18"><details open=""><summary aria-label="18. Connection Pool (DBPool)" data-title="Connection Pool (DBPool)" data-number="18"><header><h2 class="tree-heading"><span class="taxon">18. </span><span class="section-title">Connection Pool (<code>DBPool</code>)</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://jumpwire.io/blog/dbconnection-pooling-deep-dive" title="https://jumpwire.io/blog/dbconnection-pooling-deep-dive">jumpwire.io/blog/dbconnection-pooling-deep-dive</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-19"><summary aria-label="19. Leetcode stuff" data-title="Leetcode stuff" data-number="19"><header><h2 class="tree-heading"><span class="taxon">19. </span><span class="section-title">Leetcode stuff</span></h2></header></summary><ul>
-<li>Enum.frequencies</li>
-<li>destructuring and iterating with []</li>
-<li>Enum.split_with</li>
-<li>String.codepoints/String.graphemes</li>
-<li><code>hd</code> and <code>tl</code> for manipulating a list</li>
-<li>you can hash a list directly for a map!</li>
+</details></section><section class="block branch" id="r22-section-19"><details open=""><summary aria-label="19. Leetcode stuff" data-title="Leetcode stuff" data-number="19"><header><h2 class="tree-heading"><span class="taxon">19. </span><span class="section-title">Leetcode stuff</span></h2></header></summary><ul>
+<li dir="auto">Enum.frequencies</li>
+<li dir="auto">destructuring and iterating with []</li>
+<li dir="auto">Enum.split_with</li>
+<li dir="auto">String.codepoints/String.graphemes</li>
+<li dir="auto"><code>hd</code> and <code>tl</code> for manipulating a list</li>
+<li dir="auto">you can hash a list directly for a map!</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-20"><summary aria-label="20. Meetups" data-title="Meetups" data-number="20"><header><h2 class="tree-heading"><span class="taxon">20. </span><span class="section-title">Meetups</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.meetup.com/new-york-city-elixir/events/298281732" title="https://www.meetup.com/new-york-city-elixir/events/298281732">www.meetup.com/new-york-city-elixir/events/298281732</a></li>
+</details></section><section class="block branch" id="r22-section-20"><details open=""><summary aria-label="20. Meetups" data-title="Meetups" data-number="20"><header><h2 class="tree-heading"><span class="taxon">20. </span><span class="section-title">Meetups</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.meetup.com/new-york-city-elixir/events/298281732" title="https://www.meetup.com/new-york-city-elixir/events/298281732">www.meetup.com/new-york-city-elixir/events/298281732</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r22-section-21"><summary aria-label="21. Libraries" data-title="Libraries" data-number="21"><header><h2 class="tree-heading"><span class="taxon">21. </span><span class="section-title">Libraries</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/ananthakumaran/fdb" title="https://github.com/ananthakumaran/fdb">github.com/ananthakumaran/fdb</a> - <a class="link local" href="/notes/69dce57a-ea39-41c6-8009-a5a536e47f62/">Foundation DB</a></li>
+</details></section><section class="block branch" id="r22-section-21"><details open=""><summary aria-label="21. Libraries" data-title="Libraries" data-number="21"><header><h2 class="tree-heading"><span class="taxon">21. </span><span class="section-title">Libraries</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/ananthakumaran/fdb" title="https://github.com/ananthakumaran/fdb">github.com/ananthakumaran/fdb</a> - <a class="link local" href="/notes/69dce57a-ea39-41c6-8009-a5a536e47f62/" data-mention="69dce57a-ea39-41c6-8009-a5a536e47f62" title="Foundation DB" id="ref-69dce57a-ea39-41c6-8009-a5a536e47f62-1">Foundation DB</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">8</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/a4f4bc0a-4e30-481f-a628-2d8a4d8df897/">aws</a></li><li><a class="link local" href="/notes/a4ebd239-45cc-4915-aab3-704f534e1141/">cache</a></li><li><a class="link local" href="/notes/197218f2-90a6-4a99-854f-2ec25e440392/">cpp</a></li><li><a class="link local" href="/notes/03977145-9fed-43c0-8176-6bff2d8dbac3/">elixir and erlang stacktraces</a></li><li><a class="link local" href="/notes/d5b39161-df16-426c-a98a-f8cf0dfe21f0/">elixir driver for cassandra/scylla</a></li><li><a class="link local" href="/notes/b8213bb0-5283-4343-83ce-3fd8ea785638/">erlang pg2 postmortem</a></li><li><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/">golang</a></li><li><a class="link local" href="/notes/e6163d52-f516-4fde-b5b0-e90cb07df494/">phoenix live view</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/69dce57a-ea39-41c6-8009-a5a536e47f62/">Foundation DB</a> <span class="index-context">in Databases</span></li><li><a class="link local" href="/notes/e2b82f76-33e1-414e-92cf-d9db06333728/">parser combinators</a></li><li><a class="link local" href="/notes/72354552-57be-4a03-849c-df97979f13eb/">schedulers</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">7</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-a4f4bc0a-4e30-481f-a628-2d8a4d8df897">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a4f4bc0a-4e30-481f-a628-2d8a4d8df897/" dir="auto">aws</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in aws"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a4f4bc0a-4e30-481f-a628-2d8a4d8df897/#ref-d669100c-6203-4458-a8f0-8a917513bb1e-1">
+              <span class="excerpt" dir="auto"><mark>elixir</mark> -&gt; github.com/erlcloud/erlcloud</span>
+              <span class="locator">§ 1  S3 Presigned Objects <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-a4ebd239-45cc-4915-aab3-704f534e1141">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a4ebd239-45cc-4915-aab3-704f534e1141/" dir="auto">cache</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in cache"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a4ebd239-45cc-4915-aab3-704f534e1141/#ref-d669100c-6203-4458-a8f0-8a917513bb1e-1">
+              <span class="excerpt" dir="auto">Building an <mark>elixir</mark> cache with ETS: www.openmymind.net/Building-A-Cache-In-Elixir/ì</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-197218f2-90a6-4a99-854f-2ec25e440392">
+        
+        <div class="fold-label"><a class="link local" href="/notes/197218f2-90a6-4a99-854f-2ec25e440392/" dir="auto">cpp</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in cpp"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/197218f2-90a6-4a99-854f-2ec25e440392/#ref-d669100c-6203-4458-a8f0-8a917513bb1e-1">
+              
+              <span class="locator">§ 5  Pipe Operator (similar to elixir) <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-03977145-9fed-43c0-8176-6bff2d8dbac3">
+        
+        <div class="fold-label"><a class="link local" href="/notes/03977145-9fed-43c0-8176-6bff2d8dbac3/" dir="auto">elixir and erlang stacktraces</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in elixir and erlang stacktraces"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/03977145-9fed-43c0-8176-6bff2d8dbac3/#ref-d669100c-6203-4458-a8f0-8a917513bb1e-1">
+              <span class="excerpt" dir="auto">drafts, <mark>elixir</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d5b39161-df16-426c-a98a-f8cf0dfe21f0">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d5b39161-df16-426c-a98a-f8cf0dfe21f0/" dir="auto">elixir driver for cassandra/scylla</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in elixir driver for cassandra/scylla"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d5b39161-df16-426c-a98a-f8cf0dfe21f0/#ref-d669100c-6203-4458-a8f0-8a917513bb1e-1">
+              <span class="excerpt" dir="auto"><mark>elixir</mark>, Cassandra</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-b8213bb0-5283-4343-83ce-3fd8ea785638">
+        
+        <div class="fold-label"><a class="link local" href="/notes/b8213bb0-5283-4343-83ce-3fd8ea785638/" dir="auto">erlang pg2 postmortem</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in erlang pg2 postmortem"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/b8213bb0-5283-4343-83ce-3fd8ea785638/#ref-d669100c-6203-4458-a8f0-8a917513bb1e-1">
+              <span class="excerpt" dir="auto">drafts, postmortems and outages, erlang, <mark>elixir</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5129b53f-6d64-4b38-8e86-77f598696a3a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" dir="auto">golang</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in golang"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/#ref-d669100c-6203-4458-a8f0-8a917513bb1e-1">
+              <span class="excerpt" dir="auto">erlang/<mark>elixir</mark> connection with github.com/ergo-services/ergo</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e6163d52-f516-4fde-b5b0-e90cb07df494/" dir="auto">phoenix live view</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/69dce57a-ea39-41c6-8009-a5a536e47f62/" dir="auto">Foundation DB</a> <span class="index-context">in <bdi>Databases</bdi></span></li><li><a class="link local" href="/notes/e2b82f76-33e1-414e-92cf-d9db06333728/" dir="auto">parser combinators</a></li><li><a class="link local" href="/notes/72354552-57be-4a03-849c-df97979f13eb/" dir="auto">schedulers</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r22-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-1" title="GenStage"><span class="taxon">1. </span>GenStage</a></li><li class="toc-depth-0" data-target="r22-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-2" title="Conventions"><span class="taxon">2. </span>Conventions</a></li><li class="toc-depth-0" data-target="r22-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-3" title="Projects"><span class="taxon">3. </span>Projects</a></li><li class="toc-depth-0" data-target="r22-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-4" title="Prometheus Metrics"><span class="taxon">4. </span>Prometheus Metrics</a></li><li class="toc-depth-0" data-target="r22-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-5" title="Platforms"><span class="taxon">5. </span>Platforms</a></li><li class="toc-depth-0" data-target="r22-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-6" title="exmagick issues with Apple M1 chip:"><span class="taxon">6. </span>exmagick issues with Apple M1 chip:</a></li><li class="toc-depth-0" data-target="r22-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-7" title="asdf Support"><span class="taxon">7. </span>asdf Support</a></li><li class="toc-depth-0" data-target="r22-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-8" title="ETS"><span class="taxon">8. </span>ETS</a></li><li class="toc-depth-0" data-target="r22-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-9" title="Trees - https://www.erlang.org/doc/man/gb_trees.html"><span class="taxon">9. </span>Trees - https://www.erlang.org/doc/man/gb_trees.html</a></li><li class="toc-depth-0" data-target="r22-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-10" title="Time Zones"><span class="taxon">10. </span>Time Zones</a></li><li class="toc-depth-0" data-target="r22-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-11" title="Benchmarking"><span class="taxon">11. </span>Benchmarking</a></li><li class="toc-depth-0" data-target="r22-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-12" title="Monitoring for elixir"><span class="taxon">12. </span>Monitoring for elixir</a></li><li class="toc-depth-0" data-target="r22-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-13" title="Elixir Nodes"><span class="taxon">13. </span>Elixir Nodes</a></li><li class="toc-depth-0" data-target="r22-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-14" title="parser combinators"><span class="taxon">14. </span>parser combinators</a></li><li class="toc-depth-0" data-target="r22-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-15" title="Streams"><span class="taxon">15. </span>Streams</a></li><li class="toc-depth-0" data-target="r22-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-16" title="schedulers"><span class="taxon">16. </span>schedulers</a></li><li class="toc-depth-0" data-target="r22-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-17" title="Liveview"><span class="taxon">17. </span>Liveview</a></li><li class="toc-depth-0" data-target="r22-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-18" title="Connection Pool (DBPool)"><span class="taxon">18. </span>Connection Pool (DBPool)</a></li><li class="toc-depth-0" data-target="r22-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-19" title="Leetcode stuff"><span class="taxon">19. </span>Leetcode stuff</a></li><li class="toc-depth-0" data-target="r22-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-20" title="Meetups"><span class="taxon">20. </span>Meetups</a></li><li class="toc-depth-0" data-target="r22-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-21" title="Libraries"><span class="taxon">21. </span>Libraries</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r22-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-1" title="GenStage"><span class="taxon">1. </span><bdi>GenStage</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-2" title="Conventions"><span class="taxon">2. </span><bdi>Conventions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-3" title="Projects"><span class="taxon">3. </span><bdi>Projects</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-4" title="Prometheus Metrics"><span class="taxon">4. </span><bdi>Prometheus Metrics</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-5" title="Platforms"><span class="taxon">5. </span><bdi>Platforms</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-6" title="exmagick issues with Apple M1 chip:"><span class="taxon">6. </span><bdi>exmagick issues with Apple M1 chip:</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-7" title="asdf Support"><span class="taxon">7. </span><bdi>asdf Support</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-8" title="ETS"><span class="taxon">8. </span><bdi>ETS</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-9" title="Trees - https://www.erlang.org/doc/man/gb_trees.html"><span class="taxon">9. </span><bdi>Trees - https://www.erlang.org/doc/man/gb_trees.html</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-10" title="Time Zones"><span class="taxon">10. </span><bdi>Time Zones</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-11" title="Benchmarking"><span class="taxon">11. </span><bdi>Benchmarking</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-12" title="Monitoring for elixir"><span class="taxon">12. </span><bdi>Monitoring for elixir</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-13" title="Elixir Nodes"><span class="taxon">13. </span><bdi>Elixir Nodes</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-14" title="parser combinators"><span class="taxon">14. </span><bdi>parser combinators</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-15" title="Streams"><span class="taxon">15. </span><bdi>Streams</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-16" title="schedulers"><span class="taxon">16. </span><bdi>schedulers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-17" title="Liveview"><span class="taxon">17. </span><bdi>Liveview</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-18" title="Connection Pool (DBPool)"><span class="taxon">18. </span><bdi>Connection Pool (DBPool)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-19" title="Leetcode stuff"><span class="taxon">19. </span><bdi>Leetcode stuff</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-20" title="Meetups"><span class="taxon">20. </span><bdi>Meetups</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r22-section-21" title="Libraries"><span class="taxon">21. </span><bdi>Libraries</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 7</a>
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

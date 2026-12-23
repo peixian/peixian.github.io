@@ -1,87 +1,216 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Stoler: Colonial Archives and the Arts of Governance · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Stoler: Colonial Archives and the Arts of Governance · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Stoler: Colonial Archives and the Arts of Governance</span> <a class="slug" href="/notes/b617d525-7d0f-4362-a1f5-b3bb78b3c8c5/" title="B617D525-7D0F-4362-A1F5-B3BB78B3C8C5" aria-label="Permanent link to Stoler: Colonial Archives and the Arts of Governance">[b617d525]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a>, <a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/">Problems and Methods - Archival Turn</a></p>
-<section class="block branch"><details open="" id="r2-section-1"><summary aria-label="1. Colonial Archives and the Arts of Goverance - Ann Stoler" data-title="Colonial Archives and the Arts of Goverance - Ann Stoler" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Colonial Archives and the Arts of Goverance - Ann Stoler</span></h2></header></summary><ul>
-<li>Complains that the archival studies remain more extractive than ethnographic</li>
-<li>Focus on &#34;archive as a process&#34; rather than things</li>
-<li>
-<p>&#34;Archives as epistemological experiments rather than as sources, to colonial archives as cross-sections of contested knowledge&#34;</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="b617d525-7d0f-4362-a1f5-b3bb78b3c8c5">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Stoler: Colonial Archives and the Arts of Governance</span> <a class="slug" href="/notes/b617d525-7d0f-4362-a1f5-b3bb78b3c8c5/" title="B617D525-7D0F-4362-A1F5-B3BB78B3C8C5" aria-label="Permanent link to Stoler: Colonial Archives and the Arts of Governance">[b617d525]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" dir="auto">papers</a> · <a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/" data-mention="f6debd6f-7b47-4a1b-9c73-4e32b62e31ea" title="Problems and Methods - Archival Turn" dir="auto">Problems and Methods - Archival Turn</a></p>
+<section class="block branch" id="r2-section-1"><details open=""><summary aria-label="1. Colonial Archives and the Arts of Goverance - Ann Stoler" data-title="Colonial Archives and the Arts of Goverance - Ann Stoler" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Colonial Archives and the Arts of Goverance - Ann Stoler</span></h2></header></summary><ul>
+<li dir="auto">Complains that the archival studies remain more extractive than ethnographic</li>
+<li dir="auto">Focus on &#34;archive as a process&#34; rather than things</li>
+<li dir="auto">
+<p dir="auto">&#34;Archives as epistemological experiments rather than as sources, to colonial archives as cross-sections of contested knowledge&#34;</p>
 <ul>
-<li>Similar to <a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li>
+<li dir="auto">Similar to <a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" data-mention="b1e26b6e-6a74-4e81-8a49-b18ef81bfdae" title="DiCapua - Gatekeepers of the Arab Past" id="ref-b1e26b6e-6a74-4e81-8a49-b18ef81bfdae-1">DiCapua - Gatekeepers of the Arab Past</a></li>
 </ul>
 </li>
-<li>
-<p>EE Evans Prtichard&#39;s warning that &#34;anthropology would have to choose between being history and being nothing&#34;</p>
+<li dir="auto">
+<p dir="auto">EE Evans Prtichard&#39;s warning that &#34;anthropology would have to choose between being history and being nothing&#34;</p>
 <ul>
-<li>E.E. Evans-Pritchard &#34;Social Antropology: Past and Present. The Marett Lecture, 1950&#34;</li>
+<li dir="auto">E.E. Evans-Pritchard &#34;Social Antropology: Past and Present. The Marett Lecture, 1950&#34;</li>
 </ul>
 </li>
-<li>&#34;Archive fever&#34; has grasped modern anthropology</li>
-<li>
-<p>Students reject the content of colonial archives but rather attend to the form or context</p>
+<li dir="auto">&#34;Archive fever&#34; has grasped modern anthropology</li>
+<li dir="auto">
+<p dir="auto">Students reject the content of colonial archives but rather attend to the form or context</p>
 <ul>
-<li>We reject the information in the archives</li>
-<li>But who is interviewed? Why are they interviewed</li>
+<li dir="auto">We reject the information in the archives</li>
+<li dir="auto">But who is interviewed? Why are they interviewed</li>
 </ul>
 </li>
-<li>
-<p>Identifying bias:</p>
+<li dir="auto">
+<p dir="auto">Identifying bias:</p>
 <ul>
-<li>
-<p>Shaped:</p>
+<li dir="auto">
+<p dir="auto">Shaped:</p>
 <ul>
-<li>What could be written</li>
-<li>What warrented repetition</li>
-<li>What competensies were rewarded in archival writing</li>
-<li>What stories could not be told</li>
-<li>What could not be said</li>
+<li dir="auto">What could be written</li>
+<li dir="auto">What warrented repetition</li>
+<li dir="auto">What competensies were rewarded in archival writing</li>
+<li dir="auto">What stories could not be told</li>
+<li dir="auto">What could not be said</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Derrida&#39;s &#34;there is no political power without control of the archive&#34;</p>
+<li dir="auto">
+<p dir="auto">Derrida&#39;s &#34;there is no political power without control of the archive&#34;</p>
 <ul>
-<li>Who controls the <a class="link local" href="/notes/a03f7254-8635-4ab2-b420-ab5a01df1f10/">iraqi archives</a></li>
+<li dir="auto">Who controls the <a class="link local" href="/notes/a03f7254-8635-4ab2-b420-ab5a01df1f10/" data-mention="a03f7254-8635-4ab2-b420-ab5a01df1f10" title="iraqi archives" id="ref-a03f7254-8635-4ab2-b420-ab5a01df1f10-1">iraqi archives</a></li>
 </ul>
 </li>
-<li>
-<p>Colonial archives reproduced the power of the state</p>
+<li dir="auto">
+<p dir="auto">Colonial archives reproduced the power of the state</p>
 <ul>
-<li>Modern readings of colonial archives are read against the grain</li>
+<li dir="auto">Modern readings of colonial archives are read against the grain</li>
 </ul>
 </li>
-<li>
-<p>Pause at, rather than bypass the unspoken practices</p>
+<li dir="auto">
+<p dir="auto">Pause at, rather than bypass the unspoken practices</p>
 <ul>
-<li>How are things organized? Why are they collected together?</li>
+<li dir="auto">How are things organized? Why are they collected together?</li>
 </ul>
 </li>
-<li>
-<p>Archives also keep secrets</p>
+<li dir="auto">
+<p dir="auto">Archives also keep secrets</p>
 <ul>
-<li>What secrets are worth keeping?</li>
-<li>
-<p>What secrets are kept because of disagreements?</p>
+<li dir="auto">What secrets are worth keeping?</li>
+<li dir="auto">
+<p dir="auto">What secrets are kept because of disagreements?</p>
 <ul>
-<li>Dutch colonial archives classified documents beacuse they could not agree, or sometimes because of the magnitude of the problem</li>
+<li dir="auto">Dutch colonial archives classified documents beacuse they could not agree, or sometimes because of the magnitude of the problem</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/">Problems and Methods - Archival Turn</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/a03f7254-8635-4ab2-b420-ab5a01df1f10/">iraqi archives</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li><li><a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/">Problems and Methods - Archival Turn</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-f6debd6f-7b47-4a1b-9c73-4e32b62e31ea">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/" dir="auto">Problems and Methods - Archival Turn</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Problems and Methods - Archival Turn"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/#ref-b617d525-7d0f-4362-a1f5-b3bb78b3c8c5-1">
+              
+              <span class="locator">§ 1  Papers <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">2</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/393ab2ae-511f-4fed-a260-4f46b985b26e/" dir="auto">Azoulay: Archive</a> <span class="index-context" dir="auto">Problems and Methods - Archival Turn · papers</span></li>
+  
+    <li><a class="link local" href="/notes/d850e39b-b4be-481a-b164-e4074178c0cd/" dir="auto">Zaatari: History and Photographic Memory</a> <span class="index-context" dir="auto">Problems and Methods - Archival Turn · papers</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" dir="auto">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/a03f7254-8635-4ab2-b420-ab5a01df1f10/" dir="auto">iraqi archives</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li><li><a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/" dir="auto">Problems and Methods - Archival Turn</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Colonial Archives and the Arts of Goverance - Ann Stoler"><span class="taxon">1. </span>Colonial Archives and the Arts of Goverance - Ann Stoler</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Colonial Archives and the Arts of Goverance - Ann Stoler"><span class="taxon">1. </span><bdi>Colonial Archives and the Arts of Goverance - Ann Stoler</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

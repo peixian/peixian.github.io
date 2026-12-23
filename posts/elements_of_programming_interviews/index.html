@@ -1,183 +1,242 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>elements of programming interviews · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>elements of programming interviews · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">elements of programming interviews</span> <a class="slug" href="/notes/fe9e7c74-8db8-4006-b41d-adc12b8cacd2/" title="FE9E7C74-8DB8-4006-B41D-ADC12B8CACD2" aria-label="Permanent link to elements of programming interviews">[fe9e7c74]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/">personal</a></p>
-<section class="block branch"><details open="" id="r23-section-1"><summary aria-label="1. Interviewing Strats" data-title="Interviewing Strats" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Interviewing Strats</span></h2></header></summary><ul>
-<li>Clarify the question: if the question seems unnecessarily hard, then clarify it</li>
-<li>work on concrete examples</li>
-<li>spell out the brute force solution</li>
-<li>think out loud</li>
-<li>apply patterns</li>
-<li>clarify assumptions that inputs are valid</li>
-<li>
-<p>test for corner cases</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="fe9e7c74-8db8-4006-b41d-adc12b8cacd2">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">elements of programming interviews</span> <a class="slug" href="/notes/fe9e7c74-8db8-4006-b41d-adc12b8cacd2/" title="FE9E7C74-8DB8-4006-B41D-ADC12B8CACD2" aria-label="Permanent link to elements of programming interviews">[fe9e7c74]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/" data-mention="caff2018-7c24-402e-9528-464a87d2dc39" title="personal" id="ref-caff2018-7c24-402e-9528-464a87d2dc39-1">personal</a></p>
+<section class="block branch" id="r23-section-1"><details open=""><summary aria-label="1. Interviewing Strats" data-title="Interviewing Strats" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Interviewing Strats</span></h2></header></summary><ul>
+<li dir="auto">Clarify the question: if the question seems unnecessarily hard, then clarify it</li>
+<li dir="auto">work on concrete examples</li>
+<li dir="auto">spell out the brute force solution</li>
+<li dir="auto">think out loud</li>
+<li dir="auto">apply patterns</li>
+<li dir="auto">clarify assumptions that inputs are valid</li>
+<li dir="auto">
+<p dir="auto">test for corner cases</p>
 <ul>
-<li>write unit tests if there is time</li>
-<li>add code checking for the result</li>
-<li>syntax - lots of bad syntax shows you have no coding experience</li>
+<li dir="auto">write unit tests if there is time</li>
+<li dir="auto">add code checking for the result</li>
+<li dir="auto">syntax - lots of bad syntax shows you have no coding experience</li>
 </ul>
 </li>
-<li>memory management: avoid memory management opportunities all together</li>
-<li>keep the solutions short</li>
+<li dir="auto">memory management: avoid memory management opportunities all together</li>
+<li dir="auto">keep the solutions short</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-2"><summary aria-label="2. Bit Primitives" data-title="Bit Primitives" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Bit Primitives</span></h2></header></summary><ul>
-<li>
-<p>integers in Python3 are unbounded, can use max of memory size</p>
+</details></section><section class="block branch" id="r23-section-2"><details open=""><summary aria-label="2. Bit Primitives" data-title="Bit Primitives" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Bit Primitives</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">integers in Python3 are unbounded, can use max of memory size</p>
 <ul>
-<li>
-<p><code>sys.maxsize</code> can be used to find word-size</p>
+<li dir="auto">
+<p dir="auto"><code>sys.maxsize</code> can be used to find word-size</p>
 <ul>
-<li>maximum value integer that can be stored in the word</li>
+<li dir="auto">maximum value integer that can be stored in the word</li>
 </ul>
 </li>
-<li>python does not have unsigned shifts, since integers have infinite precision</li>
+<li dir="auto">python does not have unsigned shifts, since integers have infinite precision</li>
 </ul>
 </li>
-<li>how to use bitwise operators?</li>
-<li>how to use masks?</li>
-<li>fast ways to clear the lowermost set bit</li>
-<li>understand signedness and implications to shifting</li>
-<li>consider using cache for brute-forcing small inputs</li>
-<li>commutativity and associativity can be used to perform operations in parallel and reorder ops</li>
-<li>
-<p>key methods for numeric types</p>
+<li dir="auto">how to use bitwise operators?</li>
+<li dir="auto">how to use masks?</li>
+<li dir="auto">fast ways to clear the lowermost set bit</li>
+<li dir="auto">understand signedness and implications to shifting</li>
+<li dir="auto">consider using cache for brute-forcing small inputs</li>
+<li dir="auto">commutativity and associativity can be used to perform operations in parallel and reorder ops</li>
+<li dir="auto">
+<p dir="auto">key methods for numeric types</p>
 <ul>
-<li><code>abs</code>, <code>math.ciel</code>, <code>math.floor</code>, <code>min</code>, <code>max</code>, <code>pow</code>, <code>math.sqrt</code></li>
+<li dir="auto"><code>abs</code>, <code>math.ciel</code>, <code>math.floor</code>, <code>min</code>, <code>max</code>, <code>pow</code>, <code>math.sqrt</code></li>
 </ul>
 </li>
-<li>floats are not infinite precision, and easy to refer to infinity as <code>float(&#39;inf&#39;)</code> and <code>float(&#39;-inf&#39;)</code></li>
-<li>
-<p>key methods for random:</p>
+<li dir="auto">floats are not infinite precision, and easy to refer to infinity as <code>float(&#39;inf&#39;)</code> and <code>float(&#39;-inf&#39;)</code></li>
+<li dir="auto">
+<p dir="auto">key methods for random:</p>
 <ul>
-<li><code>random.randrange</code>, <code>random.randint</code>, <code>random.random()</code>, <code>random.shuffle(A)</code> and <code>random.choice(A)</code></li>
+<li dir="auto"><code>random.randrange</code>, <code>random.randint</code>, <code>random.random()</code>, <code>random.shuffle(A)</code> and <code>random.choice(A)</code></li>
 </ul>
 </li>
-<li>
-<p>parity - parity of a binary word is 1 if the word is odd, otherwise 0</p>
+<li dir="auto">
+<p dir="auto">parity - parity of a binary word is 1 if the word is odd, otherwise 0</p>
 <ul>
-<li>parity checks are used to detect single bit errors in data storage and communication</li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r23-section-3"><summary aria-label="3. Arrays" data-title="Arrays" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Arrays</span></h2></header></summary><ul>
-<li>
-<p><code>bisect.bisect</code> and <code>bisect.bisect_left</code> and <code>bisect.bisect_right</code> gives you ranges for sorted lists that tell you where to put new elements so the list remains sorted</p>
-<ul>
-<li><code>bisect_right</code> and <code>bisect_left</code> are one off for cardinatity 1 lists</li>
-</ul>
-</li>
-<li><code>any([])</code> -&gt; False</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r23-section-4"><summary aria-label="4. Strings" data-title="Strings" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Strings</span></h2></header></summary><ul>
-<li>
-<p>strings in python are immutable</p>
-<ul>
-<li>concatenating a single character n times to a string in a for loop has O(n^2) complexity</li>
-</ul>
-</li>
-<li>strings often have brute-force solutions that use O(n) but can be reduced to O(1)</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r23-section-5"><summary aria-label="5. Linked Lists" data-title="Linked Lists" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Linked Lists</span></h2></header></summary><ul>
-<li>often conceptually simple, and more about cleanly coding what&#39;s specified</li>
-<li>consider using a dummy head to avoid checking for empty lists</li>
-<li>easy to forget update next/previous for head and tail</li>
-<li>
-<p>algorithms that operate on singly linked lists often benefit from using two iterators</p>
-<ul>
-<li>example: hierarchical navigable small words, skip lists</li>
+<li dir="auto">parity checks are used to detect single bit errors in data storage and communication</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-6"><summary aria-label="6. Stacks and Queues" data-title="Stacks and Queues" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Stacks and Queues</span></h2></header></summary><ul>
-<li>
-<p>Stacks</p>
+</details></section><section class="block branch" id="r23-section-3"><details open=""><summary aria-label="3. Arrays" data-title="Arrays" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Arrays</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto"><code>bisect.bisect</code> and <code>bisect.bisect_left</code> and <code>bisect.bisect_right</code> gives you ranges for sorted lists that tell you where to put new elements so the list remains sorted</p>
 <ul>
-<li>push/pop on a LL implemented stack has O(1) ops</li>
-<li>push/pop on an array implemented stack has O(1) ops, but maximum size, unless there is dynamic resizing, where the amortized is O(1)</li>
-<li>
-<p>last-in/first-out semantics makes it good for making reverse iterators</p>
+<li dir="auto"><code>bisect_right</code> and <code>bisect_left</code> are one off for cardinatity 1 lists</li>
+</ul>
+</li>
+<li dir="auto"><code>any([])</code> -&gt; False</li>
+</ul>
+</details></section><section class="block branch" id="r23-section-4"><details open=""><summary aria-label="4. Strings" data-title="Strings" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Strings</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">strings in python are immutable</p>
 <ul>
-<li>parsing typically benefits from a stack</li>
-<li>consider augmenting the basic stack or queue data structure to support additional ops</li>
+<li dir="auto">concatenating a single character n times to a string in a for loop has O(n^2) complexity</li>
+</ul>
+</li>
+<li dir="auto">strings often have brute-force solutions that use O(n) but can be reduced to O(1)</li>
+</ul>
+</details></section><section class="block branch" id="r23-section-5"><details open=""><summary aria-label="5. Linked Lists" data-title="Linked Lists" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Linked Lists</span></h2></header></summary><ul>
+<li dir="auto">often conceptually simple, and more about cleanly coding what&#39;s specified</li>
+<li dir="auto">consider using a dummy head to avoid checking for empty lists</li>
+<li dir="auto">easy to forget update next/previous for head and tail</li>
+<li dir="auto">
+<p dir="auto">algorithms that operate on singly linked lists often benefit from using two iterators</p>
+<ul>
+<li dir="auto">example: hierarchical navigable small words, skip lists</li>
 </ul>
 </li>
 </ul>
-</li>
-<li>
-<p>Queue</p>
+</details></section><section class="block branch" id="r23-section-6"><details open=""><summary aria-label="6. Stacks and Queues" data-title="Stacks and Queues" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Stacks and Queues</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Stacks</p>
 <ul>
-<li>queue&#39;s with LL&#39;s have O(1) ops for enqueue and dequeue</li>
-<li>often has a &#34;peek&#34; operation</li>
-<li>
-<p>push/inject for front/back ops in a deque</p>
+<li dir="auto">push/pop on a LL implemented stack has O(1) ops</li>
+<li dir="auto">push/pop on an array implemented stack has O(1) ops, but maximum size, unless there is dynamic resizing, where the amortized is O(1)</li>
+<li dir="auto">
+<p dir="auto">last-in/first-out semantics makes it good for making reverse iterators</p>
 <ul>
-<li>
-<p>note that you can use <code>collections.deque()</code></p>
-<ul>
-<li>which has <code>popleft</code> and <code>popright</code> functions</li>
+<li dir="auto">parsing typically benefits from a stack</li>
+<li dir="auto">consider augmenting the basic stack or queue data structure to support additional ops</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>queues are ideal when order needs to be preserved</li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r23-section-7"><summary aria-label="7. Binary Trees" data-title="Binary Trees" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Binary Trees</span></h2></header></summary><ul>
-<li>full binary tree is when every node other than the leaves have two children</li>
-<li>
-<p>perfect binary tree is a full binary tree where all the leaves are at the same depth, and every parent has two children</p>
+<li dir="auto">
+<p dir="auto">Queue</p>
 <ul>
-<li>2^(h+1)-1 nodes -&gt; 2^(h+1) are leaves</li>
-</ul>
-</li>
-<li>
-<p>complete binary tree is a binary tree where every level is filled and all leaves are to the left as possible</p>
+<li dir="auto">queue&#39;s with LL&#39;s have O(1) ops for enqueue and dequeue</li>
+<li dir="auto">often has a &#34;peek&#34; operation</li>
+<li dir="auto">
+<p dir="auto">push/inject for front/back ops in a deque</p>
 <ul>
-<li>n nodes has height floor(log(n))</li>
-</ul>
-</li>
-<li>recursive algorithms are well suited to problems on binary trees</li>
-<li>you might be able to reuse existing tree nodes to reduce space complexity to o(1)</li>
-<li>consider left and right skewed trees when doing complexity analysis, O(h) complexity, where h is the tree height, translates into O(log n) complexity for balanced trees, and O(n) complexity for skewed trees</li>
-<li>&#34;parent&#34; field makes code simpler</li>
-<li>easy to make the mistake of treating a node that has a single child as a leaf</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r23-section-8"><summary aria-label="8. Heaps" data-title="Heaps" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Heaps</span></h2></header></summary><ul>
-<li>Specialized binary tree</li>
-<li>complete binary tree that satisfies the heap property - the key at each node is as great as the keys stored in its children</li>
-<li>max-heap supports O(log n) insertions, O(1) time lookup, and O(log n) deletion of the max element. The extract max op is defined to delete and return max element</li>
-<li>sometimes referred to as a priority queue, each element has a &#34;priority&#34;, and deletion removes the element with the highest priority</li>
-<li>min-heap is a completely symmetric version of the data structure and supports an O(1) looked up for the minimum element</li>
-<li>you can use a heap to keep track the k lognest string in a streaming string system, each insert is log n time, and if you have a min-heap, you can choose when to drop</li>
-<li>use a heap when you care about the largest or smallest elements, and do not have to support fast lookup, delete, or search operations</li>
-<li>a heap is a good choice when you need to compute K largest or K smallest elements, former should use a min-heap, latter should use a max heap</li>
-<li>python has the <code>heapq</code> module to implement a heap, but it specifically only has a min-heap. Insert the negative for integers or floats, or for objects, implement <code>__lt()__</code> appropriately</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r23-section-9"><summary aria-label="9. Searching" data-title="Searching" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Searching</span></h2></header></summary><ul>
-<li>
-<p>Search algorithms can be classifed in a number of ways. Is the underlying collection static or dynamic, and are inserts/deletes interleaved with searching?</p>
+<li dir="auto">
+<p dir="auto">note that you can use <code>collections.deque()</code></p>
 <ul>
-<li>can you preprocess the data?</li>
-<li>are there special statistical properties of the data that can be exploited?</li>
-<li>should we operate directly on the data or transform it?</li>
+<li dir="auto">which has <code>popleft</code> and <code>popright</code> functions</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r23-section-10"><summary aria-label="9.1. binary search" data-title="binary search" data-number="9.1"><header><h3 class="tree-heading"><span class="taxon">9.1. </span><span class="section-title">binary search</span></h3></header></summary><ul>
-<li>O(log n) search time, but requires a sort that takes at least O(n log n) time</li>
-<li>
-<p>how do you implement a binary search?</p>
+</li>
+<li dir="auto">queues are ideal when order needs to be preserved</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r23-section-7"><details open=""><summary aria-label="7. Binary Trees" data-title="Binary Trees" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Binary Trees</span></h2></header></summary><ul>
+<li dir="auto">full binary tree is when every node other than the leaves have two children</li>
+<li dir="auto">
+<p dir="auto">perfect binary tree is a full binary tree where all the leaves are at the same depth, and every parent has two children</p>
+<ul>
+<li dir="auto">2^(h+1)-1 nodes -&gt; 2^(h+1) are leaves</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">complete binary tree is a binary tree where every level is filled and all leaves are to the left as possible</p>
+<ul>
+<li dir="auto">n nodes has height floor(log(n))</li>
+</ul>
+</li>
+<li dir="auto">recursive algorithms are well suited to problems on binary trees</li>
+<li dir="auto">you might be able to reuse existing tree nodes to reduce space complexity to o(1)</li>
+<li dir="auto">consider left and right skewed trees when doing complexity analysis, O(h) complexity, where h is the tree height, translates into O(log n) complexity for balanced trees, and O(n) complexity for skewed trees</li>
+<li dir="auto">&#34;parent&#34; field makes code simpler</li>
+<li dir="auto">easy to make the mistake of treating a node that has a single child as a leaf</li>
+</ul>
+</details></section><section class="block branch" id="r23-section-8"><details open=""><summary aria-label="8. Heaps" data-title="Heaps" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Heaps</span></h2></header></summary><ul>
+<li dir="auto">Specialized binary tree</li>
+<li dir="auto">complete binary tree that satisfies the heap property - the key at each node is as great as the keys stored in its children</li>
+<li dir="auto">max-heap supports O(log n) insertions, O(1) time lookup, and O(log n) deletion of the max element. The extract max op is defined to delete and return max element</li>
+<li dir="auto">sometimes referred to as a priority queue, each element has a &#34;priority&#34;, and deletion removes the element with the highest priority</li>
+<li dir="auto">min-heap is a completely symmetric version of the data structure and supports an O(1) looked up for the minimum element</li>
+<li dir="auto">you can use a heap to keep track the k lognest string in a streaming string system, each insert is log n time, and if you have a min-heap, you can choose when to drop</li>
+<li dir="auto">use a heap when you care about the largest or smallest elements, and do not have to support fast lookup, delete, or search operations</li>
+<li dir="auto">a heap is a good choice when you need to compute K largest or K smallest elements, former should use a min-heap, latter should use a max heap</li>
+<li dir="auto">python has the <code>heapq</code> module to implement a heap, but it specifically only has a min-heap. Insert the negative for integers or floats, or for objects, implement <code>__lt()__</code> appropriately</li>
+</ul>
+</details></section><section class="block branch" id="r23-section-9"><details open=""><summary aria-label="9. Searching" data-title="Searching" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Searching</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Search algorithms can be classifed in a number of ways. Is the underlying collection static or dynamic, and are inserts/deletes interleaved with searching?</p>
+<ul>
+<li dir="auto">can you preprocess the data?</li>
+<li dir="auto">are there special statistical properties of the data that can be exploited?</li>
+<li dir="auto">should we operate directly on the data or transform it?</li>
+</ul>
+</li>
+</ul>
+<section class="block branch" id="r23-section-10"><details open=""><summary aria-label="9.1. binary search" data-title="binary search" data-number="9.1"><header><h3 class="tree-heading"><span class="taxon">9.1. </span><span class="section-title">binary search</span></h3></header></summary><ul>
+<li dir="auto">O(log n) search time, but requires a sort that takes at least O(n log n) time</li>
+<li dir="auto">
+<p dir="auto">how do you implement a binary search?</p>
 <div class="src src-python">
 <div class="highlight">
 <pre>  def bsearch(t, A):
@@ -195,65 +254,65 @@
 </div>
 </div>
 </li>
-<li>binary search is applicable than just sorted arrays, you can use it to search an interval of real numbers or integers</li>
-<li>if we use sorting, and the computation performed after sorting is faster than sorting, look for solutions that do not perform a complete sort</li>
+<li dir="auto">binary search is applicable than just sorted arrays, you can use it to search an interval of real numbers or integers</li>
+<li dir="auto">if we use sorting, and the computation performed after sorting is faster than sorting, look for solutions that do not perform a complete sort</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-11"><summary aria-label="9.2. general searching" data-title="general searching" data-number="9.2"><header><h3 class="tree-heading"><span class="taxon">9.2. </span><span class="section-title">general searching</span></h3></header></summary><ul>
-<li>objects have comparable <code>__lt()__</code> and <code>__gt()__</code> for user defined types</li>
-<li>langauge already knows how to compare built-in types</li>
+</details></section><section class="block branch" id="r23-section-11"><details open=""><summary aria-label="9.2. general searching" data-title="general searching" data-number="9.2"><header><h3 class="tree-heading"><span class="taxon">9.2. </span><span class="section-title">general searching</span></h3></header></summary><ul>
+<li dir="auto">objects have comparable <code>__lt()__</code> and <code>__gt()__</code> for user defined types</li>
+<li dir="auto">langauge already knows how to compare built-in types</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r23-section-12"><summary aria-label="10. Hash tables" data-title="Hash tables" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Hash tables</span></h2></header></summary><ul>
-<li>
-<p>Updating keys in hash tables -&gt; don&#39;t do it</p>
+</details></section></details></section><section class="block branch" id="r23-section-12"><details open=""><summary aria-label="10. Hash tables" data-title="Hash tables" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Hash tables</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Updating keys in hash tables -&gt; don&#39;t do it</p>
 <ul>
-<li>delete the key, then update it, then move it back</li>
-<li>keys should generally be not mutable</li>
+<li dir="auto">delete the key, then update it, then move it back</li>
+<li dir="auto">keys should generally be not mutable</li>
 </ul>
 </li>
-<li>
-<p>we want to aim for rolling hash functions</p>
+<li dir="auto">
+<p dir="auto">we want to aim for rolling hash functions</p>
 <ul>
-<li>hash functions should examine all the characters in a string, and not let one character dominate</li>
-<li>we also want to implement a rolling hash function, where if one character is removed from the start and added to the end, it should not effect the final result</li>
+<li dir="auto">hash functions should examine all the characters in a string, and not let one character dominate</li>
+<li dir="auto">we also want to implement a rolling hash function, where if one character is removed from the start and added to the end, it should not effect the final result</li>
 </ul>
 </li>
-<li>
-<p>Hash tables is a good data structure to represent a dictionary</p>
+<li dir="auto">
+<p dir="auto">Hash tables is a good data structure to represent a dictionary</p>
 <ul>
-<li>sometimes a trie gets used to store a dynamic set of strings, and has computational advantages when many letters are repeated</li>
+<li dir="auto">sometimes a trie gets used to store a dynamic set of strings, and has computational advantages when many letters are repeated</li>
 </ul>
 </li>
-<li>anagram example: to find anagrams, you can preprocess each trail and sort, and append a list on the other side</li>
-<li>
-<p>designing a hash table class</p>
+<li dir="auto">anagram example: to find anagrams, you can preprocess each trail and sort, and append a list on the other side</li>
+<li dir="auto">
+<p dir="auto">designing a hash table class</p>
 <ul>
-<li>you can implement <code>__hash__</code>, and <code>hash</code> is a builtin</li>
+<li dir="auto">you can implement <code>__hash__</code>, and <code>hash</code> is a builtin</li>
 </ul>
 </li>
-<li>hash tables have the best theoretical and real world performance for lookup, insert, and delete.</li>
-<li>consider using a hash table as a signature to enhance performance</li>
-<li>consider using a precomputed <code>lookup table</code></li>
-<li>
-<p>when defining the own type that will be put in the hash table, make sure to know the relationship between logical equality and the fields the hash function inspects</p>
+<li dir="auto">hash tables have the best theoretical and real world performance for lookup, insert, and delete.</li>
+<li dir="auto">consider using a hash table as a signature to enhance performance</li>
+<li dir="auto">consider using a precomputed <code>lookup table</code></li>
+<li dir="auto">
+<p dir="auto">when defining the own type that will be put in the hash table, make sure to know the relationship between logical equality and the fields the hash function inspects</p>
 <ul>
-<li>anytime equality is implemented, imperative that the hash function is also implemented</li>
+<li dir="auto">anytime equality is implemented, imperative that the hash function is also implemented</li>
 </ul>
 </li>
-<li>sometimes a <code>multimap</code> can be used, which contains multiple values for single key</li>
-<li>
-<p>hash table types <code>set, dict, collections.defaultdict, collections.Counter</code></p>
+<li dir="auto">sometimes a <code>multimap</code> can be used, which contains multiple values for single key</li>
+<li dir="auto">
+<p dir="auto">hash table types <code>set, dict, collections.defaultdict, collections.Counter</code></p>
 <ul>
-<li><code>set.remove</code> raises an error if the value is not in the list</li>
-<li><code>set.discard</code> does not alert if the value is not in the list</li>
+<li dir="auto"><code>set.remove</code> raises an error if the value is not in the list</li>
+<li dir="auto"><code>set.discard</code> does not alert if the value is not in the list</li>
 </ul>
 </li>
-<li>note that not every type is hashable, mutable containers are notably not hashable</li>
+<li dir="auto">note that not every type is hashable, mutable containers are notably not hashable</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-13"><summary aria-label="11. Sorting" data-title="Sorting" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">Sorting</span></h2></header></summary><ul>
-<li>sorting is a common problem</li>
-<li>naive sorting algorithms run in O(n^2) time, some run in O(nlog) time</li>
-<li>
-<p>sorting table:</p>
+</details></section><section class="block branch" id="r23-section-13"><details open=""><summary aria-label="11. Sorting" data-title="Sorting" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">Sorting</span></h2></header></summary><ul>
+<li dir="auto">sorting is a common problem</li>
+<li dir="auto">naive sorting algorithms run in O(n^2) time, some run in O(nlog) time</li>
+<li dir="auto">
+<p dir="auto">sorting table:</p>
 <table>
 <thead>
 <tr>
@@ -281,94 +340,94 @@
 </tbody>
 </table>
 </li>
-<li>
-<p>well implemented quicksort is usually the best choice</p>
+<li dir="auto">
+<p dir="auto">well implemented quicksort is usually the best choice</p>
 <ul>
-<li>for shorter arrays (&lt;10), insertion sort is easier to code and faster</li>
-<li>if every element is known to be at most <em>k</em> places away from its final location, a min-heap can be used to get O(n log k) algorithm</li>
-<li>
-<p>if there are a small amount of distinct keys, counting sort works well</p>
+<li dir="auto">for shorter arrays (&lt;10), insertion sort is easier to code and faster</li>
+<li dir="auto">if every element is known to be at most <em>k</em> places away from its final location, a min-heap can be used to get O(n log k) algorithm</li>
+<li dir="auto">
+<p dir="auto">if there are a small amount of distinct keys, counting sort works well</p>
 <ul>
-<li>if there are many duplicate keys, we add the keys to a BST, with linked list for elements which have the same key; the sorted result can be derived from an in-order traversal of the BST</li>
+<li dir="auto">if there are many duplicate keys, we add the keys to a BST, with linked list for elements which have the same key; the sorted result can be derived from an in-order traversal of the BST</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>most sorting algorithms are not stable, mergesort, carefully implemented, can be made stable.</li>
-<li>most sorting routines are based on a compare function. It&#39;s also possible to use numerical attributes directly with radix sort</li>
-<li><code>sorted()</code> returns a copy using <code>__lt__</code></li>
-<li><code>list.sort</code> sorts in place</li>
-<li>time complexity of any reasonable library is O(n log n), most sorting functionalities are based on quicksort, which has O(1) space</li>
-<li>
-<p>sorting problems usually come in two flavors:</p>
+<li dir="auto">most sorting algorithms are not stable, mergesort, carefully implemented, can be made stable.</li>
+<li dir="auto">most sorting routines are based on a compare function. It&#39;s also possible to use numerical attributes directly with radix sort</li>
+<li dir="auto"><code>sorted()</code> returns a copy using <code>__lt__</code></li>
+<li dir="auto"><code>list.sort</code> sorts in place</li>
+<li dir="auto">time complexity of any reasonable library is O(n log n), most sorting functionalities are based on quicksort, which has O(1) space</li>
+<li dir="auto">
+<p dir="auto">sorting problems usually come in two flavors:</p>
 <ul>
-<li>
-<p>using sorting to make the subsequent steps in an algorithm simpler</p>
+<li dir="auto">
+<p dir="auto">using sorting to make the subsequent steps in an algorithm simpler</p>
 <ul>
-<li>use a library sort function, possibly with custom comparator</li>
+<li dir="auto">use a library sort function, possibly with custom comparator</li>
 </ul>
 </li>
-<li>
-<p>desinging a custom subroutine</p>
+<li dir="auto">
+<p dir="auto">desinging a custom subroutine</p>
 <ul>
-<li>use a data structure like a BST, heap, or array indexed by values</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>certain problems become easier to understand, as well as solve, when the input is sorted</p>
-<ul>
-<li>best when inputs have natural order, or preprocessing step to speed up searching</li>
-</ul>
-</li>
-<li>for specialized input (very small range of values or small number of values), it&#39;s possible to sort in O(n) time</li>
-<li>sorting can be implemented with less space than required by a brute force approach</li>
-<li>sometimes it is not obvious what to sort on</li>
-<li>
-<p><code>sort</code> -&gt; inplace for list</p>
-<ul>
-<li>implements stable in place sort for list objects, returning None.</li>
-<li>
-<p>takes two arguments, both optional:</p>
-<ul>
-<li>key - assumed to be a function which takes list elements and maps to objects which are comparable</li>
-<li>reverse - whether to sort in descending order, by default <code>sort</code> does it in ascending order</li>
+<li dir="auto">use a data structure like a BST, heap, or array indexed by values</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>to sort an iterable, use <code>sorted()</code></p>
+<li dir="auto">
+<p dir="auto">certain problems become easier to understand, as well as solve, when the input is sorted</p>
 <ul>
-<li>also take identical key and reverse objects</li>
+<li dir="auto">best when inputs have natural order, or preprocessing step to speed up searching</li>
+</ul>
+</li>
+<li dir="auto">for specialized input (very small range of values or small number of values), it&#39;s possible to sort in O(n) time</li>
+<li dir="auto">sorting can be implemented with less space than required by a brute force approach</li>
+<li dir="auto">sometimes it is not obvious what to sort on</li>
+<li dir="auto">
+<p dir="auto"><code>sort</code> -&gt; inplace for list</p>
+<ul>
+<li dir="auto">implements stable in place sort for list objects, returning None.</li>
+<li dir="auto">
+<p dir="auto">takes two arguments, both optional:</p>
+<ul>
+<li dir="auto">key - assumed to be a function which takes list elements and maps to objects which are comparable</li>
+<li dir="auto">reverse - whether to sort in descending order, by default <code>sort</code> does it in ascending order</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-14"><summary aria-label="12. Binary Search Trees" data-title="Binary Search Trees" data-number="12"><header><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Binary Search Trees</span></h2></header></summary><ul>
-<li>BSTs are workhorse data structures and can be used to solve almost every data structures problem reasonably efficiently, and offer the ability to efficiently search for a key as well as find min and max elements</li>
-<li>Just a binary tree where the ndoes store keys that are comparable such as integers or strings</li>
-<li>
-<p>Key lookup, insertion, and deletion take time proportional to the height of the tree, which can be worst-case O(n)</p>
+</li>
+<li dir="auto">
+<p dir="auto">to sort an iterable, use <code>sorted()</code></p>
 <ul>
-<li>some implementations of insert and delete which guarentee that the tree heigh is O(log n)</li>
+<li dir="auto">also take identical key and reverse objects</li>
 </ul>
 </li>
-<li>
-<p>Common mistake with BSTs -&gt; object that&#39;s present in the BST is not updated</p>
+</ul>
+</details></section><section class="block branch" id="r23-section-14"><details open=""><summary aria-label="12. Binary Search Trees" data-title="Binary Search Trees" data-number="12"><header><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Binary Search Trees</span></h2></header></summary><ul>
+<li dir="auto">BSTs are workhorse data structures and can be used to solve almost every data structures problem reasonably efficiently, and offer the ability to efficiently search for a key as well as find min and max elements</li>
+<li dir="auto">Just a binary tree where the ndoes store keys that are comparable such as integers or strings</li>
+<li dir="auto">
+<p dir="auto">Key lookup, insertion, and deletion take time proportional to the height of the tree, which can be worst-case O(n)</p>
 <ul>
-<li>avoid putting mutable objects in the BST! If you must mutate, remove, update, then add it back</li>
+<li dir="auto">some implementations of insert and delete which guarentee that the tree heigh is O(log n)</li>
 </ul>
 </li>
-<li>
-<p>BSTs give you the ability to find min and max elements, and find the next largest/next smallest element</p>
+<li dir="auto">
+<p dir="auto">Common mistake with BSTs -&gt; object that&#39;s present in the BST is not updated</p>
 <ul>
-<li>implement some kind of ordering alongside this, finding the min, the max, next largest/smallest, and lookup, delete, and find take O(log n) time</li>
-<li>both BSTs and hash tables use O(n) space</li>
+<li dir="auto">avoid putting mutable objects in the BST! If you must mutate, remove, update, then add it back</li>
 </ul>
 </li>
-<li>
-<p>BST implementation</p>
+<li dir="auto">
+<p dir="auto">BSTs give you the ability to find min and max elements, and find the next largest/next smallest element</p>
+<ul>
+<li dir="auto">implement some kind of ordering alongside this, finding the min, the max, next largest/smallest, and lookup, delete, and find take O(log n) time</li>
+<li dir="auto">both BSTs and hash tables use O(n) space</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">BST implementation</p>
 <div class="src src-python">
 <div class="highlight">
 <pre>  class BSTNode:
@@ -384,60 +443,140 @@
 </div>
 </li>
 </ul>
-<p>-Since the program that descends the tree with each step, and spends O(1) time per level, time complexity is O(h), where h is the height of the tree</p>
+<p dir="auto">-Since the program that descends the tree with each step, and spends O(1) time per level, time complexity is O(h), where h is the height of the tree</p>
 <ul>
-<li>We can iterate through the elements in sorted order in time O(n) regardless of balance</li>
-<li>Some problems need a combination of a BST and a hashtable. If you need to order something, you can use the dict to contain additional, mutable information, and the dict can contain direct elements in the tree</li>
-<li>Sometimes you need to augment a BST to make it possible to manipulate more complicated data such as intervals and give more complex queries, such as the number of elements in a range</li>
-<li>BST property is a global property - a binary search tree may have the property that each node&#39;s key is greater than the key at its left child and smaller than the key at its right child, but it may not be a BST</li>
-<li>
-<p>NO BST LIBRARY IN PYTHON</p>
+<li dir="auto">We can iterate through the elements in sorted order in time O(n) regardless of balance</li>
+<li dir="auto">Some problems need a combination of a BST and a hashtable. If you need to order something, you can use the dict to contain additional, mutable information, and the dict can contain direct elements in the tree</li>
+<li dir="auto">Sometimes you need to augment a BST to make it possible to manipulate more complicated data such as intervals and give more complex queries, such as the number of elements in a range</li>
+<li dir="auto">BST property is a global property - a binary search tree may have the property that each node&#39;s key is greater than the key at its left child and smaller than the key at its right child, but it may not be a BST</li>
+<li dir="auto">
+<p dir="auto">NO BST LIBRARY IN PYTHON</p>
 <ul>
-<li><code>sortedcontainers</code> or <code>bintrees</code> can be used</li>
+<li dir="auto"><code>sortedcontainers</code> or <code>bintrees</code> can be used</li>
 </ul>
 </li>
-<li></li>
+<li dir="auto"></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-15"><summary aria-label="13. Recursion" data-title="Recursion" data-number="13"><header><h2 class="tree-heading"><span class="taxon">13. </span><span class="section-title">Recursion</span></h2></header></summary><ul>
-<li>Recursion is an approach where the solution depends partially on solutions to smaller instances of related problems</li>
-<li>Often appropriate when the input is expressed using recursive rules, such as computer grammar</li>
-<li>Searching, enumeration, divide and conquer, decomposing a complex problem into a set of similar smaller instance are all scenarios where recursion may be suitable</li>
-<li>A recursive function consists of base cases and calls to the same function with different arguments</li>
-<li>
-<p>Two main ingredients for successful recursion:</p>
+</details></section><section class="block branch" id="r23-section-15"><details open=""><summary aria-label="13. Recursion" data-title="Recursion" data-number="13"><header><h2 class="tree-heading"><span class="taxon">13. </span><span class="section-title">Recursion</span></h2></header></summary><ul>
+<li dir="auto">Recursion is an approach where the solution depends partially on solutions to smaller instances of related problems</li>
+<li dir="auto">Often appropriate when the input is expressed using recursive rules, such as computer grammar</li>
+<li dir="auto">Searching, enumeration, divide and conquer, decomposing a complex problem into a set of similar smaller instance are all scenarios where recursion may be suitable</li>
+<li dir="auto">A recursive function consists of base cases and calls to the same function with different arguments</li>
+<li dir="auto">
+<p dir="auto">Two main ingredients for successful recursion:</p>
 <ul>
-<li>identifying the base cases</li>
-<li>ensuring progress</li>
+<li dir="auto">identifying the base cases</li>
+<li dir="auto">ensuring progress</li>
 </ul>
 </li>
-<li>
-<p>A divide and conquer algorithm works by repeatedly decomposing a problem into two or more smaller independent subproblems of the same kind, until it gets to instances that are simple enough to be solved directly</p>
+<li dir="auto">
+<p dir="auto">A divide and conquer algorithm works by repeatedly decomposing a problem into two or more smaller independent subproblems of the same kind, until it gets to instances that are simple enough to be solved directly</p>
 <ul>
-<li>solutions to the subproblems are then combined to give a solution to the original problem</li>
+<li dir="auto">solutions to the subproblems are then combined to give a solution to the original problem</li>
 </ul>
 </li>
-<li>
-<p>divide and conquer is not synonmyous with recursion</p>
+<li dir="auto">
+<p dir="auto">divide and conquer is not synonmyous with recursion</p>
 <ul>
-<li>the problem is divided into two or more independent smaller problems that are of the same type as the original problem, recursion is more general, there may be a single subproblem, but the subproblems may not be independent (dynamic programming), and they may not be as the same type as the original (regex matching).</li>
+<li dir="auto">the problem is divided into two or more independent smaller problems that are of the same type as the original problem, recursion is more general, there may be a single subproblem, but the subproblems may not be independent (dynamic programming), and they may not be as the same type as the original (regex matching).</li>
 </ul>
 </li>
-<li>In addition, sometimes to improve runtime and reduce space complexity, you can implement divide and conquer using iteration</li>
-<li>use recursion as an alterative to deeply nested iteration loops</li>
-<li>removing recursion can be done by mimicking call stack with the stack data structure</li>
-<li>recursion can be easily removed from tail recursive programs by using the while loop, no stack is needed</li>
-<li>if recursive functions may end up being called with the same arguments more than once, cache the results (aka dp)</li>
+<li dir="auto">In addition, sometimes to improve runtime and reduce space complexity, you can implement divide and conquer using iteration</li>
+<li dir="auto">use recursion as an alterative to deeply nested iteration loops</li>
+<li dir="auto">removing recursion can be done by mimicking call stack with the stack data structure</li>
+<li dir="auto">recursion can be easily removed from tail recursive programs by using the while loop, no stack is needed</li>
+<li dir="auto">if recursive functions may end up being called with the same arguments more than once, cache the results (aka dp)</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-16"><summary aria-label="14. DP" data-title="DP" data-number="14"><header><h2 class="tree-heading"><span class="taxon">14. </span><span class="section-title">DP</span></h2></header></summary><ul>
-<li>General technique for solving optimization, search, and counting problems that can be decomposed</li>
-<li>consider using DP when you have to make choices to arrive at the solution, especially when it involves subproblems</li>
-<li>key difference between divide-and-conquer and dp is that DP shows the same subproblem may reoccur</li>
+</details></section><section class="block branch" id="r23-section-16"><details open=""><summary aria-label="14. DP" data-title="DP" data-number="14"><header><h2 class="tree-heading"><span class="taxon">14. </span><span class="section-title">DP</span></h2></header></summary><ul>
+<li dir="auto">General technique for solving optimization, search, and counting problems that can be decomposed</li>
+<li dir="auto">consider using DP when you have to make choices to arrive at the solution, especially when it involves subproblems</li>
+<li dir="auto">key difference between divide-and-conquer and dp is that DP shows the same subproblem may reoccur</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-17"><summary aria-label="15. Greedy Algorithms and Invariants" data-title="Greedy Algorithms and Invariants" data-number="15"><header><h2 class="tree-heading"><span class="taxon">15. </span><span class="section-title">Greedy Algorithms and Invariants</span></h2></header></summary><ul>
-<li>greedy algorithms computes a solution in steps, at each step the algorithm makes a decision that is locally optimum, and it never changes the decision</li>
-<li>does not necessarily produce the optimal solution. Consider making change for 48 pence in old British currency where the coins came in at 30, 24, 12, 6, 3, and 1</li>
+</details></section><section class="block branch" id="r23-section-17"><details open=""><summary aria-label="15. Greedy Algorithms and Invariants" data-title="Greedy Algorithms and Invariants" data-number="15"><header><h2 class="tree-heading"><span class="taxon">15. </span><span class="section-title">Greedy Algorithms and Invariants</span></h2></header></summary><ul>
+<li dir="auto">greedy algorithms computes a solution in steps, at each step the algorithm makes a decision that is locally optimum, and it never changes the decision</li>
+<li dir="auto">does not necessarily produce the optimal solution. Consider making change for 48 pence in old British currency where the coins came in at 30, 24, 12, 6, 3, and 1</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r23-section-18"><summary aria-label="16. Graphs" data-title="Graphs" data-number="16"><header><h2 class="tree-heading"><span class="taxon">16. </span><span class="section-title">Graphs</span></h2></header></summary></details></section><section class="block branch"><details open="" id="r23-section-19"><summary aria-label="17. Parallel Computing" data-title="Parallel Computing" data-number="17"><header><h2 class="tree-heading"><span class="taxon">17. </span><span class="section-title">Parallel Computing</span></h2></header></summary></details></section><section class="block branch"><details open="" id="r23-section-20"><summary aria-label="18. Design Problems" data-title="Design Problems" data-number="18"><header><h2 class="tree-heading"><span class="taxon">18. </span><span class="section-title">Design Problems</span></h2></header></summary></details></section><section class="block branch"><details open="" id="r23-section-21"><summary aria-label="19. Language Questions" data-title="Language Questions" data-number="19"><header><h2 class="tree-heading"><span class="taxon">19. </span><span class="section-title">Language Questions</span></h2></header></summary></details></section><section class="block branch"><details open="" id="r23-section-22"><summary aria-label="20. OOP" data-title="OOP" data-number="20"><header><h2 class="tree-heading"><span class="taxon">20. </span><span class="section-title">OOP</span></h2></header></summary></details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/">personal</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+</details></section><section class="block branch" id="r23-section-18"><details open=""><summary aria-label="16. Graphs" data-title="Graphs" data-number="16"><header><h2 class="tree-heading"><span class="taxon">16. </span><span class="section-title">Graphs</span></h2></header></summary></details></section><section class="block branch" id="r23-section-19"><details open=""><summary aria-label="17. Parallel Computing" data-title="Parallel Computing" data-number="17"><header><h2 class="tree-heading"><span class="taxon">17. </span><span class="section-title">Parallel Computing</span></h2></header></summary></details></section><section class="block branch" id="r23-section-20"><details open=""><summary aria-label="18. Design Problems" data-title="Design Problems" data-number="18"><header><h2 class="tree-heading"><span class="taxon">18. </span><span class="section-title">Design Problems</span></h2></header></summary></details></section><section class="block branch" id="r23-section-21"><details open=""><summary aria-label="19. Language Questions" data-title="Language Questions" data-number="19"><header><h2 class="tree-heading"><span class="taxon">19. </span><span class="section-title">Language Questions</span></h2></header></summary></details></section><section class="block branch" id="r23-section-22"><details open=""><summary aria-label="20. OOP" data-title="OOP" data-number="20"><header><h2 class="tree-heading"><span class="taxon">20. </span><span class="section-title">OOP</span></h2></header></summary></details></section></div></section>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/caff2018-7c24-402e-9528-464a87d2dc39/" dir="auto">personal</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r23-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-1" title="Interviewing Strats"><span class="taxon">1. </span>Interviewing Strats</a></li><li class="toc-depth-0" data-target="r23-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-2" title="Bit Primitives"><span class="taxon">2. </span>Bit Primitives</a></li><li class="toc-depth-0" data-target="r23-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-3" title="Arrays"><span class="taxon">3. </span>Arrays</a></li><li class="toc-depth-0" data-target="r23-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-4" title="Strings"><span class="taxon">4. </span>Strings</a></li><li class="toc-depth-0" data-target="r23-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-5" title="Linked Lists"><span class="taxon">5. </span>Linked Lists</a></li><li class="toc-depth-0" data-target="r23-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-6" title="Stacks and Queues"><span class="taxon">6. </span>Stacks and Queues</a></li><li class="toc-depth-0" data-target="r23-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-7" title="Binary Trees"><span class="taxon">7. </span>Binary Trees</a></li><li class="toc-depth-0" data-target="r23-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-8" title="Heaps"><span class="taxon">8. </span>Heaps</a></li><li class="toc-depth-0" data-target="r23-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-9" title="Searching"><span class="taxon">9. </span>Searching</a></li><li class="toc-depth-1" data-target="r23-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-10" title="binary search"><span class="taxon">9.1. </span>binary search</a></li><li class="toc-depth-1" data-target="r23-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-11" title="general searching"><span class="taxon">9.2. </span>general searching</a></li><li class="toc-depth-0" data-target="r23-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-12" title="Hash tables"><span class="taxon">10. </span>Hash tables</a></li><li class="toc-depth-0" data-target="r23-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-13" title="Sorting"><span class="taxon">11. </span>Sorting</a></li><li class="toc-depth-0" data-target="r23-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-14" title="Binary Search Trees"><span class="taxon">12. </span>Binary Search Trees</a></li><li class="toc-depth-0" data-target="r23-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-15" title="Recursion"><span class="taxon">13. </span>Recursion</a></li><li class="toc-depth-0" data-target="r23-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-16" title="DP"><span class="taxon">14. </span>DP</a></li><li class="toc-depth-0" data-target="r23-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-17" title="Greedy Algorithms and Invariants"><span class="taxon">15. </span>Greedy Algorithms and Invariants</a></li><li class="toc-depth-0" data-target="r23-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-18" title="Graphs"><span class="taxon">16. </span>Graphs</a></li><li class="toc-depth-0" data-target="r23-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-19" title="Parallel Computing"><span class="taxon">17. </span>Parallel Computing</a></li><li class="toc-depth-0" data-target="r23-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-20" title="Design Problems"><span class="taxon">18. </span>Design Problems</a></li><li class="toc-depth-0" data-target="r23-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-21" title="Language Questions"><span class="taxon">19. </span>Language Questions</a></li><li class="toc-depth-0" data-target="r23-section-22"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-22" title="OOP"><span class="taxon">20. </span>OOP</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r23-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-1" title="Interviewing Strats"><span class="taxon">1. </span><bdi>Interviewing Strats</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-2" title="Bit Primitives"><span class="taxon">2. </span><bdi>Bit Primitives</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-3" title="Arrays"><span class="taxon">3. </span><bdi>Arrays</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-4" title="Strings"><span class="taxon">4. </span><bdi>Strings</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-5" title="Linked Lists"><span class="taxon">5. </span><bdi>Linked Lists</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-6" title="Stacks and Queues"><span class="taxon">6. </span><bdi>Stacks and Queues</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-7" title="Binary Trees"><span class="taxon">7. </span><bdi>Binary Trees</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-8" title="Heaps"><span class="taxon">8. </span><bdi>Heaps</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-9" title="Searching"><span class="taxon">9. </span><bdi>Searching</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-10" title="binary search"><span class="taxon">9.1. </span><bdi>binary search</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r23-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-11" title="general searching"><span class="taxon">9.2. </span><bdi>general searching</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-12" title="Hash tables"><span class="taxon">10. </span><bdi>Hash tables</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-13" title="Sorting"><span class="taxon">11. </span><bdi>Sorting</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-14" title="Binary Search Trees"><span class="taxon">12. </span><bdi>Binary Search Trees</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-15" title="Recursion"><span class="taxon">13. </span><bdi>Recursion</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-16" title="DP"><span class="taxon">14. </span><bdi>DP</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-17" title="Greedy Algorithms and Invariants"><span class="taxon">15. </span><bdi>Greedy Algorithms and Invariants</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-18" title="Graphs"><span class="taxon">16. </span><bdi>Graphs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-19" title="Parallel Computing"><span class="taxon">17. </span><bdi>Parallel Computing</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-20" title="Design Problems"><span class="taxon">18. </span><bdi>Design Problems</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-21" title="Language Questions"><span class="taxon">19. </span><bdi>Language Questions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r23-section-22"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r23-section-22" title="OOP"><span class="taxon">20. </span><bdi>OOP</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

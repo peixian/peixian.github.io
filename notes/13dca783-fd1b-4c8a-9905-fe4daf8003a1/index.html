@@ -1,29 +1,160 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Blocq: The Fog of UN Peacekeeping · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Blocq: The Fog of UN Peacekeeping · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Blocq: The Fog of UN Peacekeeping</span> <a class="slug" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/" title="13DCA783-FD1B-4C8A-9905-FE4DAF8003A1" aria-label="Permanent link to Blocq: The Fog of UN Peacekeeping">[13dca783]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/">un and global governance lecture 4</a>, <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="13dca783-fd1b-4c8a-9905-fe4daf8003a1">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Blocq: The Fog of UN Peacekeeping</span> <a class="slug" href="/notes/13dca783-fd1b-4c8a-9905-fe4daf8003a1/" title="13DCA783-FD1B-4C8A-9905-FE4DAF8003A1" aria-label="Permanent link to Blocq: The Fog of UN Peacekeeping">[13dca783]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/" data-mention="2e747ab7-60c7-4efc-aa31-fd8ab58ddd00" title="un and global governance lecture 4" dir="auto">un and global governance lecture 4</a> · <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" dir="auto">papers</a></p>
+<p dir="auto">
 Blocq, Daniel S. “The Fog of UN Peacekeeping: Ethical Issues Regarding the Use of Force to Protect Civilians in UN Operations.” Journal of Military Ethics 5, no. 3 (November 2006): 201–13. <a class="link external bare-url" href="https://doi.org/10.1080/15027570600911928" title="https://doi.org/10.1080/15027570600911928">doi.org/10.1080/15027570600911928</a>.</p>
 <ul>
-<li>Argues that UN peacekeepers need to determine a moralistic and new approach post-<a class="link local" href="/notes/6fd8c6d3-8604-473b-9de7-8b99ddfe807e/">Brahimi report</a></li>
-<li>Asks that the rules of engagement be reconsidered, that modern day peacekeepers must take on a moralistic, and not only legalistic, perspective to this</li>
-<li>Peacekeepers must be prepared to operate in a &#34;fog&#34;</li>
+<li dir="auto">Argues that UN peacekeepers need to determine a moralistic and new approach post-<a class="link local" href="/notes/6fd8c6d3-8604-473b-9de7-8b99ddfe807e/" data-mention="6fd8c6d3-8604-473b-9de7-8b99ddfe807e" title="Brahimi report" id="ref-6fd8c6d3-8604-473b-9de7-8b99ddfe807e-1">Brahimi report</a></li>
+<li dir="auto">Asks that the rules of engagement be reconsidered, that modern day peacekeepers must take on a moralistic, and not only legalistic, perspective to this</li>
+<li dir="auto">Peacekeepers must be prepared to operate in a &#34;fog&#34;</li>
 </ul>
-<section class="block branch"><details open="" id="r2-section-1"><summary aria-label="1. Highlights" data-title="Highlights" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Highlights</span></h2></header></summary><ul>
-<li><a class="link local" href="/notes/1a7f8ec9-b51f-460b-a078-fcb63dec29b7/">democratic republic of the congo (DRC)</a>, <a class="link local" href="/notes/a5cace85-c257-4b0d-93ed-1d1fd8d9beb5/">sierra leone</a>, and <a class="link local" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/">cote d&#39;ivore</a> were the ones explicitly allowed in 2006 to use force</li>
-<li>Hammarskjold developed the peacekeeping model following the Suez crisis</li>
+<section class="block branch" id="r2-section-1"><details open=""><summary aria-label="1. Highlights" data-title="Highlights" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Highlights</span></h2></header></summary><ul>
+<li dir="auto"><a class="link local" href="/notes/1a7f8ec9-b51f-460b-a078-fcb63dec29b7/" data-mention="1a7f8ec9-b51f-460b-a078-fcb63dec29b7" title="democratic republic of the congo (DRC)" id="ref-1a7f8ec9-b51f-460b-a078-fcb63dec29b7-1">democratic republic of the congo (DRC)</a>, <a class="link local" href="/notes/a5cace85-c257-4b0d-93ed-1d1fd8d9beb5/" data-mention="a5cace85-c257-4b0d-93ed-1d1fd8d9beb5" title="sierra leone" id="ref-a5cace85-c257-4b0d-93ed-1d1fd8d9beb5-1">sierra leone</a>, and <a class="link local" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/" data-mention="cda4df10-6a09-4a00-8666-9a6b5dfc49ec" title="cote d&#39;ivore" id="ref-cda4df10-6a09-4a00-8666-9a6b5dfc49ec-1">cote d&#39;ivore</a> were the ones explicitly allowed in 2006 to use force</li>
+<li dir="auto">Hammarskjold developed the peacekeeping model following the Suez crisis</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/">un and global governance lecture 4</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">6</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/6fd8c6d3-8604-473b-9de7-8b99ddfe807e/">Brahimi report</a></li><li><a class="link local" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/">cote d&#39;ivore</a></li><li><a class="link local" href="/notes/1a7f8ec9-b51f-460b-a078-fcb63dec29b7/">democratic republic of the congo (DRC)</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li><li><a class="link local" href="/notes/a5cace85-c257-4b0d-93ed-1d1fd8d9beb5/">sierra leone</a></li><li><a class="link local" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/">un and global governance lecture 4</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-2e747ab7-60c7-4efc-aa31-fd8ab58ddd00">
+        
+        <div class="fold-label"><a class="link local" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/" dir="auto">un and global governance lecture 4</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in un and global governance lecture 4"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/#ref-13dca783-fd1b-4c8a-9905-fe4daf8003a1-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">3</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/a0e3feac-8cbb-433a-bcbc-eff5823a2993/" dir="auto">Adamcyzk: Twenty years of protection of civilians at the UN Security Council</a> <span class="index-context" dir="auto">papers · un and global governance lecture 4</span></li>
+  
+    <li><a class="link local" href="/notes/7f21e0ff-7a07-47b2-b37c-75c2ad210fcb/" dir="auto">Gorur and Sharland: Prioritizing the Protection of Civilians in UN Peace Operations</a> <span class="index-context" dir="auto">papers · un and global governance lecture 4</span></li>
+  
+    <li><a class="link local" href="/notes/58141efd-7bba-460e-a0b6-42081576b5db/" dir="auto">IOM: If We Leave We Are Killed</a> <span class="index-context" dir="auto">papers · un and global governance lecture 4</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">6</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/6fd8c6d3-8604-473b-9de7-8b99ddfe807e/" dir="auto">Brahimi report</a></li><li><a class="link local" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/" dir="auto">cote d&#39;ivore</a></li><li><a class="link local" href="/notes/1a7f8ec9-b51f-460b-a078-fcb63dec29b7/" dir="auto">democratic republic of the congo (DRC)</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li><li><a class="link local" href="/notes/a5cace85-c257-4b0d-93ed-1d1fd8d9beb5/" dir="auto">sierra leone</a></li><li><a class="link local" href="/notes/2e747ab7-60c7-4efc-aa31-fd8ab58ddd00/" dir="auto">un and global governance lecture 4</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Highlights"><span class="taxon">1. </span>Highlights</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Highlights"><span class="taxon">1. </span><bdi>Highlights</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

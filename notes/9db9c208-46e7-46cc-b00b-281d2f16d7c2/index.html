@@ -1,103 +1,217 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Einsidel - What Works in UN Resident Coordinator-led Conflict Prevention · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Einsidel - What Works in UN Resident Coordinator-led Conflict Prevention · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Einsidel - What Works in UN Resident Coordinator-led Conflict Prevention</span> <a class="slug" href="/notes/9db9c208-46e7-46cc-b00b-281d2f16d7c2/" title="9DB9C208-46E7-46CC-B00B-281D2F16D7C2" aria-label="Permanent link to Einsidel - What Works in UN Resident Coordinator-led Conflict Prevention">[9db9c208]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a>, <a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/">un and global governance lecture 12</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="9db9c208-46e7-46cc-b00b-281d2f16d7c2">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Einsidel - What Works in UN Resident Coordinator-led Conflict Prevention</span> <a class="slug" href="/notes/9db9c208-46e7-46cc-b00b-281d2f16d7c2/" title="9DB9C208-46E7-46CC-B00B-281D2F16D7C2" aria-label="Permanent link to Einsidel - What Works in UN Resident Coordinator-led Conflict Prevention">[9db9c208]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" dir="auto">papers</a> · <a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/" data-mention="779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd" title="un and global governance lecture 12" dir="auto">un and global governance lecture 12</a></p>
 <ul>
-<li>Sebastian von Einsiedel, “What Works in UN Resident Coordinator-Led Conflict Prevention: Lessons from the Field.”</li>
-<li>
-<p>Report attempts to study the success rates of conflict prevention with Resident Coordinators (RC&#39;s)</p>
+<li dir="auto">Sebastian von Einsiedel, “What Works in UN Resident Coordinator-Led Conflict Prevention: Lessons from the Field.”</li>
+<li dir="auto">
+<p dir="auto">Report attempts to study the success rates of conflict prevention with Resident Coordinators (RC&#39;s)</p>
 <ul>
-<li>
-<p>RC&#39;s lack an explicit mandate to engage in political activities, and usually come from humanitarian backgrounds</p>
+<li dir="auto">
+<p dir="auto">RC&#39;s lack an explicit mandate to engage in political activities, and usually come from humanitarian backgrounds</p>
 <ul>
-<li>leading to them to be highly deferential to host governments</li>
+<li dir="auto">leading to them to be highly deferential to host governments</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>there exists a &#34;capacity gap&#34; in RC offices in crisis and post-crisis situations</li>
-<li>human rights culture has yet to take root among UN officiers, considered &#34;too hard&#34;</li>
-<li>Sustaining peace report highlighted the responsbilities of RCs to help build inclusive societies, but member countries did not endorse this role</li>
-<li>One area where HQ actually leads the field, field needs to catch up</li>
+<li dir="auto">there exists a &#34;capacity gap&#34; in RC offices in crisis and post-crisis situations</li>
+<li dir="auto">human rights culture has yet to take root among UN officiers, considered &#34;too hard&#34;</li>
+<li dir="auto">Sustaining peace report highlighted the responsbilities of RCs to help build inclusive societies, but member countries did not endorse this role</li>
+<li dir="auto">One area where HQ actually leads the field, field needs to catch up</li>
 </ul>
-<section class="block branch"><details open="" id="r11-section-1"><summary aria-label="1. Case Studies" data-title="Case Studies" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Case Studies</span></h2></header></summary><ul>
-<li>problems with RC&#39;s aside, RC preventative action does work, although RC action is not the determining factor</li>
-<li>
-<p>finds that RC&#39;s must have potential to seize on political opportunities when they arise</p>
+<section class="block branch" id="r11-section-1"><details open=""><summary aria-label="1. Case Studies" data-title="Case Studies" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Case Studies</span></h2></header></summary><ul>
+<li dir="auto">problems with RC&#39;s aside, RC preventative action does work, although RC action is not the determining factor</li>
+<li dir="auto">
+<p dir="auto">finds that RC&#39;s must have potential to seize on political opportunities when they arise</p>
 <ul>
-<li>
-<p>tools to seize opportunities</p>
+<li dir="auto">
+<p dir="auto">tools to seize opportunities</p>
 <ul>
-<li>build relationships of trust</li>
-<li>maintain impartiality</li>
-<li>respect the parameters of nationally-led prevention (keep a low profile)</li>
-<li>have something to offer</li>
-<li>make the most out of looming elections</li>
-<li>if political space is constrained at the national level, go local</li>
-<li>protect UN norms</li>
-<li>analyze and avoid box-ticking</li>
-<li>drive conflict sensitivty and get everyone to agree on the prevention flag</li>
-<li>leverage other UN entities (both in HQ and the field)</li>
+<li dir="auto">build relationships of trust</li>
+<li dir="auto">maintain impartiality</li>
+<li dir="auto">respect the parameters of nationally-led prevention (keep a low profile)</li>
+<li dir="auto">have something to offer</li>
+<li dir="auto">make the most out of looming elections</li>
+<li dir="auto">if political space is constrained at the national level, go local</li>
+<li dir="auto">protect UN norms</li>
+<li dir="auto">analyze and avoid box-ticking</li>
+<li dir="auto">drive conflict sensitivty and get everyone to agree on the prevention flag</li>
+<li dir="auto">leverage other UN entities (both in HQ and the field)</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r11-section-2"><summary aria-label="1.1. bolivia 2000-2009" data-title="bolivia 2000-2009" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title"><a class="link local" href="/notes/11559a43-8e9f-4692-887c-3ec48a2c0d35/">bolivia</a> 2000-2009</span></h3></header></summary><ul>
-<li>2000s, UNDP helped the government avert political crisis and continue the consitutional dialogue</li>
-<li>RC helped with data analysis and gathering</li>
+<section class="block branch" id="r11-section-2"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title"><a class="link local" href="/notes/11559a43-8e9f-4692-887c-3ec48a2c0d35/" data-mention="11559a43-8e9f-4692-887c-3ec48a2c0d35" title="bolivia" id="ref-11559a43-8e9f-4692-887c-3ec48a2c0d35-1">bolivia</a> 2000-2009</span></h3></header><details open=""><summary aria-label="1.1. bolivia 2000-2009" data-title="bolivia 2000-2009" data-number="1.1"></summary><ul>
+<li dir="auto">2000s, UNDP helped the government avert political crisis and continue the consitutional dialogue</li>
+<li dir="auto">RC helped with data analysis and gathering</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r11-section-3"><summary aria-label="1.2. colombia 2012-2016" data-title="colombia 2012-2016" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title"><a class="link local" href="/notes/1092ba8c-a5bf-45e3-81c4-2439e032debd/">colombia</a> 2012-2016</span></h3></header></summary><ul>
-<li>RC lead action helped ensure civil society and victim&#39;s particpation in the peace process</li>
-<li>RC used his previous relationship with High Comissioner for Peace</li>
-<li>RC also undertok local-level peacebuilding when the national-level space did not exist</li>
+</details></section><section class="block branch" id="r11-section-3"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title"><a class="link local" href="/notes/1092ba8c-a5bf-45e3-81c4-2439e032debd/" data-mention="1092ba8c-a5bf-45e3-81c4-2439e032debd" title="colombia" id="ref-1092ba8c-a5bf-45e3-81c4-2439e032debd-1">colombia</a> 2012-2016</span></h3></header><details open=""><summary aria-label="1.2. colombia 2012-2016" data-title="colombia 2012-2016" data-number="1.2"></summary><ul>
+<li dir="auto">RC lead action helped ensure civil society and victim&#39;s particpation in the peace process</li>
+<li dir="auto">RC used his previous relationship with High Comissioner for Peace</li>
+<li dir="auto">RC also undertok local-level peacebuilding when the national-level space did not exist</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r11-section-4"><summary aria-label="1.3. guinea 2009-2015" data-title="guinea 2009-2015" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title"><a class="link local" href="/notes/2b2abd97-6f6b-4578-94f2-71912bc0ded5/">guinea</a> 2009-2015</span></h3></header></summary><ul>
-<li>RCs worked with <a class="link local" href="/notes/b8a90894-db21-40d6-ba03-d0cf4f32fea3/">UN Regional Office for West Africa (UNOWA)</a> after coup in 2009, helped with risky push of <a class="link local" href="/notes/5c5ef2e8-8ca2-4082-a6de-933c82f35383/">security sector reform (ssr)</a></li>
-<li>RC provided support in the women&#39;s situation room</li>
+</details></section><section class="block branch" id="r11-section-4"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title"><a class="link local" href="/notes/2b2abd97-6f6b-4578-94f2-71912bc0ded5/" data-mention="2b2abd97-6f6b-4578-94f2-71912bc0ded5" title="guinea" id="ref-2b2abd97-6f6b-4578-94f2-71912bc0ded5-1">guinea</a> 2009-2015</span></h3></header><details open=""><summary aria-label="1.3. guinea 2009-2015" data-title="guinea 2009-2015" data-number="1.3"></summary><ul>
+<li dir="auto">RCs worked with <a class="link local" href="/notes/b8a90894-db21-40d6-ba03-d0cf4f32fea3/" data-mention="b8a90894-db21-40d6-ba03-d0cf4f32fea3" title="UN Regional Office for West Africa (UNOWA)" id="ref-b8a90894-db21-40d6-ba03-d0cf4f32fea3-1">UN Regional Office for West Africa (UNOWA)</a> after coup in 2009, helped with risky push of <a class="link local" href="/notes/5c5ef2e8-8ca2-4082-a6de-933c82f35383/" data-mention="5c5ef2e8-8ca2-4082-a6de-933c82f35383" title="security sector reform (ssr)" id="ref-5c5ef2e8-8ca2-4082-a6de-933c82f35383-1">security sector reform (ssr)</a></li>
+<li dir="auto">RC provided support in the women&#39;s situation room</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r11-section-5"><summary aria-label="1.4. guyana 2003-2015" data-title="guyana 2003-2015" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title"><a class="link local" href="/notes/8552d132-3a59-46f2-b0e0-abd680af1170/">guyana</a> 2003-2015</span></h3></header></summary><ul>
-<li>helped develop social dialogues in 2003, helped ensure peace during contested elections of 2015</li>
-<li>RC used <a class="link local" href="/notes/08546261-ba23-4d88-83f4-b67558ed872c/">UNICEF</a>&#39;s existing networks</li>
+</details></section><section class="block branch" id="r11-section-5"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title"><a class="link local" href="/notes/8552d132-3a59-46f2-b0e0-abd680af1170/" data-mention="8552d132-3a59-46f2-b0e0-abd680af1170" title="guyana" id="ref-8552d132-3a59-46f2-b0e0-abd680af1170-1">guyana</a> 2003-2015</span></h3></header><details open=""><summary aria-label="1.4. guyana 2003-2015" data-title="guyana 2003-2015" data-number="1.4"></summary><ul>
+<li dir="auto">helped develop social dialogues in 2003, helped ensure peace during contested elections of 2015</li>
+<li dir="auto">RC used <a class="link local" href="/notes/08546261-ba23-4d88-83f4-b67558ed872c/" data-mention="08546261-ba23-4d88-83f4-b67558ed872c" title="UNICEF" id="ref-08546261-ba23-4d88-83f4-b67558ed872c-1">UNICEF</a>&#39;s existing networks</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r11-section-6"><summary aria-label="1.5. kenya 2008-17" data-title="kenya 2008-17" data-number="1.5"><header><h3 class="tree-heading"><span class="taxon">1.5. </span><span class="section-title"><a class="link local" href="/notes/fa6f5293-2fff-4468-accf-a3c3c860aa5c/">kenya</a> 2008-17</span></h3></header></summary><ul>
-<li>supported local prevention capacities after 2007-08 elections</li>
-<li>2013 - RC personally engaged the newly-elected president directly around cooperation on prevention initatives</li>
-<li>RC fundraised in support of peace infrastructure</li>
-<li>focused on meaningful prevention as the gov narrowed the political space after 2015</li>
-<li>helped build the <a class="link local" href="/notes/a5488635-00c9-42fd-9e8b-a02c90c2b19d/">Uwiano Platform for Peace</a></li>
+</details></section><section class="block branch" id="r11-section-6"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.5. </span><span class="section-title"><a class="link local" href="/notes/fa6f5293-2fff-4468-accf-a3c3c860aa5c/" data-mention="fa6f5293-2fff-4468-accf-a3c3c860aa5c" title="kenya" id="ref-fa6f5293-2fff-4468-accf-a3c3c860aa5c-1">kenya</a> 2008-17</span></h3></header><details open=""><summary aria-label="1.5. kenya 2008-17" data-title="kenya 2008-17" data-number="1.5"></summary><ul>
+<li dir="auto">supported local prevention capacities after 2007-08 elections</li>
+<li dir="auto">2013 - RC personally engaged the newly-elected president directly around cooperation on prevention initatives</li>
+<li dir="auto">RC fundraised in support of peace infrastructure</li>
+<li dir="auto">focused on meaningful prevention as the gov narrowed the political space after 2015</li>
+<li dir="auto">helped build the <a class="link local" href="/notes/a5488635-00c9-42fd-9e8b-a02c90c2b19d/" data-mention="a5488635-00c9-42fd-9e8b-a02c90c2b19d" title="Uwiano Platform for Peace" id="ref-a5488635-00c9-42fd-9e8b-a02c90c2b19d-1">Uwiano Platform for Peace</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r11-section-7"><summary aria-label="1.6. kyrgyzstan 2010-2017" data-title="kyrgyzstan 2010-2017" data-number="1.6"><header><h3 class="tree-heading"><span class="taxon">1.6. </span><span class="section-title"><a class="link local" href="/notes/55303653-d9b5-4d81-b6cf-b9537bc39a13/">kyrgyzstan</a> 2010-2017</span></h3></header></summary><ul>
-<li>Peacebuilding projects helped after the 2010 outbreak of violence</li>
-<li>RC used his personal relationship to plant seeds for UN support</li>
+</details></section><section class="block branch" id="r11-section-7"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.6. </span><span class="section-title"><a class="link local" href="/notes/55303653-d9b5-4d81-b6cf-b9537bc39a13/" data-mention="55303653-d9b5-4d81-b6cf-b9537bc39a13" title="kyrgyzstan" id="ref-55303653-d9b5-4d81-b6cf-b9537bc39a13-1">kyrgyzstan</a> 2010-2017</span></h3></header><details open=""><summary aria-label="1.6. kyrgyzstan 2010-2017" data-title="kyrgyzstan 2010-2017" data-number="1.6"></summary><ul>
+<li dir="auto">Peacebuilding projects helped after the 2010 outbreak of violence</li>
+<li dir="auto">RC used his personal relationship to plant seeds for UN support</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r11-section-8"><summary aria-label="1.7. malawi 2011-2017" data-title="malawi 2011-2017" data-number="1.7"><header><h3 class="tree-heading"><span class="taxon">1.7. </span><span class="section-title"><a class="link local" href="/notes/78fd4fb2-cea3-4794-878c-9067b3f1333f/">malawi</a> 2011-2017</span></h3></header></summary><ul>
-<li>RC positioned himself as a backstopping mechanism for mediation and dialogue effort after 2011 crisis, using the effort led by DPA</li>
+</details></section><section class="block branch" id="r11-section-8"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.7. </span><span class="section-title"><a class="link local" href="/notes/78fd4fb2-cea3-4794-878c-9067b3f1333f/" data-mention="78fd4fb2-cea3-4794-878c-9067b3f1333f" title="malawi" id="ref-78fd4fb2-cea3-4794-878c-9067b3f1333f-1">malawi</a> 2011-2017</span></h3></header><details open=""><summary aria-label="1.7. malawi 2011-2017" data-title="malawi 2011-2017" data-number="1.7"></summary><ul>
+<li dir="auto">RC positioned himself as a backstopping mechanism for mediation and dialogue effort after 2011 crisis, using the effort led by DPA</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r11-section-9"><summary aria-label="1.8. nepal 2007-2015" data-title="nepal 2007-2015" data-number="1.8"><header><h3 class="tree-heading"><span class="taxon">1.8. </span><span class="section-title"><a class="link local" href="/notes/bbfdedec-51a6-4d99-bd64-f690d1ee8f67/">nepal</a> 2007-2015</span></h3></header></summary><ul>
-<li>compensated for the departure of <a class="link local" href="/notes/a5272b61-0bb5-4fc1-97da-45796966cc5d/">UN Mission in Nepal (UNMIN)</a> in 2011</li>
-<li>RC addressed issues towards exclusion and marginalization</li>
-<li>built relationship with understanding political dynamics in rural areas</li>
-<li>RC made the most out of UNDAFs transition process in 2011 and 2013-2017</li>
-<li>DPA was called for backup</li>
+</details></section><section class="block branch" id="r11-section-9"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.8. </span><span class="section-title"><a class="link local" href="/notes/bbfdedec-51a6-4d99-bd64-f690d1ee8f67/" data-mention="bbfdedec-51a6-4d99-bd64-f690d1ee8f67" title="nepal" id="ref-bbfdedec-51a6-4d99-bd64-f690d1ee8f67-1">nepal</a> 2007-2015</span></h3></header><details open=""><summary aria-label="1.8. nepal 2007-2015" data-title="nepal 2007-2015" data-number="1.8"></summary><ul>
+<li dir="auto">compensated for the departure of <a class="link local" href="/notes/a5272b61-0bb5-4fc1-97da-45796966cc5d/" data-mention="a5272b61-0bb5-4fc1-97da-45796966cc5d" title="UN Mission in Nepal (UNMIN)" id="ref-a5272b61-0bb5-4fc1-97da-45796966cc5d-1">UN Mission in Nepal (UNMIN)</a> in 2011</li>
+<li dir="auto">RC addressed issues towards exclusion and marginalization</li>
+<li dir="auto">built relationship with understanding political dynamics in rural areas</li>
+<li dir="auto">RC made the most out of UNDAFs transition process in 2011 and 2013-2017</li>
+<li dir="auto">DPA was called for backup</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r11-section-10"><summary aria-label="1.9. tunisia 2011-2017" data-title="tunisia 2011-2017" data-number="1.9"><header><h3 class="tree-heading"><span class="taxon">1.9. </span><span class="section-title"><a class="link local" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/">tunisia</a> 2011-2017</span></h3></header></summary><ul>
-<li>discrete but important role in the early years of democratic transitions</li>
-<li>RC provided technical expertise</li>
-<li>engagements of the RC during the <a class="link local" href="/notes/6b7c7b43-5f44-48f1-942e-c86568cc959d/">zine el abidine ben ali</a> regime provided useful building blocks</li>
-<li>RC provided human rights focused assistence during the constitutional drafting process</li>
+</details></section><section class="block branch" id="r11-section-10"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.9. </span><span class="section-title"><a class="link local" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/" data-mention="b7920589-79cc-4353-a685-8c5dae0aeab4" title="tunisia" id="ref-b7920589-79cc-4353-a685-8c5dae0aeab4-1">tunisia</a> 2011-2017</span></h3></header><details open=""><summary aria-label="1.9. tunisia 2011-2017" data-title="tunisia 2011-2017" data-number="1.9"></summary><ul>
+<li dir="auto">discrete but important role in the early years of democratic transitions</li>
+<li dir="auto">RC provided technical expertise</li>
+<li dir="auto">engagements of the RC during the <a class="link local" href="/notes/6b7c7b43-5f44-48f1-942e-c86568cc959d/" data-mention="6b7c7b43-5f44-48f1-942e-c86568cc959d" title="zine el abidine ben ali" id="ref-6b7c7b43-5f44-48f1-942e-c86568cc959d-1">zine el abidine ben ali</a> regime provided useful building blocks</li>
+<li dir="auto">RC provided human rights focused assistence during the constitutional drafting process</li>
 </ul>
 </details></section></details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">17</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/11559a43-8e9f-4692-887c-3ec48a2c0d35/">bolivia</a></li><li><a class="link local" href="/notes/1092ba8c-a5bf-45e3-81c4-2439e032debd/">colombia</a></li><li><a class="link local" href="/notes/2b2abd97-6f6b-4578-94f2-71912bc0ded5/">guinea</a></li><li><a class="link local" href="/notes/8552d132-3a59-46f2-b0e0-abd680af1170/">guyana</a></li><li><a class="link local" href="/notes/fa6f5293-2fff-4468-accf-a3c3c860aa5c/">kenya</a></li><li><a class="link local" href="/notes/55303653-d9b5-4d81-b6cf-b9537bc39a13/">kyrgyzstan</a></li><li><a class="link local" href="/notes/78fd4fb2-cea3-4794-878c-9067b3f1333f/">malawi</a></li><li><a class="link local" href="/notes/bbfdedec-51a6-4d99-bd64-f690d1ee8f67/">nepal</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li><li><a class="link local" href="/notes/5c5ef2e8-8ca2-4082-a6de-933c82f35383/">security sector reform (ssr)</a></li><li><a class="link local" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/">tunisia</a></li><li><a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/">un and global governance lecture 12</a></li><li><a class="link local" href="/notes/a5272b61-0bb5-4fc1-97da-45796966cc5d/">UN Mission in Nepal (UNMIN)</a></li><li><a class="link local" href="/notes/b8a90894-db21-40d6-ba03-d0cf4f32fea3/">UN Regional Office for West Africa (UNOWA)</a></li><li><a class="link local" href="/notes/08546261-ba23-4d88-83f4-b67558ed872c/">UNICEF</a></li><li><a class="link local" href="/notes/a5488635-00c9-42fd-9e8b-a02c90c2b19d/">Uwiano Platform for Peace</a></li><li><a class="link local" href="/notes/6b7c7b43-5f44-48f1-942e-c86568cc959d/">zine el abidine ben ali</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">17</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/11559a43-8e9f-4692-887c-3ec48a2c0d35/" dir="auto">bolivia</a></li><li><a class="link local" href="/notes/1092ba8c-a5bf-45e3-81c4-2439e032debd/" dir="auto">colombia</a></li><li><a class="link local" href="/notes/2b2abd97-6f6b-4578-94f2-71912bc0ded5/" dir="auto">guinea</a></li><li><a class="link local" href="/notes/8552d132-3a59-46f2-b0e0-abd680af1170/" dir="auto">guyana</a></li><li><a class="link local" href="/notes/fa6f5293-2fff-4468-accf-a3c3c860aa5c/" dir="auto">kenya</a></li><li><a class="link local" href="/notes/55303653-d9b5-4d81-b6cf-b9537bc39a13/" dir="auto">kyrgyzstan</a></li><li><a class="link local" href="/notes/78fd4fb2-cea3-4794-878c-9067b3f1333f/" dir="auto">malawi</a></li><li><a class="link local" href="/notes/bbfdedec-51a6-4d99-bd64-f690d1ee8f67/" dir="auto">nepal</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li><li><a class="link local" href="/notes/5c5ef2e8-8ca2-4082-a6de-933c82f35383/" dir="auto">security sector reform (ssr)</a></li><li><a class="link local" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/" dir="auto">tunisia</a></li><li><a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/" dir="auto">un and global governance lecture 12</a></li><li><a class="link local" href="/notes/a5272b61-0bb5-4fc1-97da-45796966cc5d/" dir="auto">UN Mission in Nepal (UNMIN)</a></li><li><a class="link local" href="/notes/b8a90894-db21-40d6-ba03-d0cf4f32fea3/" dir="auto">UN Regional Office for West Africa (UNOWA)</a></li><li><a class="link local" href="/notes/08546261-ba23-4d88-83f4-b67558ed872c/" dir="auto">UNICEF</a></li><li><a class="link local" href="/notes/a5488635-00c9-42fd-9e8b-a02c90c2b19d/" dir="auto">Uwiano Platform for Peace</a></li><li><a class="link local" href="/notes/6b7c7b43-5f44-48f1-942e-c86568cc959d/" dir="auto">zine el abidine ben ali</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r11-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-1" title="Case Studies"><span class="taxon">1. </span>Case Studies</a></li><li class="toc-depth-1" data-target="r11-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-2" title="bolivia 2000-2009"><span class="taxon">1.1. </span>bolivia 2000-2009</a></li><li class="toc-depth-1" data-target="r11-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-3" title="colombia 2012-2016"><span class="taxon">1.2. </span>colombia 2012-2016</a></li><li class="toc-depth-1" data-target="r11-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-4" title="guinea 2009-2015"><span class="taxon">1.3. </span>guinea 2009-2015</a></li><li class="toc-depth-1" data-target="r11-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-5" title="guyana 2003-2015"><span class="taxon">1.4. </span>guyana 2003-2015</a></li><li class="toc-depth-1" data-target="r11-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-6" title="kenya 2008-17"><span class="taxon">1.5. </span>kenya 2008-17</a></li><li class="toc-depth-1" data-target="r11-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-7" title="kyrgyzstan 2010-2017"><span class="taxon">1.6. </span>kyrgyzstan 2010-2017</a></li><li class="toc-depth-1" data-target="r11-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-8" title="malawi 2011-2017"><span class="taxon">1.7. </span>malawi 2011-2017</a></li><li class="toc-depth-1" data-target="r11-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-9" title="nepal 2007-2015"><span class="taxon">1.8. </span>nepal 2007-2015</a></li><li class="toc-depth-1" data-target="r11-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-10" title="tunisia 2011-2017"><span class="taxon">1.9. </span>tunisia 2011-2017</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r11-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-1" title="Case Studies"><span class="taxon">1. </span><bdi>Case Studies</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-2" title="bolivia 2000-2009"><span class="taxon">1.1. </span><bdi>bolivia 2000-2009</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-3" title="colombia 2012-2016"><span class="taxon">1.2. </span><bdi>colombia 2012-2016</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-4" title="guinea 2009-2015"><span class="taxon">1.3. </span><bdi>guinea 2009-2015</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-5" title="guyana 2003-2015"><span class="taxon">1.4. </span><bdi>guyana 2003-2015</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-6" title="kenya 2008-17"><span class="taxon">1.5. </span><bdi>kenya 2008-17</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-7" title="kyrgyzstan 2010-2017"><span class="taxon">1.6. </span><bdi>kyrgyzstan 2010-2017</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-8" title="malawi 2011-2017"><span class="taxon">1.7. </span><bdi>malawi 2011-2017</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-9" title="nepal 2007-2015"><span class="taxon">1.8. </span><bdi>nepal 2007-2015</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r11-section-10" title="tunisia 2011-2017"><span class="taxon">1.9. </span><bdi>tunisia 2011-2017</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

@@ -1,73 +1,132 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Janert - Feedback Control for Computer Systems · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Janert - Feedback Control for Computer Systems · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Janert - Feedback Control for Computer Systems</span> <a class="slug" href="/notes/640b0277-2ce8-4a2d-bf11-d03fcfd1e62a/" title="640B0277-2CE8-4A2D-BF11-D03FCFD1E62A" aria-label="Permanent link to Janert - Feedback Control for Computer Systems">[640b0277]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a>, <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a>, <a class="link local" href="/notes/18b93019-0f53-439d-a366-10d353be5a68/">control theory</a></p>
-<section class="block branch"><details open="" id="r5-section-1"><summary aria-label="1. Chapter 1 - Why Feedback" data-title="Chapter 1 - Why Feedback" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Chapter 1 - Why Feedback</span></h2></header></summary><ul>
-<li>
-<p>Sets up the book, motivates with reasons to establish control for queues</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="640b0277-2ce8-4a2d-bf11-d03fcfd1e62a">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Janert - Feedback Control for Computer Systems</span> <a class="slug" href="/notes/640b0277-2ce8-4a2d-bf11-d03fcfd1e62a/" title="640B0277-2CE8-4A2D-BF11-D03FCFD1E62A" aria-label="Permanent link to Janert - Feedback Control for Computer Systems">[640b0277]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" id="ref-b296a87c-d41f-4992-9f1e-abf6896b69db-1">books</a>, <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" id="ref-0c832bad-e9a5-4b04-8a2a-851647119a10-1">computers</a>, <a class="link local" href="/notes/18b93019-0f53-439d-a366-10d353be5a68/" data-mention="18b93019-0f53-439d-a366-10d353be5a68" title="control theory" id="ref-18b93019-0f53-439d-a366-10d353be5a68-1">control theory</a></p>
+<section class="block branch" id="r5-section-1"><details open=""><summary aria-label="1. Chapter 1 - Why Feedback" data-title="Chapter 1 - Why Feedback" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Chapter 1 - Why Feedback</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Sets up the book, motivates with reasons to establish control for queues</p>
 <ul>
-<li>interesting counterpart to <a class="link local" href="/notes/0a4c06b1-7e6f-46f1-93c0-8e3768f9bef2/">queueing theory</a>, where we&#39;d traditionally model stuff as a feedforward system</li>
+<li dir="auto">interesting counterpart to <a class="link local" href="/notes/0a4c06b1-7e6f-46f1-93c0-8e3768f9bef2/" data-mention="0a4c06b1-7e6f-46f1-93c0-8e3768f9bef2" title="queueing theory" id="ref-0a4c06b1-7e6f-46f1-93c0-8e3768f9bef2-1">queueing theory</a>, where we&#39;d traditionally model stuff as a feedforward system</li>
 </ul>
 </li>
-<li>Funny this book was written before Kubernetes, which was most people&#39;s introduction into a feedback system</li>
+<li dir="auto">Funny this book was written before Kubernetes, which was most people&#39;s introduction into a feedback system</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-2"><summary aria-label="2. Chapter 2 - Feedback Systems" data-title="Chapter 2 - Feedback Systems" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Chapter 2 - Feedback Systems</span></h2></header></summary><ul>
-<li>Notes that you need to track amount of corrective action taken</li>
-<li>Applying large control actions but need to avoid oscillatory behavior and kicking the system out of a stable state</li>
-<li>
-<p>states that the big 3 are: stability, performance, accuracy</p>
+</details></section><section class="block branch" id="r5-section-2"><details open=""><summary aria-label="2. Chapter 2 - Feedback Systems" data-title="Chapter 2 - Feedback Systems" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Chapter 2 - Feedback Systems</span></h2></header></summary><ul>
+<li dir="auto">Notes that you need to track amount of corrective action taken</li>
+<li dir="auto">Applying large control actions but need to avoid oscillatory behavior and kicking the system out of a stable state</li>
+<li dir="auto">
+<p dir="auto">states that the big 3 are: stability, performance, accuracy</p>
 <ul>
-<li>a lot is buried in accuracy though, since there&#39;s a tension between waiting the right amount of time for accurate data and being too slow to take corrective action (<a class="link local" href="/notes/14084886-432c-44bb-94a9-931838124767/">Spanner</a> query retries, for example, sets a max wait time by waiting on epsilson)</li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r5-section-3"><summary aria-label="3. Chapter 3 - System Dynamics" data-title="Chapter 3 - System Dynamics" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Chapter 3 - System Dynamics</span></h2></header></summary><ul>
-<li>Contrasts <strong>lag</strong> with <strong>delay</strong></li>
-<li>
-<p>Also mentions that computer systems can arbitrary change internal state, which is true but with a caveat</p>
-<ul>
-<li>
-<p>Distributed systems tend to flow from known state to a known state, as multiple nodes typically need to coordinate to move states. A malfunctioning node just gets kicked out of the Paxos quorum, but the real disaster is SDC where multiple nodes agree on an <strong>invalid</strong> state.</p>
-<ul>
-<li>Invariant checks are necessary for this, which also reduce the &#34;arbitraryness&#34; of computer programs</li>
+<li dir="auto">a lot is buried in accuracy though, since there&#39;s a tension between waiting the right amount of time for accurate data and being too slow to take corrective action (<a class="link local" href="/notes/14084886-432c-44bb-94a9-931838124767/" data-mention="14084886-432c-44bb-94a9-931838124767" title="Spanner" id="ref-14084886-432c-44bb-94a9-931838124767-1">Spanner</a> query retries, for example, sets a max wait time by waiting on epsilson)</li>
 </ul>
 </li>
 </ul>
-</li>
-<li>Forced response - pot heating up as the stove is turned on</li>
-<li>Free response - the system returning to a natural state</li>
-<li>
-<p>Importance of lags and delays</p>
+</details></section><section class="block branch" id="r5-section-3"><details open=""><summary aria-label="3. Chapter 3 - System Dynamics" data-title="Chapter 3 - System Dynamics" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Chapter 3 - System Dynamics</span></h2></header></summary><ul>
+<li dir="auto">Contrasts <strong>lag</strong> with <strong>delay</strong></li>
+<li dir="auto">
+<p dir="auto">Also mentions that computer systems can arbitrary change internal state, which is true but with a caveat</p>
 <ul>
-<li>a lag is defined as a rounded, partial response</li>
-<li>a delay is a response with a <strong>wait time</strong></li>
-</ul>
-</li>
-<li>He&#39;s mostly establishing the basis for <a class="link local" href="/notes/e02f065b-9b0a-4882-a6df-7af9476c5557/">hystersis loop</a></li>
-<li>This chapter largely attempts to model what initiates and what knocks systems out of hystersis</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r5-section-4"><summary aria-label="4. Chapter 4 - Controllers" data-title="Chapter 4 - Controllers" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Chapter 4 - Controllers</span></h2></header></summary><ul>
-<li>Finally getting to PID controllers</li>
-<li>
-<p>Makes the important point that open loops need to be much more complex than closed loops, as feedback is not immediate.</p>
+<li dir="auto">
+<p dir="auto">Distributed systems tend to flow from known state to a known state, as multiple nodes typically need to coordinate to move states. A malfunctioning node just gets kicked out of the Paxos quorum, but the real disaster is SDC where multiple nodes agree on an <strong>invalid</strong> state.</p>
 <ul>
-<li>Components in open loop systems, by default, tend to be more <strong>stateful</strong>, as they need to maintain internal memory</li>
-<li>Components in closed loop systems can afford to be stateless, as modified state is eventually flowed back somehow</li>
+<li dir="auto">Invariant checks are necessary for this, which also reduce the &#34;arbitraryness&#34; of computer programs</li>
 </ul>
 </li>
-<li>Porportional - we need to adjust our response in line with how far we&#39;ve drifted, scalar</li>
-<li>Integral - response must be adjusted to culumative error, which eliminates for steady state error</li>
-<li>Derivative - improves overshoot, which responds to the rate of change in the error</li>
+</ul>
+</li>
+<li dir="auto">Forced response - pot heating up as the stove is turned on</li>
+<li dir="auto">Free response - the system returning to a natural state</li>
+<li dir="auto">
+<p dir="auto">Importance of lags and delays</p>
+<ul>
+<li dir="auto">a lag is defined as a rounded, partial response</li>
+<li dir="auto">a delay is a response with a <strong>wait time</strong></li>
+</ul>
+</li>
+<li dir="auto">He&#39;s mostly establishing the basis for <a class="link local" href="/notes/e02f065b-9b0a-4882-a6df-7af9476c5557/" data-mention="e02f065b-9b0a-4882-a6df-7af9476c5557" title="hystersis loop" id="ref-e02f065b-9b0a-4882-a6df-7af9476c5557-1">hystersis loop</a></li>
+<li dir="auto">This chapter largely attempts to model what initiates and what knocks systems out of hystersis</li>
+</ul>
+</details></section><section class="block branch" id="r5-section-4"><details open=""><summary aria-label="4. Chapter 4 - Controllers" data-title="Chapter 4 - Controllers" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Chapter 4 - Controllers</span></h2></header></summary><ul>
+<li dir="auto">Finally getting to PID controllers</li>
+<li dir="auto">
+<p dir="auto">Makes the important point that open loops need to be much more complex than closed loops, as feedback is not immediate.</p>
+<ul>
+<li dir="auto">Components in open loop systems, by default, tend to be more <strong>stateful</strong>, as they need to maintain internal memory</li>
+<li dir="auto">Components in closed loop systems can afford to be stateless, as modified state is eventually flowed back somehow</li>
+</ul>
+</li>
+<li dir="auto">Porportional - we need to adjust our response in line with how far we&#39;ve drifted, scalar</li>
+<li dir="auto">Integral - response must be adjusted to culumative error, which eliminates for steady state error</li>
+<li dir="auto">Derivative - improves overshoot, which responds to the rate of change in the error</li>
 </ul>
 <div class="src src-python">
 <div class="highlight">
@@ -155,10 +214,54 @@
 </pre>
 </div>
 </div>
-<p><img loading="lazy" decoding="async" src="/assets/538227329f7a85aaf0d4f8f6a5f93e34.png" alt="2025-03-12_21-31-34_screenshot.png" width="1250" height="1632"/></p>
-<p><img loading="lazy" decoding="async" src="/assets/8892b31e608062882544fb49a17a04aa.png" alt="2025-03-12_21-31-42_screenshot.png" width="1240" height="1572"/></p>
-<p><img loading="lazy" decoding="async" src="/assets/b3abd7d767dbb23723177f278b6ac85d.png" alt="2025-03-12_21-31-45_screenshot.png" width="1212" height="854"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/538227329f7a85aaf0d4f8f6a5f93e34.png" alt="2025-03-12_21-31-34_screenshot.png" width="1250" height="1632"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/8892b31e608062882544fb49a17a04aa.png" alt="2025-03-12_21-31-42_screenshot.png" width="1240" height="1572"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/b3abd7d767dbb23723177f278b6ac85d.png" alt="2025-03-12_21-31-45_screenshot.png" width="1212" height="854"/></p>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">6</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></li><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/18b93019-0f53-439d-a366-10d353be5a68/">control theory</a></li><li><a class="link local" href="/notes/e02f065b-9b0a-4882-a6df-7af9476c5557/">hystersis loop</a></li><li><a class="link local" href="/notes/0a4c06b1-7e6f-46f1-93c0-8e3768f9bef2/">queueing theory</a></li><li><a class="link local" href="/notes/14084886-432c-44bb-94a9-931838124767/">Spanner</a> <span class="index-context">in Databases</span></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">6</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" dir="auto">books</a></li><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/18b93019-0f53-439d-a366-10d353be5a68/" dir="auto">control theory</a></li><li><a class="link local" href="/notes/e02f065b-9b0a-4882-a6df-7af9476c5557/" dir="auto">hystersis loop</a></li><li><a class="link local" href="/notes/0a4c06b1-7e6f-46f1-93c0-8e3768f9bef2/" dir="auto">queueing theory</a></li><li><a class="link local" href="/notes/14084886-432c-44bb-94a9-931838124767/" dir="auto">Spanner</a> <span class="index-context">in <bdi>Databases</bdi></span></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Chapter 1 - Why Feedback"><span class="taxon">1. </span>Chapter 1 - Why Feedback</a></li><li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Chapter 2 - Feedback Systems"><span class="taxon">2. </span>Chapter 2 - Feedback Systems</a></li><li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Chapter 3 - System Dynamics"><span class="taxon">3. </span>Chapter 3 - System Dynamics</a></li><li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Chapter 4 - Controllers"><span class="taxon">4. </span>Chapter 4 - Controllers</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Chapter 1 - Why Feedback"><span class="taxon">1. </span><bdi>Chapter 1 - Why Feedback</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Chapter 2 - Feedback Systems"><span class="taxon">2. </span><bdi>Chapter 2 - Feedback Systems</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Chapter 3 - System Dynamics"><span class="taxon">3. </span><bdi>Chapter 3 - System Dynamics</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Chapter 4 - Controllers"><span class="taxon">4. </span><bdi>Chapter 4 - Controllers</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

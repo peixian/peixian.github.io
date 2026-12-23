@@ -1,28 +1,152 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Zaatari: History and Photographic Memory · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Zaatari: History and Photographic Memory · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Zaatari: History and Photographic Memory</span> <a class="slug" href="/notes/d850e39b-b4be-481a-b164-e4074178c0cd/" title="D850E39B-B4BE-481A-B164-E4074178C0CD" aria-label="Permanent link to Zaatari: History and Photographic Memory">[d850e39b]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/">Problems and Methods - Archival Turn</a>, <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="d850e39b-b4be-481a-b164-e4074178c0cd">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Zaatari: History and Photographic Memory</span> <a class="slug" href="/notes/d850e39b-b4be-481a-b164-e4074178c0cd/" title="D850E39B-B4BE-481A-B164-E4074178C0CD" aria-label="Permanent link to Zaatari: History and Photographic Memory">[d850e39b]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/" data-mention="f6debd6f-7b47-4a1b-9c73-4e32b62e31ea" title="Problems and Methods - Archival Turn" dir="auto">Problems and Methods - Archival Turn</a> · <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" dir="auto">papers</a></p>
 <ul>
-<li>Akram Zaatari reflects on the <a class="link local" href="/notes/7e995468-5ed3-45fe-8a35-a61d8e6f7427/">Arab Image Foundation</a></li>
-<li>Argues that the foundation was largely a collection and museum at first, and has turned into an archive</li>
-<li>Early parts of the foundation were highly curated</li>
-<li>For space reasons, it breaks apart the collections for it&#39;s own archival organization</li>
-<li>&#34;Archeologists know very well that ultimate way to conserve archeology is to keep it buried underneath the Earth&#34;
-<a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li>
-<li>&#34;Ephemeral acts can be radical acts of conservation&#34; - 177</li>
-<li>&#34;Many collectors develop an irresitible desire to own more and more of the same thing&#34; - pg 178</li>
+<li dir="auto">Akram Zaatari reflects on the <a class="link local" href="/notes/7e995468-5ed3-45fe-8a35-a61d8e6f7427/" data-mention="7e995468-5ed3-45fe-8a35-a61d8e6f7427" title="Arab Image Foundation" id="ref-7e995468-5ed3-45fe-8a35-a61d8e6f7427-1">Arab Image Foundation</a></li>
+<li dir="auto">Argues that the foundation was largely a collection and museum at first, and has turned into an archive</li>
+<li dir="auto">Early parts of the foundation were highly curated</li>
+<li dir="auto">For space reasons, it breaks apart the collections for it&#39;s own archival organization</li>
+<li dir="auto">&#34;Archeologists know very well that ultimate way to conserve archeology is to keep it buried underneath the Earth&#34;
+<a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" data-mention="b1e26b6e-6a74-4e81-8a49-b18ef81bfdae" title="DiCapua - Gatekeepers of the Arab Past" id="ref-b1e26b6e-6a74-4e81-8a49-b18ef81bfdae-1">DiCapua - Gatekeepers of the Arab Past</a></li>
+<li dir="auto">&#34;Ephemeral acts can be radical acts of conservation&#34; - 177</li>
+<li dir="auto">&#34;Many collectors develop an irresitible desire to own more and more of the same thing&#34; - pg 178</li>
 </ul>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/393ab2ae-511f-4fed-a260-4f46b985b26e/">Azoulay: Archive</a></li><li><a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/">Problems and Methods - Archival Turn</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/7e995468-5ed3-45fe-8a35-a61d8e6f7427/">Arab Image Foundation</a></li><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li><li><a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/">Problems and Methods - Archival Turn</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-393ab2ae-511f-4fed-a260-4f46b985b26e">
+        
+        <div class="fold-label"><a class="link local" href="/notes/393ab2ae-511f-4fed-a260-4f46b985b26e/" dir="auto">Azoulay: Archive</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Azoulay: Archive"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/393ab2ae-511f-4fed-a260-4f46b985b26e/#ref-d850e39b-b4be-481a-b164-e4074178c0cd-1">
+              <span class="excerpt" dir="auto">Similar to <mark>Zaatari: History and Photographic Memory</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-f6debd6f-7b47-4a1b-9c73-4e32b62e31ea">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/" dir="auto">Problems and Methods - Archival Turn</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Problems and Methods - Archival Turn"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/#ref-d850e39b-b4be-481a-b164-e4074178c0cd-1">
+              
+              <span class="locator">§ 1  Papers <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">2</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/393ab2ae-511f-4fed-a260-4f46b985b26e/" dir="auto">Azoulay: Archive</a> <span class="index-context" dir="auto">Problems and Methods - Archival Turn · papers</span></li>
+  
+    <li><a class="link local" href="/notes/b617d525-7d0f-4362-a1f5-b3bb78b3c8c5/" dir="auto">Stoler: Colonial Archives and the Arts of Governance</a> <span class="index-context" dir="auto">Problems and Methods - Archival Turn · papers</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/7e995468-5ed3-45fe-8a35-a61d8e6f7427/" dir="auto">Arab Image Foundation</a></li><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" dir="auto">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li><li><a class="link local" href="/notes/f6debd6f-7b47-4a1b-9c73-4e32b62e31ea/" dir="auto">Problems and Methods - Archival Turn</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

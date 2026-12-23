@@ -1,130 +1,232 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Homogenous Time: Ibn Khaldun and Transaction Logs · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Homogenous Time: Ibn Khaldun and Transaction Logs · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Homogenous Time: Ibn Khaldun and Transaction Logs</span> <a class="slug" href="/notes/a7874df7-3ad9-434d-8cf8-06f047ae52d2/" title="A7874DF7-3AD9-434D-8CF8-06F047AE52D2" aria-label="Permanent link to Homogenous Time: Ibn Khaldun and Transaction Logs">[a7874df7]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a>, <a class="link local" href="/notes/44a22d1b-8486-4a01-9b5c-d275a848cc97/">ibn khaldun</a>, <a class="link local" href="/notes/d7a476e6-3506-4335-a5ec-12838c0f4b39/">Pursely - Familiar Futures</a>, <a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a>, <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a>, <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">distributed systems</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="a7874df7-3ad9-434d-8cf8-06f047ae52d2">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Homogenous Time: Ibn Khaldun and Transaction Logs</span> <a class="slug" href="/notes/a7874df7-3ad9-434d-8cf8-06f047ae52d2/" title="A7874DF7-3AD9-434D-8CF8-06F047AE52D2" aria-label="Permanent link to Homogenous Time: Ibn Khaldun and Transaction Logs">[a7874df7]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" data-mention="bf94e285-63e1-47ac-b228-2359842f79c7" title="drafts" dir="auto">drafts</a> · <a class="link local" href="/notes/44a22d1b-8486-4a01-9b5c-d275a848cc97/" data-mention="44a22d1b-8486-4a01-9b5c-d275a848cc97" title="ibn khaldun" dir="auto">ibn khaldun</a> · <a class="link local" href="/notes/d7a476e6-3506-4335-a5ec-12838c0f4b39/" data-mention="d7a476e6-3506-4335-a5ec-12838c0f4b39" title="Pursely - Familiar Futures" dir="auto">Pursely - Familiar Futures</a> · <a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" data-mention="b1e26b6e-6a74-4e81-8a49-b18ef81bfdae" title="DiCapua - Gatekeepers of the Arab Past" dir="auto">DiCapua - Gatekeepers of the Arab Past</a> · <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" data-mention="5e6d1746-a542-4380-961e-1d323a5f1601" title="Cassandra" dir="auto">Cassandra</a> · <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" data-mention="60e89de2-2826-4c7f-9df6-69a0c00f11a2" title="distributed systems" dir="auto">distributed systems</a></p>
+<p dir="auto">
 What is homogenous time? If you take Sara Pursely&#39;s book <em>Familiar Futures</em>, homogenous time lies at the core of modern society today <span class="citation" title="Bibliography is not loaded">[pg. 10]</span>. She describes how by the standardization of homogenous time, capitalism, which is predicated upon &#34;uniform duration and endless repetition&#34;, has evolved. While her frame of analysis is the history of Iraq, I think it&#39;s a bit more interesting if we push past a pure historical or even anthropological frame.</p>
-<section class="block branch"><details open="" id="r5-section-1"><summary aria-label="1. &#34;Human&#34; Time" data-title="&#34;Human&#34; Time" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">&#34;Human&#34; Time</span></h2></header></summary><p>Ibn Khaldun theorized a specific, human-touched notion of time, where civilizations rise in their youth, reach their zenith in their middle ages, then decays as another civilization overtakes it. Pursely describes this as &#34;biological time&#34; <span class="citation" title="Bibliography is not loaded">[pg. 21]</span>, but Yoav DiCapua described a different take. During 1894-95, following the &#39;Urabi revolt, Mahmud Fahmi wrote a book called Al-Bahr al-zākhir fī tārīkh al-`ālam wa akhbār al-awā´il wa-l-awākhir (The Bottomless Sea on the Events of World History). With a flourish that only 19th century ameture writers could, it claimed to record every piece of human history, from the beginning of time to its writing. While it certainly fell short of this lofty goal, it did proudly declare itself to follow Ibn Khaldun&#39;s conception of time, claiming no historical progress, only historical causation <span class="citation" title="Bibliography is not loaded">[pg. 44]</span>.</p>
-<p>
+<section class="block branch" id="r5-section-1"><details open=""><summary aria-label="1. &#34;Human&#34; Time" data-title="&#34;Human&#34; Time" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">&#34;Human&#34; Time</span></h2></header></summary><p dir="auto">Ibn Khaldun theorized a specific, human-touched notion of time, where civilizations rise in their youth, reach their zenith in their middle ages, then decays as another civilization overtakes it. Pursely describes this as &#34;biological time&#34; <span class="citation" title="Bibliography is not loaded">[pg. 21]</span>, but Yoav DiCapua described a different take. During 1894-95, following the &#39;Urabi revolt, Mahmud Fahmi wrote a book called Al-Bahr al-zākhir fī tārīkh al-`ālam wa akhbār al-awā´il wa-l-awākhir (The Bottomless Sea on the Events of World History). With a flourish that only 19th century ameture writers could, it claimed to record every piece of human history, from the beginning of time to its writing. While it certainly fell short of this lofty goal, it did proudly declare itself to follow Ibn Khaldun&#39;s conception of time, claiming no historical progress, only historical causation <span class="citation" title="Bibliography is not loaded">[pg. 44]</span>.</p>
+<p dir="auto">
 Benard Anderson introduces to us the idea that a national is constructed by a shared conceptualization of homogenous time. In <em>Imagined Communities</em>, his seminal work on nationalism, he claims that the proliferation of newspapers allows citizens of a singular nation to <strong>imagine</strong> themselves as part of a greater whole, despite never being able to meet with the majority of their fellow citizens. All newspaper readers (or what he calls <em>print capitalism</em>) perceive at the same time, a day is what was written about in a newspaper. A event that happened on a newspaper dated October 24th occurs for October 24th for all readers who follow the Gregorian calendar<sup class="footnote-reference"><a id="r5-footnote-reference-1" href="#r5-footnote-1">1</a></sup>.</p>
-<p>
+<p dir="auto">
 Ahmet Hamdi Tanpınar wrote a satire called the &#34;The Time Regulation Institute&#34;, in which the Turkish government attempts to regulate time by setting up a special ministry. Riffing off of Ataturk&#39;s reforms to use the Gregorian calendar in 1926, the book itself is written in a jumbled time.</p>
-<p>
+<p dir="auto">
 What Khaldun, Fahmi, and Tanpınar all have in common is this fundamental understanding that time is, and could, be demarcated differently. Given that we&#39;re all experiencing time passing at different rates locked in our homes, all of these analyses attempt to wrestle with some conception of history and casualty, from the perception of a human.</p>
-</details></section><section class="block branch"><details open="" id="r5-section-2"><summary aria-label="2. &#34;Computer&#34; Time" data-title="&#34;Computer&#34; Time" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">&#34;Computer&#34; Time</span></h2></header></summary><p>How long is <code>sleep(16)</code><sup class="footnote-reference"><a id="r5-footnote-reference-2" href="#r5-footnote-2">2</a></sup>, really? Most of the time you could say it&#39;s 16 seconds, but most programmers know that&#39;s a dirty lie. You have POSIX <code>sleep()</code>, <code>usleep()</code>, <code>nanosleep</code>, and all sorts of other stuff that could be happening underneath. Now most modern CPU&#39;s<sup class="footnote-reference"><a id="r5-footnote-reference-3" href="#r5-footnote-3">3</a></sup> have a &#34;clock interrupt&#34;, where the CPU is halted in order to process tasks that were scheduled, or tasks that need to be done periodically<sup class="footnote-reference"><a id="r5-footnote-reference-4" href="#r5-footnote-4">4</a></sup>. Which means that your <code>sleep</code> call is only as granular as the rate of the clock interrupt, if clock interrupts only fire every 32 seconds, ~sleep~ing for 16 does nothing, the OS only checks the tasks you&#39;ve scheduled every 32 seconds.</p>
-<p>
+</details></section><section class="block branch" id="r5-section-2"><details open=""><summary aria-label="2. &#34;Computer&#34; Time" data-title="&#34;Computer&#34; Time" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">&#34;Computer&#34; Time</span></h2></header></summary><p dir="auto">How long is <code>sleep(16)</code><sup class="footnote-reference"><a id="r5-footnote-reference-2" href="#r5-footnote-2">2</a></sup>, really? Most of the time you could say it&#39;s 16 seconds, but most programmers know that&#39;s a dirty lie. You have POSIX <code>sleep()</code>, <code>usleep()</code>, <code>nanosleep</code>, and all sorts of other stuff that could be happening underneath. Now most modern CPU&#39;s<sup class="footnote-reference"><a id="r5-footnote-reference-3" href="#r5-footnote-3">3</a></sup> have a &#34;clock interrupt&#34;, where the CPU is halted in order to process tasks that were scheduled, or tasks that need to be done periodically<sup class="footnote-reference"><a id="r5-footnote-reference-4" href="#r5-footnote-4">4</a></sup>. Which means that your <code>sleep</code> call is only as granular as the rate of the clock interrupt, if clock interrupts only fire every 32 seconds, ~sleep~ing for 16 does nothing, the OS only checks the tasks you&#39;ve scheduled every 32 seconds.</p>
+<p dir="auto">
 This gets even worse when you bring multiple computers into play. Synchronized, persistent clocks are the end goal for basically all distributed systems<sup class="footnote-reference"><a id="r5-footnote-reference-5" href="#r5-footnote-5">5</a></sup>. Most programmers are familiar with <a class="link external" href="http://www.ntp.org/">NTP</a>, which allows for clock &#34;synchronization&#34; between multiple computers, using a layered strata. Some clocks exist at stratum 0, which are extremely high precision clocks and the ultimate source of truth, and computers on lower strata derive their information from clocks of higher strata. Yet NTP sync is notoriously bad for some cases, since NTP synchronization is often off by tens of milliseconds. Tens of milliseconds means an awful rate of consistency issues for databases, so clearly something needed to be done.</p>
-<p>
+<p dir="auto">
 To understand this a bit more, the concept of linearizability vs serializability need to be introduced<sup class="footnote-reference"><a id="r5-footnote-reference-6" href="#r5-footnote-6">6</a></sup>. Linearizability is atomic consistency and C in CAP<sup class="footnote-reference"><a id="r5-footnote-reference-7" href="#r5-footnote-7">7</a></sup>, writes happen, and when reads happen, they read the value that was written last. It&#39;s important to note that linearizability is about a <strong>single</strong> operation on a <strong>single</strong> node.</p>
-<p>
+<p dir="auto">
 Serializability is I in ACID<sup class="footnote-reference"><a id="r5-footnote-reference-8" href="#r5-footnote-8">8</a></sup>. Serializability guarantees that transactions don&#39;t interfere with each other. A partially written transaction on key <code>foo</code> in progress doesn&#39;t affect the read of key <code>foo</code> that&#39;s also in progress. In a single system, you can achieve this with a monotonically increasing clock, and just take the timestamp of each transaction.</p>
-<p>
+<p dir="auto">
 Of course, we live in a world where there are many computers, and many of them are far apart. Clock drift<sup class="footnote-reference"><a id="r5-footnote-reference-9" href="#r5-footnote-9">9</a></sup> is mitigated somewhat with NTP, but like we said before, NTP is far too slow for databases.</p>
-<p>
+<p dir="auto">
 So what&#39;s to be done? Google&#39;s distributed database Spanner uses TrueTime<sup class="footnote-reference"><a id="r5-footnote-reference-10" href="#r5-footnote-10">10</a></sup>, which basically exposes the time uncertainty to all the machines. No database machine at Google is ever allowed to be within more than a certain upper bound, which Google says is 7ms. With this guarantee, nodes simply wait 7ms before reporting a transaction is finished. As a result, &#34;because all clocks in the system are within 7ms of each other, waiting 7ms means that no subsequent transaction may commit at an earlier timestamp, even if the earlier transaction was committed on a node with a clock which was fast by the maximum 7ms&#34;<sup class="footnote-reference"><a id="r5-footnote-reference-10-occurrence-2" href="#r5-footnote-10">10</a></sup>. This allows Spanner to provide <em>both</em> linearizability and serializability<sup class="footnote-reference"><a id="r5-footnote-reference-11" href="#r5-footnote-11">11</a></sup></p>
-<p>
+<p dir="auto">
 Now we can&#39;t all be Google and have an army maintaining our systems. Some of us don&#39;t have infinite budgets, so we have to make do with some other ways. One way, proposed in the <a class="link external" href="https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf">original dynamo paper</a>, is eventual consistency. For example, Cassandra<sup class="footnote-reference"><a id="r5-footnote-reference-12" href="#r5-footnote-12">12</a></sup>, which adopts the Dynamo model, can sort-of perform linearizable reads via strict quorum reads<sup class="footnote-reference"><a id="r5-footnote-reference-13" href="#r5-footnote-13">13</a></sup>. Eventual consistency, with each node holding its own history and gossiping to each other by comparing transaction logs is a different way of using time than the strong consistency Spanner provides.</p>
-</details></section><section class="block branch"><details open="" id="r5-section-3"><summary aria-label="3. Notions of Time" data-title="Notions of Time" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Notions of Time</span></h2></header></summary><p>What&#39;s interesting here is that computers have rehashed the Khaldun/Anderson time divide. Spanner&#39;s usage of TrueTime is very Anderson, each machine experiences time along the same scale (with some bounded amount of lag), akin to citizens reading a newspaper (within a fixed amount of days). Dynamo/Cassandra is very Khaldunian, each node experiences time as a cycle. Data for the Dynamo model grows and matures (new writes and gossiping new writes), then dies (via read repairs<sup class="footnote-reference"><a id="r5-footnote-reference-14" href="#r5-footnote-14">14</a></sup>). While I don&#39;t want to suggest the concept that people are simply distributed systems, I think it&#39;s fairly interesting that the same models have arisen out of different needs and different conceptions of time.</p>
-</details></section><section class="block branch"><details open="" id="r5-section-4"><summary aria-label="4. Footnotes" data-title="Footnotes" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section><div class="footnotes">
+</details></section><section class="block branch" id="r5-section-3"><details open=""><summary aria-label="3. Notions of Time" data-title="Notions of Time" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Notions of Time</span></h2></header></summary><p dir="auto">What&#39;s interesting here is that computers have rehashed the Khaldun/Anderson time divide. Spanner&#39;s usage of TrueTime is very Anderson, each machine experiences time along the same scale (with some bounded amount of lag), akin to citizens reading a newspaper (within a fixed amount of days). Dynamo/Cassandra is very Khaldunian, each node experiences time as a cycle. Data for the Dynamo model grows and matures (new writes and gossiping new writes), then dies (via read repairs<sup class="footnote-reference"><a id="r5-footnote-reference-14" href="#r5-footnote-14">14</a></sup>). While I don&#39;t want to suggest the concept that people are simply distributed systems, I think it&#39;s fairly interesting that the same models have arisen out of different needs and different conceptions of time.</p>
+</details></section><section class="block branch" id="r5-section-4"><details open=""><summary aria-label="4. Footnotes" data-title="Footnotes" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section><div class="footnotes">
 <hr class="footnotes-separatator"/>
 <div class="footnote-definitions">
 <div class="footnote-definition">
-<sup id="r5-footnote-1"><a href="#r5-footnote-reference-1">1</a></sup>
+<sup id="r5-footnote-1"><a href="#r5-footnote-reference-1" aria-label="Return to reference 1 for footnote 1">1</a></sup>
 <div class="footnote-body">
-<p>The Islamic calendar, or the هجري, is one of the more common impedance mismatches of time today. Iran and Afghanistan still follow the solar version of this calendar. The same with the Chinese calendar, although the PRC has adopted the Gregorian calendar, the shifting date of Chinese New Year due to the lunar calendar is a leftover from when the measurement of time was inconsistent.</p>
+<p dir="auto">The Islamic calendar, or the هجري, is one of the more common impedance mismatches of time today. Iran and Afghanistan still follow the solar version of this calendar. The same with the Chinese calendar, although the PRC has adopted the Gregorian calendar, the shifting date of Chinese New Year due to the lunar calendar is a leftover from when the measurement of time was inconsistent.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-2"><a href="#r5-footnote-reference-2">2</a></sup>
+<sup id="r5-footnote-2"><a href="#r5-footnote-reference-2" aria-label="Return to reference 1 for footnote 2">2</a></sup>
 <div class="footnote-body">
-<p>Like a proper god-fearing programmer, all my constants are powers of 2.</p>
+<p dir="auto">Like a proper god-fearing programmer, all my constants are powers of 2.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-3"><a href="#r5-footnote-reference-3">3</a></sup>
+<sup id="r5-footnote-3"><a href="#r5-footnote-reference-3" aria-label="Return to reference 1 for footnote 3">3</a></sup>
 <div class="footnote-body">
-<p>Ignoring real-time OS&#39;s here.</p>
+<p dir="auto">Ignoring real-time OS&#39;s here.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-4"><a href="#r5-footnote-reference-4">4</a></sup>
+<sup id="r5-footnote-4"><a href="#r5-footnote-reference-4" aria-label="Return to reference 1 for footnote 4">4</a></sup>
 <div class="footnote-body">
-<p>See <a class="link external bare-url" href="https://accu.org/index.php/journals/2185" title="https://accu.org/index.php/journals/2185">accu.org/index.php/journals/2185</a> for a far better guide.</p>
+<p dir="auto">See <a class="link external bare-url" href="https://accu.org/index.php/journals/2185" title="https://accu.org/index.php/journals/2185">accu.org/index.php/journals/2185</a> for a far better guide.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-5"><a href="#r5-footnote-reference-5">5</a></sup>
+<sup id="r5-footnote-5"><a href="#r5-footnote-reference-5" aria-label="Return to reference 1 for footnote 5">5</a></sup>
 <div class="footnote-body">
-<p>See <a class="link external bare-url" href="https://dl.acm.org/doi/10.1145/112600.112601" title="https://dl.acm.org/doi/10.1145/112600.112601">dl.acm.org/doi/10.1145/112600.112601</a>.</p>
+<p dir="auto">See <a class="link external bare-url" href="https://dl.acm.org/doi/10.1145/112600.112601" title="https://dl.acm.org/doi/10.1145/112600.112601">dl.acm.org/doi/10.1145/112600.112601</a>.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-6"><a href="#r5-footnote-reference-6">6</a></sup>
+<sup id="r5-footnote-6"><a href="#r5-footnote-reference-6" aria-label="Return to reference 1 for footnote 6">6</a></sup>
 <div class="footnote-body">
-<p>See <a class="link external bare-url" href="http://www.bailis.org/blog/linearizability-versus-serializability/" title="http://www.bailis.org/blog/linearizability-versus-serializability/">www.bailis.org/blog/linearizability-versus-serializability/</a> for details.</p>
+<p dir="auto">See <a class="link external bare-url" href="http://www.bailis.org/blog/linearizability-versus-serializability/" title="http://www.bailis.org/blog/linearizability-versus-serializability/">www.bailis.org/blog/linearizability-versus-serializability/</a> for details.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-7"><a href="#r5-footnote-reference-7">7</a></sup>
+<sup id="r5-footnote-7"><a href="#r5-footnote-reference-7" aria-label="Return to reference 1 for footnote 7">7</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://en.wikipedia.org/wiki/CAP_theorem" title="https://en.wikipedia.org/wiki/CAP_theorem">en.wikipedia.org/wiki/CAP_theorem</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/CAP_theorem" title="https://en.wikipedia.org/wiki/CAP_theorem">en.wikipedia.org/wiki/CAP_theorem</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-8"><a href="#r5-footnote-reference-8">8</a></sup>
+<sup id="r5-footnote-8"><a href="#r5-footnote-reference-8" aria-label="Return to reference 1 for footnote 8">8</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://en.wikipedia.org/wiki/ACID" title="https://en.wikipedia.org/wiki/ACID">en.wikipedia.org/wiki/ACID</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/ACID" title="https://en.wikipedia.org/wiki/ACID">en.wikipedia.org/wiki/ACID</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-9"><a href="#r5-footnote-reference-9">9</a></sup>
+<sup id="r5-footnote-9"><a href="#r5-footnote-reference-9" aria-label="Return to reference 1 for footnote 9">9</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Clock_drift" title="https://en.wikipedia.org/wiki/Clock_drift">en.wikipedia.org/wiki/Clock_drift</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Clock_drift" title="https://en.wikipedia.org/wiki/Clock_drift">en.wikipedia.org/wiki/Clock_drift</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-10"><a href="#r5-footnote-reference-10">10</a></sup>
+<sup id="r5-footnote-10"><a href="#r5-footnote-reference-10" aria-label="Return to reference 1 for footnote 10">10</a> <a href="#r5-footnote-reference-10-occurrence-2" aria-label="Return to reference 2 for footnote 10">↩2</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://www.cockroachlabs.com/blog/living-without-atomic-clocks/" title="https://www.cockroachlabs.com/blog/living-without-atomic-clocks/">www.cockroachlabs.com/blog/living-without-atomic-clocks/</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://www.cockroachlabs.com/blog/living-without-atomic-clocks/" title="https://www.cockroachlabs.com/blog/living-without-atomic-clocks/">www.cockroachlabs.com/blog/living-without-atomic-clocks/</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-11"><a href="#r5-footnote-reference-11">11</a></sup>
+<sup id="r5-footnote-11"><a href="#r5-footnote-reference-11" aria-label="Return to reference 1 for footnote 11">11</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://cloud.google.com/spanner/docs/true-time-external-consistency" title="https://cloud.google.com/spanner/docs/true-time-external-consistency">cloud.google.com/spanner/docs/true-time-external-consistency</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://cloud.google.com/spanner/docs/true-time-external-consistency" title="https://cloud.google.com/spanner/docs/true-time-external-consistency">cloud.google.com/spanner/docs/true-time-external-consistency</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-12"><a href="#r5-footnote-reference-12">12</a></sup>
+<sup id="r5-footnote-12"><a href="#r5-footnote-reference-12" aria-label="Return to reference 1 for footnote 12">12</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://cassandra.apache.org/" title="https://cassandra.apache.org/">cassandra.apache.org/</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://cassandra.apache.org/" title="https://cassandra.apache.org/">cassandra.apache.org/</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-13"><a href="#r5-footnote-reference-13">13</a></sup>
+<sup id="r5-footnote-13"><a href="#r5-footnote-reference-13" aria-label="Return to reference 1 for footnote 13">13</a></sup>
 <div class="footnote-body">
-<p>I say sort of here because the variable delay between nodes can cause some issues. For details see the &#34;Linearizability and Quorums&#34; section in Kleppmann&#39;s &#34;Designing Data Intensive Applications&#34;: <a class="link external bare-url" href="https://dataintensive.net/" title="https://dataintensive.net/">dataintensive.net/</a></p>
+<p dir="auto">I say sort of here because the variable delay between nodes can cause some issues. For details see the &#34;Linearizability and Quorums&#34; section in Kleppmann&#39;s &#34;Designing Data Intensive Applications&#34;: <a class="link external bare-url" href="https://dataintensive.net/" title="https://dataintensive.net/">dataintensive.net/</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r5-footnote-14"><a href="#r5-footnote-reference-14">14</a></sup>
+<sup id="r5-footnote-14"><a href="#r5-footnote-reference-14" aria-label="Return to reference 1 for footnote 14">14</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://cassandra.apache.org/doc/latest/operating/read_repair.html" title="https://cassandra.apache.org/doc/latest/operating/read_repair.html">cassandra.apache.org/doc/latest/operating/read_repair.html</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://cassandra.apache.org/doc/latest/operating/read_repair.html" title="https://cassandra.apache.org/doc/latest/operating/read_repair.html">cassandra.apache.org/doc/latest/operating/read_repair.html</a></p>
 </div>
 </div>
 </div>
 </div>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">6</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a></li><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">distributed systems</a></li><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></li><li><a class="link local" href="/notes/44a22d1b-8486-4a01-9b5c-d275a848cc97/">ibn khaldun</a></li><li><a class="link local" href="/notes/d7a476e6-3506-4335-a5ec-12838c0f4b39/">Pursely - Familiar Futures</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">6</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" dir="auto">Cassandra</a></li><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" dir="auto">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></li><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" dir="auto">drafts</a></li><li><a class="link local" href="/notes/44a22d1b-8486-4a01-9b5c-d275a848cc97/" dir="auto">ibn khaldun</a></li><li><a class="link local" href="/notes/d7a476e6-3506-4335-a5ec-12838c0f4b39/" dir="auto">Pursely - Familiar Futures</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="&#34;Human&#34; Time"><span class="taxon">1. </span>&#34;Human&#34; Time</a></li><li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="&#34;Computer&#34; Time"><span class="taxon">2. </span>&#34;Computer&#34; Time</a></li><li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Notions of Time"><span class="taxon">3. </span>Notions of Time</a></li><li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Footnotes"><span class="taxon">4. </span>Footnotes</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="&#34;Human&#34; Time"><span class="taxon">1. </span><bdi>&#34;Human&#34; Time</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="&#34;Computer&#34; Time"><span class="taxon">2. </span><bdi>&#34;Computer&#34; Time</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Notions of Time"><span class="taxon">3. </span><bdi>Notions of Time</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Footnotes"><span class="taxon">4. </span><bdi>Footnotes</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

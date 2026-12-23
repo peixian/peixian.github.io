@@ -1,123 +1,245 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Structure and Interpretation of the Hashd al-Shaabi · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Structure and Interpretation of the Hashd al-Shaabi · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Structure and Interpretation of the Hashd al-Shaabi</span> <a class="slug" href="/notes/eba18365-010d-4d14-9904-ec4ef6256f00/" title="EBA18365-010D-4D14-9904-EC4EF6256F00" aria-label="Permanent link to Structure and Interpretation of the Hashd al-Shaabi">[eba18365]</a></h1></header>
-<div id="note"><section class="block branch"><details open="" id="r6-section-1"><summary aria-label="1. Introduction" data-title="Introduction" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Introduction</span></h2></header></summary><p>\doublespacing
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="eba18365-010d-4d14-9904-ec4ef6256f00">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Structure and Interpretation of the Hashd al-Shaabi</span> <a class="slug" href="/notes/eba18365-010d-4d14-9904-ec4ef6256f00/" title="EBA18365-010D-4D14-9904-EC4EF6256F00" aria-label="Permanent link to Structure and Interpretation of the Hashd al-Shaabi">[eba18365]</a></h1>
+  
+</header>
+<div id="note"><section class="block branch" id="r6-section-1"><details open=""><summary aria-label="1. Introduction" data-title="Introduction" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Introduction</span></h2></header></summary><p dir="auto">\doublespacing
 The rise of the self-declared &#34;Islamic State&#34; (IS) in Iraq, and the humiliating defeat of the Iraqi Security Forces (ISF) in Mosul in 2014 acted as a forcing function for the formation of the Hashd al-Shaabi, or the Popular Mobilization Forces (PMF). With over 100,000 mobilized and 40 different armed groups of all stripes united under this banner, the PMF played a pivotal role in countering the offensive by IS, ultimately leading to the liberation of Mosul in 2017 and its declared defeat in 2018.</p>
-<p>
+<p dir="auto">
 Groups within the PMF decided to contest in the 2018 elections under the newly established Fatah party, marking a watershed moment on the path to reintegration of these irregular armed forces. While this transition has dramatically shifted the Iraqi political landscape, literature on Iraq and the PMF tend to be shaped by the two major dominant analytical frameworks used by scholars of Iraq: ahistorical primordialism or reworked ethno-symbolism footcite:dodge_bourdieu_2018.</p>
-<p>
+<p dir="auto">
 While scholars have advocated for these two approaches, their overly eager application fails to capture the novelty and facets of the PMF. While primordialism has largely fallen by the wayside as of late, ethno-symbolism and its child, sectarianism, largely reigns supreme within the analysis footcite:dodge_bourdieu_2018. Scholars such as Fanar Haddad have advocated for this reading, other scholars such as Toby Dodge or Sara Pursley have shown that, within Iraqi history, the current levels of division along ethno-symbolic lines is an aberration.</p>
-<p>
+<p dir="auto">
 Currently, the Iraqi state is undergoing a phase of disarmament, demobilization, and reintegration (DDR). International organizations and the United States have attempted to help the Iraqi government in this process, yet many challenges continue to appear. While the struggles faced by the Iraqi government in its reintegration of the PMF may appear to be caused by poor execution or inadequate funding, it is the overly rigid framework of DDR and the enduring belief in sectarian identities that hamper an effective DDR process.</p>
-<p>
+<p dir="auto">
 This paper is divided into three sections: first, a brief history of DDR and its issues will be provided. Second, an assessment of the PMF and the current state of reintegration will be discussed. Last, the paper identifies a few lessons and pitfalls that can be drawn from DDR approaches in other states.</p>
-</details></section><section class="block branch"><details open="" id="r6-section-2"><summary aria-label="2. Mosaic DDR" data-title="Mosaic DDR" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Mosaic DDR</span></h2></header></summary><p>Disarmament, demobilization, and reintegration (DDR), alongside security sector reform, are two components of security infrastructure sphere in post-conflict statebuilding, and continues to remain the default template to understand challenges of armed conflicts footcite:munive_rethinking_2015. Multiple other spheres exist, such as political infrastructure, social infrastructure, dealing with legacies of conflict, establishing the rule of law, and setting up for development. As the PMF began within the security sphere and are now transitioning into the political one, reintegration of ex-combatants and reform of the Iraqi Security Forces are paramount. Reintegration is often perceived to be the hardest part of DDR.</p>
-<p>
+</details></section><section class="block branch" id="r6-section-2"><details open=""><summary aria-label="2. Mosaic DDR" data-title="Mosaic DDR" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Mosaic DDR</span></h2></header></summary><p dir="auto">Disarmament, demobilization, and reintegration (DDR), alongside security sector reform, are two components of security infrastructure sphere in post-conflict statebuilding, and continues to remain the default template to understand challenges of armed conflicts footcite:munive_rethinking_2015. Multiple other spheres exist, such as political infrastructure, social infrastructure, dealing with legacies of conflict, establishing the rule of law, and setting up for development. As the PMF began within the security sphere and are now transitioning into the political one, reintegration of ex-combatants and reform of the Iraqi Security Forces are paramount. Reintegration is often perceived to be the hardest part of DDR.</p>
+<p dir="auto">
   The UN integrated standards for DDR footcite:united_nations_level_2006 define reintegration as:</p>
 <blockquote>
-<p>Reintegration is the process by which ex-combatants acquire civilian status and gain sustainable employment and income. Reintegration is essentially a social and economic process with an open timeframe, primarily taking place in communities at the local level. It is part of the general development of a country and a national responsibility, and often necessitates long-term external assistance.</p>
+<p dir="auto">Reintegration is the process by which ex-combatants acquire civilian status and gain sustainable employment and income. Reintegration is essentially a social and economic process with an open timeframe, primarily taking place in communities at the local level. It is part of the general development of a country and a national responsibility, and often necessitates long-term external assistance.</p>
 </blockquote>
-<p>
+<p dir="auto">
   DDR originated as part of the need to reintegrate ex-combatants following peace accords within Africa. Driven by the UN, this was the first generation of DDR, which aimed to reduce violence and followed rigid processes of disarming, demobilizing, and then reintegrating members back into society footcite:iffat_idris_lessons_2016</p>
-<p>
+<p dir="auto">
   Due to changing agendas for peace and security, the UN developed the integrated DDR standards in 2006 footcite:united_nations_disarmament_2006, which created &#34;second generation&#34; DDR. This version of DDR was more human security focused, incorporating concerns about women and children, development, and abandoning the sequential stages of disarming, demobilizing, and reintegrating, allowing reintegration to occur before or in conjunction with other steps footcite:iffat_idris_lessons_2016.</p>
-<p>
+<p dir="auto">
   In 2015, a new approach to DDR was defined, aimed at responding to the lackluster reintegration programs that arose out of the first two generations of DDR. Dubbed &#34;next generation DDR&#34;, this version of DDR took a more forceful approach, including authorizing the use of state authorities to disarm militias. This version of DDR began to take into account how formal peace accords no longer were the default, as well as the rise of armed non-state actors (ANSAs) footcite:munive_rethinking_2015.</p>
-<p>
+<p dir="auto">
   As DDR programs have expanded to incorporate conflicts that are still ongoing, DDR programs and counter-insurgency programs<sup class="footnote-reference"><a id="r6-footnote-reference-1" href="#r6-footnote-1">1</a></sup> have begun to align in goals. Both DDR and counter-insurgency are aimed at attacking militarized problems on a political level. While counter-insurgency is largely thought of a military affair, DDR can be thought of as its civilian successor.</p>
-<p>
+<p dir="auto">
 However, many counter-insurgency programs have failed to achieve their goals, and it is important for DDR to take lessons from these failures. To begin, counter-insurgency is not a substitute for strategy, and those who emphasize it as such prioritize method over objective <span class="citation" title="Bibliography is not loaded">[Chapter 6]</span>. Counter-insurgency is an operational approach, a method to organize actions towards a single strategy, but not the strategy itself. Strategy here is defined as the connective tissue between policy objectives and operational approach, and is responsible for adjusting both. Goals that are not readjusted with realities on the ground have led to ineffective counter-insurgency programs <span class="citation" title="Bibliography is not loaded">[Chapter 6]</span>. Therefore, when policy goals set direction, DDR programs must be able to readjust policy goals as new information comes in. Like counter-insurgency, there must be an &#39;emphasis on the importance of assessment, continuous assessment and reassessment&#39; <span class="citation" title="Bibliography is not loaded">[pg. 51]</span>.</p>
-<p>
+<p dir="auto">
 An over-reliance on pattern matching across historical lessons results in a stilted reintegration process. Conflicts are not a series of equations to solve, there is no methodological approach that yields a set of solutions that has a deterministic effect on peacebuilding. While historical peace accords have largely provided a set of similar circumstances for DDR practitioners to base their methods, this has largely broken down with the proliferation of armed groups. In order to rebuild a set of new DDR approaches, conflict and war must be first understood.</p>
-<p>
+<p dir="auto">
 Conflict and war are not apolitical events removed from politics, Clauswitz calls &#39;War is merely the continuation of policy by other means&#39;. War gives meaning to the use of force, and provides an unified interpretive template for the understanding of violence <span class="citation" title="Bibliography is not loaded">[Chapter 1]</span>. When Clauswitz conceptualized war, it was as an interstate, polarized affair: two nations (or two groups of nations), an attacker and defender, where war has a victor. War&#39;s ultimate goal had two audiences: the members of each nation or group of nations, and the victor sought to impose a narrative upon the defeated through force, guided in the framework of war <span class="citation" title="Bibliography is not loaded">[Chapter 1]</span>. This framework for understanding war breaks down with the proliferation of armed groups. For armed groups, there are a variety of audiences, each seeking to impose their own narrative. In Clauswitizian war, &#39;winning&#39; and &#39;losing&#39; are ultimately understood by all audiences with the same set of rules, for contemporary warfare, one group&#39;s definition of &#39;winning&#39; may simply be survival, whereas another audience&#39;s definition may entail complete destruction of the enemy. This pattern is replicated across both Iraq and Afghanistan, leading military actors to dub these two conflicts &#39;mosaic wars&#39; footcite:crane_observations_2014, hinting at the set of complex actors that only fractilze when studied from afar.</p>
-<p>
+<p dir="auto">
 DDR programs in Iraq must take into account the mosaic features and adjust their goals, including abandoning the concept of a singular ANSA. There is no unifying frame for armed actors within Iraq. DDR within Iraq must be viewed as a political process, and no amount of legal degrees or externally-funded projects will change that. The continuation of conflicts against IS, combined with the lack of an overarching DDR process for the PMF, set against the backdrop of PMF commanders swapping their combat fatigues for suits only serves to illustrate the futility in attempting to find a single cogent DDR method<sup class="footnote-reference"><a id="r6-footnote-reference-2" href="#r6-footnote-2">2</a></sup>. In other words, &#34;Mosaic wars require a mosaic peace, which can also vary significantly in character from village to village and region to region.&#34; footcite:crane_observations_2014</p>
-</details></section><section class="block branch"><details open="" id="r6-section-3"><summary aria-label="3. PMF: Sectarian or Not?" data-title="PMF: Sectarian or Not?" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">PMF: Sectarian or Not?</span></h2></header></summary><p>After the proclamation of the defeat of IS, the position of the PMF has been widely debated. The group has been painted with a kaleidoscope of labels, with the US terming certain groups as &#34;Shii&#39;te military groups&#34; footcite:crispin_smith_its_2020. However, laws demanding the reintegration of the PMF has largely continued to treat them a singular, unitary group, an unhelpful framing that hampers the reintegration process.</p>
-<p>
+</details></section><section class="block branch" id="r6-section-3"><details open=""><summary aria-label="3. PMF: Sectarian or Not?" data-title="PMF: Sectarian or Not?" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">PMF: Sectarian or Not?</span></h2></header></summary><p dir="auto">After the proclamation of the defeat of IS, the position of the PMF has been widely debated. The group has been painted with a kaleidoscope of labels, with the US terming certain groups as &#34;Shii&#39;te military groups&#34; footcite:crispin_smith_its_2020. However, laws demanding the reintegration of the PMF has largely continued to treat them a singular, unitary group, an unhelpful framing that hampers the reintegration process.</p>
+<p dir="auto">
 In 2016, the Iraqi Parliament passed Law Number 40: The Law of the Hashd al-Shaabi Committee, formally bringing the Hashd al-Shaabi under the auspices of the military chain of command via an organization known as the Popular Mobilization Committee footcite:crispin_smith_its_2020. A series of executive degrees have followed, with one in 2018 that entitled the PMF to the same compensation as other ministries, and another in 2019 that called for the formal PMF integration into the state apparatus footcite:smith_servants_2019. While these laws may look similar to peace accords and may attract reintegration programs to look at historical comparisons to reintegration programs with peace accords, these laws are not. Notably, the PMF law of 2016 passed with only a slim majority footcite:crispin_smith_its_2020, and executive degrees are not negotiated at all.</p>
-<p>
+<p dir="auto">
 The most common label for the PMF is &#34;Shi&#39;a militias&#34;, owing to the famous fatwa issued by Ayatollah Sistani. Not only does this label ignore specific PMF groups formed around minorities such as at the Yazidi, the Shabak, and the Turkmen, this label unhelpfully imparts a polarized narrative of war, evoking the idea that IS was somehow a &#34;Sunni affair&#34; and the idea that the PMF, as a &#34;Shi&#39;a militias&#34; rose up to fight against it. Even before the formation of IS proper and its declaration of a caliphate, al-Qaeda in Iraq, the precursor to IS, was never a purely &#34;Sunni&#34; franchise. The Sahwa uprisings in 2006<sup class="footnote-reference"><a id="r6-footnote-reference-3" href="#r6-footnote-3">3</a></sup>, when largely Sunni tribes in Anbar rose up against al-Qaeda showed that there Sunni is not a singular, coherent identity.</p>
-<p>
+<p dir="auto">
 To complicate the matter further, the historical understanding of the &#34;Sunni&#34; or &#34;Sunnism&#34; identity has always been difficult to untangle in Iraq. Saddam embraced key Sunni points in the early 1990&#39;s to shore up support, but political parties such as the Iraqi Islamic Party recognized the dangers in binding together the state and Sunnism footcite:rayburn_iraq_2014. The Iraqi Islamic Party also worked with the Dawa<sup class="footnote-reference"><a id="r6-footnote-reference-4" href="#r6-footnote-4">4</a></sup> and the Muslim Brotherhood to form resistance groups against Saddam in 1979-1980&#39;s. Historically, in Iraq, these religious identities were able to cooperate even under the duress of the Saddam state. In attempting to see IS as a pure Sunni affair threatens to subsume the complexities of the various groups that can be broadly grouped under a Sunni identity. While talking about the Sunni identity is a useful label for anthropological matters, warfare takes on a different dimension. The insurgency whether it was various jihadi groups against the Iraqi state or IS against the Iraqi state was a form of civil war. And a proper understanding of civil wars shows that actions in civil war are not necessarily political and do not always reflect a deep ideological polarization, rather civil wars converge the local motives and supralocal ones, privatizing politics and transforming local and personal grievances into violence <span class="citation" title="Bibliography is not loaded">[pg. 14]</span>. While the participants in IS and its precursor groups may have been majority Sunni, this does not imply a deep commitment to Sunnism to the insurgency.</p>
-<p>
+<p dir="auto">
 Even the Shi&#39;i are not aligned within the PMF. On April 22nd, 2020, the 2nd, 11th, 26th, and 44th brigades<sup class="footnote-reference"><a id="r6-footnote-reference-5" href="#r6-footnote-5">5</a></sup> formally exited the parallel PMF command structure, and moved directly to the &#34;command and management&#34; of the Iraqi Prime Minister. These four brigades were largely seen as loyal to Ayatollah Sistani, and differing from the brigades controlled by Kata&#39;ib Hezbollah, which are seen to be aligned with Iran. Not only is this split within the intra-Shi&#39;i community emblematic of the uselessness of the &#34;Shia&#34; label on the PMF, the split resulting in organizational changes for the command and control structures opens up channels for dialogue within the reintegration process.</p>
-<p>
+<p dir="auto">
 These conditions lead to an uncomfortable set of facts: laws that address the PMF as a unitary actor fail to account for differences within the PMF, but attempts at circumscribing individual brigades under sectarianism are still not granular enough. In many cases, dealing with the PMF will require engagement beyond treating the PMF groups as actors in a religious, ethnic, and local sectarian game.</p>
-</details></section><section class="block branch"><details open="" id="r6-section-4"><summary aria-label="4. Future of DDR within Iraq" data-title="Future of DDR within Iraq" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Future of DDR within Iraq</span></h2></header></summary><p>
+</details></section><section class="block branch" id="r6-section-4"><details open=""><summary aria-label="4. Future of DDR within Iraq" data-title="Future of DDR within Iraq" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Future of DDR within Iraq</span></h2></header></summary><p dir="auto">
 Third generation DDR requires a deep continuing strategic dialogue between the international organizations (IOs), the state, and the local population. A few lessons can be drawn from historical comparisons. First, IOs and states cannot drive reintegration top-down, focusing on a comprehensive peace accord or power sharing agreement risks further instability. Lessons learned from Lebanon show this to be the case, where Hezbollah, although a marginal party in the Taif Agreement, has managed to use Taif as a point of legimtization. Before 2006, Hezbollah claimed the informal non-state representation of Lebanese Shiites, while the Amal party claimed their share in government footcite:mohanad_hage_ali_hezbollah_2019, with Hezbollah&#39;s raison d&#39;etre being the claim that the Lebanese state was too weak to manage its military affairs alone footcite:mohanad_hage_ali_hezbollah_2019</p>
-<p>
+<p dir="auto">
 Yet paradoxically, as Hezbollah filled in the gaps of the Lebanese government by expanding to offer social services and media channels, Hezbollah has gone from propping up the Lebanese state to preventing the state&#39;s re-emergence. Following the 2006 elections and Hezbollah&#39;s formal entrance into government, Hezbollah&#39;s focus on maintaining its weapons actively works against the institutions of the Lebanese state. By breaking the state&#39;s monopoly on violence and draining state resources for itself, Hezbollah has created a feedback loop where the starvation of the Lebanese state only further entrenches Hezbollah&#39;s legitimacy.</p>
-<p>
+<p dir="auto">
 Some similarities to Hezbollah have already been seen in Iraq. Kata&#39;ib Hezbollah (KH), a PMF group that operates at least four different brigades and has influences over several others, has largely monopolized the Syrian-Iraqi border footcite:akdedian_state_2020 and continue to grow in influence as a result footcite:hamdi_malik_still-growing_2020. Successive laws passed by the Iraqi government to regulate the PMF have failed to curb KH&#39;s influence and activities footcite:andrea_plebani_janus_2019. Like how the Clauswitzian model is inappropriate for modern conflict, peace accords and laws to regulate the PMF attempt to circumscribe a myriad of actors that, by nature, cannot be effectively regulated. Buy in from the Iraqi state and IOs are a necessary but not sufficient precursor to reintegration of the PMF.</p>
-<p>
+<p dir="auto">
 This is not to say that the Hezbollah model is anywhere close to being replicated. Hezbollah has defined a unique set of models for governance based on a specific set of features only to be found within Lebanon. Short of party names, the specific brigades within the PMF have yet to achieve the necessary foundation to reproduce the Hezbollah model in place. However, with various PMF brigades starting to offer social services in response to covid-19 footcite:jessica_watkins_iraqs_2020, the broad contours have begun to take shape.</p>
-<p>
+<p dir="auto">
 Second, political problems must be tackled in concert with economic ones in Iraq. IOs typically fund vocational training, job searching, and other related activities under the assumption that these activities reduce violence<sup class="footnote-reference"><a id="r6-footnote-reference-6" href="#r6-footnote-6">6</a></sup>, while there has been no empirical evidence to support this oft-made assertion. Studies in Afghanistan footcite:kapstein_aid_2017, Philippines, and Iraq footcite:berman_working_2009 show little correlation between economic development and reduction of violence. Furthermore, focusing on pure economic development falls into the trap of assuming all actors are rational ones, and will simply pick the most economically beneficial choice. Iraq is still a country at civil war, and civil war has a particular way of endowing violence with &#39;a political meaning that reshapes into new and enduring identities&#39; <span class="citation" title="Bibliography is not loaded">[pg. 389]</span>. Identities are at the root of these grievances and are political in nature, and therefore can only be addressed through change in civil society<sup class="footnote-reference"><a id="r6-footnote-reference-7" href="#r6-footnote-7">7</a></sup>. Analysis that begins with a sectarian frame fails to account for actors within Iraq that have multiple identities at any one time, and none of them are dominant.</p>
-<p>
+<p dir="auto">
 Finally, reintegration is long and difficult to fund, but all actors must understand it is a long term project. To use an analogy, an investor seeking long term gains does not expect decisive short term returns. While funding for reintegration has almost always been the most difficult part of DDR footcite:united_nations_level_2006 due to changing long term goals, hopes for reintegration within Iraq must have consistent funding. Projects such as the National Solidarity Program in Afghanistan may provide a useful template for this footcite:beath_national_2015, as the National Solidarity Program was a large scale, long term program that was broken down to into many small projects that focused on realistic improvements on the ground to reduce vulnerability to corruption. These models may provide a useful foundation for programs in Iraq.</p>
-<p>
+<p dir="auto">
 The PMF in Iraq will not be easily reintegrated into society, but not because they will act as spoilers to it. Recognizing that the flexibility of the PMF command and control structure endows the Iraqi government with multiple routes towards reintegration while containing the subset of brigades and actors who wish to translate their military power into political ones. Any realistic set of solutions will require a continuing dialogue.</p>
-<p>
+<p dir="auto">
 singlespacing
 \printbibliography</p>
-</details></section><section class="block branch"><details open="" id="r6-section-5"><summary aria-label="5. Footnotes" data-title="Footnotes" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section><div class="footnotes">
+</details></section><section class="block branch" id="r6-section-5"><details open=""><summary aria-label="5. Footnotes" data-title="Footnotes" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section><div class="footnotes">
 <hr class="footnotes-separatator"/>
 <div class="footnote-definitions">
 <div class="footnote-definition">
-<sup id="r6-footnote-1"><a href="#r6-footnote-reference-1">1</a></sup>
+<sup id="r6-footnote-1"><a href="#r6-footnote-reference-1" aria-label="Return to reference 1 for footnote 1">1</a></sup>
 <div class="footnote-body">
-<p>This point requires further elaboration and I could not fit it into 3k words, but the merging of counter-insurgency and DDR goals is a relatively new trend with &#34;asymmetric&#34; warfare. There is another dimension of counter-insurgency that is state driven vs counter-insurgency that is driven by the US, since the consensus on DDR is that reintegration is best led by the states. Nepal perhaps provides a good case for this, as the election returned a decisive victory for the Communists there. Further research needs to be done on whether there is a comparative case for militias directly entering political parties.</p>
+<p dir="auto">This point requires further elaboration and I could not fit it into 3k words, but the merging of counter-insurgency and DDR goals is a relatively new trend with &#34;asymmetric&#34; warfare. There is another dimension of counter-insurgency that is state driven vs counter-insurgency that is driven by the US, since the consensus on DDR is that reintegration is best led by the states. Nepal perhaps provides a good case for this, as the election returned a decisive victory for the Communists there. Further research needs to be done on whether there is a comparative case for militias directly entering political parties.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r6-footnote-2"><a href="#r6-footnote-reference-2">2</a></sup>
+<sup id="r6-footnote-2"><a href="#r6-footnote-reference-2" aria-label="Return to reference 1 for footnote 2">2</a></sup>
 <div class="footnote-body">
-<p>One of the biggest ideas to sort out is the concept of non-linearity in reintegration and how to deal with it. If the casual arrow between a specific reintegration program and its effect cannot be established in &#39;hot&#39; conflict zones due to a mess of confounding factors, how does one construct aid? Which projects are funded? How would this be phrased in a way to convince donors?</p>
+<p dir="auto">One of the biggest ideas to sort out is the concept of non-linearity in reintegration and how to deal with it. If the casual arrow between a specific reintegration program and its effect cannot be established in &#39;hot&#39; conflict zones due to a mess of confounding factors, how does one construct aid? Which projects are funded? How would this be phrased in a way to convince donors?</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r6-footnote-3"><a href="#r6-footnote-reference-3">3</a></sup>
+<sup id="r6-footnote-3"><a href="#r6-footnote-reference-3" aria-label="Return to reference 1 for footnote 3">3</a></sup>
 <div class="footnote-body">
-<p>There is perhaps another dimension of foreign involvement here. The Sahwa uprisings were seen as a successful &#34;counter-insurgency&#34;, as they did not require the intervention of US troops, but local tribes cooperated with the US. I am curious if there is a similar line to be drawn to the comparison with the Dhofar campaign, which truly only became successful once the British pulled out of ground troops in Yemen.</p>
+<p dir="auto">There is perhaps another dimension of foreign involvement here. The Sahwa uprisings were seen as a successful &#34;counter-insurgency&#34;, as they did not require the intervention of US troops, but local tribes cooperated with the US. I am curious if there is a similar line to be drawn to the comparison with the Dhofar campaign, which truly only became successful once the British pulled out of ground troops in Yemen.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r6-footnote-4"><a href="#r6-footnote-reference-4">4</a></sup>
+<sup id="r6-footnote-4"><a href="#r6-footnote-reference-4" aria-label="Return to reference 1 for footnote 4">4</a></sup>
 <div class="footnote-body">
-<p>Now largely known as the party of Nouri al-Maliki, the history of the Dawa must be taken into account when looking at &#34;cross-sectarian&#34; lines.</p>
+<p dir="auto">Now largely known as the party of Nouri al-Maliki, the history of the Dawa must be taken into account when looking at &#34;cross-sectarian&#34; lines.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r6-footnote-5"><a href="#r6-footnote-reference-5">5</a></sup>
+<sup id="r6-footnote-5"><a href="#r6-footnote-reference-5" aria-label="Return to reference 1 for footnote 5">5</a></sup>
 <div class="footnote-body">
-<p>The names of the various bridges change quite quickly, whereas the numberings are much more stable.</p>
+<p dir="auto">The names of the various bridges change quite quickly, whereas the numberings are much more stable.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r6-footnote-6"><a href="#r6-footnote-reference-6">6</a></sup>
+<sup id="r6-footnote-6"><a href="#r6-footnote-reference-6" aria-label="Return to reference 1 for footnote 6">6</a></sup>
 <div class="footnote-body">
-<p>cite:munive_rethinking_2015 describe how gang violence may be a potentially good place to start for accounting for violence. Alongside Travis Hirschi’s social control theory, additional research will need to be done to see what reintegration programs look like in post-conflict states when trying to take these lessons into account. It&#39;s possible that Bosnia may be a good case to consider, given the myriad of groups operating there. This will require further research.</p>
+<p dir="auto">cite:munive_rethinking_2015 describe how gang violence may be a potentially good place to start for accounting for violence. Alongside Travis Hirschi’s social control theory, additional research will need to be done to see what reintegration programs look like in post-conflict states when trying to take these lessons into account. It&#39;s possible that Bosnia may be a good case to consider, given the myriad of groups operating there. This will require further research.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r6-footnote-7"><a href="#r6-footnote-reference-7">7</a></sup>
+<sup id="r6-footnote-7"><a href="#r6-footnote-reference-7" aria-label="Return to reference 1 for footnote 7">7</a></sup>
 <div class="footnote-body">
-<p>It is possible (if not likely) that there is significant path dependency to reintegration via civil society. Civil society can take on many forms that are hard to dislodge once an equilibrium state is reached, and it would be very important to understand the hysteresis loop here.</p>
+<p dir="auto">It is possible (if not likely) that there is significant path dependency to reintegration via civil society. Civil society can take on many forms that are hard to dislodge once an equilibrium state is reached, and it would be very important to understand the hysteresis loop here.</p>
 </div>
 </div>
 </div>
 </div>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/d00c1bfb-32f5-4bac-8660-c36d4883bcbf/">master&#39;s thesis</a></li></ul></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-d00c1bfb-32f5-4bac-8660-c36d4883bcbf">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d00c1bfb-32f5-4bac-8660-c36d4883bcbf/" dir="auto">master&#39;s thesis</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in master&#39;s thesis"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d00c1bfb-32f5-4bac-8660-c36d4883bcbf/#ref-eba18365-010d-4d14-9904-ec4ef6256f00-1">
+              <span class="excerpt" dir="auto">survey - <mark>Structure and Interpretation of the Hashd al-Shaabi</mark></span>
+              <span class="locator">§ 3.2  Similar/Previous Work <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="Introduction"><span class="taxon">1. </span>Introduction</a></li><li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="Mosaic DDR"><span class="taxon">2. </span>Mosaic DDR</a></li><li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="PMF: Sectarian or Not?"><span class="taxon">3. </span>PMF: Sectarian or Not?</a></li><li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="Future of DDR within Iraq"><span class="taxon">4. </span>Future of DDR within Iraq</a></li><li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Footnotes"><span class="taxon">5. </span>Footnotes</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="Introduction"><span class="taxon">1. </span><bdi>Introduction</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="Mosaic DDR"><span class="taxon">2. </span><bdi>Mosaic DDR</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="PMF: Sectarian or Not?"><span class="taxon">3. </span><bdi>PMF: Sectarian or Not?</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="Future of DDR within Iraq"><span class="taxon">4. </span><bdi>Future of DDR within Iraq</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Footnotes"><span class="taxon">5. </span><bdi>Footnotes</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

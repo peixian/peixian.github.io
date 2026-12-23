@@ -1,124 +1,246 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>on digital humanities programs · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>on digital humanities programs · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">on digital humanities programs</span> <a class="slug" href="/notes/d6e95bbf-5987-4358-9fff-9534ce411bc1/" title="D6E95BBF-5987-4358-9FFF-9534CE411BC1" aria-label="Permanent link to on digital humanities programs">[d6e95bbf]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="d6e95bbf-5987-4358-9fff-9534ce411bc1">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">on digital humanities programs</span> <a class="slug" href="/notes/d6e95bbf-5987-4358-9fff-9534ce411bc1/" title="D6E95BBF-5987-4358-9FFF-9534CE411BC1" aria-label="Permanent link to on digital humanities programs">[d6e95bbf]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" data-mention="bf94e285-63e1-47ac-b228-2359842f79c7" title="drafts" dir="auto">drafts</a></p>
 <ul>
-<li>what are schools doing?</li>
-<li>are we building extremely complex systems on top of shakey foundations?</li>
-<li>&#34;two cultures&#34;</li>
-<li>
-<p>are social sciences falisfible?</p>
+<li dir="auto">what are schools doing?</li>
+<li dir="auto">are we building extremely complex systems on top of shakey foundations?</li>
+<li dir="auto">&#34;two cultures&#34;</li>
+<li dir="auto">
+<p dir="auto">are social sciences falisfible?</p>
 <ul>
-<li>
-<p>sociology</p>
+<li dir="auto">
+<p dir="auto">sociology</p>
 <ul>
-<li>criminology is garbage</li>
-<li>psycology is terrible</li>
+<li dir="auto">criminology is garbage</li>
+<li dir="auto">psycology is terrible</li>
 </ul>
 </li>
-<li>
-<p>linguistics</p>
+<li dir="auto">
+<p dir="auto">linguistics</p>
 <ul>
-<li>much of lingusitics is complex built on foundations that map poorly to the real world</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>is &#34;digital&#34; part of a tool to make humantities students more marketable?</p>
-<ul>
-<li>if so, we&#39;re preparing a ton of poor software engineers</li>
-</ul>
-</li>
-<li>
-<p>is &#34;digital&#34; part of making theories falisibible? Half the people don&#39;t know stats, so what&#39;s the next step?</p>
-<ul>
-<li>are we all going to become statisticans?</li>
-</ul>
-</li>
-<li>are we just fostering a bunch of bad notebook navigators?</li>
-<li>
-<p>biostatistics and its methodologies</p>
-<ul>
-<li>complex systems that has developed idioscrycratic ideas</li>
-<li>just as critical race theory has developed, we need digital humanities systems to be as devleoped</li>
-</ul>
-</li>
-<li>
-<p>adding infographics and charts is just mathwashing in the same way economists did</p>
-<ul>
-<li>this is just butterfly collecting</li>
+<li dir="auto">much of lingusitics is complex built on foundations that map poorly to the real world</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Draft" data-title="Draft" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Draft</span></h2></header></summary><p>
+</li>
+<li dir="auto">
+<p dir="auto">is &#34;digital&#34; part of a tool to make humantities students more marketable?</p>
+<ul>
+<li dir="auto">if so, we&#39;re preparing a ton of poor software engineers</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">is &#34;digital&#34; part of making theories falisibible? Half the people don&#39;t know stats, so what&#39;s the next step?</p>
+<ul>
+<li dir="auto">are we all going to become statisticans?</li>
+</ul>
+</li>
+<li dir="auto">are we just fostering a bunch of bad notebook navigators?</li>
+<li dir="auto">
+<p dir="auto">biostatistics and its methodologies</p>
+<ul>
+<li dir="auto">complex systems that has developed idioscrycratic ideas</li>
+<li dir="auto">just as critical race theory has developed, we need digital humanities systems to be as devleoped</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">adding infographics and charts is just mathwashing in the same way economists did</p>
+<ul>
+<li dir="auto">this is just butterfly collecting</li>
+</ul>
+</li>
+</ul>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Draft" data-title="Draft" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Draft</span></h2></header></summary><p dir="auto">
 <em>As I&#39;ve been slowly preparing for PhD applications in Applied Math, I thought it would be interesting to write up my experiences in doing a humanities MFA, since I have a CS/Astronomy background.</em></p>
-<p>
+<p dir="auto">
 Having briefly dipped my toes into the pool of &#34;digital humanities&#34;, I&#39;m ready to tap out. From my glance at it, digital humanities programs attempt to bridge a false binary, in an attempt to create a pool of students who are neither statisticians nor software engineers.</p>
-<p>
+<p dir="auto">
 Like any good NLP practitioner, I&#39;m going to punt on the exact meaning of &#34;digital humanities&#34;, since the term has become loaded and there already exists <a class="link external" href="https://mkirschenbaum.files.wordpress.com/2011/03/ade-final.pdf">better articulated answers</a>. For the purpose of this post, I&#39;m going to take &#34;digital humanities&#34; to mean any <em>any humanities-first program (a program where the core classes are in humanities) that attempts to incorporate aspects of computing</em>, whether that be data visualization, data gathering, sentiment analysis, anthropology, bias studies, etc.</p>
-<p>
+<p dir="auto">
 The core problem with digital humanities, from how I see it, is that it sets up the binary of two groups<sup class="footnote-reference"><a id="r3-footnote-reference-1" href="#r3-footnote-1">1</a></sup>: a group with the tools to conduct research (computing), and another group that builds on the theories (humanities). As more of human interaction moves online, the assumption is that digital tools can help those in the humanities reach more falsifiable results.</p>
-<p>
+<p dir="auto">
 The clear issue in this assumption is that digital tools are not a turnkey toolbox that can be handed over to every student. Given that most of digital humanities comes down to some form of mucking around with data, most of digital humanities becomes a statistics problem!</p>
-<p>
+<p dir="auto">
 The social sciences have done an awful job with the digital tools they&#39;ve been provided. The replication crisis, &#34;widely regarded as rooted in methodological or statistical shortcomings&#34;<sup class="footnote-reference"><a id="r3-footnote-reference-2" href="#r3-footnote-2">2</a></sup> has shown us that fields such as criminology is pretty much worthless<sup class="footnote-reference"><a id="r3-footnote-reference-3" href="#r3-footnote-3">3</a></sup> and that prestigious journals have terrible replication rates<sup class="footnote-reference"><a id="r3-footnote-reference-4" href="#r3-footnote-4">4</a></sup>. Social sciences have shown themselves to be extremely;y vulnerable to p-hacking, to an almost comical degree of statistical incompetence. What are the chances of teaching statistics to humanities students who are simultaneously burned ed with learning the tools of software engineering at the same time?</p>
-<p>
+<p dir="auto">
 Even setting aside the impossibility of teaching a coherent &#34;digital humanities&#34; curriculum, the question then becomes, what is digital humanities good for? If we assume that the goal is to make the theories of humanities falsifiable<sup class="footnote-reference"><a id="r3-footnote-reference-5" href="#r3-footnote-5">5</a></sup>, the scope of most theories is so large to make this effort intractable. Papers in the digital humanities field run the risk of becoming similar to linguistics when it adopted a heavy mathematical focus: a large complex system beset by the alignment problem. Modern linguistics per Chomsky is split into two camps: statistical and theory<sup class="footnote-reference"><a id="r3-footnote-reference-6" href="#r3-footnote-6">6</a></sup>. It was widely thought that statistical models were useful for engineering, but could not lead to more insight, and so the entire complex field of theory-heavy linguistics bloomed. However, as it turned out, compute beats clever every time, and the theory-heavy side has morphed into a category theory lookalike that fails to have any real world applications, while statistical models such as neural networks have generated many insights into the structure of languages in a single decade. If digital humanities only uses digital tools to validate theories, the entire endeavor becomes butterfly collecting.</p>
-<p>
+<p dir="auto">
 The best hope of digital humanities is to adopt a path similar to biostatistics. Biology is a massively complicated field with combinatoric complexity, and biostatisticans have developed unique statistical power tests, designed for their field, to validate their results. However, these are sophisticated and nowhere close to the turnkey nature digital humanities programs want. Digital humanities has a future, but it will be with statisticans and engineers adopting the humanities, not the other way around.</p>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Footnotes" data-title="Footnotes" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section><div class="footnotes">
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Footnotes" data-title="Footnotes" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section><div class="footnotes">
 <hr class="footnotes-separatator"/>
 <div class="footnote-definitions">
 <div class="footnote-definition">
-<sup id="r3-footnote-1"><a href="#r3-footnote-reference-1">1</a></sup>
+<sup id="r3-footnote-1"><a href="#r3-footnote-reference-1" aria-label="Return to reference 1 for footnote 1">1</a></sup>
 <div class="footnote-body">
-<p>The binary of &#34;two cultures&#34; was long identified in mathematics far before the humanities adopted it: <a class="link external bare-url" href="https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf" title="https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf">www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf</a></p>
+<p dir="auto">The binary of &#34;two cultures&#34; was long identified in mathematics far before the humanities adopted it: <a class="link external bare-url" href="https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf" title="https://www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf">www.dpmms.cam.ac.uk/~wtg10/2cultures.pdf</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r3-footnote-2"><a href="#r3-footnote-reference-2">2</a></sup>
+<sup id="r3-footnote-2"><a href="#r3-footnote-reference-2" aria-label="Return to reference 1 for footnote 2">2</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://www.nature.com/articles/s41562-018-0522-1" title="https://www.nature.com/articles/s41562-018-0522-1">www.nature.com/articles/s41562-018-0522-1</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://www.nature.com/articles/s41562-018-0522-1" title="https://www.nature.com/articles/s41562-018-0522-1">www.nature.com/articles/s41562-018-0522-1</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r3-footnote-3"><a href="#r3-footnote-reference-3">3</a></sup>
+<sup id="r3-footnote-3"><a href="#r3-footnote-reference-3" aria-label="Return to reference 1 for footnote 3">3</a></sup>
 <div class="footnote-body">
-<p>70% of criminology papers cannot be replicated! <a class="link external bare-url" href="https://royalsocietypublishing.org/doi/10.1098/rsos.200566" title="https://royalsocietypublishing.org/doi/10.1098/rsos.200566">royalsocietypublishing.org/doi/10.1098/rsos.200566</a></p>
+<p dir="auto">70% of criminology papers cannot be replicated! <a class="link external bare-url" href="https://royalsocietypublishing.org/doi/10.1098/rsos.200566" title="https://royalsocietypublishing.org/doi/10.1098/rsos.200566">royalsocietypublishing.org/doi/10.1098/rsos.200566</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r3-footnote-4"><a href="#r3-footnote-reference-4">4</a></sup>
+<sup id="r3-footnote-4"><a href="#r3-footnote-reference-4" aria-label="Return to reference 1 for footnote 4">4</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="https://www.frontiersin.org/articles/10.3389/fnhum.2018.00037/full" title="https://www.frontiersin.org/articles/10.3389/fnhum.2018.00037/full">www.frontiersin.org/articles/10.3389/fnhum.2018.00037/full</a></p>
+<p dir="auto"><a class="link external bare-url" href="https://www.frontiersin.org/articles/10.3389/fnhum.2018.00037/full" title="https://www.frontiersin.org/articles/10.3389/fnhum.2018.00037/full">www.frontiersin.org/articles/10.3389/fnhum.2018.00037/full</a></p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r3-footnote-5"><a href="#r3-footnote-reference-5">5</a></sup>
+<sup id="r3-footnote-5"><a href="#r3-footnote-reference-5" aria-label="Return to reference 1 for footnote 5">5</a></sup>
 <div class="footnote-body">
-<p>Which to me seems to be the only useful goal out of this entire endeavor.</p>
+<p dir="auto">Which to me seems to be the only useful goal out of this entire endeavor.</p>
 </div>
 </div>
 <div class="footnote-definition">
-<sup id="r3-footnote-6"><a href="#r3-footnote-reference-6">6</a></sup>
+<sup id="r3-footnote-6"><a href="#r3-footnote-reference-6" aria-label="Return to reference 1 for footnote 6">6</a></sup>
 <div class="footnote-body">
-<p><a class="link external bare-url" href="http://norvig.com/chomsky.html" title="http://norvig.com/chomsky.html">norvig.com/chomsky.html</a></p>
+<p dir="auto"><a class="link external bare-url" href="http://norvig.com/chomsky.html" title="http://norvig.com/chomsky.html">norvig.com/chomsky.html</a></p>
 </div>
 </div>
 </div>
 </div>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/a6644647-9973-4b52-841a-f68e6727c54b/">effectiveness of scaling data and its relationship to anthropology questions</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-a6644647-9973-4b52-841a-f68e6727c54b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a6644647-9973-4b52-841a-f68e6727c54b/" dir="auto">effectiveness of scaling data and its relationship to anthropology questions</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in effectiveness of scaling data and its relationship to anthropology questions"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a6644647-9973-4b52-841a-f68e6727c54b/#ref-d6e95bbf-5987-4358-9fff-9534ce411bc1-1">
+              <span class="excerpt" dir="auto"><mark>on digital humanities programs</mark> - to me digital humanities programs are butterfly collecting, but we can scale to very…</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" dir="auto">drafts</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Draft"><span class="taxon">1. </span>Draft</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Footnotes"><span class="taxon">2. </span>Footnotes</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Draft"><span class="taxon">1. </span><bdi>Draft</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Footnotes"><span class="taxon">2. </span><bdi>Footnotes</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

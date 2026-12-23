@@ -1,72 +1,236 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>uruguay · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>uruguay · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">uruguay</span> <a class="slug" href="/notes/41774016-50d2-4b0f-9f8c-ead89c9cacae/" title="41774016-50D2-4B0F-9F8C-EAD89C9CACAE" aria-label="Permanent link to uruguay">[41774016]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/541fba99-7262-473e-a56b-3bb3d1ff8ee5/">americas</a>, <a class="link local" href="/notes/541b7baf-591f-4cf8-8292-d83e8fb9d095/">latam</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="41774016-50d2-4b0f-9f8c-ead89c9cacae">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">uruguay</span> <a class="slug" href="/notes/41774016-50d2-4b0f-9f8c-ead89c9cacae/" title="41774016-50D2-4B0F-9F8C-EAD89C9CACAE" aria-label="Permanent link to uruguay">[41774016]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/541fba99-7262-473e-a56b-3bb3d1ff8ee5/" data-mention="541fba99-7262-473e-a56b-3bb3d1ff8ee5" title="americas" dir="auto">americas</a> · <a class="link local" href="/notes/541b7baf-591f-4cf8-8292-d83e8fb9d095/" data-mention="541b7baf-591f-4cf8-8292-d83e8fb9d095" title="latam" dir="auto">latam</a></p>
+<p dir="auto">
 Uruguay · Peixian
 <a class="link external bare-url" href="https://maps.app.goo.gl/HQZckPWDpNBqy34L8?g_st=i" title="https://maps.app.goo.gl/HQZckPWDpNBqy34L8?g_st=i">maps.app.goo.gl/HQZckPWDpNBqy34L8?g_st=i</a></p>
 <ul>
-<li>
-<p>Rentista Visa - residency foreigner visa</p>
+<li dir="auto">
+<p dir="auto">Rentista Visa - residency foreigner visa</p>
 <ul>
-<li><a class="link local" href="/notes/12ab4d64-2900-43f1-aea2-f7b2c354d6ab/">Uruguay rentista visa</a></li>
+<li dir="auto"><a class="link local" href="/notes/12ab4d64-2900-43f1-aea2-f7b2c354d6ab/" data-mention="12ab4d64-2900-43f1-aea2-f7b2c354d6ab" title="Uruguay rentista visa" id="ref-12ab4d64-2900-43f1-aea2-f7b2c354d6ab-1">Uruguay rentista visa</a></li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r7-section-1"><summary aria-label="1. Spanish Lessons" data-title="Spanish Lessons" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Spanish Lessons</span></h2></header></summary><ul>
-<li>
-<p>Super intensive spanish: <a class="link external bare-url" href="https://www.academiauruguay.com/courses/super-intensive-course/" title="https://www.academiauruguay.com/courses/super-intensive-course/">www.academiauruguay.com/courses/super-intensive-course/</a>, 30hrs a week</p>
+<section class="block branch" id="r7-section-1"><details open=""><summary aria-label="1. Spanish Lessons" data-title="Spanish Lessons" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Spanish Lessons</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Super intensive spanish: <a class="link external bare-url" href="https://www.academiauruguay.com/courses/super-intensive-course/" title="https://www.academiauruguay.com/courses/super-intensive-course/">www.academiauruguay.com/courses/super-intensive-course/</a>, 30hrs a week</p>
 <ul>
-<li>9:30 to 1:30, 2-4pm Montevideo time</li>
-<li>4pm Montevideo time is 11am SF Time</li>
-<li>Rough calendar: wake up at 7, work out, go to school at 9:30, school until 4pm, start work from 4:30 to 10-11pm, go to bed, maybe go out</li>
-<li>180 days on calendar, 6 months, 25 weeks, halfway to fluency in 10 weeks, slow down for the other 15 weeks?</li>
+<li dir="auto">9:30 to 1:30, 2-4pm Montevideo time</li>
+<li dir="auto">4pm Montevideo time is 11am SF Time</li>
+<li dir="auto">Rough calendar: wake up at 7, work out, go to school at 9:30, school until 4pm, start work from 4:30 to 10-11pm, go to bed, maybe go out</li>
+<li dir="auto">180 days on calendar, 6 months, 25 weeks, halfway to fluency in 10 weeks, slow down for the other 15 weeks?</li>
 </ul>
 </li>
 </ul>
 <ul>
-<li>Intensive Spanish: <a class="link external bare-url" href="https://www.academiauruguay.com/courses/intensive-spanish-course/" title="https://www.academiauruguay.com/courses/intensive-spanish-course/">www.academiauruguay.com/courses/intensive-spanish-course/</a>, 20hrs a week</li>
-<li>Other courses: <a class="link external bare-url" href="https://spanish-herradura.com/prices-2-uy/prices-for-spanish-courses-montevideo-uruguay" title="https://spanish-herradura.com/prices-2-uy/prices-for-spanish-courses-montevideo-uruguay">spanish-herradura.com/prices-2-uy/prices-for-spanish-courses-montevideo-uruguay</a></li>
-<li>
-<p>Spanish Fluency Occurs around 600 hours</p>
+<li dir="auto">Intensive Spanish: <a class="link external bare-url" href="https://www.academiauruguay.com/courses/intensive-spanish-course/" title="https://www.academiauruguay.com/courses/intensive-spanish-course/">www.academiauruguay.com/courses/intensive-spanish-course/</a>, 20hrs a week</li>
+<li dir="auto">Other courses: <a class="link external bare-url" href="https://spanish-herradura.com/prices-2-uy/prices-for-spanish-courses-montevideo-uruguay" title="https://spanish-herradura.com/prices-2-uy/prices-for-spanish-courses-montevideo-uruguay">spanish-herradura.com/prices-2-uy/prices-for-spanish-courses-montevideo-uruguay</a></li>
+<li dir="auto">
+<p dir="auto">Spanish Fluency Occurs around 600 hours</p>
 <ul>
-<li>10 weeks, 30 hours a week</li>
+<li dir="auto">10 weeks, 30 hours a week</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-2"><summary aria-label="2. Uruguay Monographs" data-title="Uruguay Monographs" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Uruguay Monographs</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.fondodeculturaeconomica.com/" title="https://www.fondodeculturaeconomica.com/">www.fondodeculturaeconomica.com/</a></li>
+</details></section><section class="block branch" id="r7-section-2"><details open=""><summary aria-label="2. Uruguay Monographs" data-title="Uruguay Monographs" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Uruguay Monographs</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.fondodeculturaeconomica.com/" title="https://www.fondodeculturaeconomica.com/">www.fondodeculturaeconomica.com/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-3"><summary aria-label="3. Writers" data-title="Writers" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Writers</span></h2></header></summary><ul>
-<li>Mario Benedetti</li>
-<li>Eduardo Galeano</li>
+</details></section><section class="block branch" id="r7-section-3"><details open=""><summary aria-label="3. Writers" data-title="Writers" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Writers</span></h2></header></summary><ul>
+<li dir="auto">Mario Benedetti</li>
+<li dir="auto">Eduardo Galeano</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-4"><summary aria-label="4. Rivers" data-title="Rivers" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Rivers</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://en.wikipedia.org/wiki/R" title="https://en.wikipedia.org/wiki/R">en.wikipedia.org/wiki/R</a>%C3%ADo_Negro_(Uruguay)</li>
-<li><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Uruguay_River" title="https://en.wikipedia.org/wiki/Uruguay_River">en.wikipedia.org/wiki/Uruguay_River</a></li>
+</details></section><section class="block branch" id="r7-section-4"><details open=""><summary aria-label="4. Rivers" data-title="Rivers" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Rivers</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/R" title="https://en.wikipedia.org/wiki/R">en.wikipedia.org/wiki/R</a>%C3%ADo_Negro_(Uruguay)</li>
+<li dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Uruguay_River" title="https://en.wikipedia.org/wiki/Uruguay_River">en.wikipedia.org/wiki/Uruguay_River</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-5"><summary aria-label="5. ID&#39;s" data-title="ID&#39;s" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">ID&#39;s</span></h2></header></summary><p>Two id&#39;s identified life, Iraq and Uruguay, similar structures - health tests, paper work, etc, but honestly two absolutely different approaches</p>
-</details></section><section class="block branch"><details open="" id="r7-section-6"><summary aria-label="6. Montevideo" data-title="Montevideo" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Montevideo</span></h2></header></summary><ul>
-<li>Punta Carretas used to be a jail cell!</li>
-<li>Consumption is much higher in MVD than BA</li>
-<li>Brazo Oriental has a funny name</li>
-<li>Bikeable city</li>
-<li>Prado park is very cool</li>
-<li>Big park, beautiful garden, etc</li>
-<li>Tristan Narvaja, every Sunday</li>
-<li>Water is brakish when it&#39;s from the Rio Negro, water is blue when it&#39;s coming from the sea</li>
+</details></section><section class="block branch" id="r7-section-5"><details open=""><summary aria-label="5. ID&#39;s" data-title="ID&#39;s" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">ID&#39;s</span></h2></header></summary><p dir="auto">Two id&#39;s identified life, Iraq and Uruguay, similar structures - health tests, paper work, etc, but honestly two absolutely different approaches</p>
+</details></section><section class="block branch" id="r7-section-6"><details open=""><summary aria-label="6. Montevideo" data-title="Montevideo" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Montevideo</span></h2></header></summary><ul>
+<li dir="auto">Punta Carretas used to be a jail cell!</li>
+<li dir="auto">Consumption is much higher in MVD than BA</li>
+<li dir="auto">Brazo Oriental has a funny name</li>
+<li dir="auto">Bikeable city</li>
+<li dir="auto">Prado park is very cool</li>
+<li dir="auto">Big park, beautiful garden, etc</li>
+<li dir="auto">Tristan Narvaja, every Sunday</li>
+<li dir="auto">Water is brakish when it&#39;s from the Rio Negro, water is blue when it&#39;s coming from the sea</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">3</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/85929884-8e5d-449b-aa9d-8522157e6f79/">Gatti - Suriving Forced Disapperance in Argentina and Uruguay</a></li><li><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li><li><a class="link local" href="/notes/bb5a9281-617e-4b6f-a31e-e514d9a2ce02/">uruguay - 6 months</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/541fba99-7262-473e-a56b-3bb3d1ff8ee5/">americas</a></li><li><a class="link local" href="/notes/541b7baf-591f-4cf8-8292-d83e8fb9d095/">latam</a></li><li><a class="link local" href="/notes/12ab4d64-2900-43f1-aea2-f7b2c354d6ab/">Uruguay rentista visa</a> <span class="index-context">in visa&#39;s</span></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">3</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-85929884-8e5d-449b-aa9d-8522157e6f79">
+        
+        <div class="fold-label"><a class="link local" href="/notes/85929884-8e5d-449b-aa9d-8522157e6f79/" dir="auto">Gatti - Suriving Forced Disapperance in Argentina and Uruguay</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Gatti - Suriving Forced Disapperance in Argentina and Uruguay"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/85929884-8e5d-449b-aa9d-8522157e6f79/#ref-41774016-50d2-4b0f-9f8c-ead89c9cacae-1">
+              <span class="excerpt" dir="auto">argentina and <mark>uruguay</mark> political disppearances, Gatti is a surviving from a disappeared father, sister, and…</span>
+              <span class="locator">§ 1  Described by Duenas - Unwanted Witnesses <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-08718e6f-cb03-47e2-91cd-a45e3f04a4bd">
+        
+        <div class="fold-label"><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/" dir="auto">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Soper, Fetzer - Religion and Nationalism in Global Perspective"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/#ref-41774016-50d2-4b0f-9f8c-ead89c9cacae-1">
+              
+              <span class="locator">§ 8  uruguay: Stable Secular Nationalism <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-bb5a9281-617e-4b6f-a31e-e514d9a2ce02">
+        
+        <div class="fold-label"><a class="link local" href="/notes/bb5a9281-617e-4b6f-a31e-e514d9a2ce02/" dir="auto">uruguay - 6 months</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in uruguay - 6 months"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/bb5a9281-617e-4b6f-a31e-e514d9a2ce02/#ref-41774016-50d2-4b0f-9f8c-ead89c9cacae-1">
+              <span class="excerpt" dir="auto"><mark>uruguay</mark>, drafts</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/541fba99-7262-473e-a56b-3bb3d1ff8ee5/" dir="auto">americas</a></li><li><a class="link local" href="/notes/541b7baf-591f-4cf8-8292-d83e8fb9d095/" dir="auto">latam</a></li><li><a class="link local" href="/notes/12ab4d64-2900-43f1-aea2-f7b2c354d6ab/" dir="auto">Uruguay rentista visa</a> <span class="index-context">in <bdi>visa&#39;s</bdi></span></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Spanish Lessons"><span class="taxon">1. </span>Spanish Lessons</a></li><li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Uruguay Monographs"><span class="taxon">2. </span>Uruguay Monographs</a></li><li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Writers"><span class="taxon">3. </span>Writers</a></li><li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Rivers"><span class="taxon">4. </span>Rivers</a></li><li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="ID&#39;s"><span class="taxon">5. </span>ID&#39;s</a></li><li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Montevideo"><span class="taxon">6. </span>Montevideo</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Spanish Lessons"><span class="taxon">1. </span><bdi>Spanish Lessons</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Uruguay Monographs"><span class="taxon">2. </span><bdi>Uruguay Monographs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Writers"><span class="taxon">3. </span><bdi>Writers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Rivers"><span class="taxon">4. </span><bdi>Rivers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="ID&#39;s"><span class="taxon">5. </span><bdi>ID&#39;s</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Montevideo"><span class="taxon">6. </span><bdi>Montevideo</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 3</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

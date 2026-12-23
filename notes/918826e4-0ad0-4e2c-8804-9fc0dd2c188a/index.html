@@ -1,52 +1,127 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>ngo exodus - iraq · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>ngo exodus - iraq · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">ngo exodus - iraq</span> <a class="slug" href="/notes/918826e4-0ad0-4e2c-8804-9fc0dd2c188a/" title="918826e4-0ad0-4e2c-8804-9fc0dd2c188a" aria-label="Permanent link to ngo exodus - iraq">[918826e4]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="918826e4-0ad0-4e2c-8804-9fc0dd2c188a">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">ngo exodus - iraq</span> <a class="slug" href="/notes/918826e4-0ad0-4e2c-8804-9fc0dd2c188a/" title="918826e4-0ad0-4e2c-8804-9fc0dd2c188a" aria-label="Permanent link to ngo exodus - iraq">[918826e4]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" data-mention="3d669c14-9c67-43a0-9580-04e5eeb10849" title="iraq" id="ref-3d669c14-9c67-43a0-9580-04e5eeb10849-1">iraq</a></p>
 <ul>
-<li>
-<p>Iraq is transitioning into a security state, similar to Mexico</p>
+<li dir="auto">
+<p dir="auto">Iraq is transitioning into a security state, similar to Mexico</p>
 <ul>
-<li>Privitization of militias (muhandis company et al)</li>
-<li>General privitization of the state</li>
-<li>Creation of the &#34;jihadi&#34; like the creation of the narco</li>
+<li dir="auto">Privitization of militias (muhandis company et al)</li>
+<li dir="auto">General privitization of the state</li>
+<li dir="auto">Creation of the &#34;jihadi&#34; like the creation of the narco</li>
 </ul>
 </li>
-<li>
-<p>UNDP&#39;s losing battle to IOM</p>
+<li dir="auto">
+<p dir="auto">UNDP&#39;s losing battle to IOM</p>
 <ul>
-<li>IOM&#39;s project based structure allows donor countries to keep a tighter leash</li>
-<li>Generally means that shorter project times are allowed, and less direct political engagement than creation of a secondary class</li>
-<li>Butlerian understanding of &#34;grievable life&#34;, Syrians have gradually shifted into ungrievable life</li>
-<li>Funneling of money through government, although positied as a bad thing, is also a part of the standard (Simona&#39;s article)</li>
-<li>NGO/media sector</li>
+<li dir="auto">IOM&#39;s project based structure allows donor countries to keep a tighter leash</li>
+<li dir="auto">Generally means that shorter project times are allowed, and less direct political engagement than creation of a secondary class</li>
+<li dir="auto">Butlerian understanding of &#34;grievable life&#34;, Syrians have gradually shifted into ungrievable life</li>
+<li dir="auto">Funneling of money through government, although positied as a bad thing, is also a part of the standard (Simona&#39;s article)</li>
+<li dir="auto">NGO/media sector</li>
 </ul>
 </li>
-<li>
-<p>UNITAD and UNAMI exit</p>
+<li dir="auto">
+<p dir="auto">UNITAD and UNAMI exit</p>
 <ul>
-<li>UNITAD always seemed a stretch, but provided a mechanism for Yazidis and other miniorities within Iraq to get visas and jobs</li>
-<li>Labor is perpetually at risk, bloated state, exodus of power</li>
+<li dir="auto">UNITAD always seemed a stretch, but provided a mechanism for Yazidis and other miniorities within Iraq to get visas and jobs</li>
+<li dir="auto">Labor is perpetually at risk, bloated state, exodus of power</li>
 </ul>
 </li>
-<li>All of this leads to Iraq transforming into a mexico-like state where zones of safety are demarcated out and businesses can largely function</li>
-<li>
-<p>Climate refugees as a pillar of panic creation</p>
+<li dir="auto">All of this leads to Iraq transforming into a mexico-like state where zones of safety are demarcated out and businesses can largely function</li>
+<li dir="auto">
+<p dir="auto">Climate refugees as a pillar of panic creation</p>
 <ul>
-<li>Medical admin state? need to do more research here</li>
+<li dir="auto">Medical admin state? need to do more research here</li>
 </ul>
 </li>
 </ul>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" dir="auto">iraq</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

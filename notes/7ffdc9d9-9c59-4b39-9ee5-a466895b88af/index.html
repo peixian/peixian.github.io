@@ -1,159 +1,319 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>power, subjectivity, agency · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>power, subjectivity, agency · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">power, subjectivity, agency</span> <a class="slug" href="/notes/7ffdc9d9-9c59-4b39-9ee5-a466895b88af/" title="7FFDC9D9-9C59-4B39-9EE5-A466895B88AF" aria-label="Permanent link to power, subjectivity, agency">[7ffdc9d9]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/b0a0053a-2f2f-4181-bf38-46350f63a8f5/">spring 2022 classes</a></p>
-<section class="block branch"><details open="" id="r13-section-1"><summary aria-label="1. Week 1" data-title="Week 1" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Week 1</span></h2></header></summary><section class="block branch"><details open="" id="r13-section-2"><summary aria-label="1.1. Hegel et al., Phenomenology of Spirit." data-title="Hegel et al., Phenomenology of Spirit." data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Hegel et al., Phenomenology of Spirit.</span></h3></header></summary><ul>
-<li>Dialects between the master and slave</li>
-<li>Master requires the slave to recongize him as the master, whereas the slave later derives self worth from their labor, which then leads to a more developed conciousness of self for the slave</li>
-<li>The master/slave distinction is caused because two recongize that each other is required to distinguish the self, and from that, the one who chooses to value life over death becomes weaker, and therefore the slave</li>
-<li>
-<p>Fanon notes that this dialectic is not complete for the colonial, the colonized often end up mimicking the colonizers, which does not lead to a more developed conciousness of the self</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="7ffdc9d9-9c59-4b39-9ee5-a466895b88af">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">power, subjectivity, agency</span> <a class="slug" href="/notes/7ffdc9d9-9c59-4b39-9ee5-a466895b88af/" title="7FFDC9D9-9C59-4B39-9EE5-A466895B88AF" aria-label="Permanent link to power, subjectivity, agency">[7ffdc9d9]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/b0a0053a-2f2f-4181-bf38-46350f63a8f5/" data-mention="b0a0053a-2f2f-4181-bf38-46350f63a8f5" title="spring 2022 classes" id="ref-b0a0053a-2f2f-4181-bf38-46350f63a8f5-1">spring 2022 classes</a></p>
+<section class="block branch" id="r13-section-1"><details open=""><summary aria-label="1. Week 1" data-title="Week 1" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Week 1</span></h2></header></summary><section class="block branch" id="r13-section-2"><details open=""><summary aria-label="1.1. Hegel et al., Phenomenology of Spirit." data-title="Hegel et al., Phenomenology of Spirit." data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Hegel et al., Phenomenology of Spirit.</span></h3></header></summary><ul>
+<li dir="auto">Dialects between the master and slave</li>
+<li dir="auto">Master requires the slave to recongize him as the master, whereas the slave later derives self worth from their labor, which then leads to a more developed conciousness of self for the slave</li>
+<li dir="auto">The master/slave distinction is caused because two recongize that each other is required to distinguish the self, and from that, the one who chooses to value life over death becomes weaker, and therefore the slave</li>
+<li dir="auto">
+<p dir="auto">Fanon notes that this dialectic is not complete for the colonial, the colonized often end up mimicking the colonizers, which does not lead to a more developed conciousness of the self</p>
 <ul>
-<li>not to mention the colonizer becomes brutalized in the process, which suggests that there is more development that the simple dialectic gives</li>
+<li dir="auto">not to mention the colonizer becomes brutalized in the process, which suggests that there is more development that the simple dialectic gives</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-3"><summary aria-label="1.2. Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”" data-title="Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”</span></h3></header></summary><ul>
-<li>Transtemporal meaning of man, argues man&#39;s natural state is towards &#34;enlightement&#34; as civilization</li>
-<li>Paradoxically, this requires a structure to exist to preserve it (enlightened despot)</li>
-<li>
-<p>Distinguishes between <em>private</em> and <em>public</em> freedoms</p>
+</details></section><section class="block branch" id="r13-section-3"><details open=""><summary aria-label="1.2. Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”" data-title="Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”</span></h3></header></summary><ul>
+<li dir="auto">Transtemporal meaning of man, argues man&#39;s natural state is towards &#34;enlightement&#34; as civilization</li>
+<li dir="auto">Paradoxically, this requires a structure to exist to preserve it (enlightened despot)</li>
+<li dir="auto">
+<p dir="auto">Distinguishes between <em>private</em> and <em>public</em> freedoms</p>
 <ul>
-<li>Private freedom is when you hold certain privilages, such as pastor or soldier, where your choices are constrained. In cases of rulers, their choices are even more constrained, but constrained in choosing <em>not to do something</em></li>
+<li dir="auto">Private freedom is when you hold certain privilages, such as pastor or soldier, where your choices are constrained. In cases of rulers, their choices are even more constrained, but constrained in choosing <em>not to do something</em></li>
 </ul>
 </li>
-<li>importance of &#34;presentism&#34;, Kant believes that we are on the verge of something radical, and that there is potential in the presentism</li>
+<li dir="auto">importance of &#34;presentism&#34;, Kant believes that we are on the verge of something radical, and that there is potential in the presentism</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-4"><summary aria-label="1.3. Du Bois and Edwards, The Souls of Black Folk." data-title="Du Bois and Edwards, The Souls of Black Folk." data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">Du Bois and Edwards, The Souls of Black Folk.</span></h3></header></summary><ul>
-<li>A mixture of both Kant and Hegel, Du Bois suggests that post-emancipation black lives are at the precipice of something new (he calls this Canaan, similar to Kant&#39;s presentism), but also suggests that the act of self reconigition between blacks and whites about their differences causes a dual conciousness to appear within the black community</li>
+</details></section><section class="block branch" id="r13-section-4"><details open=""><summary aria-label="1.3. Du Bois and Edwards, The Souls of Black Folk." data-title="Du Bois and Edwards, The Souls of Black Folk." data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">Du Bois and Edwards, The Souls of Black Folk.</span></h3></header></summary><ul>
+<li dir="auto">A mixture of both Kant and Hegel, Du Bois suggests that post-emancipation black lives are at the precipice of something new (he calls this Canaan, similar to Kant&#39;s presentism), but also suggests that the act of self reconigition between blacks and whites about their differences causes a dual conciousness to appear within the black community</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r13-section-5"><summary aria-label="2. Week 2" data-title="Week 2" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Week 2</span></h2></header></summary><section class="block branch"><details open="" id="r13-section-6"><summary aria-label="2.1. Williams - Marxism and Literature" data-title="Williams - Marxism and Literature" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Williams - Marxism and Literature</span></h3></header></summary><ul>
-<li>
-<p>discusses the base and superstructure formulation, and says that superstructure is the &#34;ideaology of the class&#34;, and the &#34;form of conciousness&#34; (pg 76)</p>
+</details></section></details></section><section class="block branch" id="r13-section-5"><details open=""><summary aria-label="2. Week 2" data-title="Week 2" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Week 2</span></h2></header></summary><section class="block branch" id="r13-section-6"><details open=""><summary aria-label="2.1. Williams - Marxism and Literature" data-title="Williams - Marxism and Literature" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Williams - Marxism and Literature</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">discusses the base and superstructure formulation, and says that superstructure is the &#34;ideaology of the class&#34;, and the &#34;form of conciousness&#34; (pg 76)</p>
 <ul>
-<li>
-<p>so superstructures arise from</p>
+<li dir="auto">
+<p dir="auto">so superstructures arise from</p>
 <ul>
-<li>legal and political wrt to production (institutions)</li>
-<li>forms of conciousness which is a specific view of the world (forms of conciousness)</li>
-<li>and a process where men become concious of the economic conlfict (political and cultural)</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>aruges that these concepts almost magically appear into being (pg 77 bottom), and possibly their definitions do not capture everything</li>
-<li>
-<p>marx&#39;s attempt here was to link thought and activity, which before him, had been separated, but marx hasn&#39;t built anything radically new, rather he largely redefined thought into superstructure and activity into base, and then proceeded to link them together</p>
-<ul>
-<li>marx&#39;s unconvincing argument that art does not correlate to the peak of any culture</li>
-</ul>
-</li>
-<li>
-<p>argues that what people are fundalmentally lacking is the recgonition that connections between material production and institutions and conciousness</p>
-<ul>
-<li>proposes Plekhanov&#39;s distinction of five sequential elements instead (state of productive forces, economic conditinos, socio-political regimes, psyche of social man, and other ideaologies)</li>
-<li>
-<p>basically says that when the analysis begins from superstructure and base, they fail to recongize that these two entities are arrived at, not started from</p>
-<ul>
-<li>superstructures tend to reach out to big things and encompass a variety of ideas that tends to make the differences between the two entities believable</li>
-<li>reudction of base to a category is something marx warned against</li>
+<li dir="auto">legal and political wrt to production (institutions)</li>
+<li dir="auto">forms of conciousness which is a specific view of the world (forms of conciousness)</li>
+<li dir="auto">and a process where men become concious of the economic conlfict (political and cultural)</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>reflection and mediation talk about the processess in between the base and super structure</p>
+<li dir="auto">aruges that these concepts almost magically appear into being (pg 77 bottom), and possibly their definitions do not capture everything</li>
+<li dir="auto">
+<p dir="auto">marx&#39;s attempt here was to link thought and activity, which before him, had been separated, but marx hasn&#39;t built anything radically new, rather he largely redefined thought into superstructure and activity into base, and then proceeded to link them together</p>
 <ul>
-<li>is this anything more than a finite state machine with hidden markov states?</li>
+<li dir="auto">marx&#39;s unconvincing argument that art does not correlate to the peak of any culture</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">argues that what people are fundalmentally lacking is the recgonition that connections between material production and institutions and conciousness</p>
+<ul>
+<li dir="auto">proposes Plekhanov&#39;s distinction of five sequential elements instead (state of productive forces, economic conditinos, socio-political regimes, psyche of social man, and other ideaologies)</li>
+<li dir="auto">
+<p dir="auto">basically says that when the analysis begins from superstructure and base, they fail to recongize that these two entities are arrived at, not started from</p>
+<ul>
+<li dir="auto">superstructures tend to reach out to big things and encompass a variety of ideas that tends to make the differences between the two entities believable</li>
+<li dir="auto">reudction of base to a category is something marx warned against</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-7"><summary aria-label="2.2. Draft about Williams" data-title="Draft about Williams" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Draft about Williams</span></h3></header></summary><p>Williams spends significant time discussing the Marxist understanding of base and superstructure as a leaky abstraction. He first describes the concept of a base (or by his art as reflection analogy, as &#34;reality&#34;) which represents the Marxist concept of the physical production processes, and superstructure (&#34;art&#34; or &#34;reflection of reality&#34;) as everything else non-tangible that arises from the base. This is fleshed out through an understanding of reflection/mediation, homology, and tradition/institutions. The binary of base/superstructure as two separate entities is incomplete, he says, because the entity of superstructure has largely grown to encompass so much that it has lost meaning. For example, he gives the pianist/piano maker analogy, because the piano maker can be classified as &#34;base&#34; through their labor, but the pianist as &#34;superstructure&#34; because they are acting upon the base, a distinction between the status of their labor can be somehow made, which is absurd. In addition, Williams points out how the base/superstructure duality presumes that these entities are static and unchanging, while they shape each other, processes can somehow be bucketed into one or the other easily. It also ignores the temporal aspect, just as Marx argues against the overly reductionist understanding of &#34;theory&#34; and &#34;activity&#34;, examining conditions via the duality of base/superstructure presumes their existence as forces of nature, forgetting that forces can eventually shape mold themselves into this stable state. Many contemporary studies of Iraq, for example, presume the sectarian identities that exist today (Sunni/Shia/Kurd) have always existed, and begin their historical analysis from this perspective. Yet this is completely false, research of historical conditions within Iraq would tell you that these identities were not always as pronounced, and far more fluid than we would give them. Tribes who lived alongside borders would often change their identity depending on the local hegemon of the time and would find the current hardened identities to be absurd.</p>
-<p>
+</li>
+<li dir="auto">
+<p dir="auto">reflection and mediation talk about the processess in between the base and super structure</p>
+<ul>
+<li dir="auto">is this anything more than a finite state machine with hidden markov states?</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r13-section-7"><details open=""><summary aria-label="2.2. Draft about Williams" data-title="Draft about Williams" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Draft about Williams</span></h3></header></summary><p dir="auto">Williams spends significant time discussing the Marxist understanding of base and superstructure as a leaky abstraction. He first describes the concept of a base (or by his art as reflection analogy, as &#34;reality&#34;) which represents the Marxist concept of the physical production processes, and superstructure (&#34;art&#34; or &#34;reflection of reality&#34;) as everything else non-tangible that arises from the base. This is fleshed out through an understanding of reflection/mediation, homology, and tradition/institutions. The binary of base/superstructure as two separate entities is incomplete, he says, because the entity of superstructure has largely grown to encompass so much that it has lost meaning. For example, he gives the pianist/piano maker analogy, because the piano maker can be classified as &#34;base&#34; through their labor, but the pianist as &#34;superstructure&#34; because they are acting upon the base, a distinction between the status of their labor can be somehow made, which is absurd. In addition, Williams points out how the base/superstructure duality presumes that these entities are static and unchanging, while they shape each other, processes can somehow be bucketed into one or the other easily. It also ignores the temporal aspect, just as Marx argues against the overly reductionist understanding of &#34;theory&#34; and &#34;activity&#34;, examining conditions via the duality of base/superstructure presumes their existence as forces of nature, forgetting that forces can eventually shape mold themselves into this stable state. Many contemporary studies of Iraq, for example, presume the sectarian identities that exist today (Sunni/Shia/Kurd) have always existed, and begin their historical analysis from this perspective. Yet this is completely false, research of historical conditions within Iraq would tell you that these identities were not always as pronounced, and far more fluid than we would give them. Tribes who lived alongside borders would often change their identity depending on the local hegemon of the time and would find the current hardened identities to be absurd.</p>
+<p dir="auto">
    Williams also has the concept of &#34;determination&#34;, which seems to be a combination of the concepts about deterministic processes and reductionism. He describes determination as being aware of limits and setting of pressures, this seems to align with the idea that processes that always give you the same output given the same input are considered to be <em>deterministic</em>. Combined with his discussion about &#34;overdetermination&#34;, Williams seems to suggest that the base/superstructure abstraction is too leaky, things cannot be easily categorized as base or superstructure, and inputs into the base or superstructure do not guarantee the same results every time.</p>
-<p>
+<p dir="auto">
    What does this tell us about agency as a concept? The 18th Brumaire (&#34;men do not make their history willingly etc etc&#34;) suggests that people operate similar to Galton boards (<a class="link external bare-url" href="https://www.youtube.com/watch?v=Vo9Esp1yaC8)" title="https://www.youtube.com/watch?v=Vo9Esp1yaC8)">www.youtube.com/watch?v=Vo9Esp1yaC8)</a>. The Galton board demonstrates the normal distribution, one of the fundamental theorems of probability: random trials, repeated over and over, each with the same chance, eventually end up at the bell curve. To stretch this analogy, this is the overdetermination that Williams says, while we know that eventually, processes arrive at a stable state, each trial is messy and one can only operate on marginal probabilities.</p>
-</details></section></details></section><section class="block branch"><details open="" id="r13-section-8"><summary aria-label="3. Week 5" data-title="Week 5" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Week 5</span></h2></header></summary><ul>
-<li>Agency and structuralism, and thucydides</li>
-<li>This week&#39;s readings attempted to bridge the gap between pure structuralist and dissolution of everything into separate identities. Sahlins sets out in Historical Metaphors to note the differences between <em>transformation</em> and <em>reproduction</em>, and states that both processes are maximally distinguishable during culture contact (68). Borrowing heavily from linguistic evolutionary theory, cultural contact is destructive, the introduction of foreign actors in a previously hermetic system forces the system to respond by either transforming itself or reproducing previous practices at a greater rate. The act of reproduction is not totally separated from transformation in this case, for reproduction is at stake if transformations are not taken. Sahlin&#39;s departure from this orthodox evolutionist process is that he believes the process of transformation activates and occurs on preexisting fault lines. The Hawaiians who go supply the British even as their chiefs had announced an embargo are acting because the presence of the British has exasterbated the divine/profane/chief/villager lines, and the villagers took it upon themselves to act in their own self interest.
+</details></section></details></section><section class="block branch" id="r13-section-8"><details open=""><summary aria-label="3. Week 5" data-title="Week 5" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Week 5</span></h2></header></summary><ul>
+<li dir="auto">Agency and structuralism, and thucydides</li>
+<li dir="auto">This week&#39;s readings attempted to bridge the gap between pure structuralist and dissolution of everything into separate identities. Sahlins sets out in Historical Metaphors to note the differences between <em>transformation</em> and <em>reproduction</em>, and states that both processes are maximally distinguishable during culture contact (68). Borrowing heavily from linguistic evolutionary theory, cultural contact is destructive, the introduction of foreign actors in a previously hermetic system forces the system to respond by either transforming itself or reproducing previous practices at a greater rate. The act of reproduction is not totally separated from transformation in this case, for reproduction is at stake if transformations are not taken. Sahlin&#39;s departure from this orthodox evolutionist process is that he believes the process of transformation activates and occurs on preexisting fault lines. The Hawaiians who go supply the British even as their chiefs had announced an embargo are acting because the presence of the British has exasterbated the divine/profane/chief/villager lines, and the villagers took it upon themselves to act in their own self interest.
 
 The presence of self interest is something we&#39;ve already seen with Leach, but curiously unidentified by Sahlin. The concept of Thucydide&#39;s trap has been vivsected, dissected, and exhumed for autopsy many times over by endless academics and pundits, but Sahlin identifies that existing systems sometimes create environments for history to be made. Without leaning into the history of great men, Sahlin provides us with a framework to attribute individual (but limited) agency within powerful (but incapable of action alone) systems. 
 
 This framework gives us the <em>how</em>, but not the <em>why</em>. Elian&#39;s temporary American guardians were thrust into making history due to the countervailing winds of Cuban politics and Little Havanan politics, yet we do not have a good understanding for acting the way they did. Accepting that they had the agency to shape Elian&#39;s fate, and by connection Cuban-American relations, why did they act to defy the US government? The answers here could range from &#34;being interested in generating clout from the local community&#34; to &#34;true belief that Elian was Jesus and Castro was Satan&#34; and all the gray inbetween. If we accept that there is at least a shred of self interest involved on the part of the Gonzalez family, possibly dominant within the range motiviations but not certainly dominant, a clear picture of transformation vs reproduction appears in the relief. Transformation, from the perspective of those not in power positions, require self interest to enact. Reproduction is the inversion, where self interest serves to continue reproduction for those in power. Elian, by serving as the point of cultural contact between Cuba and America, forced the maximal differentiation that Sahlin identifies. </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-9"><summary aria-label="4. Week 11" data-title="Week 11" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Week 11</span></h2></header></summary><section class="block branch"><details open="" id="r13-section-10"><summary aria-label="4.1. Reading Notes" data-title="Reading Notes" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Reading Notes</span></h3></header></summary><ul>
-<li>
-<p>Intro</p>
+</details></section><section class="block branch" id="r13-section-9"><details open=""><summary aria-label="4. Week 11" data-title="Week 11" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Week 11</span></h2></header></summary><section class="block branch" id="r13-section-10"><details open=""><summary aria-label="4.1. Reading Notes" data-title="Reading Notes" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Reading Notes</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Intro</p>
 <ul>
-<li>Readings focus on <em>how the subject is created</em>, and what we can interrogate from that</li>
-<li><em>How does the techniques of living (philosphy, Christanity, medical, etc) regulate life?</em></li>
-<li>Dissolves all things at the alter of the construct of the self</li>
+<li dir="auto">Readings focus on <em>how the subject is created</em>, and what we can interrogate from that</li>
+<li dir="auto"><em>How does the techniques of living (philosphy, Christanity, medical, etc) regulate life?</em></li>
+<li dir="auto">Dissolves all things at the alter of the construct of the self</li>
 </ul>
 </li>
-<li>
-<p>What is enlightenment</p>
+<li dir="auto">
+<p dir="auto">What is enlightenment</p>
 <ul>
-<li>Rejects the earlier framing of enlightenment as a good/bad thing that is anchored in presentism</li>
-<li>Focuses on that the achievement of enlightement is based upon the achievement of reason beyond authority</li>
-<li>But we actually need to know what authority is, and whether authority is easily distinguishable</li>
+<li dir="auto">Rejects the earlier framing of enlightenment as a good/bad thing that is anchored in presentism</li>
+<li dir="auto">Focuses on that the achievement of enlightement is based upon the achievement of reason beyond authority</li>
+<li dir="auto">But we actually need to know what authority is, and whether authority is easily distinguishable</li>
 </ul>
 </li>
-<li>
-<p>Uses of pleasure - morality and the practice of the self</p>
+<li dir="auto">
+<p dir="auto">Uses of pleasure - morality and the practice of the self</p>
 <ul>
-<li>What is morality? <em>refers to the real behavior of individuals in relation to the rules and values that are recommended to them</em>, aka how they account and comply within limits that are recommended but not forced</li>
-<li>Ultimately a study in transgression of boundaries, which rules can be broken, and how can they be broken?</li>
-<li>
-<p>How do we determine what is ethical? By relating your acts to what rules are considered moral</p>
+<li dir="auto">What is morality? <em>refers to the real behavior of individuals in relation to the rules and values that are recommended to them</em>, aka how they account and comply within limits that are recommended but not forced</li>
+<li dir="auto">Ultimately a study in transgression of boundaries, which rules can be broken, and how can they be broken?</li>
+<li dir="auto">
+<p dir="auto">How do we determine what is ethical? By relating your acts to what rules are considered moral</p>
 <ul>
-<li>Ethnical nature also works in line with establishment of the subject, your relation to the rule creates a subject</li>
-<li>
-<p>&#34;A moral actoin tends towards its own accomplishment&#34; (pg 28), there is the implication</p>
+<li dir="auto">Ethnical nature also works in line with establishment of the subject, your relation to the rule creates a subject</li>
+<li dir="auto">
+<p dir="auto">&#34;A moral actoin tends towards its own accomplishment&#34; (pg 28), there is the implication</p>
 <ul>
-<li>
-<p>jaywalking laws and red lights</p>
+<li dir="auto">
+<p dir="auto">jaywalking laws and red lights</p>
 <ul>
-<li>nyc jaywalking is geared towards the production of a certain &#34;new yorker&#34; identity</li>
-</ul>
-</li>
+<li dir="auto">nyc jaywalking is geared towards the production of a certain &#34;new yorker&#34; identity</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>we summon particular acts to produce symbols to realize ourselves as ethical subjects</li>
+</ul>
+</li>
+<li dir="auto">we summon particular acts to produce symbols to realize ourselves as ethical subjects</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r13-section-11"><summary aria-label="4.2. Reading Response" data-title="Reading Response" data-number="4.2"><header><h3 class="tree-heading"><span class="taxon">4.2. </span><span class="section-title">Reading Response</span></h3></header></summary><p>A sidebar I found useful within this greater argument is the role of symbols. Signs themselves are a technology wielded to produce truth (225), acting in concert with other technologies towards the ultimate goal of the creation of subjecthood. Focault himself does not devote more time to this idea, but I think it&#39;s useful to consider the longevity of signs and symbols. Within the internation of morals and subjecthood that Focault describes, and signs act as the contested ground: subjects produce signs all the time, some of which end up becoming reified and anchoring morals, but morals, to be portable and communicable, must be compressed into signs. Signs are more than just verbal, they must evoke a gamut of emotions or risk becoming extinct. They must also be sufficiently malleable, a rigid sign risks falling out of discourse if the reinterpretation is too fixed. Like any good text, a powerful sign must contain contradictions within itself in order to have greater life.</p>
-<p>
+</details></section><section class="block branch" id="r13-section-11"><details open=""><summary aria-label="4.2. Reading Response" data-title="Reading Response" data-number="4.2"><header><h3 class="tree-heading"><span class="taxon">4.2. </span><span class="section-title">Reading Response</span></h3></header></summary><p dir="auto">A sidebar I found useful within this greater argument is the role of symbols. Signs themselves are a technology wielded to produce truth (225), acting in concert with other technologies towards the ultimate goal of the creation of subjecthood. Focault himself does not devote more time to this idea, but I think it&#39;s useful to consider the longevity of signs and symbols. Within the internation of morals and subjecthood that Focault describes, and signs act as the contested ground: subjects produce signs all the time, some of which end up becoming reified and anchoring morals, but morals, to be portable and communicable, must be compressed into signs. Signs are more than just verbal, they must evoke a gamut of emotions or risk becoming extinct. They must also be sufficiently malleable, a rigid sign risks falling out of discourse if the reinterpretation is too fixed. Like any good text, a powerful sign must contain contradictions within itself in order to have greater life.</p>
+<p dir="auto">
 This week&#39;s readings focused on the composition of morality, and how subjecthood is defined in relationship with morality. Referring back to Kant&#39;s &#34;What is Enlightment&#34; we read in week 1, Focault proceeds to break down the binary of good/bad categorization of Enlightment by attempting to focus on implicit morality contained within Kant&#39;s definition. If a human achieves enlightment via the usage of reason beyond authority, we should question what forms of authority are natural and what are results. Kant&#39;s definition builds in authority, but Focault complicates the answer by forcing us to inspect what authority is. Morality here plays a key role as well, because morality can be defined as more than the rote following of a rule, but rather a rule that produces &#34;its own accomplishment&#34; (28) towards building a self-reinforcing subject.</p>
-<p>
+<p dir="auto">
 The evolutoinary pressure placed upon signs is therefore incredibly high. However, signs have another unique property which Focault does not describe, but Sahlins does: the reproduction of signs risks the transformation of meaning. Even more interesting, signs are <em>composable</em>: the combination of seemingly unrelated signs can end up creating a more powerful sign.</p>
-<p>
+<p dir="auto">
 One example I can think of is the 1452 electrical poles between Najaf and Karbala. For Shia Muslims, the walk between Najaf and Karbala is considered a holy pilgrimage, loaded with semantic context. Years after the origination of the pilgrimage, the number 1452 has become an icon for the walk itself [1][2]. There are multiple layers of meaning at work here: electrical poles have next to zero &#34;pure&#34; religious value, and are ordinarily a mundane part of state infrastructure. Yet, held within this religious context, simple electrical poles become a religious sign, even a sign worth selling. An additional layer of semantics is added when we consider that, after 2003, electrical infrastructure in federal Iraq has been crippled, to the point where government electricity lasts 2-4 hours during the day, which force regular famlies to devote a significant part of their monthly budget to massively expensive generator power. </p>
-<p>
+<p dir="auto">
 [1] <a class="link external bare-url" href="https://www.instagram.com/p/CQGlBKfBF28/" title="https://www.instagram.com/p/CQGlBKfBF28/">www.instagram.com/p/CQGlBKfBF28/</a>
 [2] <a class="link external bare-url" href="https://lakhanipilgrimage.com/page-walkers-guide-26" title="https://lakhanipilgrimage.com/page-walkers-guide-26">lakhanipilgrimage.com/page-walkers-guide-26</a></p>
-</details></section></details></section><section class="block branch"><details open="" id="r13-section-12"><summary aria-label="5. Week 12" data-title="Week 12" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Week 12</span></h2></header></summary><p>Butler’s thesis that gender must be seen with its temporal element, as a construction that produces material, which is at first unstable but eventually stabilizes, through the usage of a zone of exclusion is a fascinating and recurring pattern. This mechanism of production can also be seen with the construction of citizenship. Modern liberal citizenship, which requires the explicit production of &#34;non-citizens&#34; provides a similar space. As Brubaker states, &#34;They are excluded not becqause of what they are but because of what they are not-because they are not recognized or acknowledged as insiders…every modern state defines its citizens postively, in accordance with explicit, formally articulated criteria, and its noncitizens residually&#34; (Brubaker, Citizenship as Social Closure 29).</p>
-<p>
+</details></section></details></section><section class="block branch" id="r13-section-12"><details open=""><summary aria-label="5. Week 12" data-title="Week 12" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Week 12</span></h2></header></summary><p dir="auto">Butler’s thesis that gender must be seen with its temporal element, as a construction that produces material, which is at first unstable but eventually stabilizes, through the usage of a zone of exclusion is a fascinating and recurring pattern. This mechanism of production can also be seen with the construction of citizenship. Modern liberal citizenship, which requires the explicit production of &#34;non-citizens&#34; provides a similar space. As Brubaker states, &#34;They are excluded not becqause of what they are but because of what they are not-because they are not recognized or acknowledged as insiders…every modern state defines its citizens postively, in accordance with explicit, formally articulated criteria, and its noncitizens residually&#34; (Brubaker, Citizenship as Social Closure 29).</p>
+<p dir="auto">
 In addition, Keller&#39;s intervention that the subject cannot always be considered a conscious agent (119) is especially relevant here. Citizenship, like gender, is a process that produces unevenly at start, and is not purely performative. Requiring &#34;bodies that fail to materialize&#34;, as Butler states, the women possessed that Keller describes find themselves as &#34;places&#34;. The women&#39;s bodies as a location where power fails to materialize, but the factory floor materializes the power of spirits provides a powerful analytic tool.</p>
-<p>
+<p dir="auto">
 I believe state/waqf relations in contemporary Iraq can be seen in a similar way. Waqfs, at least in Islamic law studies, are one of the most contested terrains, to a point where even it failed to be settled by Sultanate decree in the Ottoman empire, and incorporated local usury practices [1]. The waqf exists as a location defined <strong>by</strong> exclusion of state regulatory practices. Post 2003, waqf regulatory practices were unstable and largely left the Najafi jurists on its own, but over time, a particular stable form has emerged, one where the waqfs are defined for what they are <strong>not</strong>, rather than for what they are [2].</p>
-<p>
+<p dir="auto">
 [1] Mandaville, Jon E. “Usurious Piety: The Cash Waqf Controversy in the Ottoman Empire.” International Journal of Middle East Studies 10, no. 3 (1979): 289–308. <a class="link external bare-url" href="http://www.jstor.org/stable/162140" title="http://www.jstor.org/stable/162140">www.jstor.org/stable/162140</a>.</p>
-<p>
+<p dir="auto">
 [2] <a class="link external bare-url" href="https://doi.org/10.1017/jlr.2020.22" title="https://doi.org/10.1017/jlr.2020.22">doi.org/10.1017/jlr.2020.22</a></p>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/ac808505-9e83-4ca9-a235-a63b2218c59d/">actor network theory</a></li><li><a class="link local" href="/notes/a61b3641-e1a1-4f2f-a72b-2c444a3f0359/">subjectivity and llms</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b0a0053a-2f2f-4181-bf38-46350f63a8f5/">spring 2022 classes</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-ac808505-9e83-4ca9-a235-a63b2218c59d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/ac808505-9e83-4ca9-a235-a63b2218c59d/" dir="auto">actor network theory</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in actor network theory"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/ac808505-9e83-4ca9-a235-a63b2218c59d/#ref-7ffdc9d9-9c59-4b39-9ee5-a466895b88af-1">
+              <span class="excerpt" dir="auto">anthropology, <mark>power, subjectivity, agency</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-a61b3641-e1a1-4f2f-a72b-2c444a3f0359">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a61b3641-e1a1-4f2f-a72b-2c444a3f0359/" dir="auto">subjectivity and llms</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in subjectivity and llms"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a61b3641-e1a1-4f2f-a72b-2c444a3f0359/#ref-7ffdc9d9-9c59-4b39-9ee5-a466895b88af-1">
+              <span class="excerpt" dir="auto">…to Mahmood - Religious Difference in a Secular Age, because can we understand <mark>power, subjectivity, agency</mark> through LLMs?</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b0a0053a-2f2f-4181-bf38-46350f63a8f5/" dir="auto">spring 2022 classes</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r13-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-1" title="Week 1"><span class="taxon">1. </span>Week 1</a></li><li class="toc-depth-1" data-target="r13-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-2" title="Hegel et al., Phenomenology of Spirit."><span class="taxon">1.1. </span>Hegel et al., Phenomenology of Spirit.</a></li><li class="toc-depth-1" data-target="r13-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-3" title="Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”"><span class="taxon">1.2. </span>Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”</a></li><li class="toc-depth-1" data-target="r13-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-4" title="Du Bois and Edwards, The Souls of Black Folk."><span class="taxon">1.3. </span>Du Bois and Edwards, The Souls of Black Folk.</a></li><li class="toc-depth-0" data-target="r13-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-5" title="Week 2"><span class="taxon">2. </span>Week 2</a></li><li class="toc-depth-1" data-target="r13-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-6" title="Williams - Marxism and Literature"><span class="taxon">2.1. </span>Williams - Marxism and Literature</a></li><li class="toc-depth-1" data-target="r13-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-7" title="Draft about Williams"><span class="taxon">2.2. </span>Draft about Williams</a></li><li class="toc-depth-0" data-target="r13-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-8" title="Week 5"><span class="taxon">3. </span>Week 5</a></li><li class="toc-depth-0" data-target="r13-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-9" title="Week 11"><span class="taxon">4. </span>Week 11</a></li><li class="toc-depth-1" data-target="r13-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-10" title="Reading Notes"><span class="taxon">4.1. </span>Reading Notes</a></li><li class="toc-depth-1" data-target="r13-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-11" title="Reading Response"><span class="taxon">4.2. </span>Reading Response</a></li><li class="toc-depth-0" data-target="r13-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-12" title="Week 12"><span class="taxon">5. </span>Week 12</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r13-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-1" title="Week 1"><span class="taxon">1. </span><bdi>Week 1</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-2" title="Hegel et al., Phenomenology of Spirit."><span class="taxon">1.1. </span><bdi>Hegel et al., Phenomenology of Spirit.</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-3" title="Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”"><span class="taxon">1.2. </span><bdi>Kant, “AN ANSWER TO THE QUESTION: WHAT IS ENLIGHTENMENT?”</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-4" title="Du Bois and Edwards, The Souls of Black Folk."><span class="taxon">1.3. </span><bdi>Du Bois and Edwards, The Souls of Black Folk.</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-5" title="Week 2"><span class="taxon">2. </span><bdi>Week 2</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-6" title="Williams - Marxism and Literature"><span class="taxon">2.1. </span><bdi>Williams - Marxism and Literature</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-7" title="Draft about Williams"><span class="taxon">2.2. </span><bdi>Draft about Williams</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-8" title="Week 5"><span class="taxon">3. </span><bdi>Week 5</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-9" title="Week 11"><span class="taxon">4. </span><bdi>Week 11</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-10" title="Reading Notes"><span class="taxon">4.1. </span><bdi>Reading Notes</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r13-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-11" title="Reading Response"><span class="taxon">4.2. </span><bdi>Reading Response</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r13-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r13-section-12" title="Week 12"><span class="taxon">5. </span><bdi>Week 12</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

@@ -1,68 +1,207 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Mitchel: Economentality · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Mitchel: Economentality · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Mitchel: Economentality</span> <a class="slug" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/" title="A36DF8A8-3E7F-4D06-8F79-9F1E15B61A80" aria-label="Permanent link to Mitchel: Economentality">[a36df8a8]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="a36df8a8-3e7f-4d06-8f79-9f1e15b61a80">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Mitchel: Economentality</span> <a class="slug" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/" title="A36DF8A8-3E7F-4D06-8F79-9F1E15B61A80" aria-label="Permanent link to Mitchel: Economentality">[a36df8a8]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" dir="auto">papers</a></p>
 <ul>
-<li>Mitchell, Timothy. “Economentality: How the Future Entered Government.” Critical Inquiry 40, no. 4 (June 2014): 479–507. <a class="link external bare-url" href="https://doi.org/10.1086/676417" title="https://doi.org/10.1086/676417">doi.org/10.1086/676417</a>.</li>
+<li dir="auto">Mitchell, Timothy. “Economentality: How the Future Entered Government.” Critical Inquiry 40, no. 4 (June 2014): 479–507. <a class="link external bare-url" href="https://doi.org/10.1086/676417" title="https://doi.org/10.1086/676417">doi.org/10.1086/676417</a>.</li>
 </ul>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Summary" data-title="Summary" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Summary</span></h2></header></summary><ul>
-<li>focused on 1948</li>
-<li>
-<p>Talks about how initially, economics was focused on tangible land</p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Summary" data-title="Summary" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Summary</span></h2></header></summary><ul>
+<li dir="auto">focused on 1948</li>
+<li dir="auto">
+<p dir="auto">Talks about how initially, economics was focused on tangible land</p>
 <ul>
-<li>
-<p>FDR gives a speech about no more space, and the remaining work was to be stewards of the land</p>
+<li dir="auto">
+<p dir="auto">FDR gives a speech about no more space, and the remaining work was to be stewards of the land</p>
 <blockquote>
-<p>Our industrial plant is built; the problem just now is whether under existing conditions it is not overbuilt. Our last frontier has long since been reached, and there is practically no more free land. . .</p>
+<p dir="auto">Our industrial plant is built; the problem just now is whether under existing conditions it is not overbuilt. Our last frontier has long since been reached, and there is practically no more free land. . .</p>
 </blockquote>
 </li>
 </ul>
 </li>
-<li>
-<p>Taft-Hartly used against the oil refinieries and the coal mines, and then the railways</p>
+<li dir="auto">
+<p dir="auto">Taft-Hartly used against the oil refinieries and the coal mines, and then the railways</p>
 <ul>
-<li>
-<p>Justification of peacetime use of military power that was linked to national security</p>
+<li dir="auto">
+<p dir="auto">Justification of peacetime use of military power that was linked to national security</p>
 <ul>
-<li>national security act of 1947</li>
-<li>new &#34;sacred cow&#34; for america</li>
+<li dir="auto">national security act of 1947</li>
+<li dir="auto">new &#34;sacred cow&#34; for america</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>creation of the CEA and the merging of economics into the gov</li>
-<li>requires the quantification of the future</li>
-<li>usage of the log &#34;tames&#34; the unknowable future</li>
-<li>
-<p>leads to truman&#39;s idea that expertise was infinite</p>
+<li dir="auto">creation of the CEA and the merging of economics into the gov</li>
+<li dir="auto">requires the quantification of the future</li>
+<li dir="auto">usage of the log &#34;tames&#34; the unknowable future</li>
+<li dir="auto">
+<p dir="auto">leads to truman&#39;s idea that expertise was infinite</p>
 <ul>
-<li>modernization theory/<a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/">development theory</a>, singular future</li>
-<li>fundalmental belief that with the spread of expertise, everyone would merge into the same future</li>
+<li dir="auto">modernization theory/<a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/" data-mention="7516c9d2-c858-4b4f-8608-4610982b233b" title="development theory" id="ref-7516c9d2-c858-4b4f-8608-4610982b233b-1">development theory</a>, singular future</li>
+<li dir="auto">fundalmental belief that with the spread of expertise, everyone would merge into the same future</li>
 </ul>
 </li>
-<li>begins to collapse with the fall of oil prices</li>
+<li dir="auto">begins to collapse with the fall of oil prices</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Additional thoughts" data-title="Additional thoughts" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Additional thoughts</span></h2></header></summary><ul>
-<li>
-<p>Three stages of history:</p>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Additional thoughts" data-title="Additional thoughts" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Additional thoughts</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Three stages of history:</p>
 <ul>
-<li>quantifiable present (FDR&#39;s speech, raw land), no perception of the future</li>
-<li>quantifiable future, singular future, everyone would build and end up in the same spot, <a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/">development theory/structural adjustment</a></li>
-<li>quantifiable possibilities, multiple futures, not everyone would end up in the same spot, but we can make money off of that (<a class="link local" href="/notes/05c396c9-319d-4ba1-921a-3997fe3fc828/">derivatives</a>, making money off of volatility)</li>
+<li dir="auto">quantifiable present (FDR&#39;s speech, raw land), no perception of the future</li>
+<li dir="auto">quantifiable future, singular future, everyone would build and end up in the same spot, <a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/" data-mention="7516c9d2-c858-4b4f-8608-4610982b233b" title="development theory" id="ref-7516c9d2-c858-4b4f-8608-4610982b233b-2">development theory/structural adjustment</a></li>
+<li dir="auto">quantifiable possibilities, multiple futures, not everyone would end up in the same spot, but we can make money off of that (<a class="link local" href="/notes/05c396c9-319d-4ba1-921a-3997fe3fc828/" data-mention="05c396c9-319d-4ba1-921a-3997fe3fc828" title="derivatives" id="ref-05c396c9-319d-4ba1-921a-3997fe3fc828-1">derivatives</a>, making money off of volatility)</li>
 </ul>
 </li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/d43d63f1-c8fa-4230-a6e1-1331e97e4778/">Braben - Scientific Freedom: The Elixir of Civilization</a></li><li><a class="link local" href="/notes/318a60d3-af51-4e71-94e3-c520018f51c1/">gambling is good actually</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/05c396c9-319d-4ba1-921a-3997fe3fc828/">derivatives</a></li><li><a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/">development theory</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-d43d63f1-c8fa-4230-a6e1-1331e97e4778">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d43d63f1-c8fa-4230-a6e1-1331e97e4778/" dir="auto">Braben - Scientific Freedom: The Elixir of Civilization</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Braben - Scientific Freedom: The Elixir of Civilization"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d43d63f1-c8fa-4230-a6e1-1331e97e4778/#ref-a36df8a8-3e7f-4d06-8f79-9f1e15b61a80-1">
+              <span class="excerpt" dir="auto"><mark>Mitchel: Economentality</mark>?</span>
+              <span class="locator">§ 3.1  Discussion <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-318a60d3-af51-4e71-94e3-c520018f51c1">
+        
+        <div class="fold-label"><a class="link local" href="/notes/318a60d3-af51-4e71-94e3-c520018f51c1/" dir="auto">gambling is good actually</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in gambling is good actually"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/318a60d3-af51-4e71-94e3-c520018f51c1/#ref-a36df8a8-3e7f-4d06-8f79-9f1e15b61a80-1">
+              <span class="excerpt" dir="auto">Bureaucracy, <mark>Mitchel: Economentality</mark>, statistics as the language and priestwork of the modern world</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/05c396c9-319d-4ba1-921a-3997fe3fc828/" dir="auto">derivatives</a></li><li><a class="link local" href="/notes/7516c9d2-c858-4b4f-8608-4610982b233b/" dir="auto">development theory</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Summary"><span class="taxon">1. </span>Summary</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Additional thoughts"><span class="taxon">2. </span>Additional thoughts</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Summary"><span class="taxon">1. </span><bdi>Summary</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Additional thoughts"><span class="taxon">2. </span><bdi>Additional thoughts</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

@@ -1,297 +1,423 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>emotional intelligence · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>emotional intelligence · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">emotional intelligence</span> <a class="slug" href="/notes/76b344c9-4c79-431d-809a-2b04a0d392c5/" title="76B344C9-4C79-431D-809A-2B04A0D392C5" aria-label="Permanent link to emotional intelligence">[76b344c9]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="76b344c9-4c79-431d-809a-2b04a0d392c5">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">emotional intelligence</span> <a class="slug" href="/notes/76b344c9-4c79-431d-809a-2b04a0d392c5/" title="76B344C9-4C79-431D-809A-2B04A0D392C5" aria-label="Permanent link to emotional intelligence">[76b344c9]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" data-mention="2a85e866-79d8-4271-acfd-90914338ae18" title="episteme" dir="auto">episteme</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://www.linkedin.com/learning/developing-your-emotional-intelligence/benefits-of-building-emotional-intelligence?autoplay=true&amp;u=2131553" title="https://www.linkedin.com/learning/developing-your-emotional-intelligence/benefits-of-building-emotional-intelligence?autoplay=true&amp;u=2131553">www.linkedin.com/learning/developing-your-emotional-intelligence/benefits-of-building-emotional-intelligence?autoplay=true&amp;u=2131553</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.linkedin.com/learning/developing-your-emotional-intelligence/benefits-of-building-emotional-intelligence?autoplay=true&amp;u=2131553" title="https://www.linkedin.com/learning/developing-your-emotional-intelligence/benefits-of-building-emotional-intelligence?autoplay=true&amp;u=2131553">www.linkedin.com/learning/developing-your-emotional-intelligence/benefits-of-building-emotional-intelligence?autoplay=true&amp;u=2131553</a></li>
 </ul>
-<section class="block branch"><details open="" id="r17-section-1"><summary aria-label="1. What is emotional intelligence?" data-title="What is emotional intelligence?" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">What is emotional intelligence?</span></h2></header></summary><ul>
-<li>
-<p>3 keys factors</p>
+<section class="block branch" id="r17-section-1"><details open=""><summary aria-label="1. What is emotional intelligence?" data-title="What is emotional intelligence?" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">What is emotional intelligence?</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">3 keys factors</p>
 <ul>
-<li>Definition</li>
-<li>How does it fit in with mental structure?</li>
-<li>Why is it important?</li>
+<li dir="auto">Definition</li>
+<li dir="auto">How does it fit in with mental structure?</li>
+<li dir="auto">Why is it important?</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r17-section-2"><summary aria-label="1.1. Definition" data-title="Definition" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Definition</span></h3></header></summary><ul>
-<li>Understanding and expressing emotions</li>
-<li>Using empathy</li>
-<li>
-<p>Sometimes defined as EQ (emotional quotient)</p>
+<section class="block branch" id="r17-section-2"><details open=""><summary aria-label="1.1. Definition" data-title="Definition" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Definition</span></h3></header></summary><ul>
+<li dir="auto">Understanding and expressing emotions</li>
+<li dir="auto">Using empathy</li>
+<li dir="auto">
+<p dir="auto">Sometimes defined as EQ (emotional quotient)</p>
 <ul>
-<li>Being aware of emotions</li>
-<li>Expressing emotions</li>
-<li>Controlling emotions</li>
-<li>Relationship management</li>
+<li dir="auto">Being aware of emotions</li>
+<li dir="auto">Expressing emotions</li>
+<li dir="auto">Controlling emotions</li>
+<li dir="auto">Relationship management</li>
 </ul>
 </li>
-<li>
-<p>4 areas:</p>
+<li dir="auto">
+<p dir="auto">4 areas:</p>
 <ul>
-<li>Self awareness</li>
-<li>Self management</li>
-<li>Social awareness</li>
-<li>Relationship development</li>
-</ul>
-</li>
-</ul>
-</details></section></details></section><section class="block branch"><details open="" id="r17-section-3"><summary aria-label="2. Role of emotions and EQ" data-title="Role of emotions and EQ" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Role of emotions and EQ</span></h2></header></summary><ul>
-<li>Understand and manage the role of emotions</li>
-<li>
-<p>Emotions</p>
-<ul>
-<li>Feelings about event</li>
-</ul>
-</li>
-<li>
-<p>Behavior</p>
-<ul>
-<li>Response to event</li>
+<li dir="auto">Self awareness</li>
+<li dir="auto">Self management</li>
+<li dir="auto">Social awareness</li>
+<li dir="auto">Relationship development</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r17-section-4"><summary aria-label="3. Thinking at the speed of light" data-title="Thinking at the speed of light" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Thinking at the speed of light</span></h2></header></summary><ul>
-<li>Takes conscious practice to be aware of how emotional response works</li>
-<li>Intercept response process</li>
-<li>
-<p>2 ways of thinking</p>
+</details></section></details></section><section class="block branch" id="r17-section-3"><details open=""><summary aria-label="2. Role of emotions and EQ" data-title="Role of emotions and EQ" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Role of emotions and EQ</span></h2></header></summary><ul>
+<li dir="auto">Understand and manage the role of emotions</li>
+<li dir="auto">
+<p dir="auto">Emotions</p>
 <ul>
-<li>
-<p>fast, emotional, intuitive thinking</p>
-<ul>
-<li>leads us to use biases</li>
+<li dir="auto">Feelings about event</li>
 </ul>
 </li>
-<li>slow, deliberate, emotional</li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r17-section-5"><summary aria-label="4. Understanding Personal EQ" data-title="Understanding Personal EQ" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Understanding Personal EQ</span></h2></header></summary><ul>
-<li>
-<p>Behavior is often associated with a specific event</p>
+<li dir="auto">
+<p dir="auto">Behavior</p>
 <ul>
-<li>We think of our behavior as a reaction</li>
-</ul>
-</li>
-<li>
-<p>We think event -&gt; behavior</p>
-<ul>
-<li>Actually event -&gt; thoughts and feelings -&gt; behavior</li>
+<li dir="auto">Response to event</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r17-section-6"><summary aria-label="5. Triggers and Hijacks" data-title="Triggers and Hijacks" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Triggers and Hijacks</span></h2></header></summary><ul>
-<li>Trigger, emotions, and irrational response</li>
-<li>Cognitive shortcuts help our brains focus on important information</li>
-<li>
-<p>Triggers</p>
+</details></section><section class="block branch" id="r17-section-4"><details open=""><summary aria-label="3. Thinking at the speed of light" data-title="Thinking at the speed of light" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Thinking at the speed of light</span></h2></header></summary><ul>
+<li dir="auto">Takes conscious practice to be aware of how emotional response works</li>
+<li dir="auto">Intercept response process</li>
+<li dir="auto">
+<p dir="auto">2 ways of thinking</p>
 <ul>
-<li>Events or thoughts that consistently take you in the wrong direction</li>
+<li dir="auto">
+<p dir="auto">fast, emotional, intuitive thinking</p>
+<ul>
+<li dir="auto">leads us to use biases</li>
+</ul>
+</li>
+<li dir="auto">slow, deliberate, emotional</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r17-section-7"><summary aria-label="6. Finding Flow" data-title="Finding Flow" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Finding Flow</span></h2></header></summary><ul>
-<li>
-<p>Flow: complete immersion in an activiity</p>
+</details></section><section class="block branch" id="r17-section-5"><details open=""><summary aria-label="4. Understanding Personal EQ" data-title="Understanding Personal EQ" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Understanding Personal EQ</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Behavior is often associated with a specific event</p>
 <ul>
-<li>should feel effortless and rewarding</li>
-<li>understand what causes a sense of flow</li>
+<li dir="auto">We think of our behavior as a reaction</li>
 </ul>
 </li>
-<li>Developing emotional intelligence helps find flow</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r17-section-8"><summary aria-label="7. Disrupting Thinking" data-title="Disrupting Thinking" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Disrupting Thinking</span></h2></header></summary><ul>
-<li>
-<p>Simple process to take control of feelings</p>
+<li dir="auto">
+<p dir="auto">We think event -&gt; behavior</p>
 <ul>
-<li>
-<p>ABCDE model</p>
-<ul>
-<li>
-<p>A - Activating event</p>
-<ul>
-<li>Example: coworker is late with deliverable</li>
-<li>To understand the event, understand it as a bystander</li>
-</ul>
-</li>
-<li>B - Beliefs</li>
-<li>C - Consequence</li>
-<li>
-<p>D - disruptive thinking</p>
-<ul>
-<li>Look at the situation from another perspective</li>
-</ul>
-</li>
-<li>E - Effect</li>
+<li dir="auto">Actually event -&gt; thoughts and feelings -&gt; behavior</li>
 </ul>
 </li>
 </ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r17-section-9"><summary aria-label="8. Reclaim Reaction Time" data-title="Reclaim Reaction Time" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Reclaim Reaction Time</span></h2></header></summary><ul>
-<li>
-<p>Factors that lead to subjectivity</p>
+</details></section><section class="block branch" id="r17-section-6"><details open=""><summary aria-label="5. Triggers and Hijacks" data-title="Triggers and Hijacks" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Triggers and Hijacks</span></h2></header></summary><ul>
+<li dir="auto">Trigger, emotions, and irrational response</li>
+<li dir="auto">Cognitive shortcuts help our brains focus on important information</li>
+<li dir="auto">
+<p dir="auto">Triggers</p>
 <ul>
-<li>Thoughts</li>
-<li>Feelings</li>
-<li>Emotions</li>
-</ul>
-</li>
-<li>
-<p>Slowing down reactions</p>
-<ul>
-<li>Identify the emotional reaction</li>
-<li>Remove yourself from the situation when you start feeling strong emotions</li>
-</ul>
-</li>
-<li>
-<p>Focus on emotion</p>
-<ul>
-<li>Live in the emotion, give it some time</li>
-</ul>
-</li>
-<li>Challenge on thoughts</li>
-<li>
-<p>Choose how to respond</p>
-<ul>
-<li>Reasonably assess the best option and react accordingly</li>
+<li dir="auto">Events or thoughts that consistently take you in the wrong direction</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r17-section-10"><summary aria-label="9. Shifting Perspective" data-title="Shifting Perspective" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Shifting Perspective</span></h2></header></summary><ul>
-<li>
-<p>Consider different points of view, not necesarilly changing opinion</p>
+</details></section><section class="block branch" id="r17-section-7"><details open=""><summary aria-label="6. Finding Flow" data-title="Finding Flow" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Finding Flow</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Flow: complete immersion in an activiity</p>
 <ul>
-<li>Key here is to seek out alternative points of view</li>
+<li dir="auto">should feel effortless and rewarding</li>
+<li dir="auto">understand what causes a sense of flow</li>
 </ul>
 </li>
-<li>
-<p>Ask more questions</p>
+<li dir="auto">Developing emotional intelligence helps find flow</li>
+</ul>
+</details></section><section class="block branch" id="r17-section-8"><details open=""><summary aria-label="7. Disrupting Thinking" data-title="Disrupting Thinking" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Disrupting Thinking</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Simple process to take control of feelings</p>
 <ul>
-<li>Ask others how they see the world around them</li>
+<li dir="auto">
+<p dir="auto">ABCDE model</p>
+<ul>
+<li dir="auto">
+<p dir="auto">A - Activating event</p>
+<ul>
+<li dir="auto">Example: coworker is late with deliverable</li>
+<li dir="auto">To understand the event, understand it as a bystander</li>
 </ul>
 </li>
-<li>Spend time with new people</li>
-<li>Read more books on a variety of topics</li>
-<li></li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r17-section-11"><summary aria-label="10. Using Senses to Make Sense" data-title="Using Senses to Make Sense" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Using Senses to Make Sense</span></h2></header></summary><ul>
-<li>The ability to understand others and respond to their needs</li>
-<li>
-<p>Building social awareness</p>
+<li dir="auto">B - Beliefs</li>
+<li dir="auto">C - Consequence</li>
+<li dir="auto">
+<p dir="auto">D - disruptive thinking</p>
 <ul>
-<li>Looking inward</li>
-<li>Shift focus outward</li>
+<li dir="auto">Look at the situation from another perspective</li>
 </ul>
 </li>
-<li>
-<p>Think about what our senses are telling us in situations</p>
-<ul>
-<li>
-<p>Do we notice details about events going on around us?</p>
-<ul>
-<li>How much of this information are we paying attention to?</li>
-</ul>
-</li>
-<li>Takes some practice to immerse ourselves in our surroundings</li>
-</ul>
-</li>
-<li>Take some time to assess social awareness</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r17-section-12"><summary aria-label="11. How to empathize?" data-title="How to empathize?" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">How to empathize?</span></h2></header></summary><ul>
-<li>Put yourself in their shoes</li>
-<li>Don&#39;t need to identify exactly with the other person</li>
-<li>Consider what you know about that person and their circumstance</li>
-<li>Key to remember you are not looking for the <strong>right</strong> answer.</li>
-<li>
-<p>Steps</p>
-<ul>
-<li>
-<p>Ask more questions</p>
-<ul>
-<li>What are they expericing, what are their impacts?</li>
-</ul>
-</li>
-<li>Offer support and understanding w/o assuming you have the knowledge the other person requires</li>
-<li>
-<p>Don&#39;t try to identify with everything the person says</p>
-<ul>
-<li>Very irritating</li>
-<li>
-<p>Say stuff like</p>
-<ul>
-<li>&#34;I imagine that makes you feel&#34;</li>
-<li>&#34;I suppose that makes you think&#34;</li>
-</ul>
-</li>
-<li>Use tentitive, exploratory language</li>
+<li dir="auto">E - Effect</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r17-section-13"><summary aria-label="12. Listening and Communicating" data-title="Listening and Communicating" data-number="12"><header><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Listening and Communicating</span></h2></header></summary><ul>
-<li>Two way street, providing and gathering information</li>
-<li>Body language must also be heeded</li>
-<li>Unconcious communication is driven by thoughts, feelings, and mood</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r17-section-14"><summary aria-label="13. Playing to Strengths" data-title="Playing to Strengths" data-number="13"><header><h2 class="tree-heading"><span class="taxon">13. </span><span class="section-title">Playing to Strengths</span></h2></header></summary><ul>
-<li>Build genuine communication style</li>
-<li>Building trust is a critical element</li>
-<li>
-<p>Strengths?</p>
+</details></section><section class="block branch" id="r17-section-9"><details open=""><summary aria-label="8. Reclaim Reaction Time" data-title="Reclaim Reaction Time" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Reclaim Reaction Time</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Factors that lead to subjectivity</p>
 <ul>
-<li>Direct</li>
-<li>Clear</li>
-<li>Logical (?)</li>
+<li dir="auto">Thoughts</li>
+<li dir="auto">Feelings</li>
+<li dir="auto">Emotions</li>
 </ul>
 </li>
-<li>How do others perceive you?</li>
-<li>What skills do you pocess when it comes to interacting with others</li>
-<li>Do you have the ability to read a room?</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r17-section-15"><summary aria-label="14. Collect Feedback" data-title="Collect Feedback" data-number="14"><header><h2 class="tree-heading"><span class="taxon">14. </span><span class="section-title">Collect Feedback</span></h2></header></summary><ul>
-<li>Most useful techniques in helping you grow</li>
-<li>Ask others for their opinion</li>
-<li>
-<p>Review, refine, repeat</p>
+<li dir="auto">
+<p dir="auto">Slowing down reactions</p>
 <ul>
-<li>
-<p>Review how you management relationships</p>
-<ul>
-<li>&#34;What am I good at?&#34;</li>
-<li>&#34;What areas could I tweak?&#34;</li>
+<li dir="auto">Identify the emotional reaction</li>
+<li dir="auto">Remove yourself from the situation when you start feeling strong emotions</li>
 </ul>
 </li>
-<li>
-<p>Refine your approach</p>
+<li dir="auto">
+<p dir="auto">Focus on emotion</p>
 <ul>
-<li>As you make small adjustments, these small steps compound</li>
+<li dir="auto">Live in the emotion, give it some time</li>
 </ul>
 </li>
-<li>Repeat</li>
+<li dir="auto">Challenge on thoughts</li>
+<li dir="auto">
+<p dir="auto">Choose how to respond</p>
+<ul>
+<li dir="auto">Reasonably assess the best option and react accordingly</li>
 </ul>
 </li>
-<li>Feedbacks are not facts</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r17-section-16"><summary aria-label="15. Align Intention and Impact" data-title="Align Intention and Impact" data-number="15"><header><h2 class="tree-heading"><span class="taxon">15. </span><span class="section-title">Align Intention and Impact</span></h2></header></summary><ul>
-<li>Don&#39;t focus on what to say, focus on the key messages</li>
-<li>Focusing on intent boosts confidence</li>
-<li>About the message percieved by the other person</li>
+</details></section><section class="block branch" id="r17-section-10"><details open=""><summary aria-label="9. Shifting Perspective" data-title="Shifting Perspective" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Shifting Perspective</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Consider different points of view, not necesarilly changing opinion</p>
+<ul>
+<li dir="auto">Key here is to seek out alternative points of view</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Ask more questions</p>
+<ul>
+<li dir="auto">Ask others how they see the world around them</li>
+</ul>
+</li>
+<li dir="auto">Spend time with new people</li>
+<li dir="auto">Read more books on a variety of topics</li>
+<li dir="auto"></li>
+</ul>
+</details></section><section class="block branch" id="r17-section-11"><details open=""><summary aria-label="10. Using Senses to Make Sense" data-title="Using Senses to Make Sense" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Using Senses to Make Sense</span></h2></header></summary><ul>
+<li dir="auto">The ability to understand others and respond to their needs</li>
+<li dir="auto">
+<p dir="auto">Building social awareness</p>
+<ul>
+<li dir="auto">Looking inward</li>
+<li dir="auto">Shift focus outward</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Think about what our senses are telling us in situations</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Do we notice details about events going on around us?</p>
+<ul>
+<li dir="auto">How much of this information are we paying attention to?</li>
+</ul>
+</li>
+<li dir="auto">Takes some practice to immerse ourselves in our surroundings</li>
+</ul>
+</li>
+<li dir="auto">Take some time to assess social awareness</li>
+</ul>
+</details></section><section class="block branch" id="r17-section-12"><details open=""><summary aria-label="11. How to empathize?" data-title="How to empathize?" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">How to empathize?</span></h2></header></summary><ul>
+<li dir="auto">Put yourself in their shoes</li>
+<li dir="auto">Don&#39;t need to identify exactly with the other person</li>
+<li dir="auto">Consider what you know about that person and their circumstance</li>
+<li dir="auto">Key to remember you are not looking for the <strong>right</strong> answer.</li>
+<li dir="auto">
+<p dir="auto">Steps</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Ask more questions</p>
+<ul>
+<li dir="auto">What are they expericing, what are their impacts?</li>
+</ul>
+</li>
+<li dir="auto">Offer support and understanding w/o assuming you have the knowledge the other person requires</li>
+<li dir="auto">
+<p dir="auto">Don&#39;t try to identify with everything the person says</p>
+<ul>
+<li dir="auto">Very irritating</li>
+<li dir="auto">
+<p dir="auto">Say stuff like</p>
+<ul>
+<li dir="auto">&#34;I imagine that makes you feel&#34;</li>
+<li dir="auto">&#34;I suppose that makes you think&#34;</li>
+</ul>
+</li>
+<li dir="auto">Use tentitive, exploratory language</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r17-section-13"><details open=""><summary aria-label="12. Listening and Communicating" data-title="Listening and Communicating" data-number="12"><header><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Listening and Communicating</span></h2></header></summary><ul>
+<li dir="auto">Two way street, providing and gathering information</li>
+<li dir="auto">Body language must also be heeded</li>
+<li dir="auto">Unconcious communication is driven by thoughts, feelings, and mood</li>
+</ul>
+</details></section><section class="block branch" id="r17-section-14"><details open=""><summary aria-label="13. Playing to Strengths" data-title="Playing to Strengths" data-number="13"><header><h2 class="tree-heading"><span class="taxon">13. </span><span class="section-title">Playing to Strengths</span></h2></header></summary><ul>
+<li dir="auto">Build genuine communication style</li>
+<li dir="auto">Building trust is a critical element</li>
+<li dir="auto">
+<p dir="auto">Strengths?</p>
+<ul>
+<li dir="auto">Direct</li>
+<li dir="auto">Clear</li>
+<li dir="auto">Logical (?)</li>
+</ul>
+</li>
+<li dir="auto">How do others perceive you?</li>
+<li dir="auto">What skills do you pocess when it comes to interacting with others</li>
+<li dir="auto">Do you have the ability to read a room?</li>
+</ul>
+</details></section><section class="block branch" id="r17-section-15"><details open=""><summary aria-label="14. Collect Feedback" data-title="Collect Feedback" data-number="14"><header><h2 class="tree-heading"><span class="taxon">14. </span><span class="section-title">Collect Feedback</span></h2></header></summary><ul>
+<li dir="auto">Most useful techniques in helping you grow</li>
+<li dir="auto">Ask others for their opinion</li>
+<li dir="auto">
+<p dir="auto">Review, refine, repeat</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Review how you management relationships</p>
+<ul>
+<li dir="auto">&#34;What am I good at?&#34;</li>
+<li dir="auto">&#34;What areas could I tweak?&#34;</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Refine your approach</p>
+<ul>
+<li dir="auto">As you make small adjustments, these small steps compound</li>
+</ul>
+</li>
+<li dir="auto">Repeat</li>
+</ul>
+</li>
+<li dir="auto">Feedbacks are not facts</li>
+</ul>
+</details></section><section class="block branch" id="r17-section-16"><details open=""><summary aria-label="15. Align Intention and Impact" data-title="Align Intention and Impact" data-number="15"><header><h2 class="tree-heading"><span class="taxon">15. </span><span class="section-title">Align Intention and Impact</span></h2></header></summary><ul>
+<li dir="auto">Don&#39;t focus on what to say, focus on the key messages</li>
+<li dir="auto">Focusing on intent boosts confidence</li>
+<li dir="auto">About the message percieved by the other person</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" dir="auto">episteme</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r17-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-1" title="What is emotional intelligence?"><span class="taxon">1. </span>What is emotional intelligence?</a></li><li class="toc-depth-1" data-target="r17-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-2" title="Definition"><span class="taxon">1.1. </span>Definition</a></li><li class="toc-depth-0" data-target="r17-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-3" title="Role of emotions and EQ"><span class="taxon">2. </span>Role of emotions and EQ</a></li><li class="toc-depth-0" data-target="r17-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-4" title="Thinking at the speed of light"><span class="taxon">3. </span>Thinking at the speed of light</a></li><li class="toc-depth-0" data-target="r17-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-5" title="Understanding Personal EQ"><span class="taxon">4. </span>Understanding Personal EQ</a></li><li class="toc-depth-0" data-target="r17-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-6" title="Triggers and Hijacks"><span class="taxon">5. </span>Triggers and Hijacks</a></li><li class="toc-depth-0" data-target="r17-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-7" title="Finding Flow"><span class="taxon">6. </span>Finding Flow</a></li><li class="toc-depth-0" data-target="r17-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-8" title="Disrupting Thinking"><span class="taxon">7. </span>Disrupting Thinking</a></li><li class="toc-depth-0" data-target="r17-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-9" title="Reclaim Reaction Time"><span class="taxon">8. </span>Reclaim Reaction Time</a></li><li class="toc-depth-0" data-target="r17-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-10" title="Shifting Perspective"><span class="taxon">9. </span>Shifting Perspective</a></li><li class="toc-depth-0" data-target="r17-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-11" title="Using Senses to Make Sense"><span class="taxon">10. </span>Using Senses to Make Sense</a></li><li class="toc-depth-0" data-target="r17-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-12" title="How to empathize?"><span class="taxon">11. </span>How to empathize?</a></li><li class="toc-depth-0" data-target="r17-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-13" title="Listening and Communicating"><span class="taxon">12. </span>Listening and Communicating</a></li><li class="toc-depth-0" data-target="r17-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-14" title="Playing to Strengths"><span class="taxon">13. </span>Playing to Strengths</a></li><li class="toc-depth-0" data-target="r17-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-15" title="Collect Feedback"><span class="taxon">14. </span>Collect Feedback</a></li><li class="toc-depth-0" data-target="r17-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-16" title="Align Intention and Impact"><span class="taxon">15. </span>Align Intention and Impact</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r17-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-1" title="What is emotional intelligence?"><span class="taxon">1. </span><bdi>What is emotional intelligence?</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r17-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-2" title="Definition"><span class="taxon">1.1. </span><bdi>Definition</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-3" title="Role of emotions and EQ"><span class="taxon">2. </span><bdi>Role of emotions and EQ</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-4" title="Thinking at the speed of light"><span class="taxon">3. </span><bdi>Thinking at the speed of light</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-5" title="Understanding Personal EQ"><span class="taxon">4. </span><bdi>Understanding Personal EQ</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-6" title="Triggers and Hijacks"><span class="taxon">5. </span><bdi>Triggers and Hijacks</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-7" title="Finding Flow"><span class="taxon">6. </span><bdi>Finding Flow</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-8" title="Disrupting Thinking"><span class="taxon">7. </span><bdi>Disrupting Thinking</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-9" title="Reclaim Reaction Time"><span class="taxon">8. </span><bdi>Reclaim Reaction Time</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-10" title="Shifting Perspective"><span class="taxon">9. </span><bdi>Shifting Perspective</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-11" title="Using Senses to Make Sense"><span class="taxon">10. </span><bdi>Using Senses to Make Sense</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-12" title="How to empathize?"><span class="taxon">11. </span><bdi>How to empathize?</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-13" title="Listening and Communicating"><span class="taxon">12. </span><bdi>Listening and Communicating</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-14" title="Playing to Strengths"><span class="taxon">13. </span><bdi>Playing to Strengths</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-15" title="Collect Feedback"><span class="taxon">14. </span><bdi>Collect Feedback</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r17-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r17-section-16" title="Align Intention and Impact"><span class="taxon">15. </span><bdi>Align Intention and Impact</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

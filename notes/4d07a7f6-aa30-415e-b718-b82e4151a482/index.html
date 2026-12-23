@@ -1,26 +1,621 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>religion · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>religion · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">religion</span> <a class="slug" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/" title="4D07A7F6-AA30-415E-B718-B82E4151A482" aria-label="Permanent link to religion">[4d07a7f6]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/173c5c8b-9d57-432d-9896-41db95a56ea7/">root</a></p>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Sacrifice" data-title="Sacrifice" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Sacrifice</span></h2></header></summary><ul>
-<li>Distinguishment of sacrifice <strong>for</strong> and sacrifice <strong>to</strong></li>
-<li>Where does Hussein fall on this scale? What about Fatima as the caretaker of the house of sorrows?</li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="4d07a7f6-aa30-415e-b718-b82e4151a482">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">religion</span> <a class="slug" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/" title="4D07A7F6-AA30-415E-B718-B82E4151A482" aria-label="Permanent link to religion">[4d07a7f6]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto"><a href="/#backlink-4d07a7f6-aa30-415e-b718-b82e4151a482" class="link local start-return">‹ Starting points</a></p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Sacrifice" data-title="Sacrifice" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Sacrifice</span></h2></header></summary><ul>
+<li dir="auto">Distinguishment of sacrifice <strong>for</strong> and sacrifice <strong>to</strong></li>
+<li dir="auto">Where does Hussein fall on this scale? What about Fatima as the caretaker of the house of sorrows?</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. William Blake" data-title="William Blake" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">William Blake</span></h2></header></summary><ul>
-<li>English poet, drew a bunch of insane engravings</li>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. William Blake" data-title="William Blake" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">William Blake</span></h2></header></summary><ul>
+<li dir="auto">English poet, drew a bunch of insane engravings</li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/eb6c9454834e77904651d24a8629dfce.png" alt="2024-03-30_21-10-45_screenshot.png" width="1346" height="1684"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/eb6c9454834e77904651d24a8629dfce.png" alt="2024-03-30_21-10-45_screenshot.png" width="1346" height="1684"/></p>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">32</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/3fb1a712-15fe-416d-a75a-bab6cb10922f/">argentina</a></li><li><a class="link local" href="/notes/2d1182a8-f06b-4e3a-bc2b-5ba30c8c90bf/">Asad - Formations of the Secular</a></li><li><a class="link local" href="/notes/b3f2aeea-4b87-4de0-b87e-7f40c470525c/">Asad - Secular Translations</a></li><li><a class="link local" href="/notes/f732bbd9-72c1-4ec9-9ff5-d05feff50582/">Brubaker: Religious Dimensions of Political Conflict and Violence</a></li><li><a class="link local" href="/notes/2a29bd5d-f310-41d0-b1d0-8371909ae42d/">catholics</a></li><li><a class="link local" href="/notes/66f03ea9-e909-4d55-b5bd-de7c4ebc5863/">Charles Taylor</a></li><li><a class="link local" href="/notes/50d3dbfb-111e-4023-8507-d60239c1fe34/">Chilton and Kopytowska - Religion, Lanugage, and the Human Mind</a></li><li><a class="link local" href="/notes/862cde67-22ae-4aca-b700-993255efb3ae/">Christianity</a></li><li><a class="link local" href="/notes/5de91b49-9ac6-4662-9f75-9772bb0fd4f5/">christians</a></li><li><a class="link local" href="/notes/b74c713c-4c30-49e4-8552-7ada6db448ee/">confucianism</a></li><li><a class="link local" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/">Duara - The Crisis of Global Modernity</a></li><li><a class="link local" href="/notes/7b29efa9-713e-460c-bb4a-c085065ca13b/">eva as an automatic religion</a></li><li><a class="link local" href="/notes/6ed83640-45c2-4d1f-a8ba-2fc222b5574b/">Garling: Approaching religion through linguistics</a></li><li><a class="link local" href="/notes/22893237-250c-4e43-8d0f-69b409afdec3/">Gordon: Secularization, Genealogy, and the Legitimacy of the Modern Age: Remarks on the Löwith-Blumenberg Debate</a></li><li><a class="link local" href="/notes/79351c57-0ac4-40cf-869f-3f1e82ec07ae/">Information Foraging Theory for Programmers</a> <span class="index-context">in information theory</span></li><li><a class="link local" href="/notes/5e5e8287-6677-468a-8b62-7aa634a3e5cc/">islam</a></li><li><a class="link local" href="/notes/721b619b-d316-4f4d-8a07-02a96c2c47a2/">Johnson - Automatic Religion</a></li><li><a class="link local" href="/notes/71659966-3924-4400-8bff-5dcd8d416bf0/">Jose Casanova</a></li><li><a class="link local" href="/notes/fae3090e-cd47-4935-883f-e645ae46e1ed/">Language and the Brain (class)</a></li><li><a class="link local" href="/notes/60533444-d6eb-4807-bd2c-15d700dea561/">Locke: A Letter Containing Toleration</a></li><li><a class="link local" href="/notes/f597b99b-c03f-48b0-9fca-027b763f0c37/">looking at religion through linguistical methods</a></li><li><a class="link local" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/">Macaes - History has Begun</a></li><li><a class="link local" href="/notes/a93822c1-5f85-46ee-b9c7-95f7fd1f5f30/">Martin Riesebrodt</a></li><li><a class="link local" href="/notes/3853df76-5505-4fba-8b4f-470f66028e3c/">marxist</a></li><li><a class="link local" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/">pilgrimage sites</a></li><li><a class="link local" href="/notes/a7c4f176-2b9f-4a42-b409-73f06a837701/">problems and methods - final</a></li><li><a class="link local" href="/notes/d6b4f86a-6c49-407f-a2c3-6b5cfe215f60/">religion and linguistics</a></li><li><a class="link local" href="/notes/04826fe8-2771-4845-9c84-a35f098dd7ed/">religious peacebuilding</a></li><li><a class="link local" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/">rituals</a></li><li><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li><li><a class="link local" href="/notes/b7e62f6d-1397-4eb2-98d3-74b0f260a78d/">Spengler and the Search for a Science of Human Culture</a></li><li><a class="link local" href="/notes/aac48a50-d531-4734-9d9c-b9e08893315b/">spirituality (modern)</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/173c5c8b-9d57-432d-9896-41db95a56ea7/">root</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">27</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-3fb1a712-15fe-416d-a75a-bab6cb10922f">
+        
+        <div class="fold-label"><a class="link local" href="/notes/3fb1a712-15fe-416d-a75a-bab6cb10922f/" dir="auto">argentina</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in argentina"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/3fb1a712-15fe-416d-a75a-bab6cb10922f/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto"><mark>religion</mark> - there&#39;s little stands along the way in Ushuaia, where they call them &#34;gauchitos&#34;, people…</span>
+              <span class="locator">§ 2  Tierra Del Fuego <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-b3f2aeea-4b87-4de0-b87e-7f40c470525c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/b3f2aeea-4b87-4de0-b87e-7f40c470525c/" dir="auto">Asad - Secular Translations</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Asad - Secular Translations"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/b3f2aeea-4b87-4de0-b87e-7f40c470525c/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">books, <mark>religion</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-2a29bd5d-f310-41d0-b1d0-8371909ae42d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/2a29bd5d-f310-41d0-b1d0-8371909ae42d/" dir="auto">catholics</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in catholics"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/2a29bd5d-f310-41d0-b1d0-8371909ae42d/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-66f03ea9-e909-4d55-b5bd-de7c4ebc5863">
+        
+        <div class="fold-label"><a class="link local" href="/notes/66f03ea9-e909-4d55-b5bd-de7c4ebc5863/" dir="auto">Charles Taylor</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Charles Taylor"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/66f03ea9-e909-4d55-b5bd-de7c4ebc5863/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">people, <mark>religion</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-50d3dbfb-111e-4023-8507-d60239c1fe34">
+        
+        <div class="fold-label"><a class="link local" href="/notes/50d3dbfb-111e-4023-8507-d60239c1fe34/" dir="auto">Chilton and Kopytowska - Religion, Lanugage, and the Human Mind</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Chilton and Kopytowska - Religion, Lanugage, and the Human Mind"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/50d3dbfb-111e-4023-8507-d60239c1fe34/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">books, <mark>religion</mark>, languages/linguistics, religion and linguistics</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-862cde67-22ae-4aca-b700-993255efb3ae">
+        
+        <div class="fold-label"><a class="link local" href="/notes/862cde67-22ae-4aca-b700-993255efb3ae/" dir="auto">Christianity</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Christianity"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/862cde67-22ae-4aca-b700-993255efb3ae/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5de91b49-9ac6-4662-9f75-9772bb0fd4f5">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5de91b49-9ac6-4662-9f75-9772bb0fd4f5/" dir="auto">christians</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in christians"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5de91b49-9ac6-4662-9f75-9772bb0fd4f5/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-b74c713c-4c30-49e4-8552-7ada6db448ee">
+        
+        <div class="fold-label"><a class="link local" href="/notes/b74c713c-4c30-49e4-8552-7ada6db448ee/" dir="auto">confucianism</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in confucianism"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/b74c713c-4c30-49e4-8552-7ada6db448ee/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto"><mark>religion</mark>, china</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-bf9ce2a0-7f15-4176-8cd7-605dacb9188b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/" dir="auto">Duara - The Crisis of Global Modernity</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Duara - The Crisis of Global Modernity"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">books, <mark>religion</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-7b29efa9-713e-460c-bb4a-c085065ca13b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/7b29efa9-713e-460c-bb4a-c085065ca13b/" dir="auto">eva as an automatic religion</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in eva as an automatic religion"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/7b29efa9-713e-460c-bb4a-c085065ca13b/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto"><mark>religion</mark>, drafts, computers</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-6ed83640-45c2-4d1f-a8ba-2fc222b5574b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/6ed83640-45c2-4d1f-a8ba-2fc222b5574b/" dir="auto">Garling: Approaching religion through linguistics</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Garling: Approaching religion through linguistics"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/6ed83640-45c2-4d1f-a8ba-2fc222b5574b/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">papers, <mark>religion</mark>, languages/linguistics</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-22893237-250c-4e43-8d0f-69b409afdec3">
+        
+        <div class="fold-label"><a class="link local" href="/notes/22893237-250c-4e43-8d0f-69b409afdec3/" dir="auto">Gordon: Secularization, Genealogy, and the Legitimacy of the Modern Age: Remarks on the Löwith-Blumenberg Debate</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Gordon: Secularization, Genealogy, and the Legitimacy of the Modern Age: Remarks on the Löwith-Blumenberg Debate"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/22893237-250c-4e43-8d0f-69b409afdec3/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">papers, <mark>religion</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-79351c57-0ac4-40cf-869f-3f1e82ec07ae">
+        
+        <div class="fold-label"><a class="link local" href="/notes/79351c57-0ac4-40cf-869f-3f1e82ec07ae/" dir="auto">Information Foraging Theory for Programmers</a> <span class="index-context">in <bdi>information theory</bdi></span></div>
+        <details class="mention">
+          <summary aria-label="Passages in Information Foraging Theory for Programmers"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/79351c57-0ac4-40cf-869f-3f1e82ec07ae/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              
+              <span class="locator">§ 1  Information foraging for religion <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-721b619b-d316-4f4d-8a07-02a96c2c47a2">
+        
+        <div class="fold-label"><a class="link local" href="/notes/721b619b-d316-4f4d-8a07-02a96c2c47a2/" dir="auto">Johnson - Automatic Religion</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Johnson - Automatic Religion"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/721b619b-d316-4f4d-8a07-02a96c2c47a2/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">books, <mark>religion</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-71659966-3924-4400-8bff-5dcd8d416bf0">
+        
+        <div class="fold-label"><a class="link local" href="/notes/71659966-3924-4400-8bff-5dcd8d416bf0/" dir="auto">Jose Casanova</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Jose Casanova"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/71659966-3924-4400-8bff-5dcd8d416bf0/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">people, <mark>religion</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-fae3090e-cd47-4935-883f-e645ae46e1ed">
+        
+        <div class="fold-label"><a class="link local" href="/notes/fae3090e-cd47-4935-883f-e645ae46e1ed/" dir="auto">Language and the Brain (class)</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Language and the Brain (class)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/fae3090e-cd47-4935-883f-e645ae46e1ed/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">what about <mark>religion</mark>?</span>
+              <span class="locator">§ 4  Class 5 - 9/22 <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-60533444-d6eb-4807-bd2c-15d700dea561">
+        
+        <div class="fold-label"><a class="link local" href="/notes/60533444-d6eb-4807-bd2c-15d700dea561/" dir="auto">Locke: A Letter Containing Toleration</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Locke: A Letter Containing Toleration"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/60533444-d6eb-4807-bd2c-15d700dea561/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">religion and modernity, <mark>religion</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-f597b99b-c03f-48b0-9fca-027b763f0c37">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f597b99b-c03f-48b0-9fca-027b763f0c37/" dir="auto">looking at religion through linguistical methods</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in looking at religion through linguistical methods"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f597b99b-c03f-48b0-9fca-027b763f0c37/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto"><mark>religion</mark>, languages/linguistics, project ideas</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-61cd4b11-3134-45d1-8149-30f841c1805a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/" dir="auto">Macaes - History has Begun</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Macaes - History has Begun"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">Talks about how the united states has blended <mark>religion</mark> and democracy</span>
+              <span class="locator">§ 3  Two <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-a93822c1-5f85-46ee-b9c7-95f7fd1f5f30">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a93822c1-5f85-46ee-b9c7-95f7fd1f5f30/" dir="auto">Martin Riesebrodt</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Martin Riesebrodt"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a93822c1-5f85-46ee-b9c7-95f7fd1f5f30/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">people, <mark>religion</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-3853df76-5505-4fba-8b4f-470f66028e3c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/3853df76-5505-4fba-8b4f-470f66028e3c/" dir="auto">marxist</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in marxist"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/3853df76-5505-4fba-8b4f-470f66028e3c/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">Marxist view of <mark>religion</mark> is that religion is a class fact, sacred authority is a function not of societal needs as…</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-e208ca17-d191-4862-8621-15ce809d9119">
+        
+        <div class="fold-label"><a class="link local" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/" dir="auto">pilgrimage sites</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in pilgrimage sites"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto"><mark>religion</mark>, rituals</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-a7c4f176-2b9f-4a42-b409-73f06a837701">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a7c4f176-2b9f-4a42-b409-73f06a837701/" dir="auto">problems and methods - final</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in problems and methods - final"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a7c4f176-2b9f-4a42-b409-73f06a837701/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              
+              <span class="locator">§ 1.3  Baselines <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d6b4f86a-6c49-407f-a2c3-6b5cfe215f60">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d6b4f86a-6c49-407f-a2c3-6b5cfe215f60/" dir="auto">religion and linguistics</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in religion and linguistics"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d6b4f86a-6c49-407f-a2c3-6b5cfe215f60/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto"><mark>religion</mark>, languages/linguistics</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/" dir="auto">rituals</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in rituals"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-b7e62f6d-1397-4eb2-98d3-74b0f260a78d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/b7e62f6d-1397-4eb2-98d3-74b0f260a78d/" dir="auto">Spengler and the Search for a Science of Human Culture</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Spengler and the Search for a Science of Human Culture"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/b7e62f6d-1397-4eb2-98d3-74b0f260a78d/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">debates issues like spread of <mark>religion</mark> among east asia</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-aac48a50-d531-4734-9d9c-b9e08893315b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/aac48a50-d531-4734-9d9c-b9e08893315b/" dir="auto">spirituality (modern)</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in spirituality (modern)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/aac48a50-d531-4734-9d9c-b9e08893315b/#ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">
+              <span class="excerpt" dir="auto">created through <mark>religion</mark>, Peter van der Veer also mentions how this concept of modern &#39;spirituality&#39; arises…</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">5</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/2d1182a8-f06b-4e3a-bc2b-5ba30c8c90bf/" dir="auto">Asad - Formations of the Secular</a></li><li><a class="link local" href="/notes/f732bbd9-72c1-4ec9-9ff5-d05feff50582/" dir="auto">Brubaker: Religious Dimensions of Political Conflict and Violence</a></li><li><a class="link local" href="/notes/5e5e8287-6677-468a-8b62-7aa634a3e5cc/" dir="auto">islam</a></li><li><a class="link local" href="/notes/04826fe8-2771-4845-9c84-a35f098dd7ed/" dir="auto">religious peacebuilding</a></li><li><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/" dir="auto">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li></ul>
+  </details>
+</section>
+
+
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Sacrifice"><span class="taxon">1. </span>Sacrifice</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="William Blake"><span class="taxon">2. </span>William Blake</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Sacrifice"><span class="taxon">1. </span><bdi>Sacrifice</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="William Blake"><span class="taxon">2. </span><bdi>William Blake</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 27</a>
+      <a href="#filed">Filed here 5</a>
+      
+      
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-b296a87c-d41f-4992-9f1e-abf6896b69db">
+        <summary><bdi>books</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-b296a87c-d41f-4992-9f1e-abf6896b69db.2d1182a8-f06b-4e3a-bc2b-5ba30c8c90bf" class="link local" href="/notes/2d1182a8-f06b-4e3a-bc2b-5ba30c8c90bf/" dir="auto">Asad - Formations of the Secular</a></li>
+        
+          <li><a id="with-b296a87c-d41f-4992-9f1e-abf6896b69db.08718e6f-cb03-47e2-91cd-a45e3f04a4bd" class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/" dir="auto">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">All of <bdi>books</bdi> →</a>
+      </details>
+      
+      <details id="with-e900796c-250a-474b-9054-c0c109c94a24">
+        <summary><bdi>ddr</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-e900796c-250a-474b-9054-c0c109c94a24.04826fe8-2771-4845-9c84-a35f098dd7ed" class="link local" href="/notes/04826fe8-2771-4845-9c84-a35f098dd7ed/" dir="auto">religious peacebuilding</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/">All of <bdi>ddr</bdi> →</a>
+      </details>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.f732bbd9-72c1-4ec9-9ff5-d05feff50582" class="link local" href="/notes/f732bbd9-72c1-4ec9-9ff5-d05feff50582/" dir="auto">Brubaker: Religious Dimensions of Political Conflict and Violence</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

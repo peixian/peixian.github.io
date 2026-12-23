@@ -1,112 +1,186 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>pricing software · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>pricing software · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">pricing software</span> <a class="slug" href="/notes/83bb7cf6-aab3-4619-b263-8c82cee75eb7/" title="83BB7CF6-AAB3-4619-B263-8C82CEE75EB7" aria-label="Permanent link to pricing software">[83bb7cf6]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a>, <a class="link local" href="/notes/85cce0eb-e358-4a63-a947-423cf92d79a2/">economics</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="83bb7cf6-aab3-4619-b263-8c82cee75eb7">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">pricing software</span> <a class="slug" href="/notes/83bb7cf6-aab3-4619-b263-8c82cee75eb7/" title="83BB7CF6-AAB3-4619-B263-8C82CEE75EB7" aria-label="Permanent link to pricing software">[83bb7cf6]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a> · <a class="link local" href="/notes/85cce0eb-e358-4a63-a947-423cf92d79a2/" data-mention="85cce0eb-e358-4a63-a947-423cf92d79a2" title="economics" dir="auto">economics</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://neildavidson.com/downloads/dont-just-roll-the-dice-2.0.0.pdf" title="https://neildavidson.com/downloads/dont-just-roll-the-dice-2.0.0.pdf">neildavidson.com/downloads/dont-just-roll-the-dice-2.0.0.pdf</a></li>
-<li>Typical follow the demand curve</li>
-<li>
-<p>Differentiate with marketing</p>
+<li dir="auto"><a class="link external bare-url" href="https://neildavidson.com/downloads/dont-just-roll-the-dice-2.0.0.pdf" title="https://neildavidson.com/downloads/dont-just-roll-the-dice-2.0.0.pdf">neildavidson.com/downloads/dont-just-roll-the-dice-2.0.0.pdf</a></li>
+<li dir="auto">Typical follow the demand curve</li>
+<li dir="auto">
+<p dir="auto">Differentiate with marketing</p>
 <ul>
-<li>Differentiate with personality</li>
-<li>Link a product to yourself</li>
-<li>Make people love the brand</li>
-<li>People are more likely to pay for time</li>
-<li>Sell the experience - make the process of buying things good for people</li>
+<li dir="auto">Differentiate with personality</li>
+<li dir="auto">Link a product to yourself</li>
+<li dir="auto">Make people love the brand</li>
+<li dir="auto">People are more likely to pay for time</li>
+<li dir="auto">Sell the experience - make the process of buying things good for people</li>
 </ul>
 </li>
-<li>Objective value tends to trump all</li>
-<li>Find signposts for your work</li>
-<li>Competing on price means minimizing price war</li>
-<li>
-<p>Versioning segements the software and gives people different features</p>
+<li dir="auto">Objective value tends to trump all</li>
+<li dir="auto">Find signposts for your work</li>
+<li dir="auto">Competing on price means minimizing price war</li>
+<li dir="auto">
+<p dir="auto">Versioning segements the software and gives people different features</p>
 <ul>
-<li>Even shifting the top end encourages people to move up their consumption</li>
-<li>Too many versions push people toward the extreme</li>
+<li dir="auto">Even shifting the top end encourages people to move up their consumption</li>
+<li dir="auto">Too many versions push people toward the extreme</li>
 </ul>
 </li>
-<li>
-<p>Bundling</p>
+<li dir="auto">
+<p dir="auto">Bundling</p>
 <ul>
-<li>Giving customers better value, persuading them to buy more</li>
-<li>Bundling also makes it harder for customers to understand what they&#39;re paying for</li>
-<li>Multi-user licesnes are an example of this</li>
+<li dir="auto">Giving customers better value, persuading them to buy more</li>
+<li dir="auto">Bundling also makes it harder for customers to understand what they&#39;re paying for</li>
+<li dir="auto">Multi-user licesnes are an example of this</li>
 </ul>
 </li>
-<li>
-<p>Free trials</p>
+<li dir="auto">
+<p dir="auto">Free trials</p>
 <ul>
-<li>Possible, but unclear if its actually a good way to make money</li>
-<li>Potentially cannibalizes paid model</li>
+<li dir="auto">Possible, but unclear if its actually a good way to make money</li>
+<li dir="auto">Potentially cannibalizes paid model</li>
 </ul>
 </li>
-<li>
-<p>Bargins</p>
+<li dir="auto">
+<p dir="auto">Bargins</p>
 <ul>
-<li>Discounting software works</li>
+<li dir="auto">Discounting software works</li>
 </ul>
 </li>
-<li>
-<p>Quantities</p>
+<li dir="auto">
+<p dir="auto">Quantities</p>
 <ul>
-<li>Extremely difficult to see large quantities of software</li>
+<li dir="auto">Extremely difficult to see large quantities of software</li>
 </ul>
 </li>
-<li>
-<p>SaaS</p>
+<li dir="auto">
+<p dir="auto">SaaS</p>
 <ul>
-<li>Paying small amounts easier psychologically</li>
-<li>Recurring payments promote regular usage</li>
-<li>However requires more metrics, and more understanding of customer lifetime and acquisition</li>
+<li dir="auto">Paying small amounts easier psychologically</li>
+<li dir="auto">Recurring payments promote regular usage</li>
+<li dir="auto">However requires more metrics, and more understanding of customer lifetime and acquisition</li>
 </ul>
 </li>
-<li>
-<p>Yearly plans and contracts</p>
+<li dir="auto">
+<p dir="auto">Yearly plans and contracts</p>
 <ul>
-<li>Contracts are generally not good</li>
-<li>Discounting on a fixed range is good</li>
+<li dir="auto">Contracts are generally not good</li>
+<li dir="auto">Discounting on a fixed range is good</li>
 </ul>
 </li>
-<li>
-<p>Pricing models</p>
+<li dir="auto">
+<p dir="auto">Pricing models</p>
 <ul>
-<li>Freemium</li>
-<li>Per user</li>
-<li>Per processor</li>
-<li>Per server/box</li>
-<li>Per usage</li>
-<li>Consulting</li>
+<li dir="auto">Freemium</li>
+<li dir="auto">Per user</li>
+<li dir="auto">Per processor</li>
+<li dir="auto">Per server/box</li>
+<li dir="auto">Per usage</li>
+<li dir="auto">Consulting</li>
 </ul>
 </li>
-<li>Most businesses end with a mixed model</li>
-<li>Make the pricing model boring</li>
-<li>Prices send signals!</li>
-<li>Surveys very rarely work</li>
-<li>
-<p>Pricing checklist</p>
+<li dir="auto">Most businesses end with a mixed model</li>
+<li dir="auto">Make the pricing model boring</li>
+<li dir="auto">Prices send signals!</li>
+<li dir="auto">Surveys very rarely work</li>
+<li dir="auto">
+<p dir="auto">Pricing checklist</p>
 <ul>
-<li>What&#39;s the strategy?</li>
-<li>What&#39;s the product?</li>
-<li>How will customers judge the fairness of pricing?</li>
-<li>Who are the customers?</li>
-<li>How are you going to sell your software?</li>
-<li>Can you segement your customers?</li>
-<li>Can you bundle your software?</li>
-<li>Make informed guess at your price</li>
+<li dir="auto">What&#39;s the strategy?</li>
+<li dir="auto">What&#39;s the product?</li>
+<li dir="auto">How will customers judge the fairness of pricing?</li>
+<li dir="auto">Who are the customers?</li>
+<li dir="auto">How are you going to sell your software?</li>
+<li dir="auto">Can you segement your customers?</li>
+<li dir="auto">Can you bundle your software?</li>
+<li dir="auto">Make informed guess at your price</li>
 </ul>
 </li>
 </ul>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/85cce0eb-e358-4a63-a947-423cf92d79a2/">economics</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/85cce0eb-e358-4a63-a947-423cf92d79a2/" dir="auto">economics</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

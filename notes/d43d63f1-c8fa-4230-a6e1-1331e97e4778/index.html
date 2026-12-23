@@ -1,228 +1,431 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Braben - Scientific Freedom: The Elixir of Civilization · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Braben - Scientific Freedom: The Elixir of Civilization · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Braben - Scientific Freedom: The Elixir of Civilization</span> <a class="slug" href="/notes/d43d63f1-c8fa-4230-a6e1-1331e97e4778/" title="D43D63F1-C8FA-4230-A6E1-1331E97E4778" aria-label="Permanent link to Braben - Scientific Freedom: The Elixir of Civilization">[d43d63f1]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a>, <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></p>
-<section class="block branch"><details open="" id="r8-section-1"><summary aria-label="1. 1 - The Damocles Zone" data-title="1 - The Damocles Zone" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">1 - The Damocles Zone</span></h2></header></summary><p>Talks about how the zone is irreversible, requires broad solutions to major problems</p>
-<section class="block branch"><details open="" id="r8-section-2"><summary aria-label="1.1. Discussion" data-title="Discussion" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Discussion</span></h3></header></summary><ul>
-<li>Richard Hamming - Everything starts with fluids or dyanmics</li>
-<li>Brett Victor - Work on problems that people don&#39;t realize as problems</li>
-<li>
-<p>How to tackle science</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="d43d63f1-c8fa-4230-a6e1-1331e97e4778">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Braben - Scientific Freedom: The Elixir of Civilization</span> <a class="slug" href="/notes/d43d63f1-c8fa-4230-a6e1-1331e97e4778/" title="D43D63F1-C8FA-4230-A6E1-1331E97E4778" aria-label="Permanent link to Braben - Scientific Freedom: The Elixir of Civilization">[d43d63f1]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" dir="auto">books</a> · <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" data-mention="2a85e866-79d8-4271-acfd-90914338ae18" title="episteme" dir="auto">episteme</a></p>
+<section class="block branch" id="r8-section-1"><details open=""><summary aria-label="1. 1 - The Damocles Zone" data-title="1 - The Damocles Zone" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">1 - The Damocles Zone</span></h2></header></summary><p dir="auto">Talks about how the zone is irreversible, requires broad solutions to major problems</p>
+<section class="block branch" id="r8-section-2"><details open=""><summary aria-label="1.1. Discussion" data-title="Discussion" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Discussion</span></h3></header></summary><ul>
+<li dir="auto">Richard Hamming - Everything starts with fluids or dyanmics</li>
+<li dir="auto">Brett Victor - Work on problems that people don&#39;t realize as problems</li>
+<li dir="auto">
+<p dir="auto">How to tackle science</p>
 <ul>
-<li>
-<p>valid modes for the future?</p>
+<li dir="auto">
+<p dir="auto">valid modes for the future?</p>
 <ul>
-<li>spin many plates</li>
-<li>
-<p>centrally directed</p>
+<li dir="auto">spin many plates</li>
+<li dir="auto">
+<p dir="auto">centrally directed</p>
 <ul>
-<li>khnuzian dynamics of science</li>
+<li dir="auto">khnuzian dynamics of science</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>What does braben view on scientific production?</p>
+<li dir="auto">
+<p dir="auto">What does braben view on scientific production?</p>
 <ul>
-<li>Finding the projects and finding the applications of the results</li>
+<li dir="auto">Finding the projects and finding the applications of the results</li>
 </ul>
 </li>
-<li>
-<p>What is the root cause of the inability to fund these?</p>
+<li dir="auto">
+<p dir="auto">What is the root cause of the inability to fund these?</p>
 <ul>
-<li>BP defunded the venture research program, now no one is willing to fund</li>
+<li dir="auto">BP defunded the venture research program, now no one is willing to fund</li>
 </ul>
 </li>
-<li>Commitment is what transforms ordinary research into transformative research</li>
-<li>What works on your problem? Why is a problem yours?</li>
+<li dir="auto">Commitment is what transforms ordinary research into transformative research</li>
+<li dir="auto">What works on your problem? Why is a problem yours?</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r8-section-3"><summary aria-label="2. 2 - Scientific Freedom and Transformative Research" data-title="2 - Scientific Freedom and Transformative Research" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">2 - Scientific Freedom and Transformative Research</span></h2></header></summary><section class="block branch"><details open="" id="r8-section-4"><summary aria-label="2.1. Discussion" data-title="Discussion" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Discussion</span></h3></header></summary><ul>
-<li>
-<p>Inprecision of what is transformative research</p>
+</details></section></details></section><section class="block branch" id="r8-section-3"><details open=""><summary aria-label="2. 2 - Scientific Freedom and Transformative Research" data-title="2 - Scientific Freedom and Transformative Research" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">2 - Scientific Freedom and Transformative Research</span></h2></header></summary><section class="block branch" id="r8-section-4"><details open=""><summary aria-label="2.1. Discussion" data-title="Discussion" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Discussion</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Inprecision of what is transformative research</p>
 <ul>
-<li>This may be actually deliberate, so not to exclude things you can&#39;t solve</li>
-</ul>
-</li>
-<li>Can you separate the scientist from the problem?</li>
-<li>
-<p>Do solutions have to be structured?</p>
-<ul>
-<li>How do scientists see themselves?</li>
+<li dir="auto">This may be actually deliberate, so not to exclude things you can&#39;t solve</li>
 </ul>
 </li>
-<li>
-<p>Are the hard problems the important problems?</p>
+<li dir="auto">Can you separate the scientist from the problem?</li>
+<li dir="auto">
+<p dir="auto">Do solutions have to be structured?</p>
 <ul>
-<li>How do we select for ideas?</li>
-<li>Are good ideas expected to bubble up ot the top?</li>
+<li dir="auto">How do scientists see themselves?</li>
 </ul>
 </li>
-<li>Should we select for problems that can&#39;t be separated? Some problems are hard, but they can be separated, but this is orthongal to being hard</li>
-<li>Braben conflates the difficult &amp; the interesting</li>
-<li>
-<p>Expand/exploit for problems?</p>
+<li dir="auto">
+<p dir="auto">Are the hard problems the important problems?</p>
 <ul>
-<li>When are you expanding into new fields?</li>
+<li dir="auto">How do we select for ideas?</li>
+<li dir="auto">Are good ideas expected to bubble up ot the top?</li>
 </ul>
 </li>
-<li>
-<p>Why is freedom important</p>
+<li dir="auto">Should we select for problems that can&#39;t be separated? Some problems are hard, but they can be separated, but this is orthongal to being hard</li>
+<li dir="auto">Braben conflates the difficult &amp; the interesting</li>
+<li dir="auto">
+<p dir="auto">Expand/exploit for problems?</p>
 <ul>
-<li>
-<p>Monte Carlo methods</p>
-<ul>
-<li>random walks</li>
+<li dir="auto">When are you expanding into new fields?</li>
 </ul>
 </li>
-<li>Generates higher variance, but not necessarily better results</li>
-<li>Freedom is actually a constratining factor because now you no longer need to worry about scale</li>
-<li>success attracts other people, and that in turn becomes ossification</li>
-<li>
-<p>localism</p>
+<li dir="auto">
+<p dir="auto">Why is freedom important</p>
 <ul>
-<li>each field must define what their freedom is</li>
+<li dir="auto">
+<p dir="auto">Monte Carlo methods</p>
+<ul>
+<li dir="auto">random walks</li>
 </ul>
 </li>
-</ul>
-</li>
-<li>
-<p>VC funding</p>
+<li dir="auto">Generates higher variance, but not necessarily better results</li>
+<li dir="auto">Freedom is actually a constratining factor because now you no longer need to worry about scale</li>
+<li dir="auto">success attracts other people, and that in turn becomes ossification</li>
+<li dir="auto">
+<p dir="auto">localism</p>
 <ul>
-<li>
-<p>inputs/outputs are both money</p>
-<ul>
-<li>&#34;do things that don&#39;t scale&#34;?</li>
+<li dir="auto">each field must define what their freedom is</li>
 </ul>
 </li>
 </ul>
 </li>
-</ul>
-</details></section></details></section><section class="block branch"><details open="" id="r8-section-5"><summary aria-label="3. 3 - Mismanagement by Objectives" data-title="3 - Mismanagement by Objectives" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">3 - Mismanagement by Objectives</span></h2></header></summary><ul>
-<li>
-<p>objectification</p>
+<li dir="auto">
+<p dir="auto">VC funding</p>
 <ul>
-<li>
-<p>adoption of math where it does not apply?</p>
+<li dir="auto">
+<p dir="auto">inputs/outputs are both money</p>
 <ul>
-<li>economics, sociology, etc</li>
+<li dir="auto">&#34;do things that don&#39;t scale&#34;?</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>aligns with china&#39;s &#34;china is run by engineers, US is run by lawyers&#34;</li>
-<li>enormous expenditures -&gt; viruses are still killers -&gt; isn&#39;t this objectification</li>
-<li>grants are not mentored</li>
-<li>&#34;eastern medicine&#34; -&gt; orientalist approaches here</li>
-<li>
-<p>federal funding and freedom do not necessarily generate better approaches</p>
-<ul>
-<li>middle east studies had freedom for quite a while</li>
 </ul>
-</li>
-<li>reshaping of capital markets post-2008</li>
-<li>is the post-WWII euphoria Braben identifies real? Or is it just because of cheap money?</li>
-<li>no investor seeking long term gains expects decisive short term returns</li>
-</ul>
-<section class="block branch"><details open="" id="r8-section-6"><summary aria-label="3.1. Discussion" data-title="Discussion" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">Discussion</span></h3></header></summary><ul>
-<li>Freedom/secrecy are at conflict</li>
-<li>open science vs <a class="link local" href="/notes/ae205ef3-0f38-4602-b1f1-7729b79b7a6f/">open source</a>?</li>
-<li>secrecy for whom?</li>
-<li>can we enable younger scientists?</li>
-<li>
-<p>consensus</p>
+</details></section></details></section><section class="block branch" id="r8-section-5"><details open=""><summary aria-label="3. 3 - Mismanagement by Objectives" data-title="3 - Mismanagement by Objectives" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">3 - Mismanagement by Objectives</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">objectification</p>
 <ul>
-<li>popularity</li>
-<li>age increases</li>
-</ul>
-</li>
-<li>china? empowering younger researchers? <a class="link local" href="/notes/d46394ee-46fe-4fd2-8a0b-eafd4eeb8210/">chinese science statistics</a></li>
-<li>
-<p>need for harmonization capping discoveries? Everything is made by consensus?</p>
+<li dir="auto">
+<p dir="auto">adoption of math where it does not apply?</p>
 <ul>
-<li>peer review, collaborators</li>
-</ul>
-</li>
-<li>
-<p>universities as a force for social change?</p>
-<ul>
-<li>are we just admitting too many people?</li>
-</ul>
-</li>
-<li>Are the measurements bad? Should we stop measuring output? Or at least limit time-forward metrics?</li>
-<li>Up or out promotion paths?</li>
-<li>
-<p>Calling out a focus on efficiency?</p>
-<ul>
-<li><a class="link local" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/">Mitchel: Economentality</a>?</li>
-<li>Redudancy is valuable -&gt; gives replication</li>
-<li>Legibility of research</li>
-<li>measure outcomes -&gt; is this reading the arrow backwards from assessing invidiual people?</li>
-</ul>
-</li>
-<li>
-<p>the shift in the 70&#39;s seems to be a mentality shift:</p>
-<ul>
-<li>science is no longer generically good</li>
-<li>science needs to illuminate the future</li>
-</ul>
-</li>
-<li>metrics result in consensus because everyone aims towards the same thing</li>
-<li>
-<p>make scientists as early as possible?</p>
-<ul>
-<li>stop treating scientific freedom as a reward?</li>
-</ul>
-</li>
-<li>popular media -&gt; science has become homogenized</li>
-<li>Lenin was a mushroom</li>
-<li>What is consensus good for?</li>
-</ul>
-</details></section></details></section><section class="block branch"><details open="" id="r8-section-7"><summary aria-label="4. 4 - Searching for Planck&#39;s Successors" data-title="4 - Searching for Planck&#39;s Successors" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">4 - Searching for Planck&#39;s Successors</span></h2></header></summary><ul>
-<li>Threat Fatigue -&gt; losing signals in all the noise</li>
-<li>Adventure fund attempted to fund &#34;risky&#34; research in the UK in 2002</li>
-<li>
-<p>Braben suggests that peer review and consensus are the problem</p>
-<ul>
-<li>scientist reputations are slowly earned and quickly damaged - 108</li>
-<li><em>responsbility shared is responsbility denied</em></li>
-</ul>
-</li>
-<li>
-<p>searching for the &#34;best value for money&#34; is what&#39;s leading to the reduction of risk</p>
-<ul>
-<li>can this be harnessed? Can we capitalize on the risk somehow?</li>
-</ul>
-</li>
-<li>Braben suggests that confidence in your research leads to significant and transformative research</li>
-<li>
-<p>TR must select for &#34;visionaries&#34;, not just glory-seekers</p>
-<ul>
-<li>
-<p>measure devotion/hunger</p>
-<ul>
-<li>how? signals for these are quite bad</li>
+<li dir="auto">economics, sociology, etc</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>Musical chairs with the rules are what&#39;s being attempted with the smaller fixes on the grant cycle, we need to rethink all of it</li>
-<li><a class="link local" href="/notes/ecc21e7c-5a6d-4bd1-b576-dcb47c7497ef/">langlands program</a> and TR, how did this come about?</li>
-<li>The Medical Research Council in the UK as an example</li>
-<li></li>
+<li dir="auto">aligns with china&#39;s &#34;china is run by engineers, US is run by lawyers&#34;</li>
+<li dir="auto">enormous expenditures -&gt; viruses are still killers -&gt; isn&#39;t this objectification</li>
+<li dir="auto">grants are not mentored</li>
+<li dir="auto">&#34;eastern medicine&#34; -&gt; orientalist approaches here</li>
+<li dir="auto">
+<p dir="auto">federal funding and freedom do not necessarily generate better approaches</p>
+<ul>
+<li dir="auto">middle east studies had freedom for quite a while</li>
+</ul>
+</li>
+<li dir="auto">reshaping of capital markets post-2008</li>
+<li dir="auto">is the post-WWII euphoria Braben identifies real? Or is it just because of cheap money?</li>
+<li dir="auto">no investor seeking long term gains expects decisive short term returns</li>
+</ul>
+<section class="block branch" id="r8-section-6"><details open=""><summary aria-label="3.1. Discussion" data-title="Discussion" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">Discussion</span></h3></header></summary><ul>
+<li dir="auto">Freedom/secrecy are at conflict</li>
+<li dir="auto">open science vs <a class="link local" href="/notes/ae205ef3-0f38-4602-b1f1-7729b79b7a6f/" data-mention="ae205ef3-0f38-4602-b1f1-7729b79b7a6f" title="open source" id="ref-ae205ef3-0f38-4602-b1f1-7729b79b7a6f-1">open source</a>?</li>
+<li dir="auto">secrecy for whom?</li>
+<li dir="auto">can we enable younger scientists?</li>
+<li dir="auto">
+<p dir="auto">consensus</p>
+<ul>
+<li dir="auto">popularity</li>
+<li dir="auto">age increases</li>
+</ul>
+</li>
+<li dir="auto">china? empowering younger researchers? <a class="link local" href="/notes/d46394ee-46fe-4fd2-8a0b-eafd4eeb8210/" data-mention="d46394ee-46fe-4fd2-8a0b-eafd4eeb8210" title="chinese science statistics" id="ref-d46394ee-46fe-4fd2-8a0b-eafd4eeb8210-1">chinese science statistics</a></li>
+<li dir="auto">
+<p dir="auto">need for harmonization capping discoveries? Everything is made by consensus?</p>
+<ul>
+<li dir="auto">peer review, collaborators</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">universities as a force for social change?</p>
+<ul>
+<li dir="auto">are we just admitting too many people?</li>
+</ul>
+</li>
+<li dir="auto">Are the measurements bad? Should we stop measuring output? Or at least limit time-forward metrics?</li>
+<li dir="auto">Up or out promotion paths?</li>
+<li dir="auto">
+<p dir="auto">Calling out a focus on efficiency?</p>
+<ul>
+<li dir="auto"><a class="link local" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/" data-mention="a36df8a8-3e7f-4d06-8f79-9f1e15b61a80" title="Mitchel: Economentality" id="ref-a36df8a8-3e7f-4d06-8f79-9f1e15b61a80-1">Mitchel: Economentality</a>?</li>
+<li dir="auto">Redudancy is valuable -&gt; gives replication</li>
+<li dir="auto">Legibility of research</li>
+<li dir="auto">measure outcomes -&gt; is this reading the arrow backwards from assessing invidiual people?</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">the shift in the 70&#39;s seems to be a mentality shift:</p>
+<ul>
+<li dir="auto">science is no longer generically good</li>
+<li dir="auto">science needs to illuminate the future</li>
+</ul>
+</li>
+<li dir="auto">metrics result in consensus because everyone aims towards the same thing</li>
+<li dir="auto">
+<p dir="auto">make scientists as early as possible?</p>
+<ul>
+<li dir="auto">stop treating scientific freedom as a reward?</li>
+</ul>
+</li>
+<li dir="auto">popular media -&gt; science has become homogenized</li>
+<li dir="auto">Lenin was a mushroom</li>
+<li dir="auto">What is consensus good for?</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r8-section-7"><details open=""><summary aria-label="4. 4 - Searching for Planck&#39;s Successors" data-title="4 - Searching for Planck&#39;s Successors" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">4 - Searching for Planck&#39;s Successors</span></h2></header></summary><ul>
+<li dir="auto">Threat Fatigue -&gt; losing signals in all the noise</li>
+<li dir="auto">Adventure fund attempted to fund &#34;risky&#34; research in the UK in 2002</li>
+<li dir="auto">
+<p dir="auto">Braben suggests that peer review and consensus are the problem</p>
+<ul>
+<li dir="auto">scientist reputations are slowly earned and quickly damaged - 108</li>
+<li dir="auto"><em>responsbility shared is responsbility denied</em></li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">searching for the &#34;best value for money&#34; is what&#39;s leading to the reduction of risk</p>
+<ul>
+<li dir="auto">can this be harnessed? Can we capitalize on the risk somehow?</li>
+</ul>
+</li>
+<li dir="auto">Braben suggests that confidence in your research leads to significant and transformative research</li>
+<li dir="auto">
+<p dir="auto">TR must select for &#34;visionaries&#34;, not just glory-seekers</p>
+<ul>
+<li dir="auto">
+<p dir="auto">measure devotion/hunger</p>
+<ul>
+<li dir="auto">how? signals for these are quite bad</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">Musical chairs with the rules are what&#39;s being attempted with the smaller fixes on the grant cycle, we need to rethink all of it</li>
+<li dir="auto"><a class="link local" href="/notes/ecc21e7c-5a6d-4bd1-b576-dcb47c7497ef/" data-mention="ecc21e7c-5a6d-4bd1-b576-dcb47c7497ef" title="langlands program" id="ref-ecc21e7c-5a6d-4bd1-b576-dcb47c7497ef-1">langlands program</a> and TR, how did this come about?</li>
+<li dir="auto">The Medical Research Council in the UK as an example</li>
+<li dir="auto"></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">6</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/c86f812c-14f2-454b-9c61-c86376869f6c/">idea ecology blog post</a></li><li><a class="link local" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/">Macaes - History has Begun</a></li><li><a class="link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/">open source commercialization</a></li><li><a class="link local" href="/notes/e474c499-1320-4356-8b4f-a9a329b84b36/">podcast script draft</a></li><li><a class="link local" href="/notes/e67ad40c-f8f1-4c41-8a42-4b7c3700633a/">strategies for implementing braben&#39;s ideas</a></li><li><a class="link local" href="/notes/cabb31f9-5a03-43ce-9e66-204123e3beae/">wilderness alpine personal statement</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">6</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></li><li><a class="link local" href="/notes/d46394ee-46fe-4fd2-8a0b-eafd4eeb8210/">chinese science statistics</a></li><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></li><li><a class="link local" href="/notes/ecc21e7c-5a6d-4bd1-b576-dcb47c7497ef/">langlands program</a></li><li><a class="link local" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/">Mitchel: Economentality</a></li><li><a class="link local" href="/notes/ae205ef3-0f38-4602-b1f1-7729b79b7a6f/">open source</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">4</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-c86f812c-14f2-454b-9c61-c86376869f6c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c86f812c-14f2-454b-9c61-c86376869f6c/" dir="auto">idea ecology blog post</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in idea ecology blog post"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c86f812c-14f2-454b-9c61-c86376869f6c/#ref-d43d63f1-c8fa-4230-a6e1-1331e97e4778-1">
+              <span class="excerpt" dir="auto">how does thinking work for <mark>Braben - Scientific Freedom: The Elixir of Civilization</mark>?</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-61cd4b11-3134-45d1-8149-30f841c1805a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/" dir="auto">Macaes - History has Begun</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Macaes - History has Begun"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/61cd4b11-3134-45d1-8149-30f841c1805a/#ref-d43d63f1-c8fa-4230-a6e1-1331e97e4778-1">
+              <span class="excerpt" dir="auto">tech VC&#39;s and <mark>Braben - Scientific Freedom: The Elixir of Civilization</mark></span>
+              <span class="locator">§ 7  Six <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-30615763-eb93-4016-bbd3-d2e0747e1970">
+        
+        <div class="fold-label"><a class="link local" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/" dir="auto">open source commercialization</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in open source commercialization"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/30615763-eb93-4016-bbd3-d2e0747e1970/#ref-d43d63f1-c8fa-4230-a6e1-1331e97e4778-1">
+              <span class="excerpt" dir="auto">are there similarities to funding for <mark>Braben - Scientific Freedom: The Elixir of Civilization</mark>? Is part of the reason why it is hard to fund open source is because no one can measure…</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-cabb31f9-5a03-43ce-9e66-204123e3beae">
+        
+        <div class="fold-label"><a class="link local" href="/notes/cabb31f9-5a03-43ce-9e66-204123e3beae/" dir="auto">wilderness alpine personal statement</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in wilderness alpine personal statement"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/cabb31f9-5a03-43ce-9e66-204123e3beae/#ref-d43d63f1-c8fa-4230-a6e1-1331e97e4778-1">
+              <span class="excerpt" dir="auto">…on the mathematical results, but on the processes by which mathematics is done&#34; - <mark>Braben - Scientific Freedom: The Elixir of Civilization</mark></span>
+              <span class="locator">§ 2  Outline wilderness <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e474c499-1320-4356-8b4f-a9a329b84b36/" dir="auto">podcast script draft</a></li><li><a class="link local" href="/notes/e67ad40c-f8f1-4c41-8a42-4b7c3700633a/" dir="auto">strategies for implementing braben&#39;s ideas</a></li></ul>
+  </details>
+</section>
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">4</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/238217f2-7536-4013-9147-49163db26c16/" dir="auto">Bateson - Steps to an Ecology of Mind</a> <span class="index-context" dir="auto">books · episteme</span></li>
+  
+    <li><a class="link local" href="/notes/d8fd7bdf-c406-4930-99c5-c08a722ca599/" dir="auto">Carse - Finite and Infinite Games</a> <span class="index-context" dir="auto">books · episteme</span></li>
+  
+    <li><a class="link local" href="/notes/9675feba-a78e-4de1-83cf-e04d66c221af/" dir="auto">Soren - Taking Smart Notes</a> <span class="index-context" dir="auto">books · episteme</span></li>
+  
+    <li><a class="link local" href="/notes/4cad369e-15dd-4baa-b5ab-560834e31928/" dir="auto">Young - Ultralearning</a> <span class="index-context" dir="auto">books · episteme</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">6</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" dir="auto">books</a></li><li><a class="link local" href="/notes/d46394ee-46fe-4fd2-8a0b-eafd4eeb8210/" dir="auto">chinese science statistics</a></li><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" dir="auto">episteme</a></li><li><a class="link local" href="/notes/ecc21e7c-5a6d-4bd1-b576-dcb47c7497ef/" dir="auto">langlands program</a></li><li><a class="link local" href="/notes/a36df8a8-3e7f-4d06-8f79-9f1e15b61a80/" dir="auto">Mitchel: Economentality</a></li><li><a class="link local" href="/notes/ae205ef3-0f38-4602-b1f1-7729b79b7a6f/" dir="auto">open source</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r8-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-1" title="1 - The Damocles Zone"><span class="taxon">1. </span>1 - The Damocles Zone</a></li><li class="toc-depth-1" data-target="r8-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-2" title="Discussion"><span class="taxon">1.1. </span>Discussion</a></li><li class="toc-depth-0" data-target="r8-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-3" title="2 - Scientific Freedom and Transformative Research"><span class="taxon">2. </span>2 - Scientific Freedom and Transformative Research</a></li><li class="toc-depth-1" data-target="r8-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-4" title="Discussion"><span class="taxon">2.1. </span>Discussion</a></li><li class="toc-depth-0" data-target="r8-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-5" title="3 - Mismanagement by Objectives"><span class="taxon">3. </span>3 - Mismanagement by Objectives</a></li><li class="toc-depth-1" data-target="r8-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-6" title="Discussion"><span class="taxon">3.1. </span>Discussion</a></li><li class="toc-depth-0" data-target="r8-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-7" title="4 - Searching for Planck&#39;s Successors"><span class="taxon">4. </span>4 - Searching for Planck&#39;s Successors</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r8-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-1" title="1 - The Damocles Zone"><span class="taxon">1. </span><bdi>1 - The Damocles Zone</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r8-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-2" title="Discussion"><span class="taxon">1.1. </span><bdi>Discussion</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-3" title="2 - Scientific Freedom and Transformative Research"><span class="taxon">2. </span><bdi>2 - Scientific Freedom and Transformative Research</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r8-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-4" title="Discussion"><span class="taxon">2.1. </span><bdi>Discussion</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-5" title="3 - Mismanagement by Objectives"><span class="taxon">3. </span><bdi>3 - Mismanagement by Objectives</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r8-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-6" title="Discussion"><span class="taxon">3.1. </span><bdi>Discussion</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-7" title="4 - Searching for Planck&#39;s Successors"><span class="taxon">4. </span><bdi>4 - Searching for Planck&#39;s Successors</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 4</a>
+      <a href="#filed">Filed here 2</a>
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

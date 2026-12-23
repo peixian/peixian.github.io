@@ -1,46 +1,149 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>shell · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>shell · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">shell</span> <a class="slug" href="/notes/9a7e312d-c659-4b63-8637-e048510a6929/" title="9A7E312D-C659-4B63-8637-E048510A6929" aria-label="Permanent link to shell">[9a7e312d]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="9a7e312d-c659-4b63-8637-e048510a6929">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">shell</span> <a class="slug" href="/notes/9a7e312d-c659-4b63-8637-e048510a6929/" title="9A7E312D-C659-4B63-8637-E048510A6929" aria-label="Permanent link to shell">[9a7e312d]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
-<li>shell uses the <code>readline2</code> lib</li>
-<li>
-<p><code>^string1^string2</code> does word replace</p>
+<li dir="auto">shell uses the <code>readline2</code> lib</li>
+<li dir="auto">
+<p dir="auto"><code>^string1^string2</code> does word replace</p>
 <ul>
-<li>Note that this doesn&#39;t work in fish</li>
+<li dir="auto">Note that this doesn&#39;t work in fish</li>
 </ul>
 </li>
-<li><code>!^</code> and <code>!$</code> map to the first and last arguments of the latest command, respectively</li>
+<li dir="auto"><code>!^</code> and <code>!$</code> map to the first and last arguments of the latest command, respectively</li>
 </ul>
-<section class="block branch"><details open="" id="r2-section-1"><summary aria-label="1. Redirects" data-title="Redirects" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Redirects </span></h2></header></summary><ul>
-<li>Shells processes redirects in POSIX by left to right: <a class="link external bare-url" href="https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#:~:text=The" title="https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#:~:text=The">pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#:~:text=The</a>%20shell%20performs%20redirection%20(see,operands%20from%20the%20parameter%20list.</li>
-<li>Which means orders do matter</li>
-<li>
-<p>When the shell sees <code>Wjhe</code>, it doesn&#39;t create a symbolic link or dynamic reference call, it calls <code>dup2(1,2)</code></p>
+<section class="block branch" id="r2-section-1"><details open=""><summary aria-label="1. Redirects" data-title="Redirects" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Redirects </span></h2></header></summary><ul>
+<li dir="auto">Shells processes redirects in POSIX by left to right: <a class="link external bare-url" href="https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#:~:text=The" title="https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#:~:text=The">pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html#:~:text=The</a>%20shell%20performs%20redirection%20(see,operands%20from%20the%20parameter%20list.</li>
+<li dir="auto">Which means orders do matter</li>
+<li dir="auto">
+<p dir="auto">When the shell sees <code>Wjhe</code>, it doesn&#39;t create a symbolic link or dynamic reference call, it calls <code>dup2(1,2)</code></p>
 <ul>
-<li>dup2(oldfd, newfd) copies the file description (internal kernel pointer to open file) from oldfd ot newfd. Once it&#39;s copied,. it doesn&#39;t change the oldfd.</li>
+<li dir="auto">dup2(oldfd, newfd) copies the file description (internal kernel pointer to open file) from oldfd ot newfd. Once it&#39;s copied,. it doesn&#39;t change the oldfd.</li>
 </ul>
 </li>
-<li>
-<p>so <code>ls &gt; file 2&gt;&amp;1</code> works because</p>
+<li dir="auto">
+<p dir="auto">so <code>ls &gt; file 2&gt;&amp;1</code> works because</p>
 <ul>
-<li><code>&gt; file</code> opens, file, kernel assigns it a fd, X, and then calls dup2(X, 1), so now FD 1 points to file</li>
-<li><code>2&gt;&amp;1</code> shell calls dup2(1, 2), which looks at what 1 has</li>
+<li dir="auto"><code>&gt; file</code> opens, file, kernel assigns it a fd, X, and then calls dup2(X, 1), so now FD 1 points to file</li>
+<li dir="auto"><code>2&gt;&amp;1</code> shell calls dup2(1, 2), which looks at what 1 has</li>
 </ul>
 </li>
-<li>but <code>ls 2&gt;&amp;1 &gt; file</code> doesn&#39;t work because it duplicates 1,FD 1 to 2, and then still remains it TTY. But &gt; file then redirects back to file</li>
+<li dir="auto">but <code>ls 2&gt;&amp;1 &gt; file</code> doesn&#39;t work because it duplicates 1,FD 1 to 2, and then still remains it TTY. But &gt; file then redirects back to file</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/36a03499-8542-4013-87dc-52a1911dabf9/">parallelizing shell scripts</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/36a03499-8542-4013-87dc-52a1911dabf9/" dir="auto">parallelizing shell scripts</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Redirects"><span class="taxon">1. </span>Redirects</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Redirects"><span class="taxon">1. </span><bdi>Redirects</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

@@ -1,128 +1,275 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>ram (computer memory) · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>ram (computer memory) · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">ram (computer memory)</span> <a class="slug" href="/notes/c47113a8-3114-4274-b899-168ba1467a55/" title="C47113A8-3114-4274-B899-168BA1467A55" aria-label="Permanent link to ram (computer memory)">[c47113a8]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="c47113a8-3114-4274-b899-168ba1467a55">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">ram (computer memory)</span> <a class="slug" href="/notes/c47113a8-3114-4274-b899-168ba1467a55/" title="C47113A8-3114-4274-B899-168BA1467A55" aria-label="Permanent link to ram (computer memory)">[c47113a8]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
 <ul>
-<li><a class="link external bare-url" href="http://landley.net/writing/memory-faq.txt" title="http://landley.net/writing/memory-faq.txt">landley.net/writing/memory-faq.txt</a></li>
+<li dir="auto"><a class="link external bare-url" href="http://landley.net/writing/memory-faq.txt" title="http://landley.net/writing/memory-faq.txt">landley.net/writing/memory-faq.txt</a></li>
 </ul>
-<section class="block branch"><details open="" id="r12-section-1"><summary aria-label="1. What Every Programmer Needs to Know About Memory:" data-title="What Every Programmer Needs to Know About Memory:" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">What Every Programmer Needs to Know About Memory:</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://lwn.net/Articles/250967/" title="https://lwn.net/Articles/250967/">lwn.net/Articles/250967/</a></li>
-<li>
-<p>Northbridge vs southbridge (circa 2007)</p>
+<section class="block branch" id="r12-section-1"><details open=""><summary aria-label="1. What Every Programmer Needs to Know About Memory:" data-title="What Every Programmer Needs to Know About Memory:" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">What Every Programmer Needs to Know About Memory:</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://lwn.net/Articles/250967/" title="https://lwn.net/Articles/250967/">lwn.net/Articles/250967/</a></li>
+<li dir="auto">
+<p dir="auto">Northbridge vs southbridge (circa 2007)</p>
 <ul>
-<li>Northbridge is CPU and RAM</li>
-<li>Southbridge is other IO. All PCI-E slots are in south bridge</li>
-<li>Now different, , memory controller is directly on CPU</li>
-<li>And PCIe slots are directly for CPU</li>
-<li>Southbridge has trasnsitioned to the PCH (Platform Controller Hub on INtel) and Chipset on AMD</li>
-<li>Primary M.2 NVME slot is now directly on the integrated northbridge, and PCH (wifi, sound cards, extra storage) now share a link back to the CPU</li>
-<li>Northbridge is what gave us UMA. Now integrated memory bandiwdth gaves us NUMA</li>
+<li dir="auto">Northbridge is CPU and RAM</li>
+<li dir="auto">Southbridge is other IO. All PCI-E slots are in south bridge</li>
+<li dir="auto">Now different, , memory controller is directly on CPU</li>
+<li dir="auto">And PCIe slots are directly for CPU</li>
+<li dir="auto">Southbridge has trasnsitioned to the PCH (Platform Controller Hub on INtel) and Chipset on AMD</li>
+<li dir="auto">Primary M.2 NVME slot is now directly on the integrated northbridge, and PCH (wifi, sound cards, extra storage) now share a link back to the CPU</li>
+<li dir="auto">Northbridge is what gave us UMA. Now integrated memory bandiwdth gaves us NUMA</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r12-section-2"><summary aria-label="1.1. SRAM vs DRAM" data-title="SRAM vs DRAM" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">SRAM vs DRAM</span></h3></header></summary><ul>
-<li>
-<p>SRAM is still alive and critical, which is used in CPU caches</p>
+<section class="block branch" id="r12-section-2"><details open=""><summary aria-label="1.1. SRAM vs DRAM" data-title="SRAM vs DRAM" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">SRAM vs DRAM</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">SRAM is still alive and critical, which is used in CPU caches</p>
 <ul>
-<li>
-<p>Recent changes (3D v-cache) stacks layers of SRAM on top of the CPU die to increase cache size</p>
+<li dir="auto">
+<p dir="auto">Recent changes (3D v-cache) stacks layers of SRAM on top of the CPU die to increase cache size</p>
 <ul>
-<li></li>
+<li dir="auto"></li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/a3229eb04018494c082ff666e1e7c9d0.png" alt="2025-12-29_21-08-26_screenshot.png" width="1192" height="938"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/a3229eb04018494c082ff666e1e7c9d0.png" alt="2025-12-29_21-08-26_screenshot.png" width="1192" height="938"/></p>
 </li>
 </ul>
 </li>
-<li>
-<p>DRAM still use like regular DRAM</p>
-<p><img loading="lazy" decoding="async" src="/assets/f85f2294f949242cf178274660fad1ff.png" alt="2025-12-29_21-08-47_screenshot.png" width="1224" height="670"/></p>
+<li dir="auto">
+<p dir="auto">DRAM still use like regular DRAM</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/f85f2294f949242cf178274660fad1ff.png" alt="2025-12-29_21-08-47_screenshot.png" width="1224" height="670"/></p>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r12-section-3"><summary aria-label="2. Stack Smashing Protector" data-title="Stack Smashing Protector" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Stack Smashing Protector</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://wiki.osdev.org/Stack_Smashing_Protector" title="https://wiki.osdev.org/Stack_Smashing_Protector">wiki.osdev.org/Stack_Smashing_Protector</a></li>
-<li>Process that helps detect stack buffer overruns by checking if a secret value is changed</li>
-<li>only detects stack buffer overruns</li>
+</details></section></details></section><section class="block branch" id="r12-section-3"><details open=""><summary aria-label="2. Stack Smashing Protector" data-title="Stack Smashing Protector" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Stack Smashing Protector</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://wiki.osdev.org/Stack_Smashing_Protector" title="https://wiki.osdev.org/Stack_Smashing_Protector">wiki.osdev.org/Stack_Smashing_Protector</a></li>
+<li dir="auto">Process that helps detect stack buffer overruns by checking if a secret value is changed</li>
+<li dir="auto">only detects stack buffer overruns</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-4"><summary aria-label="3. Memory Management" data-title="Memory Management" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Memory Management</span></h2></header></summary><ul>
-<li><a class="link local" href="/notes/206381af-15d3-43fa-9225-591cbbf8b5c1/">ruby</a> garbage collector: <a class="link external bare-url" href="https://jemma.dev/blog/gc-compaction" title="https://jemma.dev/blog/gc-compaction">jemma.dev/blog/gc-compaction</a></li>
-<li><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/">allocators</a></li>
+</details></section><section class="block branch" id="r12-section-4"><details open=""><summary aria-label="3. Memory Management" data-title="Memory Management" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Memory Management</span></h2></header></summary><ul>
+<li dir="auto"><a class="link local" href="/notes/206381af-15d3-43fa-9225-591cbbf8b5c1/" data-mention="206381af-15d3-43fa-9225-591cbbf8b5c1" title="ruby" id="ref-206381af-15d3-43fa-9225-591cbbf8b5c1-1">ruby</a> garbage collector: <a class="link external bare-url" href="https://jemma.dev/blog/gc-compaction" title="https://jemma.dev/blog/gc-compaction">jemma.dev/blog/gc-compaction</a></li>
+<li dir="auto"><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/" data-mention="5a2b0672-10ae-439b-babd-7af8c0660f47" title="allocators" id="ref-5a2b0672-10ae-439b-babd-7af8c0660f47-1">allocators</a></li>
 </ul>
-<section class="block branch"><details open="" id="r12-section-5"><summary aria-label="3.1. Garbage Collection" data-title="Garbage Collection" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">Garbage Collection</span> <a class="slug" href="/notes/0582c03c-69a8-4db9-967f-7a61168ea278/" title="0582C03C-69A8-4DB9-967F-7A61168EA278" aria-label="Open this section on its own">[0582c03c]</a></h3></header></summary><ul>
-<li><a class="link external bare-url" href="https://gchandbook.org/" title="https://gchandbook.org/">gchandbook.org/</a></li>
+<section class="block branch" id="r12-section-5"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">Garbage Collection</span> <a class="slug" href="/notes/0582c03c-69a8-4db9-967f-7a61168ea278/" title="0582C03C-69A8-4DB9-967F-7A61168EA278" aria-label="Open this section on its own">[0582c03c]</a></h3></header><details open="" data-context="/notes/0582c03c-69a8-4db9-967f-7a61168ea278/"><summary aria-label="3.1. Garbage Collection" data-title="Garbage Collection" data-number="3.1"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://gchandbook.org/" title="https://gchandbook.org/">gchandbook.org/</a></li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r12-section-6"><summary aria-label="4. Linux Virtual Memory" data-title="Linux Virtual Memory" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Linux Virtual Memory</span></h2></header></summary><ul>
-<li>
-<p>Virtual memory range is divided into the kernel space part, a user space part, and a inaccessible part for catching null pointers</p>
+</details></section></details></section><section class="block branch" id="r12-section-6"><details open=""><summary aria-label="4. Linux Virtual Memory" data-title="Linux Virtual Memory" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Linux Virtual Memory</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Virtual memory range is divided into the kernel space part, a user space part, and a inaccessible part for catching null pointers</p>
 <ul>
-<li><code>cat /proc/sys/vm/mmap_min_addr</code></li>
+<li dir="auto"><code>cat /proc/sys/vm/mmap_min_addr</code></li>
 </ul>
 </li>
-<li>Mode is the execution privileage (code in kernel mode vs code in user mode). Kernel mode can access user <strong>space</strong>, this is used to prevent bad accesses</li>
-<li>Uniform memory space presented to process is considered the virtual process space, and this is how all process dumps are presented</li>
-<li>
-<p>When an app is loaded, all the referenced dynamic libraries are mapped to a virtual memory space</p>
-<p><img loading="lazy" decoding="async" src="/assets/99e06d0ee29345db68114403188a666b.png" alt="2024-02-10_19-06-06_screenshot.png" width="1310" height="940"/></p>
+<li dir="auto">Mode is the execution privileage (code in kernel mode vs code in user mode). Kernel mode can access user <strong>space</strong>, this is used to prevent bad accesses</li>
+<li dir="auto">Uniform memory space presented to process is considered the virtual process space, and this is how all process dumps are presented</li>
+<li dir="auto">
+<p dir="auto">When an app is loaded, all the referenced dynamic libraries are mapped to a virtual memory space</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/99e06d0ee29345db68114403188a666b.png" alt="2024-02-10_19-06-06_screenshot.png" width="1310" height="940"/></p>
 </li>
-<li>A memory dump is the process of taking all the contents of ram and writing them into a readible file</li>
-<li>Process memory dump is the user space protion of the process space saved, but also your memory is not usually filled, your core dump is has everything outside of kernel space (user and null)</li>
-<li>
-<p>GDB commands</p>
+<li dir="auto">A memory dump is the process of taking all the contents of ram and writing them into a readible file</li>
+<li dir="auto">Process memory dump is the user space protion of the process space saved, but also your memory is not usually filled, your core dump is has everything outside of kernel space (user and null)</li>
+<li dir="auto">
+<p dir="auto">GDB commands</p>
 <ul>
-<li><code>info shared</code> -&gt; gets dynamic libraries</li>
-<li><code>maintenence info sections</code> -&gt; get memory regions</li>
+<li dir="auto"><code>info shared</code> -&gt; gets dynamic libraries</li>
+<li dir="auto"><code>maintenence info sections</code> -&gt; get memory regions</li>
 </ul>
 </li>
-<li>
-<p>LLDB commands</p>
+<li dir="auto">
+<p dir="auto">LLDB commands</p>
 <ul>
-<li><code>image list</code> -&gt; gets dynamic libraries</li>
-<li><code>image dump sections</code> -&gt; Get memory regions</li>
+<li dir="auto"><code>image list</code> -&gt; gets dynamic libraries</li>
+<li dir="auto"><code>image dump sections</code> -&gt; Get memory regions</li>
 </ul>
 </li>
-<li>Kernel panic has kernel memory dump <strong>only</strong></li>
-<li>
-<p>Fiber bundle -&gt; dumping individual processes together with the kernel memory dump</p>
-<p><img loading="lazy" decoding="async" src="/assets/b54e0af9633f3684ca43c735b20d1e00.png" alt="2024-02-10_19-10-07_screenshot.png" width="1050" height="818"/></p>
+<li dir="auto">Kernel panic has kernel memory dump <strong>only</strong></li>
+<li dir="auto">
+<p dir="auto">Fiber bundle -&gt; dumping individual processes together with the kernel memory dump</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/b54e0af9633f3684ca43c735b20d1e00.png" alt="2024-02-10_19-10-07_screenshot.png" width="1050" height="818"/></p>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-7"><summary aria-label="5. Data Centers" data-title="Data Centers" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Data Centers</span></h2></header></summary><ul>
-<li>
-<p>HeMem Talk Feb 27th 2024</p>
+</details></section><section class="block branch" id="r12-section-7"><details open=""><summary aria-label="5. Data Centers" data-title="Data Centers" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Data Centers</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">HeMem Talk Feb 27th 2024</p>
 <ul>
-<li>Monitors memory access async - PEBS - processor event based sampling - supported in modern Intel</li>
-<li>HeMem policy moves hot pages from slow memory to fast memory, and cold pages down from hot memory to cold memory</li>
-<li>NVM specific becuase its using NVM counters, can be used with CXL by using the CXL specific counters</li>
-<li>Maybe allow the application to specify where in memory it can be</li>
-<li>Currently tools to monitor bandwidth are not super great</li>
-<li>Linux nimble tiered memory</li>
+<li dir="auto">Monitors memory access async - PEBS - processor event based sampling - supported in modern Intel</li>
+<li dir="auto">HeMem policy moves hot pages from slow memory to fast memory, and cold pages down from hot memory to cold memory</li>
+<li dir="auto">NVM specific becuase its using NVM counters, can be used with CXL by using the CXL specific counters</li>
+<li dir="auto">Maybe allow the application to specify where in memory it can be</li>
+<li dir="auto">Currently tools to monitor bandwidth are not super great</li>
+<li dir="auto">Linux nimble tiered memory</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-8"><summary aria-label="6. Memory Overlays" data-title="Memory Overlays" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Memory Overlays</span></h2></header></summary><ul>
-<li>Old systems used to shift stuff in and out of memory as needed,</li>
+</details></section><section class="block branch" id="r12-section-8"><details open=""><summary aria-label="6. Memory Overlays" data-title="Memory Overlays" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Memory Overlays</span></h2></header></summary><ul>
+<li dir="auto">Old systems used to shift stuff in and out of memory as needed,</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-9"><summary aria-label="7. Prefetching" data-title="Prefetching" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Prefetching</span></h2></header></summary><section class="block branch"><details open="" id="r12-section-10"><summary aria-label="7.1. Memory Access Patterns/Prefetching Series By Grant Ayers" data-title="Memory Access Patterns/Prefetching Series By Grant Ayers" data-number="7.1"><header><h3 class="tree-heading"><span class="taxon">7.1. </span><span class="section-title">Memory Access Patterns/Prefetching Series By Grant Ayers</span></h3></header></summary><ul>
-<li>Hashemi, Milad, Kevin Swersky, Jamie Smith, et al. “Learning Memory Access Patterns.” Proceedings of the 35th International Conference on Machine Learning, July 3, 2018, 1919–28. <a class="link external bare-url" href="https://proceedings.mlr.press/v80/hashemi18a.html" title="https://proceedings.mlr.press/v80/hashemi18a.html">proceedings.mlr.press/v80/hashemi18a.html</a>.</li>
-<li>Ayers, Grant, Heiner Litz, Christos Kozyrakis, and Parthasarathy Ranganathan. “Classifying Memory Access Patterns for Prefetching.” Proceedings of the Twenty-Fifth International Conference on Architectural Support for Programming Languages and Operating Systems (New York, NY, USA), ASPLOS ’20, March 13, 2020, 513–26. <a class="link external bare-url" href="https://doi.org/10.1145/3373376.3378498" title="https://doi.org/10.1145/3373376.3378498">doi.org/10.1145/3373376.3378498</a>.</li>
-<li>Litz, Heiner, Grant Ayers, and Parthasarathy Ranganathan. “CRISP: Critical Slice Prefetching.” Proceedings of the 27th ACM International Conference on Architectural Support for Programming Languages and Operating Systems (New York, NY, USA), ASPLOS ’22, February 22, 2022, 300–313. <a class="link external bare-url" href="https://doi.org/10.1145/3503222.3507745" title="https://doi.org/10.1145/3503222.3507745">doi.org/10.1145/3503222.3507745</a>.</li>
-<li>Ayers, Grant, Jung Ho Ahn, Christos Kozyrakis, and Parthasarathy Ranganathan. “Memory Hierarchy for Web Search.” 2018 IEEE International Symposium on High Performance Computer Architecture (HPCA), February 2018, 643–56. <a class="link external bare-url" href="https://doi.org/10.1109/HPCA.2018.00061" title="https://doi.org/10.1109/HPCA.2018.00061">doi.org/10.1109/HPCA.2018.00061</a>.</li>
-<li>Jamilan, Saba, Tanvir Ahmed Khan, Grant Ayers, Baris Kasikci, and Heiner Litz. “APT-GET: Profile-Guided Timely Software Prefetching.” Proceedings of the Seventeenth European Conference on Computer Systems, March 28, 2022, 747–64. <a class="link external bare-url" href="https://doi.org/10.1145/3492321.3519583" title="https://doi.org/10.1145/3492321.3519583">doi.org/10.1145/3492321.3519583</a>.</li>
-<li>Ayers, Grant, Nayana Prasad Nagendra, David I. August, et al. “AsmDB: Understanding and Mitigating Front-End Stalls in Warehouse-Scale Computers.” Proceedings of the 46th International Symposium on Computer Architecture, June 22, 2019, 462–73. <a class="link external bare-url" href="https://doi.org/10.1145/3307650.3322234" title="https://doi.org/10.1145/3307650.3322234">doi.org/10.1145/3307650.3322234</a>.</li>
+</details></section><section class="block branch" id="r12-section-9"><details open=""><summary aria-label="7. Prefetching" data-title="Prefetching" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Prefetching</span></h2></header></summary><section class="block branch" id="r12-section-10"><details open=""><summary aria-label="7.1. Memory Access Patterns/Prefetching Series By Grant Ayers" data-title="Memory Access Patterns/Prefetching Series By Grant Ayers" data-number="7.1"><header><h3 class="tree-heading"><span class="taxon">7.1. </span><span class="section-title">Memory Access Patterns/Prefetching Series By Grant Ayers</span></h3></header></summary><ul>
+<li dir="auto">Hashemi, Milad, Kevin Swersky, Jamie Smith, et al. “Learning Memory Access Patterns.” Proceedings of the 35th International Conference on Machine Learning, July 3, 2018, 1919–28. <a class="link external bare-url" href="https://proceedings.mlr.press/v80/hashemi18a.html" title="https://proceedings.mlr.press/v80/hashemi18a.html">proceedings.mlr.press/v80/hashemi18a.html</a>.</li>
+<li dir="auto">Ayers, Grant, Heiner Litz, Christos Kozyrakis, and Parthasarathy Ranganathan. “Classifying Memory Access Patterns for Prefetching.” Proceedings of the Twenty-Fifth International Conference on Architectural Support for Programming Languages and Operating Systems (New York, NY, USA), ASPLOS ’20, March 13, 2020, 513–26. <a class="link external bare-url" href="https://doi.org/10.1145/3373376.3378498" title="https://doi.org/10.1145/3373376.3378498">doi.org/10.1145/3373376.3378498</a>.</li>
+<li dir="auto">Litz, Heiner, Grant Ayers, and Parthasarathy Ranganathan. “CRISP: Critical Slice Prefetching.” Proceedings of the 27th ACM International Conference on Architectural Support for Programming Languages and Operating Systems (New York, NY, USA), ASPLOS ’22, February 22, 2022, 300–313. <a class="link external bare-url" href="https://doi.org/10.1145/3503222.3507745" title="https://doi.org/10.1145/3503222.3507745">doi.org/10.1145/3503222.3507745</a>.</li>
+<li dir="auto">Ayers, Grant, Jung Ho Ahn, Christos Kozyrakis, and Parthasarathy Ranganathan. “Memory Hierarchy for Web Search.” 2018 IEEE International Symposium on High Performance Computer Architecture (HPCA), February 2018, 643–56. <a class="link external bare-url" href="https://doi.org/10.1109/HPCA.2018.00061" title="https://doi.org/10.1109/HPCA.2018.00061">doi.org/10.1109/HPCA.2018.00061</a>.</li>
+<li dir="auto">Jamilan, Saba, Tanvir Ahmed Khan, Grant Ayers, Baris Kasikci, and Heiner Litz. “APT-GET: Profile-Guided Timely Software Prefetching.” Proceedings of the Seventeenth European Conference on Computer Systems, March 28, 2022, 747–64. <a class="link external bare-url" href="https://doi.org/10.1145/3492321.3519583" title="https://doi.org/10.1145/3492321.3519583">doi.org/10.1145/3492321.3519583</a>.</li>
+<li dir="auto">Ayers, Grant, Nayana Prasad Nagendra, David I. August, et al. “AsmDB: Understanding and Mitigating Front-End Stalls in Warehouse-Scale Computers.” Proceedings of the 46th International Symposium on Computer Architecture, June 22, 2019, 462–73. <a class="link external bare-url" href="https://doi.org/10.1145/3307650.3322234" title="https://doi.org/10.1145/3307650.3322234">doi.org/10.1145/3307650.3322234</a>.</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r12-section-11"><summary aria-label="8. RDMA" data-title="RDMA" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">RDMA</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.youtube.com/watch?v=6t041Lr5FCY" title="https://www.youtube.com/watch?v=6t041Lr5FCY">www.youtube.com/watch?v=6t041Lr5FCY</a></li>
+</details></section></details></section><section class="block branch" id="r12-section-11"><details open=""><summary aria-label="8. RDMA" data-title="RDMA" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">RDMA</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=6t041Lr5FCY" title="https://www.youtube.com/watch?v=6t041Lr5FCY">www.youtube.com/watch?v=6t041Lr5FCY</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/">allocators</a></li><li><a class="link local" href="/notes/bc9d910a-58c4-4a26-a369-c4e3b84a4cb0/">dram issues</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/">allocators</a></li><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/206381af-15d3-43fa-9225-591cbbf8b5c1/">ruby</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-5a2b0672-10ae-439b-babd-7af8c0660f47">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/" dir="auto">allocators</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in allocators"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/#ref-c47113a8-3114-4274-b899-168ba1467a55-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/bc9d910a-58c4-4a26-a369-c4e3b84a4cb0/" dir="auto">dram issues</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/" dir="auto">allocators</a></li><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/206381af-15d3-43fa-9225-591cbbf8b5c1/" dir="auto">ruby</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r12-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-1" title="What Every Programmer Needs to Know About Memory:"><span class="taxon">1. </span>What Every Programmer Needs to Know About Memory:</a></li><li class="toc-depth-1" data-target="r12-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-2" title="SRAM vs DRAM"><span class="taxon">1.1. </span>SRAM vs DRAM</a></li><li class="toc-depth-0" data-target="r12-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-3" title="Stack Smashing Protector"><span class="taxon">2. </span>Stack Smashing Protector</a></li><li class="toc-depth-0" data-target="r12-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-4" title="Memory Management"><span class="taxon">3. </span>Memory Management</a></li><li class="toc-depth-1" data-target="r12-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-5" title="Garbage Collection"><span class="taxon">3.1. </span>Garbage Collection</a></li><li class="toc-depth-0" data-target="r12-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-6" title="Linux Virtual Memory"><span class="taxon">4. </span>Linux Virtual Memory</a></li><li class="toc-depth-0" data-target="r12-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-7" title="Data Centers"><span class="taxon">5. </span>Data Centers</a></li><li class="toc-depth-0" data-target="r12-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-8" title="Memory Overlays"><span class="taxon">6. </span>Memory Overlays</a></li><li class="toc-depth-0" data-target="r12-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-9" title="Prefetching"><span class="taxon">7. </span>Prefetching</a></li><li class="toc-depth-1" data-target="r12-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-10" title="Memory Access Patterns/Prefetching Series By Grant Ayers"><span class="taxon">7.1. </span>Memory Access Patterns/Prefetching Series By Grant Ayers</a></li><li class="toc-depth-0" data-target="r12-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-11" title="RDMA"><span class="taxon">8. </span>RDMA</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r12-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-1" title="What Every Programmer Needs to Know About Memory:"><span class="taxon">1. </span><bdi>What Every Programmer Needs to Know About Memory:</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-2" title="SRAM vs DRAM"><span class="taxon">1.1. </span><bdi>SRAM vs DRAM</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-3" title="Stack Smashing Protector"><span class="taxon">2. </span><bdi>Stack Smashing Protector</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-4" title="Memory Management"><span class="taxon">3. </span><bdi>Memory Management</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-5" title="Garbage Collection"><span class="taxon">3.1. </span><bdi>Garbage Collection</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-6" title="Linux Virtual Memory"><span class="taxon">4. </span><bdi>Linux Virtual Memory</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-7" title="Data Centers"><span class="taxon">5. </span><bdi>Data Centers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-8" title="Memory Overlays"><span class="taxon">6. </span><bdi>Memory Overlays</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-9" title="Prefetching"><span class="taxon">7. </span><bdi>Prefetching</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-10" title="Memory Access Patterns/Prefetching Series By Grant Ayers"><span class="taxon">7.1. </span><bdi>Memory Access Patterns/Prefetching Series By Grant Ayers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-11" title="RDMA"><span class="taxon">8. </span><bdi>RDMA</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

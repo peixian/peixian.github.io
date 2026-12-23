@@ -1,246 +1,350 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>distributed transactions · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>distributed transactions · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">distributed transactions</span> <a class="slug" href="/notes/fdc93d37-4f12-461f-a77b-e4c43b61b499/" title="FDC93D37-4F12-461F-A77B-E4C43B61B499" aria-label="Permanent link to distributed transactions">[fdc93d37]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">distributed systems</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="fdc93d37-4f12-461f-a77b-e4c43b61b499">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">distributed transactions</span> <a class="slug" href="/notes/fdc93d37-4f12-461f-a77b-e4c43b61b499/" title="FDC93D37-4F12-461F-A77B-E4C43B61B499" aria-label="Permanent link to distributed transactions">[fdc93d37]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" data-mention="60e89de2-2826-4c7f-9df6-69a0c00f11a2" title="distributed systems" dir="auto">distributed systems</a></p>
 <ul>
-<li>
-<p>early 2000&#39;s</p>
+<li dir="auto">
+<p dir="auto">early 2000&#39;s</p>
 <ul>
-<li>sharding sucks</li>
-<li>no cross shard transactions</li>
+<li dir="auto">sharding sucks</li>
+<li dir="auto">no cross shard transactions</li>
 </ul>
 </li>
-<li>nosql after 2004</li>
-<li>
-<p>newsql after 2010</p>
+<li dir="auto">nosql after 2004</li>
+<li dir="auto">
+<p dir="auto">newsql after 2010</p>
 <ul>
-<li>spanner in 2012</li>
-<li>cockraoch in 2014</li>
-<li>tradeoff is increased latency</li>
-</ul>
-</li>
-</ul>
-<section class="block branch"><details open="" id="r6-section-1"><summary aria-label="1. keyspace and sharding" data-title="keyspace and sharding" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">keyspace and sharding</span></h2></header></summary><ul>
-<li>
-<p>two main questions</p>
-<ul>
-<li>how do I locate a piece of data?</li>
-<li>what granularity is it distributed?</li>
-</ul>
-</li>
-<li>
-<p>options</p>
-<ul>
-<li>hashing</li>
-<li>
-<p>order preserving</p>
-<ul>
-<li>need an index on a range</li>
-<li>for scanning</li>
-</ul>
-</li>
-<li>
-<p>shards</p>
-<ul>
-<li>small enough to be moved</li>
-<li>large enough to amortize indexing overhead</li>
+<li dir="auto">spanner in 2012</li>
+<li dir="auto">cockraoch in 2014</li>
+<li dir="auto">tradeoff is increased latency</li>
 </ul>
 </li>
 </ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r6-section-2"><summary aria-label="2. replication and fault tolerance" data-title="replication and fault tolerance" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">replication and fault tolerance</span></h2></header></summary><ul>
-<li>primary secondary replication</li>
-<li>
-<p>async replication</p>
+<section class="block branch" id="r6-section-1"><details open=""><summary aria-label="1. keyspace and sharding" data-title="keyspace and sharding" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">keyspace and sharding</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">two main questions</p>
 <ul>
-<li>ack before replication</li>
+<li dir="auto">how do I locate a piece of data?</li>
+<li dir="auto">what granularity is it distributed?</li>
 </ul>
 </li>
-<li>primary secondary is very tough to get correct</li>
-<li>almost always need a third party to arbitrate</li>
-<li>
-<p>how do we replicate to N nodes?</p>
+<li dir="auto">
+<p dir="auto">options</p>
 <ul>
-<li>use consensus protocol</li>
-<li>
-<p>how do we get stuff onto the followers?</p>
+<li dir="auto">hashing</li>
+<li dir="auto">
+<p dir="auto">order preserving</p>
 <ul>
-<li>usually considered written when we have a quorum of writes</li>
+<li dir="auto">need an index on a range</li>
+<li dir="auto">for scanning</li>
 </ul>
 </li>
-</ul>
-</li>
-<li>
-<p>failure</p>
+<li dir="auto">
+<p dir="auto">shards</p>
 <ul>
-<li>ranges are the unit of replciation</li>
-<li>
-<p>consensus algorithm</p>
-<ul>
-<li>multi-paxos or raft</li>
-</ul>
-</li>
-<li>generally has a &#34;replication factor&#34; (typically an odd number to achieve qourum)</li>
-</ul>
-</li>
-<li>
-<p>raft</p>
-<ul>
-<li>raft provides atomic replication</li>
-<li>a &#34;leaseholder&#34; allows for nonqorum reads</li>
-<li>
-<p>range leases</p>
-<ul>
-<li>for a timeboxed time, this can guarentee a quorum read</li>
-<li>a failure at leaseholder means that nothing else can become a leaseholder</li>
+<li dir="auto">small enough to be moved</li>
+<li dir="auto">large enough to amortize indexing overhead</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-3"><summary aria-label="3. replica placement" data-title="replica placement" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">replica placement</span></h2></header></summary><ul>
-<li>how do we choose where replicas go?</li>
-<li>hundreds of nodes</li>
-<li>
-<p>choose where they lie based on</p>
+</details></section><section class="block branch" id="r6-section-2"><details open=""><summary aria-label="2. replication and fault tolerance" data-title="replication and fault tolerance" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">replication and fault tolerance</span></h2></header></summary><ul>
+<li dir="auto">primary secondary replication</li>
+<li dir="auto">
+<p dir="auto">async replication</p>
 <ul>
-<li>space, diversity, load, latency</li>
-<li>
-<p>diversity</p>
-<ul>
-<li>want to make sure it&#39;s diverse</li>
-<li>tradeoff here is always latency</li>
+<li dir="auto">ack before replication</li>
 </ul>
 </li>
-<li>
-<p>load</p>
+<li dir="auto">primary secondary is very tough to get correct</li>
+<li dir="auto">almost always need a third party to arbitrate</li>
+<li dir="auto">
+<p dir="auto">how do we replicate to N nodes?</p>
 <ul>
-<li>always move things around based on load</li>
-<li>avoid hot ranges</li>
-<li>
-<p>balance as best you can</p>
+<li dir="auto">use consensus protocol</li>
+<li dir="auto">
+<p dir="auto">how do we get stuff onto the followers?</p>
 <ul>
-<li>
-<p>range splitting</p>
-<ul>
-<li>move replicas around after range splitting</li>
+<li dir="auto">usually considered written when we have a quorum of writes</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>ranges: geo-latency</li>
+<li dir="auto">
+<p dir="auto">failure</p>
+<ul>
+<li dir="auto">ranges are the unit of replciation</li>
+<li dir="auto">
+<p dir="auto">consensus algorithm</p>
+<ul>
+<li dir="auto">multi-paxos or raft</li>
 </ul>
 </li>
+<li dir="auto">generally has a &#34;replication factor&#34; (typically an odd number to achieve qourum)</li>
 </ul>
 </li>
-<li>
-<p>rebalancing</p>
+<li dir="auto">
+<p dir="auto">raft</p>
 <ul>
-<li>
-<p>adding a new node</p>
+<li dir="auto">raft provides atomic replication</li>
+<li dir="auto">a &#34;leaseholder&#34; allows for nonqorum reads</li>
+<li dir="auto">
+<p dir="auto">range leases</p>
 <ul>
-<li>any system should be able to do this</li>
-</ul>
-</li>
-<li>
-<p>rebalancing replicas</p>
-<ul>
-<li>automate repair</li>
+<li dir="auto">for a timeboxed time, this can guarentee a quorum read</li>
+<li dir="auto">a failure at leaseholder means that nothing else can become a leaseholder</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-4"><summary aria-label="4. cockroach API" data-title="cockroach API" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">cockroach API</span></h2></header></summary><ul>
-<li>originally did not use SQL</li>
-<li>used some weird transaction API</li>
-<li>converting sql to key value</li>
-<li>mapping sql&#39;s to key value store</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r6-section-5"><summary aria-label="5. transactions" data-title="transactions" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">transactions</span></h2></header></summary><ul>
-<li>
-<p>acid and isolation levels</p>
+</details></section><section class="block branch" id="r6-section-3"><details open=""><summary aria-label="3. replica placement" data-title="replica placement" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">replica placement</span></h2></header></summary><ul>
+<li dir="auto">how do we choose where replicas go?</li>
+<li dir="auto">hundreds of nodes</li>
+<li dir="auto">
+<p dir="auto">choose where they lie based on</p>
 <ul>
-<li>a - all or nothing</li>
-<li>c - database state is internally consistent</li>
-<li>i - isolation</li>
-<li>d - durability don&#39;t lose committed data</li>
+<li dir="auto">space, diversity, load, latency</li>
+<li dir="auto">
+<p dir="auto">diversity</p>
+<ul>
+<li dir="auto">want to make sure it&#39;s diverse</li>
+<li dir="auto">tradeoff here is always latency</li>
 </ul>
 </li>
-<li>
-<p>what isolation levels?</p>
+<li dir="auto">
+<p dir="auto">load</p>
 <ul>
-<li>read uncommitted (could read ongoing but uncommited writes) - no locks</li>
-<li>read committed (could read different values in the same txn)</li>
-<li>repeatable read *(could range read different values in same txn)</li>
-<li>snapshot isolation - could make decisions based on stale reads - no phantom read, every read is guarneteed to be consistent, but txns can read same data and independently write to different keys</li>
-<li>serializable - none of the above, run one by one</li>
-</ul>
-</li>
-<li>
-<p>single node db transations</p>
+<li dir="auto">always move things around based on load</li>
+<li dir="auto">avoid hot ranges</li>
+<li dir="auto">
+<p dir="auto">balance as best you can</p>
 <ul>
-<li>if a single node comes back up after failing, guarneteed it&#39;s not losing data</li>
-</ul>
-</li>
-<li>
-<p>multi-node db transactions</p>
+<li dir="auto">
+<p dir="auto">range splitting</p>
 <ul>
-<li>
-<p>atomicity and durability are achieved by bootstrapping off of a lower write</p>
-<ul>
-<li>quorum of disk writes is good enough</li>
-</ul>
-</li>
-<li>
-<p>need different states - spans multiple machines, not a single lock</p>
-<ul>
-<li>pending</li>
-<li>committed</li>
-<li>approved</li>
+<li dir="auto">move replicas around after range splitting</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>2pc</p>
-<ul>
-<li>group writing of the transaction record with the first write</li>
+<li dir="auto">ranges: geo-latency</li>
 </ul>
 </li>
-<li>
-<p>questions</p>
-<ul>
-<li>quroum while doing replication</li>
-<li>
-<p>what happens if 2/3 agree?</p>
-<ul>
-<li>3 replicas - tolerant to one node failure</li>
-<li>5 - tolerant to 2 node failures</li>
 </ul>
 </li>
-<li>
-<p>how do to ranges?</p>
+<li dir="auto">
+<p dir="auto">rebalancing</p>
 <ul>
-<li>require an index, preserving</li>
+<li dir="auto">
+<p dir="auto">adding a new node</p>
+<ul>
+<li dir="auto">any system should be able to do this</li>
 </ul>
 </li>
-<li>think about the entire thing as a whole as knowing a record is committed</li>
+<li dir="auto">
+<p dir="auto">rebalancing replicas</p>
+<ul>
+<li dir="auto">automate repair</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r6-section-4"><details open=""><summary aria-label="4. cockroach API" data-title="cockroach API" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">cockroach API</span></h2></header></summary><ul>
+<li dir="auto">originally did not use SQL</li>
+<li dir="auto">used some weird transaction API</li>
+<li dir="auto">converting sql to key value</li>
+<li dir="auto">mapping sql&#39;s to key value store</li>
+</ul>
+</details></section><section class="block branch" id="r6-section-5"><details open=""><summary aria-label="5. transactions" data-title="transactions" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">transactions</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">acid and isolation levels</p>
+<ul>
+<li dir="auto">a - all or nothing</li>
+<li dir="auto">c - database state is internally consistent</li>
+<li dir="auto">i - isolation</li>
+<li dir="auto">d - durability don&#39;t lose committed data</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">what isolation levels?</p>
+<ul>
+<li dir="auto">read uncommitted (could read ongoing but uncommited writes) - no locks</li>
+<li dir="auto">read committed (could read different values in the same txn)</li>
+<li dir="auto">repeatable read *(could range read different values in same txn)</li>
+<li dir="auto">snapshot isolation - could make decisions based on stale reads - no phantom read, every read is guarneteed to be consistent, but txns can read same data and independently write to different keys</li>
+<li dir="auto">serializable - none of the above, run one by one</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">single node db transations</p>
+<ul>
+<li dir="auto">if a single node comes back up after failing, guarneteed it&#39;s not losing data</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">multi-node db transactions</p>
+<ul>
+<li dir="auto">
+<p dir="auto">atomicity and durability are achieved by bootstrapping off of a lower write</p>
+<ul>
+<li dir="auto">quorum of disk writes is good enough</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">need different states - spans multiple machines, not a single lock</p>
+<ul>
+<li dir="auto">pending</li>
+<li dir="auto">committed</li>
+<li dir="auto">approved</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">2pc</p>
+<ul>
+<li dir="auto">group writing of the transaction record with the first write</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">questions</p>
+<ul>
+<li dir="auto">quroum while doing replication</li>
+<li dir="auto">
+<p dir="auto">what happens if 2/3 agree?</p>
+<ul>
+<li dir="auto">3 replicas - tolerant to one node failure</li>
+<li dir="auto">5 - tolerant to 2 node failures</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">how do to ranges?</p>
+<ul>
+<li dir="auto">require an index, preserving</li>
+</ul>
+</li>
+<li dir="auto">think about the entire thing as a whole as knowing a record is committed</li>
 </ul>
 </li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">distributed systems</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="keyspace and sharding"><span class="taxon">1. </span>keyspace and sharding</a></li><li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="replication and fault tolerance"><span class="taxon">2. </span>replication and fault tolerance</a></li><li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="replica placement"><span class="taxon">3. </span>replica placement</a></li><li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="cockroach API"><span class="taxon">4. </span>cockroach API</a></li><li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="transactions"><span class="taxon">5. </span>transactions</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="keyspace and sharding"><span class="taxon">1. </span><bdi>keyspace and sharding</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="replication and fault tolerance"><span class="taxon">2. </span><bdi>replication and fault tolerance</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="replica placement"><span class="taxon">3. </span><bdi>replica placement</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="cockroach API"><span class="taxon">4. </span><bdi>cockroach API</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="transactions"><span class="taxon">5. </span><bdi>transactions</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

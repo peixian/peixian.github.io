@@ -1,137 +1,212 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>structured space modeling · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>structured space modeling · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">structured space modeling</span> <a class="slug" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/" title="F263B2D9-BF92-411B-BA51-A12944B3F367" aria-label="Permanent link to structured space modeling">[f263b2d9]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/">ml</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="f263b2d9-bf92-411b-ba51-a12944b3f367">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">structured space modeling</span> <a class="slug" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/" title="F263B2D9-BF92-411B-BA51-A12944B3F367" aria-label="Permanent link to structured space modeling">[f263b2d9]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" data-mention="ac49be54-789a-45ae-8838-70611529b1ef" title="ml" id="ref-ac49be54-789a-45ae-8838-70611529b1ef-1">ml</a></p>
 <ul>
-<li>
-<p>sequential image classification</p>
+<li dir="auto">
+<p dir="auto">sequential image classification</p>
 <ul>
-<li>stuff that turns it into sequences of length 1024</li>
+<li dir="auto">stuff that turns it into sequences of length 1024</li>
 </ul>
 </li>
-<li>
-<p>keyword spotting</p>
+<li dir="auto">
+<p dir="auto">keyword spotting</p>
 <ul>
-<li>1s audio clips to be classified into clips</li>
-<li>speech is difficult b/c of high sampling rate</li>
-<li>
-<p>1s clips - 16k</p>
+<li dir="auto">1s audio clips to be classified into clips</li>
+<li dir="auto">speech is difficult b/c of high sampling rate</li>
+<li dir="auto">
+<p dir="auto">1s clips - 16k</p>
 <ul>
-<li>mfcc coefficients</li>
-<li>filter banks, reduces sequences by 100x</li>
+<li dir="auto">mfcc coefficients</li>
+<li dir="auto">filter banks, reduces sequences by 100x</li>
 </ul>
 </li>
-<li>irregular continous data</li>
-<li>missing values of diff frequencies</li>
+<li dir="auto">irregular continous data</li>
+<li dir="auto">missing values of diff frequencies</li>
 </ul>
 </li>
-<li>long range arena</li>
-<li>
-<p>A matricies are construed to be stable, or whether stable matricies lead to zero final state</p>
+<li dir="auto">long range arena</li>
+<li dir="auto">
+<p dir="auto">A matricies are construed to be stable, or whether stable matricies lead to zero final state</p>
 <ul>
-<li>do all matricies derive from the Hippo matricy?</li>
-<li>close to unitary, are the eigenvalues controlled, so that it doesn&#39;t blow up?</li>
-<li>
-<p>stability comes from matrix itself, but comes from the discritization</p>
+<li dir="auto">do all matricies derive from the Hippo matricy?</li>
+<li dir="auto">close to unitary, are the eigenvalues controlled, so that it doesn&#39;t blow up?</li>
+<li dir="auto">
+<p dir="auto">stability comes from matrix itself, but comes from the discritization</p>
 <ul>
-<li>by fiat of memorization, it has to be stable, it has to derived to memorize, and must be stable to memorize</li>
+<li dir="auto">by fiat of memorization, it has to be stable, it has to derived to memorize, and must be stable to memorize</li>
 </ul>
 </li>
-<li>not every stable matrix will do well</li>
-<li>
-<p>randomly initalized A matrix won&#39;t work</p>
+<li dir="auto">not every stable matrix will do well</li>
+<li dir="auto">
+<p dir="auto">randomly initalized A matrix won&#39;t work</p>
 <ul>
-<li>actual randomization leads to NaN out</li>
-<li>control the eigenvalues to be close to 1</li>
-<li>
-<p>becomes stable enough to train</p>
+<li dir="auto">actual randomization leads to NaN out</li>
+<li dir="auto">control the eigenvalues to be close to 1</li>
+<li dir="auto">
+<p dir="auto">becomes stable enough to train</p>
 <ul>
-<li>but doesn&#39;t perform well</li>
+<li dir="auto">but doesn&#39;t perform well</li>
 </ul>
 </li>
-<li>performs well when closely tied to hippo</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>why not regular benchmarks</p>
-<ul>
-<li>
-<p>what are the limitations</p>
-<ul>
-<li>text may actually be more difficult</li>
-<li>text is very discrete, and no idea on how well it would work</li>
-</ul>
-</li>
-<li>
-<p>narrativeQA?</p>
-<ul>
-<li>question/answering from long range tasks?</li>
+<li dir="auto">performs well when closely tied to hippo</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>theory of structured matrixes</p>
+<li dir="auto">
+<p dir="auto">why not regular benchmarks</p>
 <ul>
-<li>algorithmic lin alg/structured matricies</li>
+<li dir="auto">
+<p dir="auto">what are the limitations</p>
+<ul>
+<li dir="auto">text may actually be more difficult</li>
+<li dir="auto">text is very discrete, and no idea on how well it would work</li>
 </ul>
 </li>
-<li>
-<p>theory of memorization with hippo</p>
+<li dir="auto">
+<p dir="auto">narrativeQA?</p>
 <ul>
-<li>
-<p>other approximations</p>
-<ul>
-<li>hippo is a family that&#39;s not fully understood</li>
-</ul>
-</li>
-<li>can hippo be learned via EM?</li>
-</ul>
-</li>
-<li>
-<p>high level intuitions</p>
-<ul>
-<li>
-<p>why does it do better?</p>
-<ul>
-<li>
-<p>not forgetting things? more complex things?</p>
-<ul>
-<li>what does learning more complex things mean?</li>
-<li>constructed to not forget</li>
-<li>long referential sequences, long context sequences</li>
-<li>
-<p>tradeoffs? discrete and shorter data -&gt; maybe transformers are better</p>
-<ul>
-<li>maybe CNN&#39;s are more efficient</li>
-<li>competitive with RNN&#39;s and CNN&#39;s across the board</li>
+<li dir="auto">question/answering from long range tasks?</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>testing with synthetic datasets?</li>
+<li dir="auto">
+<p dir="auto">theory of structured matrixes</p>
+<ul>
+<li dir="auto">algorithmic lin alg/structured matricies</li>
 </ul>
 </li>
-<li>these A/B/C/D matricies &#34;biases&#34; the model towards memorization</li>
-<li>A/B are initalized by the theory -&gt; memorization</li>
-<li>C/D are more general deep learning params -&gt; exploiting what it&#39;s memorized</li>
+<li dir="auto">
+<p dir="auto">theory of memorization with hippo</p>
+<ul>
+<li dir="auto">
+<p dir="auto">other approximations</p>
+<ul>
+<li dir="auto">hippo is a family that&#39;s not fully understood</li>
 </ul>
 </li>
-<li>previous work: <a class="link external bare-url" href="https://arxiv.org/abs/1611.01569" title="https://arxiv.org/abs/1611.01569">arxiv.org/abs/1611.01569</a></li>
+<li dir="auto">can hippo be learned via EM?</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">high level intuitions</p>
+<ul>
+<li dir="auto">
+<p dir="auto">why does it do better?</p>
+<ul>
+<li dir="auto">
+<p dir="auto">not forgetting things? more complex things?</p>
+<ul>
+<li dir="auto">what does learning more complex things mean?</li>
+<li dir="auto">constructed to not forget</li>
+<li dir="auto">long referential sequences, long context sequences</li>
+<li dir="auto">
+<p dir="auto">tradeoffs? discrete and shorter data -&gt; maybe transformers are better</p>
+<ul>
+<li dir="auto">maybe CNN&#39;s are more efficient</li>
+<li dir="auto">competitive with RNN&#39;s and CNN&#39;s across the board</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">testing with synthetic datasets?</li>
+</ul>
+</li>
+<li dir="auto">these A/B/C/D matricies &#34;biases&#34; the model towards memorization</li>
+<li dir="auto">A/B are initalized by the theory -&gt; memorization</li>
+<li dir="auto">C/D are more general deep learning params -&gt; exploiting what it&#39;s memorized</li>
+</ul>
+</li>
+<li dir="auto">previous work: <a class="link external bare-url" href="https://arxiv.org/abs/1611.01569" title="https://arxiv.org/abs/1611.01569">arxiv.org/abs/1611.01569</a></li>
 </ul>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/">ml</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" dir="auto">ml</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

@@ -1,22 +1,387 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>baghdad · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>baghdad · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">baghdad</span> <a class="slug" href="/notes/105a47a9-b2b1-46b8-9531-52e9e39414ab/" title="105A47A9-B2B1-46B8-9531-52E9E39414AB" aria-label="Permanent link to baghdad">[105a47a9]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></p>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Life in Baghdad" data-title="Life in Baghdad" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Life in Baghdad</span></h2></header></summary><p><a class="link external bare-url" href="https://goo.gl/maps/5iWtsukfRbF6uC8p9" title="https://goo.gl/maps/5iWtsukfRbF6uC8p9">goo.gl/maps/5iWtsukfRbF6uC8p9</a></p>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Political Prisoner Foundation Sign" data-title="Political Prisoner Foundation Sign" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Political Prisoner Foundation Sign</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://maps.app.goo.gl/9wsgtXiGD8kAKHaZ6?g_st=ic" title="https://maps.app.goo.gl/9wsgtXiGD8kAKHaZ6?g_st=ic">maps.app.goo.gl/9wsgtXiGD8kAKHaZ6?g_st=ic</a></li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="105a47a9-b2b1-46b8-9531-52e9e39414ab">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">baghdad</span> <a class="slug" href="/notes/105a47a9-b2b1-46b8-9531-52e9e39414ab/" title="105A47A9-B2B1-46B8-9531-52E9E39414AB" aria-label="Permanent link to baghdad">[105a47a9]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" data-mention="3d669c14-9c67-43a0-9580-04e5eeb10849" title="iraq" dir="auto">iraq</a></p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Life in Baghdad" data-title="Life in Baghdad" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Life in Baghdad</span></h2></header></summary><p dir="auto"><a class="link external bare-url" href="https://goo.gl/maps/5iWtsukfRbF6uC8p9" title="https://goo.gl/maps/5iWtsukfRbF6uC8p9">goo.gl/maps/5iWtsukfRbF6uC8p9</a></p>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Political Prisoner Foundation Sign" data-title="Political Prisoner Foundation Sign" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Political Prisoner Foundation Sign</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://maps.app.goo.gl/9wsgtXiGD8kAKHaZ6?g_st=ic" title="https://maps.app.goo.gl/9wsgtXiGD8kAKHaZ6?g_st=ic">maps.app.goo.gl/9wsgtXiGD8kAKHaZ6?g_st=ic</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">15</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/74d09c82-cf5f-47db-ac36-924906d9beec/">al-numaniyah</a></li><li><a class="link local" href="/notes/5becf841-8dfb-4ebc-9c67-e36ef718ccde/">al-zafaraniyah</a></li><li><a class="link local" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/">Alaaldin et al: The Rise and the Future of Militias in the MENA Region</a></li><li><a class="link local" href="/notes/f826f411-2e07-4949-b99c-1eaac71dc623/">alsaree3</a></li><li><a class="link local" href="/notes/7aa21908-a342-4e50-824d-d5089b9ba570/">bismayah</a></li><li><a class="link local" href="/notes/35a3635e-d174-4ea7-9faf-78a2c776c46b/">jurf al-sakhar/jurf al-nasr</a></li><li><a class="link local" href="/notes/28ccaee7-546d-4bc5-8070-91955f715644/">life in baghdad</a></li><li><a class="link local" href="/notes/c793654a-7b6a-4285-af18-c7552b70cebf/">nahrawan</a></li><li><a class="link local" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/">pilgrimage sites</a></li><li><a class="link local" href="/notes/5546f23d-e4b4-4a1c-98d9-cef11ddf394b/">qaim</a></li><li><a class="link local" href="/notes/79c71f4d-34e2-4ae4-aba2-0010b4887f0a/">Radood</a> <span class="index-context">in shia rituals</span></li><li><a class="link local" href="/notes/5849199a-a21b-43ed-88b2-744229dae29d/">rights of hashd members</a></li><li><a class="link local" href="/notes/ababd3b9-025d-42ba-a95c-64de159466b3/">sadr city</a></li><li><a class="link local" href="/notes/651db6b5-fcef-46bc-b04c-a012006899fc/">taji</a></li><li><a class="link local" href="/notes/d5e9e473-86d9-4c76-ab4a-528938e32097/">yathrib</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">14</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-74d09c82-cf5f-47db-ac36-924906d9beec">
+        
+        <div class="fold-label"><a class="link local" href="/notes/74d09c82-cf5f-47db-ac36-924906d9beec/" dir="auto">al-numaniyah</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in al-numaniyah"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/74d09c82-cf5f-47db-ac36-924906d9beec/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Town 140km southeast of <mark>baghdad</mark>, located on the Tigris</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5becf841-8dfb-4ebc-9c67-e36ef718ccde">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5becf841-8dfb-4ebc-9c67-e36ef718ccde/" dir="auto">al-zafaraniyah</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in al-zafaraniyah"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5becf841-8dfb-4ebc-9c67-e36ef718ccde/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Town southeast of <mark>baghdad</mark>, hosts some joint facilities with hashd industries</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-c45d52e5-30ca-44dc-8b1a-b1e3cd77e247">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/" dir="auto">Alaaldin et al: The Rise and the Future of Militias in the MENA Region</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Alaaldin et al: The Rise and the Future of Militias in the MENA Region"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Multiple power centers contest <mark>baghdad</mark>&#39;s authority</span>
+              <span class="locator">§ 5  Janus in the Land of the Two Rivers: What Role for Militias in iraq? - Andrea Plebani <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-f826f411-2e07-4949-b99c-1eaac71dc623">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f826f411-2e07-4949-b99c-1eaac71dc623/" dir="auto">alsaree3</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in alsaree3"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f826f411-2e07-4949-b99c-1eaac71dc623/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Food delivery app within <mark>baghdad</mark> alsaree3.com/</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-7aa21908-a342-4e50-824d-d5089b9ba570">
+        
+        <div class="fold-label"><a class="link local" href="/notes/7aa21908-a342-4e50-824d-d5089b9ba570/" dir="auto">bismayah</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in bismayah"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/7aa21908-a342-4e50-824d-d5089b9ba570/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Town east of 10km southeast of <mark>baghdad</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-35a3635e-d174-4ea7-9faf-78a2c776c46b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/35a3635e-d174-4ea7-9faf-78a2c776c46b/" dir="auto">jurf al-sakhar/jurf al-nasr</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in jurf al-sakhar/jurf al-nasr"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/35a3635e-d174-4ea7-9faf-78a2c776c46b/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Small town 60 kilometers south of <mark>baghdad</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-28ccaee7-546d-4bc5-8070-91955f715644">
+        
+        <div class="fold-label"><a class="link local" href="/notes/28ccaee7-546d-4bc5-8070-91955f715644/" dir="auto">life in baghdad</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in life in baghdad"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/28ccaee7-546d-4bc5-8070-91955f715644/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-c793654a-7b6a-4285-af18-c7552b70cebf">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c793654a-7b6a-4285-af18-c7552b70cebf/" dir="auto">nahrawan</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in nahrawan"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c793654a-7b6a-4285-af18-c7552b70cebf/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Very small town east of <mark>baghdad</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-e208ca17-d191-4862-8621-15ce809d9119">
+        
+        <div class="fold-label"><a class="link local" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/" dir="auto">pilgrimage sites</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in pilgrimage sites"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/e208ca17-d191-4862-8621-15ce809d9119/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              
+              <span class="locator">§ 3.2  sufism graves in baghdad? <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5546f23d-e4b4-4a1c-98d9-cef11ddf394b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5546f23d-e4b4-4a1c-98d9-cef11ddf394b/" dir="auto">qaim</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in qaim"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5546f23d-e4b4-4a1c-98d9-cef11ddf394b/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">due to connection with <mark>baghdad</mark> via railroad</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-79c71f4d-34e2-4ae4-aba2-0010b4887f0a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/79c71f4d-34e2-4ae4-aba2-0010b4887f0a/" dir="auto">Radood</a> <span class="index-context">in <bdi>shia rituals</bdi></span> <span class="relation-count">2 mentions</span></div>
+        <details class="mention">
+          <summary aria-label="Passages in Radood"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/79c71f4d-34e2-4ae4-aba2-0010b4887f0a/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Originally from <mark>baghda%d</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/79c71f4d-34e2-4ae4-aba2-0010b4887f0a/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-2">
+              <span class="excerpt" dir="auto">In <mark>baghdad</mark>, there is a big one in Kathimya and another in Sadr City</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5849199a-a21b-43ed-88b2-744229dae29d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5849199a-a21b-43ed-88b2-744229dae29d/" dir="auto">rights of hashd members</a> <span class="relation-count">3 mentions</span></div>
+        <details class="mention">
+          <summary aria-label="Passages in rights of hashd members"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5849199a-a21b-43ed-88b2-744229dae29d/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">…would be fast-tracked through military colleges in nasiriyah and rustamiyah (in <mark>baghdad</mark>)</span>
+              <span class="locator">§ 6  Training and Equipping the Hashd <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/5849199a-a21b-43ed-88b2-744229dae29d/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-2">
+              <span class="excerpt" dir="auto">…organized and depot-like recruitment and training bases in camp ashraf, basra, <mark>baghdad</mark>, babil, and karbala</span>
+              <span class="locator">§ 6  Training and Equipping the Hashd <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/5849199a-a21b-43ed-88b2-744229dae29d/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-3">
+              <span class="excerpt" dir="auto">sep 2, 2016 - explosion in eastern <mark>baghdad</mark>, asa&#39;ib ahl al-haqq (aah)</span>
+              <span class="locator">§ 6  Training and Equipping the Hashd <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-651db6b5-fcef-46bc-b04c-a012006899fc">
+        
+        <div class="fold-label"><a class="link local" href="/notes/651db6b5-fcef-46bc-b04c-a012006899fc/" dir="auto">taji</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in taji"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/651db6b5-fcef-46bc-b04c-a012006899fc/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">Rural district north of <mark>baghdad</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d5e9e473-86d9-4c76-ab4a-528938e32097">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d5e9e473-86d9-4c76-ab4a-528938e32097/" dir="auto">yathrib</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in yathrib"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d5e9e473-86d9-4c76-ab4a-528938e32097/#ref-105a47a9-b2b1-46b8-9531-52e9e39414ab-1">
+              <span class="excerpt" dir="auto">city in iraq, north of <mark>baghdad</mark>, in the salah ad din governate</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/ababd3b9-025d-42ba-a95c-64de159466b3/" dir="auto">sadr city</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" dir="auto">iraq</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Life in Baghdad"><span class="taxon">1. </span>Life in Baghdad</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Political Prisoner Foundation Sign"><span class="taxon">2. </span>Political Prisoner Foundation Sign</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Life in Baghdad"><span class="taxon">1. </span><bdi>Life in Baghdad</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Political Prisoner Foundation Sign"><span class="taxon">2. </span><bdi>Political Prisoner Foundation Sign</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 14</a>
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

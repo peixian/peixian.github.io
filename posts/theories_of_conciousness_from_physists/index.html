@@ -1,32 +1,113 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>theories of conciousness from physists · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>theories of conciousness from physists · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">theories of conciousness from physists</span> <a class="slug" href="/notes/676c6a83-4e4c-43aa-9884-7e1771c89d19/" title="676C6A83-4E4C-43AA-9884-7E1771C89D19" aria-label="Permanent link to theories of conciousness from physists">[676c6a83]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/7a929556-f8fe-4588-9440-655f9368b1f0/">physics</a>, <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a>, <a class="link local" href="/notes/f24757a4-56c4-49d0-9151-15ca0e1e3a2f/">cognition</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="676c6a83-4e4c-43aa-9884-7e1771c89d19">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">theories of conciousness from physists</span> <a class="slug" href="/notes/676c6a83-4e4c-43aa-9884-7e1771c89d19/" title="676C6A83-4E4C-43AA-9884-7E1771C89D19" aria-label="Permanent link to theories of conciousness from physists">[676c6a83]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/7a929556-f8fe-4588-9440-655f9368b1f0/" data-mention="7a929556-f8fe-4588-9440-655f9368b1f0" title="physics" dir="auto">physics</a> · <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" data-mention="2a85e866-79d8-4271-acfd-90914338ae18" title="episteme" dir="auto">episteme</a> · <a class="link local" href="/notes/f24757a4-56c4-49d0-9151-15ca0e1e3a2f/" data-mention="f24757a4-56c4-49d0-9151-15ca0e1e3a2f" title="cognition" dir="auto">cognition</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://www.youtube.com/watch?v=efVBUDnD_no" title="https://www.youtube.com/watch?v=efVBUDnD_no">www.youtube.com/watch?v=efVBUDnD_no</a></li>
-<li>talks about <a class="link local" href="/notes/f62982d7-958a-4b4a-8654-bb720cc78677/">integrated information theory</a></li>
-<li>
-<p>also talks about how conciousness from quantum effects in the brain due to microtubules</p>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=efVBUDnD_no" title="https://www.youtube.com/watch?v=efVBUDnD_no">www.youtube.com/watch?v=efVBUDnD_no</a></li>
+<li dir="auto">talks about <a class="link local" href="/notes/f62982d7-958a-4b4a-8654-bb720cc78677/" data-mention="f62982d7-958a-4b4a-8654-bb720cc78677" title="integrated information theory" id="ref-f62982d7-958a-4b4a-8654-bb720cc78677-1">integrated information theory</a></li>
+<li dir="auto">
+<p dir="auto">also talks about how conciousness from quantum effects in the brain due to microtubules</p>
 <ul>
-<li>put forward by <a class="link local" href="/notes/0c5fe8e4-7a56-430c-9749-986f2bb85665/">roger penrose</a> and <a class="link local" href="/notes/53fb7ecd-9775-468d-8692-95085cd61e4a/">stuart hamaroff</a></li>
-<li><a class="link local" href="/notes/e170ea8d-a342-4ce1-903c-d8219d2a10b4/">tim palmer</a> also thinks quantum fluctuations has something to do with it, but thinks that noise created in quantum fluctations is what gives rise to conciousness</li>
+<li dir="auto">put forward by <a class="link local" href="/notes/0c5fe8e4-7a56-430c-9749-986f2bb85665/" data-mention="0c5fe8e4-7a56-430c-9749-986f2bb85665" title="roger penrose" id="ref-0c5fe8e4-7a56-430c-9749-986f2bb85665-1">roger penrose</a> and <a class="link local" href="/notes/53fb7ecd-9775-468d-8692-95085cd61e4a/" data-mention="53fb7ecd-9775-468d-8692-95085cd61e4a" title="stuart hamaroff" id="ref-53fb7ecd-9775-468d-8692-95085cd61e4a-1">stuart hamaroff</a></li>
+<li dir="auto"><a class="link local" href="/notes/e170ea8d-a342-4ce1-903c-d8219d2a10b4/" data-mention="e170ea8d-a342-4ce1-903c-d8219d2a10b4" title="tim palmer" id="ref-e170ea8d-a342-4ce1-903c-d8219d2a10b4-1">tim palmer</a> also thinks quantum fluctuations has something to do with it, but thinks that noise created in quantum fluctations is what gives rise to conciousness</li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/7a588d77-a824-4dec-b7a2-b7f9db9b53d8/">ramon erra</a> talks about how watching people&#39;s brain in seizures to understand conciousness</li>
-<li><a class="link local" href="/notes/a4e24613-8a53-4eea-9833-743d58052dea/">jonathan mason</a> talks about seeing conciousness like reading from a CD</li>
-<li><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Hard_problem_of_consciousness" title="https://en.wikipedia.org/wiki/Hard_problem_of_consciousness">en.wikipedia.org/wiki/Hard_problem_of_consciousness</a></li>
+<li dir="auto"><a class="link local" href="/notes/7a588d77-a824-4dec-b7a2-b7f9db9b53d8/" data-mention="7a588d77-a824-4dec-b7a2-b7f9db9b53d8" title="ramon erra" id="ref-7a588d77-a824-4dec-b7a2-b7f9db9b53d8-1">ramon erra</a> talks about how watching people&#39;s brain in seizures to understand conciousness</li>
+<li dir="auto"><a class="link local" href="/notes/a4e24613-8a53-4eea-9833-743d58052dea/" data-mention="a4e24613-8a53-4eea-9833-743d58052dea" title="jonathan mason" id="ref-a4e24613-8a53-4eea-9833-743d58052dea-1">jonathan mason</a> talks about seeing conciousness like reading from a CD</li>
+<li dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Hard_problem_of_consciousness" title="https://en.wikipedia.org/wiki/Hard_problem_of_consciousness">en.wikipedia.org/wiki/Hard_problem_of_consciousness</a></li>
 </ul>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">9</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/f24757a4-56c4-49d0-9151-15ca0e1e3a2f/">cognition</a></li><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></li><li><a class="link local" href="/notes/f62982d7-958a-4b4a-8654-bb720cc78677/">integrated information theory</a></li><li><a class="link local" href="/notes/a4e24613-8a53-4eea-9833-743d58052dea/">jonathan mason</a></li><li><a class="link local" href="/notes/7a929556-f8fe-4588-9440-655f9368b1f0/">physics</a></li><li><a class="link local" href="/notes/7a588d77-a824-4dec-b7a2-b7f9db9b53d8/">ramon erra</a></li><li><a class="link local" href="/notes/0c5fe8e4-7a56-430c-9749-986f2bb85665/">roger penrose</a></li><li><a class="link local" href="/notes/53fb7ecd-9775-468d-8692-95085cd61e4a/">stuart hamaroff</a></li><li><a class="link local" href="/notes/e170ea8d-a342-4ce1-903c-d8219d2a10b4/">tim palmer</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">1</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/238217f2-7536-4013-9147-49163db26c16/" dir="auto">Bateson - Steps to an Ecology of Mind</a> <span class="index-context" dir="auto">cognition · episteme</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">9</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/f24757a4-56c4-49d0-9151-15ca0e1e3a2f/" dir="auto">cognition</a></li><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" dir="auto">episteme</a></li><li><a class="link local" href="/notes/f62982d7-958a-4b4a-8654-bb720cc78677/" dir="auto">integrated information theory</a></li><li><a class="link local" href="/notes/a4e24613-8a53-4eea-9833-743d58052dea/" dir="auto">jonathan mason</a></li><li><a class="link local" href="/notes/7a929556-f8fe-4588-9440-655f9368b1f0/" dir="auto">physics</a></li><li><a class="link local" href="/notes/7a588d77-a824-4dec-b7a2-b7f9db9b53d8/" dir="auto">ramon erra</a></li><li><a class="link local" href="/notes/0c5fe8e4-7a56-430c-9749-986f2bb85665/" dir="auto">roger penrose</a></li><li><a class="link local" href="/notes/53fb7ecd-9775-468d-8692-95085cd61e4a/" dir="auto">stuart hamaroff</a></li><li><a class="link local" href="/notes/e170ea8d-a342-4ce1-903c-d8219d2a10b4/" dir="auto">tim palmer</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

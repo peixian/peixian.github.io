@@ -1,18 +1,306 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>afghanistan · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>afghanistan · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">afghanistan</span> <a class="slug" href="/notes/086b0579-8c85-4ce5-9e65-eb8980fb2c2e/" title="086B0579-8C85-4CE5-9E65-EB8980FB2C2E" aria-label="Permanent link to afghanistan">[086b0579]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/e69d04fc-4187-4a6a-b30c-c732d00c14d5/">central asia</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="086b0579-8c85-4ce5-9e65-eb8980fb2c2e">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">afghanistan</span> <a class="slug" href="/notes/086b0579-8c85-4ce5-9e65-eb8980fb2c2e/" title="086B0579-8C85-4CE5-9E65-EB8980FB2C2E" aria-label="Permanent link to afghanistan">[086b0579]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/e69d04fc-4187-4a6a-b30c-c732d00c14d5/" data-mention="e69d04fc-4187-4a6a-b30c-c732d00c14d5" title="central asia" dir="auto">central asia</a></p>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">16</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/845ce035-f724-4f4f-83a6-57bd1db86484/">afghanistan visa</a></li><li><a class="link local" href="/notes/69aa32ce-9029-498c-99b8-182666e12ff0/">Ahmed - Afghanistan Rising</a></li><li><a class="link local" href="/notes/a1abec67-40b0-4a5d-9087-4ef1c71abe98/">antinarcotics in afghanistan</a></li><li><a class="link local" href="/notes/e3687847-3114-4236-b890-c21faecc6b6d/">Curran and Hunt: Stabilization at the Expense of Peacekeeping in UN Operations</a></li><li><a class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/">Dayon et al: Career Foreign Fighters</a></li><li><a class="link local" href="/notes/b7286eab-c761-4a96-81e4-468132a33bda/">helmand</a></li><li><a class="link local" href="/notes/30eb5a8e-6bfb-4ab4-8b74-1bb6f63a0a22/">increasing violence in afghanistan - 2020-12-15</a></li><li><a class="link local" href="/notes/75e79884-8b96-4caf-a5b6-a7cb8d99221d/">international security assistance force (ISAF)</a></li><li><a class="link local" href="/notes/049f2d6f-3f05-4f82-8145-a5183790be16/">kabul</a></li><li><a class="link local" href="/notes/d7f872fe-2bdf-49f1-b1bc-bd02ed0da540/">Munive and Stepputat - Rethinking Disarmament, Demobilization, and Reintegration Programs</a></li><li><a class="link local" href="/notes/6596b9de-6a94-4a62-ad86-a36e1cf47766/">national soldiarity program (NSP)</a></li><li><a class="link local" href="/notes/be927125-40c5-4537-b437-48861747d111/">operation moshtarak</a></li><li><a class="link local" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/">Simpson - War from the Ground Up</a></li><li><a class="link local" href="/notes/6b209564-9a50-44cb-88ea-4a076e563850/">taliban</a></li><li><a class="link local" href="/notes/94e1c967-7986-4d92-b82c-69322612f4fe/">the twin insurgency</a></li><li><a class="link local" href="/notes/3843c5d0-0738-422d-8065-ec1a08ffcc6d/">war diary nlp project</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/e69d04fc-4187-4a6a-b30c-c732d00c14d5/">central asia</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">7</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-e3687847-3114-4236-b890-c21faecc6b6d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/e3687847-3114-4236-b890-c21faecc6b6d/" dir="auto">Curran and Hunt: Stabilization at the Expense of Peacekeeping in UN Operations</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Curran and Hunt: Stabilization at the Expense of Peacekeeping in UN Operations"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/e3687847-3114-4236-b890-c21faecc6b6d/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-1">
+              <span class="excerpt" dir="auto">first forms of stabilization were in yugoslavia, but kosovo, iraq, <mark>afghanistan</mark> were all apart of this</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-c10c31d1-de90-4e00-a08a-1010be32b042">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" dir="auto">Dayon et al: Career Foreign Fighters</a> <span class="relation-count">2 mentions</span></div>
+        <details class="mention">
+          <summary aria-label="Passages in Dayon et al: Career Foreign Fighters"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-1">
+              <span class="excerpt" dir="auto"><mark>afghanistan</mark> was the case for many of the ansars</span>
+              <span class="locator">§ 2  Overview <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-2">
+              <span class="excerpt" dir="auto">Second wave had combat experience from <mark>afghanistan</mark>, which made them far more useful</span>
+              <span class="locator">§ 2.2  Bosnia jihad <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-75e79884-8b96-4caf-a5b6-a7cb8d99221d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/75e79884-8b96-4caf-a5b6-a7cb8d99221d/" dir="auto">international security assistance force (ISAF)</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in international security assistance force (ISAF)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/75e79884-8b96-4caf-a5b6-a7cb8d99221d/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-1">
+              <span class="excerpt" dir="auto">Supporing security force from nato in <mark>afghanistan</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d7f872fe-2bdf-49f1-b1bc-bd02ed0da540">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d7f872fe-2bdf-49f1-b1bc-bd02ed0da540/" dir="auto">Munive and Stepputat - Rethinking Disarmament, Demobilization, and Reintegration Programs</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Munive and Stepputat - Rethinking Disarmament, Demobilization, and Reintegration Programs"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d7f872fe-2bdf-49f1-b1bc-bd02ed0da540/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-1">
+              <span class="excerpt" dir="auto">states that <mark>afghanistan</mark>, libya, syria, and iraq will mean bypassing the standard DDR templates and focussing…</span>
+              <span class="locator">§ 3  Assumptions about Demobilization and Disarmament of ANSAs <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/" dir="auto">Simpson - War from the Ground Up</a> <span class="relation-count">2 mentions</span></div>
+        <details class="mention">
+          <summary aria-label="Passages in Simpson - War from the Ground Up"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-1">
+              <span class="excerpt" dir="auto">moasic conflicts like <mark>afghanistan</mark> and iraq need to be thought not as two, but a multitude of audiences</span>
+              <span class="locator">§ 3  Introduction <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/d0dfc0a3-d11c-44a5-b5c0-410f1b5a5fd5/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-2">
+              <span class="excerpt" dir="auto">British believed some actors in <mark>afghanistan</mark> changed sides, they did not, they simply remained on their own side</span>
+              <span class="locator">§ 5  2 - Clausewitzian War and Contemporary Conflict <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-94e1c967-7986-4d92-b82c-69322612f4fe">
+        
+        <div class="fold-label"><a class="link local" href="/notes/94e1c967-7986-4d92-b82c-69322612f4fe/" dir="auto">the twin insurgency</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in the twin insurgency"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/94e1c967-7986-4d92-b82c-69322612f4fe/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-1">
+              <span class="excerpt" dir="auto">Many are tied via illicit trade, like <mark>afghanistan</mark></span>
+              <span class="locator">§ 3  Conclusions <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-3843c5d0-0738-422d-8065-ec1a08ffcc6d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/3843c5d0-0738-422d-8065-ec1a08ffcc6d/" dir="auto">war diary nlp project</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in war diary nlp project"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/3843c5d0-0738-422d-8065-ec1a08ffcc6d/#ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-1">
+              <span class="excerpt" dir="auto">wikileaks.org/afg/ - <mark>afghanistan</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">10</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/845ce035-f724-4f4f-83a6-57bd1db86484/" dir="auto">afghanistan visa</a></li><li><a class="link local" href="/notes/69aa32ce-9029-498c-99b8-182666e12ff0/" dir="auto">Ahmed - Afghanistan Rising</a></li><li><a class="link local" href="/notes/a1abec67-40b0-4a5d-9087-4ef1c71abe98/" dir="auto">antinarcotics in afghanistan</a></li><li><a class="link local" href="/notes/b7286eab-c761-4a96-81e4-468132a33bda/" dir="auto">helmand</a></li><li><a class="link local" href="/notes/30eb5a8e-6bfb-4ab4-8b74-1bb6f63a0a22/" dir="auto">increasing violence in afghanistan - 2020-12-15</a></li><li><a class="link local" href="/notes/75e79884-8b96-4caf-a5b6-a7cb8d99221d/" dir="auto">international security assistance force (ISAF)</a></li><li><a class="link local" href="/notes/049f2d6f-3f05-4f82-8145-a5183790be16/" dir="auto">kabul</a></li><li><a class="link local" href="/notes/6596b9de-6a94-4a62-ad86-a36e1cf47766/" dir="auto">national soldiarity program (NSP)</a></li><li><a class="link local" href="/notes/be927125-40c5-4537-b437-48861747d111/" dir="auto">operation moshtarak</a></li><li><a class="link local" href="/notes/6b209564-9a50-44cb-88ea-4a076e563850/" dir="auto">taliban</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e69d04fc-4187-4a6a-b30c-c732d00c14d5/" dir="auto">central asia</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Topic index</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 7</a>
+      <a href="#filed">Filed here 10</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-b296a87c-d41f-4992-9f1e-abf6896b69db">
+        <summary><bdi>books</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-b296a87c-d41f-4992-9f1e-abf6896b69db.69aa32ce-9029-498c-99b8-182666e12ff0" class="link local" href="/notes/69aa32ce-9029-498c-99b8-182666e12ff0/" dir="auto">Ahmed - Afghanistan Rising</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">All of <bdi>books</bdi> →</a>
+      </details>
+      
+      <details id="with-44848562-7f27-4906-95f4-6a9bfec7a473">
+        <summary><bdi>militias</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-44848562-7f27-4906-95f4-6a9bfec7a473.6b209564-9a50-44cb-88ea-4a076e563850" class="link local" href="/notes/6b209564-9a50-44cb-88ea-4a076e563850/" dir="auto">taliban</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/">All of <bdi>militias</bdi> →</a>
+      </details>
+      
+      <details id="with-a438acd2-2c1e-40eb-9502-74e5b69ea9ff">
+        <summary><bdi>Post-Ottoman Near East</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-a438acd2-2c1e-40eb-9502-74e5b69ea9ff.69aa32ce-9029-498c-99b8-182666e12ff0" class="link local" href="/notes/69aa32ce-9029-498c-99b8-182666e12ff0/" dir="auto">Ahmed - Afghanistan Rising</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/a438acd2-2c1e-40eb-9502-74e5b69ea9ff/">All of <bdi>Post-Ottoman Near East</bdi> →</a>
+      </details>
+      
+      <details id="with-3fc2206e-a175-4bca-8247-60234887bd7d">
+        <summary><bdi>travel</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-3fc2206e-a175-4bca-8247-60234887bd7d.845ce035-f724-4f4f-83a6-57bd1db86484" class="link local" href="/notes/845ce035-f724-4f4f-83a6-57bd1db86484/" dir="auto">afghanistan visa</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/3fc2206e-a175-4bca-8247-60234887bd7d/">All of <bdi>travel</bdi> →</a>
+      </details>
+      
+      <details id="with-fac6d0f0-7797-4330-b988-37260a98cbc1">
+        <summary><bdi>turkey</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-fac6d0f0-7797-4330-b988-37260a98cbc1.69aa32ce-9029-498c-99b8-182666e12ff0" class="link local" href="/notes/69aa32ce-9029-498c-99b8-182666e12ff0/" dir="auto">Ahmed - Afghanistan Rising</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/fac6d0f0-7797-4330-b988-37260a98cbc1/">All of <bdi>turkey</bdi> →</a>
+      </details>
+      
+      <details id="with-22a30c31-c090-4475-b79c-b21e35ca9530">
+        <summary><bdi>world bank</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-22a30c31-c090-4475-b79c-b21e35ca9530.6596b9de-6a94-4a62-ad86-a36e1cf47766" class="link local" href="/notes/6596b9de-6a94-4a62-ad86-a36e1cf47766/" dir="auto">national soldiarity program (NSP)</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/22a30c31-c090-4475-b79c-b21e35ca9530/">All of <bdi>world bank</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

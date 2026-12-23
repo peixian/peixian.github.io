@@ -1,62 +1,167 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>embedding text into vector spaces · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>embedding text into vector spaces · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">embedding text into vector spaces</span> <a class="slug" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" title="00E21B40-64C5-4FEE-B54B-4962FADC29C7" aria-label="Permanent link to embedding text into vector spaces">[00e21b40]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/">ml</a>, <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">articles</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="00e21b40-64c5-4fee-b54b-4962fadc29c7">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">embedding text into vector spaces</span> <a class="slug" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" title="00E21B40-64C5-4FEE-B54B-4962FADC29C7" aria-label="Permanent link to embedding text into vector spaces">[00e21b40]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" data-mention="ac49be54-789a-45ae-8838-70611529b1ef" title="ml" dir="auto">ml</a> · <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" data-mention="5d4fd56c-329e-4881-aebc-efe6ddf0f29d" title="articles" dir="auto">articles</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://www.instapaper.com/read/1260653942" title="https://www.instapaper.com/read/1260653942">www.instapaper.com/read/1260653942</a></li>
-<li>Word embedding is an <a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/">nlp</a> technique to map text or words to vectors</li>
-<li>
-<p>Allows vector space operations to happen, such as summing or computing the distances of vectors</p>
+<li dir="auto"><a class="link external bare-url" href="https://www.instapaper.com/read/1260653942" title="https://www.instapaper.com/read/1260653942">www.instapaper.com/read/1260653942</a></li>
+<li dir="auto">Word embedding is an <a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" data-mention="48350662-53e9-4a91-9adb-2bc9dfea6098" title="nlp" id="ref-48350662-53e9-4a91-9adb-2bc9dfea6098-1">nlp</a> technique to map text or words to vectors</li>
+<li dir="auto">
+<p dir="auto">Allows vector space operations to happen, such as summing or computing the distances of vectors</p>
 <ul>
-<li><a class="link local" href="/notes/dc95d051-3f40-4b0d-915f-5bbbb6c9c4de/">word2vec</a></li>
-<li><a class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/">fasttext</a></li>
-<li><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/">gpt2</a></li>
+<li dir="auto"><a class="link local" href="/notes/dc95d051-3f40-4b0d-915f-5bbbb6c9c4de/" data-mention="dc95d051-3f40-4b0d-915f-5bbbb6c9c4de" title="word2vec" id="ref-dc95d051-3f40-4b0d-915f-5bbbb6c9c4de-1">word2vec</a></li>
+<li dir="auto"><a class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" data-mention="a9ca6de4-cf43-4b36-8ac5-2c804aff55da" title="fasttext" id="ref-a9ca6de4-cf43-4b36-8ac5-2c804aff55da-1">fasttext</a></li>
+<li dir="auto"><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/" data-mention="16f392e7-63a2-419e-9afc-9bf823027b3b" title="gpt2" id="ref-16f392e7-63a2-419e-9afc-9bf823027b3b-1">gpt2</a></li>
 </ul>
 </li>
-<li>
-<p>Once words are generated into individual vectors, combine them into text vectors (aka document or sentence vecotrs)</p>
+<li dir="auto">
+<p dir="auto">Once words are generated into individual vectors, combine them into text vectors (aka document or sentence vecotrs)</p>
 <ul>
-<li>Easy way typically sums or averages the vectors together</li>
+<li dir="auto">Easy way typically sums or averages the vectors together</li>
 </ul>
 </li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/2331ae30a2954ecec7bd6268cb436a53.png" alt="file:2020-04-21_11-55-39_screenshot.png" width="1264" height="736"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/2331ae30a2954ecec7bd6268cb436a53.png" alt="file:2020-04-21_11-55-39_screenshot.png" width="1264" height="736"/></p>
 <ul>
-<li>
-<p>Two snippets of text are discovered by mapping both of them into vector space and finding the distances between the vectors</p>
+<li dir="auto">
+<p dir="auto">Two snippets of text are discovered by mapping both of them into vector space and finding the distances between the vectors</p>
 <ul>
-<li>Typically uses the angular distance</li>
+<li dir="auto">Typically uses the angular distance</li>
 </ul>
 </li>
-<li>
-<p><a class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/">nearest neighbor</a> can be used</p>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/" data-mention="e57bd040-b5ee-4482-be9b-728cddf168cb" title="nearest neighbor" id="ref-e57bd040-b5ee-4482-be9b-728cddf168cb-1">nearest neighbor</a> can be used</p>
 <ul>
-<li>high dimensional vectors of word embeddings typically break down</li>
-<li>approximate nearest neighbor must be used (ANN)</li>
+<li dir="auto">high dimensional vectors of word embeddings typically break down</li>
+<li dir="auto">approximate nearest neighbor must be used (ANN)</li>
 </ul>
 </li>
-<li>uses <a class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/">hierarchical navigable small-world graph</a></li>
-<li>
-<p>assuming 4 billion 200-dimensional query vectors</p>
+<li dir="auto">uses <a class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/" data-mention="fc370333-2ea5-47ef-b9d1-8e5291b7eea8" title="hierarchical navigable small-world graph (HNSW)" id="ref-fc370333-2ea5-47ef-b9d1-8e5291b7eea8-1">hierarchical navigable small-world graph</a></li>
+<li dir="auto">
+<p dir="auto">assuming 4 billion 200-dimensional query vectors</p>
 <ul>
-<li>4 billions lets you store each dimension as a 4 byte float</li>
-<li>~3TB</li>
-<li>tried <a class="link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/">quantization/discretization</a></li>
+<li dir="auto">4 billions lets you store each dimension as a 4 byte float</li>
+<li dir="auto">~3TB</li>
+<li dir="auto">tried <a class="link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/" data-mention="97f5a685-47a2-4867-b47b-8260a4640a70" title="quantization/discretization" id="ref-97f5a685-47a2-4867-b47b-8260a4640a70-1">quantization/discretization</a></li>
 </ul>
 </li>
-<li>Cliqz uses <a class="link local" href="/notes/08e78b05-a505-4d00-bb0d-19fdbb44505f/">graph based approximate nearest neighbor search (granne)</a></li>
+<li dir="auto">Cliqz uses <a class="link local" href="/notes/08e78b05-a505-4d00-bb0d-19fdbb44505f/" data-mention="08e78b05-a505-4d00-bb0d-19fdbb44505f" title="graph based approximate nearest neighbor search (granne)" id="ref-08e78b05-a505-4d00-bb0d-19fdbb44505f-1">graph based approximate nearest neighbor search (granne)</a></li>
 </ul>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/">quantization/discretization</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">10</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">articles</a></li><li><a class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/">fasttext</a></li><li><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/">gpt2</a></li><li><a class="link local" href="/notes/08e78b05-a505-4d00-bb0d-19fdbb44505f/">graph based approximate nearest neighbor search (granne)</a></li><li><a class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/">hierarchical navigable small-world graph (HNSW)</a></li><li><a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/">ml</a></li><li><a class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/">nearest neighbor</a></li><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/">nlp</a></li><li><a class="link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/">quantization/discretization</a></li><li><a class="link local" href="/notes/dc95d051-3f40-4b0d-915f-5bbbb6c9c4de/">word2vec</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-97f5a685-47a2-4867-b47b-8260a4640a70">
+        
+        <div class="fold-label"><a class="link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/" dir="auto">quantization/discretization</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in quantization/discretization"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/#ref-00e21b40-64c5-4fee-b54b-4962fadc29c7-1">
+              <span class="excerpt" dir="auto">…but did not manage to get them to work with sufficient quality at scale. <mark>embedding text into vector spaces</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">1</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/1a1f511e-b83e-4906-9757-52950602551a/" dir="auto">Sutton: The Bitter Lesson</a> <span class="index-context" dir="auto">articles · ml</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">10</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" dir="auto">articles</a></li><li><a class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" dir="auto">fasttext</a></li><li><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/" dir="auto">gpt2</a></li><li><a class="link local" href="/notes/08e78b05-a505-4d00-bb0d-19fdbb44505f/" dir="auto">graph based approximate nearest neighbor search (granne)</a></li><li><a class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/" dir="auto">hierarchical navigable small-world graph (HNSW)</a></li><li><a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" dir="auto">ml</a></li><li><a class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/" dir="auto">nearest neighbor</a></li><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" dir="auto">nlp</a></li><li><a class="link local" href="/notes/97f5a685-47a2-4867-b47b-8260a4640a70/" dir="auto">quantization/discretization</a></li><li><a class="link local" href="/notes/dc95d051-3f40-4b0d-915f-5bbbb6c9c4de/" dir="auto">word2vec</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

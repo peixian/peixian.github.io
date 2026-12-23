@@ -1,775 +1,1074 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Databases · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Databases · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Databases</span> <a class="slug" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/" title="4D8F680D-3043-42F2-8635-12EE3F560C8B" aria-label="Permanent link to Databases">[4d8f680d]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">Computers</a></p>
-<section class="block branch"><details open="" id="r51-section-1"><summary aria-label="1. papers" data-title="papers" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title"><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/jonathanc-n/datapapers" title="https://github.com/jonathanc-n/datapapers">github.com/jonathanc-n/datapapers</a></li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="4d8f680d-3043-42f2-8635-12ee3f560c8b">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Databases</span> <a class="slug" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/" title="4D8F680D-3043-42F2-8635-12EE3F560C8B" aria-label="Permanent link to Databases">[4d8f680d]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">Computers</a></p>
+<section class="block branch" id="r51-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title"><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" id="ref-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb-1">papers</a></span></h2></header><details open=""><summary aria-label="1. papers" data-title="papers" data-number="1"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/jonathanc-n/datapapers" title="https://github.com/jonathanc-n/datapapers">github.com/jonathanc-n/datapapers</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-2"><summary aria-label="2. Class" data-title="Class" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Class</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://15721.courses.cs.cmu.edu/spring2019/schedule.html" title="https://15721.courses.cs.cmu.edu/spring2019/schedule.html">15721.courses.cs.cmu.edu/spring2019/schedule.html</a></li>
-<li><a class="link external bare-url" href="https://www.youtube.com/playlist?app=desktop&amp;list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi&amp;themeRefresh=1" title="https://www.youtube.com/playlist?app=desktop&amp;list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi&amp;themeRefresh=1">www.youtube.com/playlist?app=desktop&amp;list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi&amp;themeRefresh=1</a></li>
+</details></section><section class="block branch" id="r51-section-2"><details open=""><summary aria-label="2. Class" data-title="Class" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Class</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://15721.courses.cs.cmu.edu/spring2019/schedule.html" title="https://15721.courses.cs.cmu.edu/spring2019/schedule.html">15721.courses.cs.cmu.edu/spring2019/schedule.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/playlist?app=desktop&amp;list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi&amp;themeRefresh=1" title="https://www.youtube.com/playlist?app=desktop&amp;list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi&amp;themeRefresh=1">www.youtube.com/playlist?app=desktop&amp;list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi&amp;themeRefresh=1</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-3"><summary aria-label="3. MariaDB" data-title="MariaDB" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">MariaDB</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://mariadb.com/kb/en/index-hints-how-to-force-query-plans/" title="https://mariadb.com/kb/en/index-hints-how-to-force-query-plans/">mariadb.com/kb/en/index-hints-how-to-force-query-plans/</a></li>
+</details></section><section class="block branch" id="r51-section-3"><details open=""><summary aria-label="3. MariaDB" data-title="MariaDB" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">MariaDB</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://mariadb.com/kb/en/index-hints-how-to-force-query-plans/" title="https://mariadb.com/kb/en/index-hints-how-to-force-query-plans/">mariadb.com/kb/en/index-hints-how-to-force-query-plans/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-4"><summary aria-label="4. Calcite" data-title="Calcite" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Calcite</span></h2></header></summary><ul>
-<li>
-<p><a class="link external bare-url" href="https://calcite.apache.org" title="https://calcite.apache.org">calcite.apache.org</a></p>
+</details></section><section class="block branch" id="r51-section-4"><details open=""><summary aria-label="4. Calcite" data-title="Calcite" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Calcite</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto"><a class="link external bare-url" href="https://calcite.apache.org" title="https://calcite.apache.org">calcite.apache.org</a></p>
 <ul>
-<li>used in bodo.ai</li>
+<li dir="auto">used in bodo.ai</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-5"><summary aria-label="5. Query optimizers" data-title="Query optimizers" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Query optimizers</span></h2></header></summary><ul>
-<li>how good are query optimizers? <a class="link external bare-url" href="https://www.vldb.org/pvldb/vol9/p204-leis.pdf" title="https://www.vldb.org/pvldb/vol9/p204-leis.pdf">www.vldb.org/pvldb/vol9/p204-leis.pdf</a></li>
+</details></section><section class="block branch" id="r51-section-5"><details open=""><summary aria-label="5. Query optimizers" data-title="Query optimizers" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Query optimizers</span></h2></header></summary><ul>
+<li dir="auto">how good are query optimizers? <a class="link external bare-url" href="https://www.vldb.org/pvldb/vol9/p204-leis.pdf" title="https://www.vldb.org/pvldb/vol9/p204-leis.pdf">www.vldb.org/pvldb/vol9/p204-leis.pdf</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-6"><summary aria-label="6. Query Pushdown" data-title="Query Pushdown" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Query Pushdown</span></h2></header></summary><ul>
-<li>basically compliling the code and pushing the query down to the execution node</li>
-<li><a class="link external bare-url" href="https://blog.yugabyte.com/5-query-pushdowns-for-distributed-sql-and-how-they-differ-from-a-traditional-rdbms/" title="https://blog.yugabyte.com/5-query-pushdowns-for-distributed-sql-and-how-they-differ-from-a-traditional-rdbms/">blog.yugabyte.com/5-query-pushdowns-for-distributed-sql-and-how-they-differ-from-a-traditional-rdbms/</a></li>
+</details></section><section class="block branch" id="r51-section-6"><details open=""><summary aria-label="6. Query Pushdown" data-title="Query Pushdown" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Query Pushdown</span></h2></header></summary><ul>
+<li dir="auto">basically compliling the code and pushing the query down to the execution node</li>
+<li dir="auto"><a class="link external bare-url" href="https://blog.yugabyte.com/5-query-pushdowns-for-distributed-sql-and-how-they-differ-from-a-traditional-rdbms/" title="https://blog.yugabyte.com/5-query-pushdowns-for-distributed-sql-and-how-they-differ-from-a-traditional-rdbms/">blog.yugabyte.com/5-query-pushdowns-for-distributed-sql-and-how-they-differ-from-a-traditional-rdbms/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-7"><summary aria-label="7. Foundation DB" data-title="Foundation DB" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Foundation DB</span> <a class="slug" href="/notes/69dce57a-ea39-41c6-8009-a5a536e47f62/" title="69dce57a-ea39-41c6-8009-a5a536e47f62" aria-label="Open this section on its own">[69dce57a]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://apple.github.io/foundationdb/data-modeling.html" title="https://apple.github.io/foundationdb/data-modeling.html">apple.github.io/foundationdb/data-modeling.html</a></li>
-<li><a class="link external bare-url" href="https://apple.github.io/foundationdb/developer-guide.html" title="https://apple.github.io/foundationdb/developer-guide.html">apple.github.io/foundationdb/developer-guide.html</a></li>
+</details></section><section class="block branch" id="r51-section-7"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Foundation DB</span> <a class="slug" href="/notes/69dce57a-ea39-41c6-8009-a5a536e47f62/" title="69dce57a-ea39-41c6-8009-a5a536e47f62" aria-label="Open this section on its own">[69dce57a]</a></h2></header><details open="" data-context="/notes/69dce57a-ea39-41c6-8009-a5a536e47f62/"><summary aria-label="7. Foundation DB" data-title="Foundation DB" data-number="7"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://apple.github.io/foundationdb/data-modeling.html" title="https://apple.github.io/foundationdb/data-modeling.html">apple.github.io/foundationdb/data-modeling.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://apple.github.io/foundationdb/developer-guide.html" title="https://apple.github.io/foundationdb/developer-guide.html">apple.github.io/foundationdb/developer-guide.html</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-8"><summary aria-label="8. DynamoDB" data-title="DynamoDB" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">DynamoDB</span> <a class="slug" href="/notes/3949f1f8-3e53-499e-979a-1a1c10ec6647/" title="3949F1F8-3E53-499E-979A-1A1C10EC6647" aria-label="Open this section on its own">[3949f1f8]</a></h2></header></summary><ul>
-<li>Similar to <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a>, has partition key and sort key</li>
-<li>Can horizontally partition across different nodes, similar to cassandra</li>
-<li>Similarly, need to split a partition when it gets hot</li>
-<li>There&#39;s an automated systems that defines a read capacity unit and a write capacity unit. If it exceeds, it splits</li>
-<li>Note that since almost always you have hot partitions</li>
-<li>
-<p>Each node has multiple partitions</p>
+</details></section><section class="block branch" id="r51-section-8"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">DynamoDB</span> <a class="slug" href="/notes/3949f1f8-3e53-499e-979a-1a1c10ec6647/" title="3949F1F8-3E53-499E-979A-1A1C10EC6647" aria-label="Open this section on its own">[3949f1f8]</a></h2></header><details open="" data-context="/notes/3949f1f8-3e53-499e-979a-1a1c10ec6647/"><summary aria-label="8. DynamoDB" data-title="DynamoDB" data-number="8"></summary><ul>
+<li dir="auto">Similar to <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a>, has partition key and sort key</li>
+<li dir="auto">Can horizontally partition across different nodes, similar to cassandra</li>
+<li dir="auto">Similarly, need to split a partition when it gets hot</li>
+<li dir="auto">There&#39;s an automated systems that defines a read capacity unit and a write capacity unit. If it exceeds, it splits</li>
+<li dir="auto">Note that since almost always you have hot partitions</li>
+<li dir="auto">
+<p dir="auto">Each node has multiple partitions</p>
 <ul>
-<li>Each partition has two buckets, an allocation bucket or a burst bucket</li>
-<li>To handle a read, pick from any bucket</li>
-<li>To handle a write, the node needs to check the token availability of buckets in the nodes of the entire replication group</li>
+<li dir="auto">Each partition has two buckets, an allocation bucket or a burst bucket</li>
+<li dir="auto">To handle a read, pick from any bucket</li>
+<li dir="auto">To handle a write, the node needs to check the token availability of buckets in the nodes of the entire replication group</li>
 </ul>
 </li>
-<li>There&#39;s a global admission control system, where each request router calls to a global token bucket</li>
-<li>
-<p>No fixed schema</p>
+<li dir="auto">There&#39;s a global admission control system, where each request router calls to a global token bucket</li>
+<li dir="auto">
+<p dir="auto">No fixed schema</p>
 <ul>
-<li>composite key created from the partition key and the sort key <code>hash(partition key), sort key</code></li>
-<li>has secondary indexes like <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a></li>
+<li dir="auto">composite key created from the partition key and the sort key <code>hash(partition key), sort key</code></li>
+<li dir="auto">has secondary indexes like <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a></li>
 </ul>
 </li>
-<li>Similar to Cassandra</li>
-<li>Automated adaption to traffic patterns, can move partitions around as needed</li>
-<li>
-<p>Uses <a class="link local" href="/notes/7d1a0be4-7b9f-47c7-ad76-ae8d17a3e3bb/">multi-paxos</a> for consensus</p>
+<li dir="auto">Similar to Cassandra</li>
+<li dir="auto">Automated adaption to traffic patterns, can move partitions around as needed</li>
+<li dir="auto">
+<p dir="auto">Uses <a class="link local" href="/notes/7d1a0be4-7b9f-47c7-ad76-ae8d17a3e3bb/">multi-paxos</a> for consensus</p>
 <ul>
-<li>Leader election from multi-paxos</li>
-<li>Write comes in to a laeder,</li>
-<li>Leader prepares to send acceptors containing the WAL to acceptors</li>
-<li>Acceptors acknolwledge the leader&#39;s WAL and returns</li>
-<li>Leader will continue to renew lease as long as it is healthy</li>
+<li dir="auto">Leader election from multi-paxos</li>
+<li dir="auto">Write comes in to a laeder,</li>
+<li dir="auto">Leader prepares to send acceptors containing the WAL to acceptors</li>
+<li dir="auto">Acceptors acknolwledge the leader&#39;s WAL and returns</li>
+<li dir="auto">Leader will continue to renew lease as long as it is healthy</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r51-section-9"><summary aria-label="8.1. Partitioning" data-title="Partitioning" data-number="8.1"><header><h3 class="tree-heading"><span class="taxon">8.1. </span><span class="section-title">Partitioning</span></h3></header></summary><ul>
-<li>Hot partitions are possible</li>
-<li>Alternatively, when a partition gets too big and needs to be pslit is <strong>throughput dilation</strong>.</li>
-<li>Bursting a partition means using the unused capacity on co-resident partitions</li>
-<li>Basically dynamo is organized into partitions, which contain collections of sstables. The hash value matches to a partition grouping, which are dynamic. Multiple partitions can be on the same machine, and bursts can be humored with</li>
-<li>
-<p>Meaning there&#39;s a problem of workload isolation on the co-resident partitions, we must find a way to maintain bursts (aka <a class="link local" href="/notes/e1b7cc98-50da-466a-b9dd-65fbdc6d371c/">load balancing</a>)</p>
+<section class="block branch" id="r51-section-9"><details open=""><summary aria-label="8.1. Partitioning" data-title="Partitioning" data-number="8.1"><header><h3 class="tree-heading"><span class="taxon">8.1. </span><span class="section-title">Partitioning</span></h3></header></summary><ul>
+<li dir="auto">Hot partitions are possible</li>
+<li dir="auto">Alternatively, when a partition gets too big and needs to be pslit is <strong>throughput dilation</strong>.</li>
+<li dir="auto">Bursting a partition means using the unused capacity on co-resident partitions</li>
+<li dir="auto">Basically dynamo is organized into partitions, which contain collections of sstables. The hash value matches to a partition grouping, which are dynamic. Multiple partitions can be on the same machine, and bursts can be humored with</li>
+<li dir="auto">
+<p dir="auto">Meaning there&#39;s a problem of workload isolation on the co-resident partitions, we must find a way to maintain bursts (aka <a class="link local" href="/notes/e1b7cc98-50da-466a-b9dd-65fbdc6d371c/">load balancing</a>)</p>
 <ul>
-<li>Token buckets!</li>
-<li>When a node recieves a request, it checks for the available tokens in the allocation bucket.</li>
-<li>If there&#39;s no space available, it checks the burst bucket</li>
-<li>This allows it to smooth out traffic</li>
+<li dir="auto">Token buckets!</li>
+<li dir="auto">When a node recieves a request, it checks for the available tokens in the allocation bucket.</li>
+<li dir="auto">If there&#39;s no space available, it checks the burst bucket</li>
+<li dir="auto">This allows it to smooth out traffic</li>
 </ul>
 </li>
-<li>
-<p>Scaling this out, we can create a global admission control</p>
+<li dir="auto">
+<p dir="auto">Scaling this out, we can create a global admission control</p>
 <ul>
-<li>Central master</li>
-<li>Tracks the consumption of a table using tokens</li>
-<li>Request routers maintain local token buckets</li>
-<li>Request routers communicate to the GAC for new tokens</li>
-<li>All GAC servers are tracked by the GAC on an independent hash rings</li>
-<li>Request routers manage tokens and keep deducting tokens as they accept requests</li>
-<li>GAC estimates global token consumption using the information</li>
-<li>GAC allocates tokens that are available</li>
+<li dir="auto">Central master</li>
+<li dir="auto">Tracks the consumption of a table using tokens</li>
+<li dir="auto">Request routers maintain local token buckets</li>
+<li dir="auto">Request routers communicate to the GAC for new tokens</li>
+<li dir="auto">All GAC servers are tracked by the GAC on an independent hash rings</li>
+<li dir="auto">Request routers manage tokens and keep deducting tokens as they accept requests</li>
+<li dir="auto">GAC estimates global token consumption using the information</li>
+<li dir="auto">GAC allocates tokens that are available</li>
 </ul>
 </li>
-<li>Basically this is the equivilant of having a QPS measurer</li>
+<li dir="auto">Basically this is the equivilant of having a QPS measurer</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-10"><summary aria-label="8.2. Replication" data-title="Replication" data-number="8.2"><header><h3 class="tree-heading"><span class="taxon">8.2. </span><span class="section-title">Replication</span></h3></header></summary><ul>
-<li>WAL&#39;s are used, but actually data replication is pretty slow</li>
-<li>Solved with log replicas, just replicate the logs themselves (metadata operations) rather than the whole memtable</li>
-<li>
-<p>Silent data errors</p>
+</details></section><section class="block branch" id="r51-section-10"><details open=""><summary aria-label="8.2. Replication" data-title="Replication" data-number="8.2"><header><h3 class="tree-heading"><span class="taxon">8.2. </span><span class="section-title">Replication</span></h3></header></summary><ul>
+<li dir="auto">WAL&#39;s are used, but actually data replication is pretty slow</li>
+<li dir="auto">Solved with log replicas, just replicate the logs themselves (metadata operations) rather than the whole memtable</li>
+<li dir="auto">
+<p dir="auto">Silent data errors</p>
 <ul>
-<li>Hardware failures can also cause incorrect data writes, so it uses checksums underneath (presumably they have their own filesystem)</li>
+<li dir="auto">Hardware failures can also cause incorrect data writes, so it uses checksums underneath (presumably they have their own filesystem)</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-11"><summary aria-label="8.3. Availability" data-title="Availability" data-number="8.3"><header><h3 class="tree-heading"><span class="taxon">8.3. </span><span class="section-title">Availability</span></h3></header></summary><ul>
-<li>Similar to <a class="link local" href="/notes/c792edd0-a9d1-4c6a-ae25-091c41b1f6d4/">BigTable</a>, replication groups are across different sets, and when a replication group is not healthy, the master replaces it</li>
-<li>
-<p>Master is done by leader election</p>
-<p><img loading="lazy" decoding="async" src="/assets/fc238b93005de8af5024bebb38d87e90.png" alt="2024-03-02_20-26-40_screenshot.png" width="1296" height="1032"/></p>
+</details></section><section class="block branch" id="r51-section-11"><details open=""><summary aria-label="8.3. Availability" data-title="Availability" data-number="8.3"><header><h3 class="tree-heading"><span class="taxon">8.3. </span><span class="section-title">Availability</span></h3></header></summary><ul>
+<li dir="auto">Similar to <a class="link local" href="/notes/c792edd0-a9d1-4c6a-ae25-091c41b1f6d4/">BigTable</a>, replication groups are across different sets, and when a replication group is not healthy, the master replaces it</li>
+<li dir="auto">
+<p dir="auto">Master is done by leader election</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/fc238b93005de8af5024bebb38d87e90.png" alt="2024-03-02_20-26-40_screenshot.png" width="1296" height="1032"/></p>
 </li>
-<li>
-<p>However, sometimes grey failures happen where one node cannot reach the leader. Before it triggers an election, it asks if a quorum of other nodes can reach the leader</p>
-<p><img loading="lazy" decoding="async" src="/assets/d8c33c8d0a339380a0fe4cae13dff360.png" alt="2024-03-02_20-30-11_screenshot.png" width="1946" height="1200"/></p>
+<li dir="auto">
+<p dir="auto">However, sometimes grey failures happen where one node cannot reach the leader. Before it triggers an election, it asks if a quorum of other nodes can reach the leader</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/d8c33c8d0a339380a0fe4cae13dff360.png" alt="2024-03-02_20-30-11_screenshot.png" width="1946" height="1200"/></p>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r51-section-12"><summary aria-label="9. BigTable" data-title="BigTable" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">BigTable</span> <a class="slug" href="/notes/c792edd0-a9d1-4c6a-ae25-091c41b1f6d4/" title="c792edd0-a9d1-4c6a-ae25-091c41b1f6d4" aria-label="Open this section on its own">[c792edd0]</a></h2></header></summary><ul>
-<li>
-<p>Key features</p>
+</details></section></details></section><section class="block branch" id="r51-section-12"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">BigTable</span> <a class="slug" href="/notes/c792edd0-a9d1-4c6a-ae25-091c41b1f6d4/" title="c792edd0-a9d1-4c6a-ae25-091c41b1f6d4" aria-label="Open this section on its own">[c792edd0]</a></h2></header><details open="" data-context="/notes/c792edd0-a9d1-4c6a-ae25-091c41b1f6d4/"><summary aria-label="9. BigTable" data-title="BigTable" data-number="9"></summary><ul>
+<li dir="auto">
+<p dir="auto">Key features</p>
 <ul>
-<li>Single row transactions</li>
-<li>No batching across row keys</li>
-<li>Integer counters</li>
-<li>
-<p>MapReduce jobs as input source and output target</p>
-<p><img loading="lazy" decoding="async" src="/assets/f459f6b7a8e9bb9bce135562aabdc388.png" alt="2024-02-21_16-32-56_screenshot.png" width="1398" height="600"/></p>
+<li dir="auto">Single row transactions</li>
+<li dir="auto">No batching across row keys</li>
+<li dir="auto">Integer counters</li>
+<li dir="auto">
+<p dir="auto">MapReduce jobs as input source and output target</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/f459f6b7a8e9bb9bce135562aabdc388.png" alt="2024-02-21_16-32-56_screenshot.png" width="1398" height="600"/></p>
 </li>
 </ul>
 </li>
 </ul>
 <ul>
-<li>Uses a column family style, with groups of columns and a timestamp within each cell</li>
-<li>Treats all data as raw byte strings</li>
-<li>All rows have a row key (64kb string), each write and read is atomic</li>
-<li>Column families allow for efficient read/write operations, since they usually hold data of the same type (data within a family is physically close)</li>
-<li>Also has timestamps, keeps the latest 3 versions</li>
+<li dir="auto">Uses a column family style, with groups of columns and a timestamp within each cell</li>
+<li dir="auto">Treats all data as raw byte strings</li>
+<li dir="auto">All rows have a row key (64kb string), each write and read is atomic</li>
+<li dir="auto">Column families allow for efficient read/write operations, since they usually hold data of the same type (data within a family is physically close)</li>
+<li dir="auto">Also has timestamps, keeps the latest 3 versions</li>
 </ul>
-<section class="block branch"><details open="" id="r51-section-13"><summary aria-label="9.1. Components" data-title="Components" data-number="9.1"><header><h3 class="tree-heading"><span class="taxon">9.1. </span><span class="section-title">Components</span></h3></header></summary><section class="block branch"><details open="" id="r51-section-14"><summary aria-label="9.1.1. Memtable" data-title="Memtable" data-number="9.1.1"><header><h4 class="tree-heading"><span class="taxon">9.1.1. </span><span class="section-title">Memtable</span></h4></header></summary><ul>
-<li>Recent modifications in an in-memory, mutable sorted buffer</li>
-<li>When a memtable grows big enough, its gets flushed to disk as an SSTable</li>
-<li>Uses a write-ahead-log for this</li>
+<section class="block branch" id="r51-section-13"><details open=""><summary aria-label="9.1. Components" data-title="Components" data-number="9.1"><header><h3 class="tree-heading"><span class="taxon">9.1. </span><span class="section-title">Components</span></h3></header></summary><section class="block branch" id="r51-section-14"><details open=""><summary aria-label="9.1.1. Memtable" data-title="Memtable" data-number="9.1.1"><header><h4 class="tree-heading"><span class="taxon">9.1.1. </span><span class="section-title">Memtable</span></h4></header></summary><ul>
+<li dir="auto">Recent modifications in an in-memory, mutable sorted buffer</li>
+<li dir="auto">When a memtable grows big enough, its gets flushed to disk as an SSTable</li>
+<li dir="auto">Uses a write-ahead-log for this</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-15"><summary aria-label="9.1.2. SSTable (Sorted String Table)" data-title="SSTable (Sorted String Table)" data-number="9.1.2"><header><h4 class="tree-heading"><span class="taxon">9.1.2. </span><span class="section-title">SSTable (Sorted String Table)</span></h4></header></summary><ul>
-<li>
-<p>Components</p>
+</details></section><section class="block branch" id="r51-section-15"><details open=""><summary aria-label="9.1.2. SSTable (Sorted String Table)" data-title="SSTable (Sorted String Table)" data-number="9.1.2"><header><h4 class="tree-heading"><span class="taxon">9.1.2. </span><span class="section-title">SSTable (Sorted String Table)</span></h4></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Components</p>
 <ul>
-<li>Data File</li>
-<li>Primary Index</li>
-<li>Bloom filter (for quickly checking if it&#39;s in the data structure)</li>
-<li>Compression information</li>
-<li>Stats</li>
-<li>64kb blocks</li>
+<li dir="auto">Data File</li>
+<li dir="auto">Primary Index</li>
+<li dir="auto">Bloom filter (for quickly checking if it&#39;s in the data structure)</li>
+<li dir="auto">Compression information</li>
+<li dir="auto">Stats</li>
+<li dir="auto">64kb blocks</li>
 </ul>
 </li>
-<li>Immutable k/v mappings used to represent tablet states, consisting of blocks, with block indexes facilitating efficient disk access, and can be loaded into memory for quick queries</li>
+<li dir="auto">Immutable k/v mappings used to represent tablet states, consisting of blocks, with block indexes facilitating efficient disk access, and can be loaded into memory for quick queries</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-16"><summary aria-label="9.1.3. Chubby" data-title="Chubby" data-number="9.1.3"><header><h4 class="tree-heading"><span class="taxon">9.1.3. </span><span class="section-title">Chubby</span></h4></header></summary><ul>
-<li>Highly available and persistent distributed lock service</li>
-<li>typically runs with five operating replicas, similar to zoo</li>
-<li>Used in BigTable to ensure there&#39;s only one operational manager</li>
-<li>Saves a bootstrap information as well as new tablet servers and failures</li>
-<li>ACLs too</li>
+</details></section><section class="block branch" id="r51-section-16"><details open=""><summary aria-label="9.1.3. Chubby" data-title="Chubby" data-number="9.1.3"><header><h4 class="tree-heading"><span class="taxon">9.1.3. </span><span class="section-title">Chubby</span></h4></header></summary><ul>
+<li dir="auto">Highly available and persistent distributed lock service</li>
+<li dir="auto">typically runs with five operating replicas, similar to zoo</li>
+<li dir="auto">Used in BigTable to ensure there&#39;s only one operational manager</li>
+<li dir="auto">Saves a bootstrap information as well as new tablet servers and failures</li>
+<li dir="auto">ACLs too</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r51-section-17"><summary aria-label="9.2. Operations" data-title="Operations" data-number="9.2"><header><h3 class="tree-heading"><span class="taxon">9.2. </span><span class="section-title">Operations</span></h3></header></summary><ul>
-<li>
-<p>Locating tablets for a piece of data</p>
+</details></section></details></section><section class="block branch" id="r51-section-17"><details open=""><summary aria-label="9.2. Operations" data-title="Operations" data-number="9.2"><header><h3 class="tree-heading"><span class="taxon">9.2. </span><span class="section-title">Operations</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Locating tablets for a piece of data</p>
 <ul>
-<li>Uses a three level structure similar to a B+ tree</li>
-<li>root tablet&#39;s location is stored in a Chubby file</li>
-<li>second tier contains all metadata tablets</li>
-<li>third tier contains all user tablets</li>
+<li dir="auto">Uses a three level structure similar to a B+ tree</li>
+<li dir="auto">root tablet&#39;s location is stored in a Chubby file</li>
+<li dir="auto">second tier contains all metadata tablets</li>
+<li dir="auto">third tier contains all user tablets</li>
 </ul>
 </li>
-<li>The root tablet is a pointer to other tablets</li>
-<li>first tablet in the metadata data is the root tablet, which is treated differently</li>
-<li>We cache tablet positions in the client library</li>
-<li>Client can then check the metadata server, which then goes to chubby, to get info</li>
-<li>Basically the thing to know is that this is similar to an inode, where there&#39;s three layers of indirection</li>
-<li>A tablet is assigned to just one tablet server, the manager also maintains a record of unassigned tablets and allocates them to tablet servers that have enough space</li>
-<li>Manager requires heartbeats and locks via chubby to assure that a tablet server is holding a tablet</li>
-<li>New managers interact with each active tablet server after looking them up in the tablet server directory in chubby</li>
+<li dir="auto">The root tablet is a pointer to other tablets</li>
+<li dir="auto">first tablet in the metadata data is the root tablet, which is treated differently</li>
+<li dir="auto">We cache tablet positions in the client library</li>
+<li dir="auto">Client can then check the metadata server, which then goes to chubby, to get info</li>
+<li dir="auto">Basically the thing to know is that this is similar to an inode, where there&#39;s three layers of indirection</li>
+<li dir="auto">A tablet is assigned to just one tablet server, the manager also maintains a record of unassigned tablets and allocates them to tablet servers that have enough space</li>
+<li dir="auto">Manager requires heartbeats and locks via chubby to assure that a tablet server is holding a tablet</li>
+<li dir="auto">New managers interact with each active tablet server after looking them up in the tablet server directory in chubby</li>
 </ul>
-<section class="block branch"><details open="" id="r51-section-18"><summary aria-label="9.2.1. Writes" data-title="Writes" data-number="9.2.1"><header><h4 class="tree-heading"><span class="taxon">9.2.1. </span><span class="section-title">Writes</span></h4></header></summary><ul>
-<li>
-<p>When a write is received by a tablet server, it gets checked to ensure to ensure data validity and proper formatting</p>
+<section class="block branch" id="r51-section-18"><details open=""><summary aria-label="9.2.1. Writes" data-title="Writes" data-number="9.2.1"><header><h4 class="tree-heading"><span class="taxon">9.2.1. </span><span class="section-title">Writes</span></h4></header></summary><ul>
+<li dir="auto">
+<p dir="auto">When a write is received by a tablet server, it gets checked to ensure to ensure data validity and proper formatting</p>
 <ul>
-<li>check authorizations in the lock</li>
+<li dir="auto">check authorizations in the lock</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-19"><summary aria-label="9.2.2. Reads" data-title="Reads" data-number="9.2.2"><header><h4 class="tree-heading"><span class="taxon">9.2.2. </span><span class="section-title">Reads</span></h4></header></summary><ul>
-<li>Same thing as write, initial check is via authorization in chubby, and then loads the SS tables</li>
+</details></section><section class="block branch" id="r51-section-19"><details open=""><summary aria-label="9.2.2. Reads" data-title="Reads" data-number="9.2.2"><header><h4 class="tree-heading"><span class="taxon">9.2.2. </span><span class="section-title">Reads</span></h4></header></summary><ul>
+<li dir="auto">Same thing as write, initial check is via authorization in chubby, and then loads the SS tables</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r51-section-20"><summary aria-label="9.3. Minor, Merging, and Major Compactions" data-title="Minor, Merging, and Major Compactions" data-number="9.3"><header><h3 class="tree-heading"><span class="taxon">9.3. </span><span class="section-title">Minor, Merging, and Major Compactions</span></h3></header></summary><ul>
-<li>Minor compaction is when it flushes the memtable to disk and turns it into an sstable</li>
-<li>Merging compaction is when sstables become too many and we merge them together, although this could include deleted entries</li>
-<li>Major compaction is when we merge multiple sstables together and remove the deleted datace the tombstones are handled</li>
+</details></section></details></section><section class="block branch" id="r51-section-20"><details open=""><summary aria-label="9.3. Minor, Merging, and Major Compactions" data-title="Minor, Merging, and Major Compactions" data-number="9.3"><header><h3 class="tree-heading"><span class="taxon">9.3. </span><span class="section-title">Minor, Merging, and Major Compactions</span></h3></header></summary><ul>
+<li dir="auto">Minor compaction is when it flushes the memtable to disk and turns it into an sstable</li>
+<li dir="auto">Merging compaction is when sstables become too many and we merge them together, although this could include deleted entries</li>
+<li dir="auto">Major compaction is when we merge multiple sstables together and remove the deleted datace the tombstones are handled</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-21"><summary aria-label="9.4. Design Refinements" data-title="Design Refinements" data-number="9.4"><header><h3 class="tree-heading"><span class="taxon">9.4. </span><span class="section-title">Design Refinements</span></h3></header></summary><ul>
-<li>
-<p>Column family locality</p>
+</details></section><section class="block branch" id="r51-section-21"><details open=""><summary aria-label="9.4. Design Refinements" data-title="Design Refinements" data-number="9.4"><header><h3 class="tree-heading"><span class="taxon">9.4. </span><span class="section-title">Design Refinements</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Column family locality</p>
 <ul>
-<li>compression is also done on the column family locality to store data</li>
+<li dir="auto">compression is also done on the column family locality to store data</li>
 </ul>
 </li>
-<li>
-<p>Tablet caches in two ways</p>
+<li dir="auto">
+<p dir="auto">Tablet caches in two ways</p>
 <ul>
-<li>Scan cache - high level cache that stores k/v given to the tablet server</li>
-<li>Block cache - caches blocks, like page caching</li>
+<li dir="auto">Scan cache - high level cache that stores k/v given to the tablet server</li>
+<li dir="auto">Block cache - caches blocks, like page caching</li>
 </ul>
 </li>
-<li>
-<p>Bloom filters</p>
+<li dir="auto">
+<p dir="auto">Bloom filters</p>
 <ul>
-<li>Bloom filters tell you 100% if it is <strong>not</strong> in the table.</li>
-<li>Quickly check which things are in a sstable</li>
+<li dir="auto">Bloom filters tell you 100% if it is <strong>not</strong> in the table.</li>
+<li dir="auto">Quickly check which things are in a sstable</li>
 </ul>
 </li>
-<li>
-<p>Commit logs</p>
+<li dir="auto">
+<p dir="auto">Commit logs</p>
 <ul>
-<li>There&#39;s only one big commit log</li>
-<li>Recovering servers must load off of another&#39;s commit log</li>
-<li>Duplicate log reads are by sorting the entries by <code>&lt;table, row name, log seq number&gt;</code>.</li>
+<li dir="auto">There&#39;s only one big commit log</li>
+<li dir="auto">Recovering servers must load off of another&#39;s commit log</li>
+<li dir="auto">Duplicate log reads are by sorting the entries by <code>&lt;table, row name, log seq number&gt;</code>.</li>
 </ul>
 </li>
-<li>
-<p>Speeding up tablet recovery</p>
+<li dir="auto">
+<p dir="auto">Speeding up tablet recovery</p>
 <ul>
-<li>Most challenging and time consuming jobs is ensuring the tablet server gets all entries from the commit log</li>
-<li>Minor compactions are done before moving to reduce the amount of stuff needed to move.</li>
+<li dir="auto">Most challenging and time consuming jobs is ensuring the tablet server gets all entries from the commit log</li>
+<li dir="auto">Minor compactions are done before moving to reduce the amount of stuff needed to move.</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-22"><summary aria-label="9.5. System Design Wisdom" data-title="System Design Wisdom" data-number="9.5"><header><h3 class="tree-heading"><span class="taxon">9.5. </span><span class="section-title">System Design Wisdom</span></h3></header></summary><ul>
-<li>Uses other services (Chubby and GFS) as building blocks</li>
-<li>Locality hints from the users for many of its optimizations, such as column families</li>
-<li>One log file per tablet is a way to allow individual tablets to recover</li>
-<li>Single manager interface</li>
+</details></section><section class="block branch" id="r51-section-22"><details open=""><summary aria-label="9.5. System Design Wisdom" data-title="System Design Wisdom" data-number="9.5"><header><h3 class="tree-heading"><span class="taxon">9.5. </span><span class="section-title">System Design Wisdom</span></h3></header></summary><ul>
+<li dir="auto">Uses other services (Chubby and GFS) as building blocks</li>
+<li dir="auto">Locality hints from the users for many of its optimizations, such as column families</li>
+<li dir="auto">One log file per tablet is a way to allow individual tablets to recover</li>
+<li dir="auto">Single manager interface</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r51-section-23"><summary aria-label="10. Megastore" data-title="Megastore" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Megastore</span> <a class="slug" href="/notes/4dbf8b11-e3a7-4f81-82bd-e072ab1af854/" title="4DBF8B11-E3A7-4F81-82BD-E072AB1AF854" aria-label="Open this section on its own">[4dbf8b11]</a></h2></header></summary><ul>
-<li>SQL based system</li>
-<li>Built on top of bigtable</li>
-<li>Main goal was to facilitate ACID transactions</li>
+</details></section></details></section><section class="block branch" id="r51-section-23"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title">Megastore</span> <a class="slug" href="/notes/4dbf8b11-e3a7-4f81-82bd-e072ab1af854/" title="4DBF8B11-E3A7-4F81-82BD-E072AB1AF854" aria-label="Open this section on its own">[4dbf8b11]</a></h2></header><details open="" data-context="/notes/4dbf8b11-e3a7-4f81-82bd-e072ab1af854/"><summary aria-label="10. Megastore" data-title="Megastore" data-number="10"></summary><ul>
+<li dir="auto">SQL based system</li>
+<li dir="auto">Built on top of bigtable</li>
+<li dir="auto">Main goal was to facilitate ACID transactions</li>
 </ul>
-<section class="block branch"><details open="" id="r51-section-24"><summary aria-label="10.1. Design" data-title="Design" data-number="10.1"><header><h3 class="tree-heading"><span class="taxon">10.1. </span><span class="section-title">Design</span></h3></header></summary><ul>
-<li>
-<p>Application server</p>
+<section class="block branch" id="r51-section-24"><details open=""><summary aria-label="10.1. Design" data-title="Design" data-number="10.1"><header><h3 class="tree-heading"><span class="taxon">10.1. </span><span class="section-title">Design</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Application server</p>
 <ul>
-<li>Used to deploy megastore, local replica on each application server, which writes to the local bigtable</li>
+<li dir="auto">Used to deploy megastore, local replica on each application server, which writes to the local bigtable</li>
 </ul>
 </li>
-<li>
-<p>Megastore library</p>
+<li dir="auto">
+<p dir="auto">Megastore library</p>
 <ul>
-<li>Connects and implements paxos and replica picking</li>
+<li dir="auto">Connects and implements paxos and replica picking</li>
 </ul>
 </li>
-<li>
-<p>Replication server</p>
+<li dir="auto">
+<p dir="auto">Replication server</p>
 <ul>
-<li>Checks for unfinished writes, similar to a garbage collector, which provides paxos no-op commands</li>
+<li dir="auto">Checks for unfinished writes, similar to a garbage collector, which provides paxos no-op commands</li>
 </ul>
 </li>
-<li>
-<p>Coordinator</p>
+<li dir="auto">
+<p dir="auto">Coordinator</p>
 <ul>
-<li>Keeps track of entity groups which its replicas has seen every Paxos write</li>
+<li dir="auto">Keeps track of entity groups which its replicas has seen every Paxos write</li>
 </ul>
 </li>
-<li>
-<p>Bigtable</p>
+<li dir="auto">
+<p dir="auto">Bigtable</p>
 <ul>
-<li>Handles arbitrary reads and write throughputs</li>
+<li dir="auto">Handles arbitrary reads and write throughputs</li>
 </ul>
 </li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/74ffcbee2087ddfad12ed6b125396b9f.png" alt="2024-02-22_19-02-48_screenshot.png" width="834" height="704"/></p>
-</details></section><section class="block branch"><details open="" id="r51-section-25"><summary aria-label="10.2. Replication Strats" data-title="Replication Strats" data-number="10.2"><header><h3 class="tree-heading"><span class="taxon">10.2. </span><span class="section-title">Replication Strats</span></h3></header></summary><ul>
-<li>Async primary/secondary - write ahead logs are replciated to at least one secondary node, but log appends are recognized and serialized at the primary node while being sent down to the secondary nodes. Primary is responsible for ACID, but it is acceptable to have a node fail and a secondary take on a primary.</li>
-<li>Sync primary/secondary, primary node waits until its actually been replicated before doing a tx</li>
-<li>Optimistic replication, where no primary, and any node can accept the changes and propagate them async to other nodes. Better availability and latency, but transactions are not possible.</li>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/74ffcbee2087ddfad12ed6b125396b9f.png" alt="2024-02-22_19-02-48_screenshot.png" width="834" height="704"/></p>
+</details></section><section class="block branch" id="r51-section-25"><details open=""><summary aria-label="10.2. Replication Strats" data-title="Replication Strats" data-number="10.2"><header><h3 class="tree-heading"><span class="taxon">10.2. </span><span class="section-title">Replication Strats</span></h3></header></summary><ul>
+<li dir="auto">Async primary/secondary - write ahead logs are replciated to at least one secondary node, but log appends are recognized and serialized at the primary node while being sent down to the secondary nodes. Primary is responsible for ACID, but it is acceptable to have a node fail and a secondary take on a primary.</li>
+<li dir="auto">Sync primary/secondary, primary node waits until its actually been replicated before doing a tx</li>
+<li dir="auto">Optimistic replication, where no primary, and any node can accept the changes and propagate them async to other nodes. Better availability and latency, but transactions are not possible.</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-26"><summary aria-label="10.3. Paxos" data-title="Paxos" data-number="10.3"><header><h3 class="tree-heading"><span class="taxon">10.3. </span><span class="section-title">Paxos</span></h3></header></summary><ul>
-<li>Megastore implements paxos, which has issues being slow</li>
-<li>
-<p>But Paxos gives</p>
+</details></section><section class="block branch" id="r51-section-26"><details open=""><summary aria-label="10.3. Paxos" data-title="Paxos" data-number="10.3"><header><h3 class="tree-heading"><span class="taxon">10.3. </span><span class="section-title">Paxos</span></h3></header></summary><ul>
+<li dir="auto">Megastore implements paxos, which has issues being slow</li>
+<li dir="auto">
+<p dir="auto">But Paxos gives</p>
 <ul>
-<li>NO primary but a group</li>
-<li>WAL is replciated to all nodes</li>
-<li>Any node can start read/write</li>
-<li>Every log adds the changes only if a majority acks</li>
-<li>Remaining nodes eventually catch up</li>
-<li>Communication is hindered if a majority is down</li>
+<li dir="auto">NO primary but a group</li>
+<li dir="auto">WAL is replciated to all nodes</li>
+<li dir="auto">Any node can start read/write</li>
+<li dir="auto">Every log adds the changes only if a majority acks</li>
+<li dir="auto">Remaining nodes eventually catch up</li>
+<li dir="auto">Communication is hindered if a majority is down</li>
 </ul>
 </li>
-<li>Entity groups are used to replicate</li>
+<li dir="auto">Entity groups are used to replicate</li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/1aedd80c5f030e2a3e8aa744638c0c78.png" alt="2024-02-22_19-06-43_screenshot.png" width="1232" height="788"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/1aedd80c5f030e2a3e8aa744638c0c78.png" alt="2024-02-22_19-06-43_screenshot.png" width="1232" height="788"/></p>
 <ul>
-<li>
-<p>In entity groups, entities are changed using single-phase ACID transactions, which paxos uses to replicate the common record</p>
+<li dir="auto">
+<p dir="auto">In entity groups, entities are changed using single-phase ACID transactions, which paxos uses to replicate the common record</p>
 <ul>
-<li>2pc can also be used</li>
+<li dir="auto">2pc can also be used</li>
 </ul>
 </li>
-<li>Megastore async replicates between different entity groups. Local indexes have strong consistenty, but global ones have weak consistenty</li>
+<li dir="auto">Megastore async replicates between different entity groups. Local indexes have strong consistenty, but global ones have weak consistenty</li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/062adb6e13d4ccdb1a5ad77c5176093b.png" alt="2024-02-22_19-14-17_screenshot.png" width="1112" height="724"/></p>
-</details></section><section class="block branch"><details open="" id="r51-section-27"><summary aria-label="10.4. Megastore Data Model" data-title="Megastore Data Model" data-number="10.4"><header><h3 class="tree-heading"><span class="taxon">10.4. </span><span class="section-title">Megastore Data Model</span></h3></header></summary><ul>
-<li>
-<p>API design</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/062adb6e13d4ccdb1a5ad77c5176093b.png" alt="2024-02-22_19-14-17_screenshot.png" width="1112" height="724"/></p>
+</details></section><section class="block branch" id="r51-section-27"><details open=""><summary aria-label="10.4. Megastore Data Model" data-title="Megastore Data Model" data-number="10.4"><header><h3 class="tree-heading"><span class="taxon">10.4. </span><span class="section-title">Megastore Data Model</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">API design</p>
 <ul>
-<li>Relatively stable performance benefits</li>
-<li>Shift work from read time to write time since there&#39;s definitely going to be more reads than writes</li>
+<li dir="auto">Relatively stable performance benefits</li>
+<li dir="auto">Shift work from read time to write time since there&#39;s definitely going to be more reads than writes</li>
 </ul>
 </li>
-<li>Data model is strongly typed, similar to RDMS, where schemas and a collection of tables are named and typed.</li>
-<li>
-<p>Key distinctions: root tables and child tables</p>
+<li dir="auto">Data model is strongly typed, similar to RDMS, where schemas and a collection of tables are named and typed.</li>
+<li dir="auto">
+<p dir="auto">Key distinctions: root tables and child tables</p>
 <ul>
-<li>Child table needs to specificy a foreign key referring to a root table, and a root table and all its child tables make up an entity group</li>
+<li dir="auto">Child table needs to specificy a foreign key referring to a root table, and a root table and all its child tables make up an entity group</li>
 </ul>
 </li>
-<li>
-<p>Prejoining with keys</p>
+<li dir="auto">
+<p dir="auto">Prejoining with keys</p>
 <ul>
-<li>normally, primary keys have surrogate values that idenitfy each row in a table</li>
+<li dir="auto">normally, primary keys have surrogate values that idenitfy each row in a table</li>
 </ul>
 </li>
-<li>
-<p>Two layers of secondary indexes</p>
+<li dir="auto">
+<p dir="auto">Two layers of secondary indexes</p>
 <ul>
-<li>Local index: each group&#39;s local index is used as a distinct index, which locates data inside an entity group</li>
-<li>Global index: encompasses many entity groups, used to locate entities without knowing which entity groups include them in advance</li>
+<li dir="auto">Local index: each group&#39;s local index is used as a distinct index, which locates data inside an entity group</li>
+<li dir="auto">Global index: encompasses many entity groups, used to locate entities without knowing which entity groups include them in advance</li>
 </ul>
 </li>
-<li>
-<p>All of this is splayed on top of big table to get atomicity, consistency, isolation, and durability</p>
+<li dir="auto">
+<p dir="auto">All of this is splayed on top of big table to get atomicity, consistency, isolation, and durability</p>
 <ul>
-<li>Uses the versioning feature of bigtable to implement multi-version concurrency control</li>
+<li dir="auto">Uses the versioning feature of bigtable to implement multi-version concurrency control</li>
 </ul>
 </li>
-<li>
-<p>Read consistency</p>
+<li dir="auto">
+<p dir="auto">Read consistency</p>
 <ul>
-<li>
-<p>Gives you three levels</p>
+<li dir="auto">
+<p dir="auto">Gives you three levels</p>
 <ul>
-<li>Current: makes sure all committed writes have been executed, and does a read</li>
-<li>Snapshot: reads the latest committed write operation</li>
-<li>Inconsistent: reads the most recent value without considering the log&#39;s state</li>
+<li dir="auto">Current: makes sure all committed writes have been executed, and does a read</li>
+<li dir="auto">Snapshot: reads the latest committed write operation</li>
+<li dir="auto">Inconsistent: reads the most recent value without considering the log&#39;s state</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Writes</p>
+<li dir="auto">
+<p dir="auto">Writes</p>
 <ul>
-<li>Writes do a current read before doing a write so it can find the latest offset for the log, then uses paxos to get all nodes to buy in, then commits it and updates it in bigtable</li>
+<li dir="auto">Writes do a current read before doing a write so it can find the latest offset for the log, then uses paxos to get all nodes to buy in, then commits it and updates it in bigtable</li>
 </ul>
 </li>
-<li>
-<p>Queues</p>
+<li dir="auto">
+<p dir="auto">Queues</p>
 <ul>
-<li>Transactional messaging among groups of entities are handled through queues, which is used for batching many changes into a single transaction</li>
+<li dir="auto">Transactional messaging among groups of entities are handled through queues, which is used for batching many changes into a single transaction</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-28"><summary aria-label="10.5. Replication in Megastore" data-title="Replication in Megastore" data-number="10.5"><header><h3 class="tree-heading"><span class="taxon">10.5. </span><span class="section-title">Replication in Megastore</span></h3></header></summary><ul>
-<li>Paxos WAL is mostly where it sits</li>
-<li>Also allows local reads from anywhere, since paxos is used to make sure everyone is together</li>
-<li>Each log position is a paxos usage, which optimizes to skip the preparation phase and enter the acceptance phase when the same proposer makes continous proposals</li>
-<li>Leader decides which values are allowed ot use proposal 0</li>
-<li>
-<p>Different types of replicas</p>
+</details></section><section class="block branch" id="r51-section-28"><details open=""><summary aria-label="10.5. Replication in Megastore" data-title="Replication in Megastore" data-number="10.5"><header><h3 class="tree-heading"><span class="taxon">10.5. </span><span class="section-title">Replication in Megastore</span></h3></header></summary><ul>
+<li dir="auto">Paxos WAL is mostly where it sits</li>
+<li dir="auto">Also allows local reads from anywhere, since paxos is used to make sure everyone is together</li>
+<li dir="auto">Each log position is a paxos usage, which optimizes to skip the preparation phase and enter the acceptance phase when the same proposer makes continous proposals</li>
+<li dir="auto">Leader decides which values are allowed ot use proposal 0</li>
+<li dir="auto">
+<p dir="auto">Different types of replicas</p>
 <ul>
-<li>
-<p>Witness replicas</p>
+<li dir="auto">
+<p dir="auto">Witness replicas</p>
 <ul>
-<li>Have WALs and vote in Paxos</li>
-<li>Reduced storage costs because they don&#39;t actually store the data</li>
-<li>Are able to avoid the need for an additional round trip when unable write</li>
+<li dir="auto">Have WALs and vote in Paxos</li>
+<li dir="auto">Reduced storage costs because they don&#39;t actually store the data</li>
+<li dir="auto">Are able to avoid the need for an additional round trip when unable write</li>
 </ul>
 </li>
-<li>
-<p>Read only replicas</p>
+<li dir="auto">
+<p dir="auto">Read only replicas</p>
 <ul>
-<li>Can&#39;t vote</li>
-<li>Contain snapshots of the data</li>
-<li>Read only replicas can distribute the data over large geographic area, basically a CDN</li>
+<li dir="auto">Can&#39;t vote</li>
+<li dir="auto">Contain snapshots of the data</li>
+<li dir="auto">Read only replicas can distribute the data over large geographic area, basically a CDN</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r51-section-29"><summary aria-label="10.5.1. Replicated Logs" data-title="Replicated Logs" data-number="10.5.1"><header><h4 class="tree-heading"><span class="taxon">10.5.1. </span><span class="section-title">Replicated Logs</span></h4></header></summary><ul>
-<li>Replicated logs have many shapes, but we also allow holes in the logs for when consensus was not found</li>
-<li>
-<p>Catching up</p>
+<section class="block branch" id="r51-section-29"><details open=""><summary aria-label="10.5.1. Replicated Logs" data-title="Replicated Logs" data-number="10.5.1"><header><h4 class="tree-heading"><span class="taxon">10.5.1. </span><span class="section-title">Replicated Logs</span></h4></header></summary><ul>
+<li dir="auto">Replicated logs have many shapes, but we also allow holes in the logs for when consensus was not found</li>
+<li dir="auto">
+<p dir="auto">Catching up</p>
 <ul>
-<li>Node checks if the entity group is up-to-date locally by contacting the coordinator of the local replica</li>
-<li>Then finds the position, which detemrines and picks a replica that has applied through the highest possibly commited log position</li>
-<li>Catches up by reading the values from the different replicas. Empty no-op values for ones that are disputed, Paxos then forces all the majority of the replicas to accept the no-op or previously comimtted write</li>
+<li dir="auto">Node checks if the entity group is up-to-date locally by contacting the coordinator of the local replica</li>
+<li dir="auto">Then finds the position, which detemrines and picks a replica that has applied through the highest possibly commited log position</li>
+<li dir="auto">Catches up by reading the values from the different replicas. Empty no-op values for ones that are disputed, Paxos then forces all the majority of the replicas to accept the no-op or previously comimtted write</li>
 </ul>
 </li>
-<li>Coordinators oversee the entire process, and they themselves are locked in Chubby</li>
+<li dir="auto">Coordinators oversee the entire process, and they themselves are locked in Chubby</li>
 </ul>
-</details></section></details></section></details></section><section class="block branch"><details open="" id="r51-section-30"><summary aria-label="11. Scaling Memcache" data-title="Scaling Memcache" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">Scaling Memcache</span> <a class="slug" href="/notes/8143e125-9889-491c-8bda-7a8043c694ff/" title="8143E125-9889-491C-8BDA-7A8043C694FF" aria-label="Open this section on its own">[8143e125]</a></h2></header></summary><ul>
-<li><code>set</code>, <code>get</code>, <code>delete</code> operations</li>
+</details></section></details></section></details></section><section class="block branch" id="r51-section-30"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">Scaling Memcache</span> <a class="slug" href="/notes/8143e125-9889-491c-8bda-7a8043c694ff/" title="8143E125-9889-491C-8BDA-7A8043C694FF" aria-label="Open this section on its own">[8143e125]</a></h2></header><details open="" data-context="/notes/8143e125-9889-491c-8bda-7a8043c694ff/"><summary aria-label="11. Scaling Memcache" data-title="Scaling Memcache" data-number="11"></summary><ul>
+<li dir="auto"><code>set</code>, <code>get</code>, <code>delete</code> operations</li>
 </ul>
-<section class="block branch"><details open="" id="r51-section-31"><summary aria-label="11.1. Main data structures of memcache" data-title="Main data structures of memcache" data-number="11.1"><header><h3 class="tree-heading"><span class="taxon">11.1. </span><span class="section-title">Main data structures of memcache</span></h3></header></summary><ul>
-<li>
-<p>Hash table</p>
+<section class="block branch" id="r51-section-31"><details open=""><summary aria-label="11.1. Main data structures of memcache" data-title="Main data structures of memcache" data-number="11.1"><header><h3 class="tree-heading"><span class="taxon">11.1. </span><span class="section-title">Main data structures of memcache</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Hash table</p>
 <ul>
-<li>Chained hash table, everything is a linked list</li>
+<li dir="auto">Chained hash table, everything is a linked list</li>
 </ul>
 </li>
-<li>Cache item data structure</li>
-<li>
-<p>Slab allocator</p>
+<li dir="auto">Cache item data structure</li>
+<li dir="auto">
+<p dir="auto">Slab allocator</p>
 <ul>
-<li>
-<p>Memcached Items</p>
+<li dir="auto">
+<p dir="auto">Memcached Items</p>
 <ul>
-<li>Item that holds data for a k,v pair</li>
+<li dir="auto">Item that holds data for a k,v pair</li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/">allocators</a></li>
-<li>
-<p>A slab is a list of memory sections containing objects (pages) categories by the memroize size range they fall into</p>
+<li dir="auto"><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/">allocators</a></li>
+<li dir="auto">
+<p dir="auto">A slab is a list of memory sections containing objects (pages) categories by the memroize size range they fall into</p>
 <ul>
-<li>By default the memory is split into 42 slabs</li>
-<li>first slab for items less than 96 bytes</li>
-<li>second for 96-120 bytes</li>
-<li>etc</li>
+<li dir="auto">By default the memory is split into 42 slabs</li>
+<li dir="auto">first slab for items less than 96 bytes</li>
+<li dir="auto">second for 96-120 bytes</li>
+<li dir="auto">etc</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>LRU list</p>
+<li dir="auto">
+<p dir="auto">LRU list</p>
 <ul>
-<li>For evicting the oldest and least used items, LRU matches to different slabs</li>
+<li dir="auto">For evicting the oldest and least used items, LRU matches to different slabs</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-32"><summary aria-label="11.2. Memcache Design" data-title="Memcache Design" data-number="11.2"><header><h3 class="tree-heading"><span class="taxon">11.2. </span><span class="section-title">Memcache Design</span></h3></header></summary><ul>
-<li>
-<p>Adaptive slab allocator</p>
+</details></section><section class="block branch" id="r51-section-32"><details open=""><summary aria-label="11.2. Memcache Design" data-title="Memcache Design" data-number="11.2"><header><h3 class="tree-heading"><span class="taxon">11.2. </span><span class="section-title">Memcache Design</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Adaptive slab allocator</p>
 <ul>
-<li>Peroidic rebalancing of slabs</li>
-<li>If slabs needs more memory if it is evicting a lot of items, or if an item that is evicted was being used 20% more recently than the average of the least recently used item in other slab classes</li>
-<li>When we identify a needy slab, we free up the least recently used slab and transer it to the needy class</li>
+<li dir="auto">Peroidic rebalancing of slabs</li>
+<li dir="auto">If slabs needs more memory if it is evicting a lot of items, or if an item that is evicted was being used 20% more recently than the average of the least recently used item in other slab classes</li>
+<li dir="auto">When we identify a needy slab, we free up the least recently used slab and transer it to the needy class</li>
 </ul>
 </li>
-<li>Short lived keys are pruned using a circular buffer than removes one item every second</li>
+<li dir="auto">Short lived keys are pruned using a circular buffer than removes one item every second</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-33"><summary aria-label="11.3. Memcache Clustering" data-title="Memcache Clustering" data-number="11.3"><header><h3 class="tree-heading"><span class="taxon">11.3. </span><span class="section-title">Memcache Clustering</span></h3></header></summary><ul>
-<li>Key load is managed by consistent hashing</li>
-<li>although this means we need a memcached router for balancing, hence <a class="link external bare-url" href="https://github.com/facebook/mcrouter" title="https://github.com/facebook/mcrouter">github.com/facebook/mcrouter</a></li>
-<li>MC router talks with the memcache ASCII protocol</li>
-<li>
-<p>Network efficiency issue: incast congestion</p>
+</details></section><section class="block branch" id="r51-section-33"><details open=""><summary aria-label="11.3. Memcache Clustering" data-title="Memcache Clustering" data-number="11.3"><header><h3 class="tree-heading"><span class="taxon">11.3. </span><span class="section-title">Memcache Clustering</span></h3></header></summary><ul>
+<li dir="auto">Key load is managed by consistent hashing</li>
+<li dir="auto">although this means we need a memcached router for balancing, hence <a class="link external bare-url" href="https://github.com/facebook/mcrouter" title="https://github.com/facebook/mcrouter">github.com/facebook/mcrouter</a></li>
+<li dir="auto">MC router talks with the memcache ASCII protocol</li>
+<li dir="auto">
+<p dir="auto">Network efficiency issue: incast congestion</p>
 <ul>
-<li>When a large number of responses to request overload a DC&#39;s cluster and rack switches, when we to rack to rack, such as broadcasting with memcache</li>
-<li>Use a sliding window, similar to TCP</li>
+<li dir="auto">When a large number of responses to request overload a DC&#39;s cluster and rack switches, when we to rack to rack, such as broadcasting with memcache</li>
+<li dir="auto">Use a sliding window, similar to TCP</li>
 </ul>
 </li>
-<li>
-<p>High load issues</p>
+<li dir="auto">
+<p dir="auto">High load issues</p>
 <ul>
-<li>
-<p>Stale sets</p>
+<li dir="auto">
+<p dir="auto">Stale sets</p>
 <ul>
-<li>When a sequence of concurrent operations get reordered</li>
+<li dir="auto">When a sequence of concurrent operations get reordered</li>
 </ul>
 </li>
-<li>
-<p>Thundering herd</p>
+<li dir="auto">
+<p dir="auto">Thundering herd</p>
 <ul>
-<li>When multiple clients attempt to request the same thing at once</li>
+<li dir="auto">When multiple clients attempt to request the same thing at once</li>
 </ul>
 </li>
-<li>
-<p>Solution: use leases</p>
+<li dir="auto">
+<p dir="auto">Solution: use leases</p>
 <ul>
-<li>We &#34;lease&#34; the key value to a client by allocating a token, to set the item, the client has to provide the token again</li>
-<li>
-<p>A token can be invalidated if the Memcached server receives a delete request for the key</p>
+<li dir="auto">We &#34;lease&#34; the key value to a client by allocating a token, to set the item, the client has to provide the token again</li>
+<li dir="auto">
+<p dir="auto">A token can be invalidated if the Memcached server receives a delete request for the key</p>
 <ul>
-<li>Similar to load-linked and store-conditionals</li>
+<li dir="auto">Similar to load-linked and store-conditionals</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Different applications need different sizes, what do we do?</p>
+<li dir="auto">
+<p dir="auto">Different applications need different sizes, what do we do?</p>
 <ul>
-<li>Different pools of memcached, such as low-churn keys and high-churn keys</li>
-<li>
-<p>Replication within pools to improve latency and divide the load</p>
+<li dir="auto">Different pools of memcached, such as low-churn keys and high-churn keys</li>
+<li dir="auto">
+<p dir="auto">Replication within pools to improve latency and divide the load</p>
 <ul>
-<li>Sometimes we want to split the keyset, but other times we might just want to replicate the key set</li>
+<li dir="auto">Sometimes we want to split the keyset, but other times we might just want to replicate the key set</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>Small outages</p>
+<li dir="auto">
+<p dir="auto">Small outages</p>
 <ul>
-<li>Add &#34;gutter&#34; servers, which do not rehash the key-value items to other Memcached using consistent hashing. K/V&#39;s in the gutter pool are drained quickly</li>
+<li dir="auto">Add &#34;gutter&#34; servers, which do not rehash the key-value items to other Memcached using consistent hashing. K/V&#39;s in the gutter pool are drained quickly</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-34"><summary aria-label="11.4. Regional Level Memcache" data-title="Regional Level Memcache" data-number="11.4"><header><h3 class="tree-heading"><span class="taxon">11.4. </span><span class="section-title">Regional Level Memcache</span></h3></header></summary><ul>
-<li>Scaling a cluster natively makes it so that our networks start to face incast congestion</li>
-<li>We&#39;d rather replicate clusters</li>
-<li>But how do we invalidate when we replicate?</li>
-<li>
-<p>THere needs to be two ways of invalidation: either the backend DB invalidates the key on an update, or the client does</p>
+</details></section><section class="block branch" id="r51-section-34"><details open=""><summary aria-label="11.4. Regional Level Memcache" data-title="Regional Level Memcache" data-number="11.4"><header><h3 class="tree-heading"><span class="taxon">11.4. </span><span class="section-title">Regional Level Memcache</span></h3></header></summary><ul>
+<li dir="auto">Scaling a cluster natively makes it so that our networks start to face incast congestion</li>
+<li dir="auto">We&#39;d rather replicate clusters</li>
+<li dir="auto">But how do we invalidate when we replicate?</li>
+<li dir="auto">
+<p dir="auto">THere needs to be two ways of invalidation: either the backend DB invalidates the key on an update, or the client does</p>
 <ul>
-<li>We can set an invalidation daemon that discovers or just broadcasts UDP to all memcached instances to invalidate</li>
-<li>Note that the dameons batch as well</li>
+<li dir="auto">We can set an invalidation daemon that discovers or just broadcasts UDP to all memcached instances to invalidate</li>
+<li dir="auto">Note that the dameons batch as well</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-35"><summary aria-label="11.5. Controlling replication in regional pools" data-title="Controlling replication in regional pools" data-number="11.5"><header><h3 class="tree-heading"><span class="taxon">11.5. </span><span class="section-title">Controlling replication in regional pools</span></h3></header></summary><ul>
-<li>How many places should keys be replicated?</li>
-<li>Create a regional pool of memcached servers that multiple clients share, and move data between different pools as needed</li>
+</details></section><section class="block branch" id="r51-section-35"><details open=""><summary aria-label="11.5. Controlling replication in regional pools" data-title="Controlling replication in regional pools" data-number="11.5"><header><h3 class="tree-heading"><span class="taxon">11.5. </span><span class="section-title">Controlling replication in regional pools</span></h3></header></summary><ul>
+<li dir="auto">How many places should keys be replicated?</li>
+<li dir="auto">Create a regional pool of memcached servers that multiple clients share, and move data between different pools as needed</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-36"><summary aria-label="11.6. Bringing up new pools" data-title="Bringing up new pools" data-number="11.6"><header><h3 class="tree-heading"><span class="taxon">11.6. </span><span class="section-title">Bringing up new pools</span></h3></header></summary><ul>
-<li>New pools should look at warm pools to replicate, not the DB, otherwise it threatens to overwhelm the DB</li>
-<li>To avoid races, we hold off <code>delete</code> operations, and clients add to the new cluster instead of the old</li>
+</details></section><section class="block branch" id="r51-section-36"><details open=""><summary aria-label="11.6. Bringing up new pools" data-title="Bringing up new pools" data-number="11.6"><header><h3 class="tree-heading"><span class="taxon">11.6. </span><span class="section-title">Bringing up new pools</span></h3></header></summary><ul>
+<li dir="auto">New pools should look at warm pools to replicate, not the DB, otherwise it threatens to overwhelm the DB</li>
+<li dir="auto">To avoid races, we hold off <code>delete</code> operations, and clients add to the new cluster instead of the old</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-37"><summary aria-label="11.7. Cross Regional Memcached" data-title="Cross Regional Memcached" data-number="11.7"><header><h3 class="tree-heading"><span class="taxon">11.7. </span><span class="section-title">Cross Regional Memcached</span></h3></header></summary><ul>
-<li>Cross region replication is a huge pain</li>
-<li>100-300 ms</li>
-<li>
-<p>How do we deal with writes from a secondary region?</p>
+</details></section><section class="block branch" id="r51-section-37"><details open=""><summary aria-label="11.7. Cross Regional Memcached" data-title="Cross Regional Memcached" data-number="11.7"><header><h3 class="tree-heading"><span class="taxon">11.7. </span><span class="section-title">Cross Regional Memcached</span></h3></header></summary><ul>
+<li dir="auto">Cross region replication is a huge pain</li>
+<li dir="auto">100-300 ms</li>
+<li dir="auto">
+<p dir="auto">How do we deal with writes from a secondary region?</p>
 <ul>
-<li>User writes to one region, and reads from another</li>
-<li>Set a remote marker in the local region for a specific key</li>
-<li>Perform writes that are appended with the key and the remote marker</li>
-<li>Delete the key in the local cluster</li>
-<li>Eventual consistency considered acceptable in this case</li>
+<li dir="auto">User writes to one region, and reads from another</li>
+<li dir="auto">Set a remote marker in the local region for a specific key</li>
+<li dir="auto">Perform writes that are appended with the key and the remote marker</li>
+<li dir="auto">Delete the key in the local cluster</li>
+<li dir="auto">Eventual consistency considered acceptable in this case</li>
 </ul>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r51-section-38"><summary aria-label="12. Spanner" data-title="Spanner" data-number="12"><header><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Spanner</span> <a class="slug" href="/notes/14084886-432c-44bb-94a9-931838124767/" title="14084886-432C-44BB-94A9-931838124767" aria-label="Open this section on its own">[14084886]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.cs.princeton.edu/courses/archive/fall16/cos418/docs/P6-Spanner.pdf" title="https://www.cs.princeton.edu/courses/archive/fall16/cos418/docs/P6-Spanner.pdf">www.cs.princeton.edu/courses/archive/fall16/cos418/docs/P6-Spanner.pdf</a></li>
-<li>Worldwide LTP, SQL semantics, horizontal scalability, availablity, transactional consistency</li>
-<li>
-<p>Parts</p>
+</details></section></details></section><section class="block branch" id="r51-section-38"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">12. </span><span class="section-title">Spanner</span> <a class="slug" href="/notes/14084886-432c-44bb-94a9-931838124767/" title="14084886-432C-44BB-94A9-931838124767" aria-label="Open this section on its own">[14084886]</a></h2></header><details open="" data-context="/notes/14084886-432c-44bb-94a9-931838124767/"><summary aria-label="12. Spanner" data-title="Spanner" data-number="12"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.cs.princeton.edu/courses/archive/fall16/cos418/docs/P6-Spanner.pdf" title="https://www.cs.princeton.edu/courses/archive/fall16/cos418/docs/P6-Spanner.pdf">www.cs.princeton.edu/courses/archive/fall16/cos418/docs/P6-Spanner.pdf</a></li>
+<li dir="auto">Worldwide LTP, SQL semantics, horizontal scalability, availablity, transactional consistency</li>
+<li dir="auto">
+<p dir="auto">Parts</p>
 <ul>
-<li>Client</li>
-<li>Load balancer</li>
-<li>
-<p>Zone - between 100 and a few thousand servers</p>
+<li dir="auto">Client</li>
+<li dir="auto">Load balancer</li>
+<li dir="auto">
+<p dir="auto">Zone - between 100 and a few thousand servers</p>
 <ul>
-<li>Zone manager</li>
-<li>Placement driver, responsible for automated data transfer between zones</li>
+<li dir="auto">Zone manager</li>
+<li dir="auto">Placement driver, responsible for automated data transfer between zones</li>
 </ul>
 </li>
-<li>
-<p>Location proxy</p>
+<li dir="auto">
+<p dir="auto">Location proxy</p>
 <ul>
-<li>Uses the per zone location proxies to find spanservers for data</li>
+<li dir="auto">Uses the per zone location proxies to find spanservers for data</li>
 </ul>
 </li>
-<li>
-<p>Universe manager</p>
+<li dir="auto">
+<p dir="auto">Universe manager</p>
 <ul>
-<li>For interactive debugging</li>
+<li dir="auto">For interactive debugging</li>
 </ul>
 </li>
-<li>Spanserver - consists of tablets</li>
-<li>Colossus - distributed file system that stores tablet&#39;s state similar to B-tree format</li>
+<li dir="auto">Spanserver - consists of tablets</li>
+<li dir="auto">Colossus - distributed file system that stores tablet&#39;s state similar to B-tree format</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r51-section-39"><summary aria-label="12.1. Design" data-title="Design" data-number="12.1"><header><h3 class="tree-heading"><span class="taxon">12.1. </span><span class="section-title">Design</span></h3></header></summary><ul>
-<li>Spanner is deployed as &#34;universes&#34;, and only a few are active at one time</li>
-<li>Each one relies on TrueTime to provide strong external consistency and global serialization</li>
-<li>Also performs automatic resharding based on data size and load</li>
-<li>Universe manager and placement driver are both singletons, although there are shadow replicas that will take over</li>
-<li>
-<p>Each zone works like a cluster of bigtable servers, each spanserver has several tablets ranging from 100-1000</p>
+<section class="block branch" id="r51-section-39"><details open=""><summary aria-label="12.1. Design" data-title="Design" data-number="12.1"><header><h3 class="tree-heading"><span class="taxon">12.1. </span><span class="section-title">Design</span></h3></header></summary><ul>
+<li dir="auto">Spanner is deployed as &#34;universes&#34;, and only a few are active at one time</li>
+<li dir="auto">Each one relies on TrueTime to provide strong external consistency and global serialization</li>
+<li dir="auto">Also performs automatic resharding based on data size and load</li>
+<li dir="auto">Universe manager and placement driver are both singletons, although there are shadow replicas that will take over</li>
+<li dir="auto">
+<p dir="auto">Each zone works like a cluster of bigtable servers, each spanserver has several tablets ranging from 100-1000</p>
 <ul>
-<li>(key:string, timestamp:int64) -&gt; strings</li>
+<li dir="auto">(key:string, timestamp:int64) -&gt; strings</li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/">paxos</a> and TrueTime are used to cover time, and Colossus is used to store data</li>
-<li>
-<p>Each tablet stores metadata and logs for the state machines, and the paxos implementation supports time-based leaders with long-lived leaders (aka fastpaxos)</p>
+<li dir="auto"><a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/">paxos</a> and TrueTime are used to cover time, and Colossus is used to store data</li>
+<li dir="auto">
+<p dir="auto">Each tablet stores metadata and logs for the state machines, and the paxos implementation supports time-based leaders with long-lived leaders (aka fastpaxos)</p>
 <ul>
-<li>Single leader fast paxos effectively function as raft</li>
+<li dir="auto">Single leader fast paxos effectively function as raft</li>
 </ul>
 </li>
-<li>
-<p>Concurrency is handled via a lock table</p>
+<li dir="auto">
+<p dir="auto">Concurrency is handled via a lock table</p>
 <ul>
-<li>Each server enforces concurrency control based on the long-lived paxos leader</li>
-<li>Paxos leaders have around 10s for their leases</li>
+<li dir="auto">Each server enforces concurrency control based on the long-lived paxos leader</li>
+<li dir="auto">Paxos leaders have around 10s for their leases</li>
 </ul>
 </li>
-<li>Paxos group that has a participant leader that acts as the transaction manager, and the other replicas are participant followers.</li>
-<li>For transactions that span multiple groups, a coordinator is elected</li>
-<li>Note that we only lock for writes</li>
-<li><a class="link local" href="/notes/fbe47ac8-2d5f-4d7b-927a-62dd19e529fc/">bully algorithm</a> is used for leader election</li>
+<li dir="auto">Paxos group that has a participant leader that acts as the transaction manager, and the other replicas are participant followers.</li>
+<li dir="auto">For transactions that span multiple groups, a coordinator is elected</li>
+<li dir="auto">Note that we only lock for writes</li>
+<li dir="auto"><a class="link local" href="/notes/fbe47ac8-2d5f-4d7b-927a-62dd19e529fc/">bully algorithm</a> is used for leader election</li>
 </ul>
-<section class="block branch"><details open="" id="r51-section-40"><summary aria-label="12.1.1. Writes and Reads" data-title="Writes and Reads" data-number="12.1.1"><header><h4 class="tree-heading"><span class="taxon">12.1.1. </span><span class="section-title">Writes and Reads</span></h4></header></summary><ul>
-<li>When a write is done, the lease vote is automatically extended, and leaders need to ask for a lease extension.</li>
-<li>Notably, it waits out the uncertainty before proceeding with a commit</li>
-<li>To serve reads, each replica in Spanner keeps track of the maximum timestap that it was up to date. When a read transaction comes in, it decides whether it&#39;s able to serve it</li>
-<li>Commit protocol guaranteees that all nodes know the lower bound of a prepared transaction timestamp.</li>
-<li>We have to assign a timestamp for a snapshot reads, and snapshot reads are only done on replicas that are up to date</li>
+<section class="block branch" id="r51-section-40"><details open=""><summary aria-label="12.1.1. Writes and Reads" data-title="Writes and Reads" data-number="12.1.1"><header><h4 class="tree-heading"><span class="taxon">12.1.1. </span><span class="section-title">Writes and Reads</span></h4></header></summary><ul>
+<li dir="auto">When a write is done, the lease vote is automatically extended, and leaders need to ask for a lease extension.</li>
+<li dir="auto">Notably, it waits out the uncertainty before proceeding with a commit</li>
+<li dir="auto">To serve reads, each replica in Spanner keeps track of the maximum timestap that it was up to date. When a read transaction comes in, it decides whether it&#39;s able to serve it</li>
+<li dir="auto">Commit protocol guaranteees that all nodes know the lower bound of a prepared transaction timestamp.</li>
+<li dir="auto">We have to assign a timestamp for a snapshot reads, and snapshot reads are only done on replicas that are up to date</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r51-section-41"><summary aria-label="12.2. Database Buckets" data-title="Database Buckets" data-number="12.2"><header><h3 class="tree-heading"><span class="taxon">12.2. </span><span class="section-title">Database Buckets</span></h3></header></summary><ul>
-<li>
-<p>Spanner has an additional layer of abstraction over the bag of key-value mappings in the form of a directory or bucket</p>
+</details></section></details></section><section class="block branch" id="r51-section-41"><details open=""><summary aria-label="12.2. Database Buckets" data-title="Database Buckets" data-number="12.2"><header><h3 class="tree-heading"><span class="taxon">12.2. </span><span class="section-title">Database Buckets</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Spanner has an additional layer of abstraction over the bag of key-value mappings in the form of a directory or bucket</p>
 <ul>
-<li>All adjacent keys that begin with the same prefix</li>
-<li>All the data in the same bucket shares the same replication settings</li>
-<li>Move frequently accessed buckets into the same paxos group or place a bucket geographically closer to its accessors</li>
+<li dir="auto">All adjacent keys that begin with the same prefix</li>
+<li dir="auto">All the data in the same bucket shares the same replication settings</li>
+<li dir="auto">Move frequently accessed buckets into the same paxos group or place a bucket geographically closer to its accessors</li>
 </ul>
 </li>
-<li>Spanner buckets differ from Bigtable ones because they don&#39;t need to be lexicographically contiguous</li>
-<li>We can <code>movedir</code> buckets across Paxos groups, which then moves the data in the background. The metadata setting is then flipped in the background RCU style</li>
-<li>
-<p>We use a bucket to specify the geographical replication attributes and placements</p>
+<li dir="auto">Spanner buckets differ from Bigtable ones because they don&#39;t need to be lexicographically contiguous</li>
+<li dir="auto">We can <code>movedir</code> buckets across Paxos groups, which then moves the data in the background. The metadata setting is then flipped in the background RCU style</li>
+<li dir="auto">
+<p dir="auto">We use a bucket to specify the geographical replication attributes and placements</p>
 <ul>
-<li>
-<p>Two settings:</p>
+<li dir="auto">
+<p dir="auto">Two settings:</p>
 <ul>
-<li>
-<p>Total number and type of replicas</p>
+<li dir="auto">
+<p dir="auto">Total number and type of replicas</p>
 <ul>
-<li>You can tune the amount of voting replicas and place them physically closer</li>
-<li>Read only - can&#39;t vote, only allow for scaling reads</li>
-<li>Witness - Vote for the leader and commit write transactions, but don&#39;t keep a copy of the data. Can&#39;t serve as read leaders</li>
-<li>Read-write replicas - Does both, can be a leader</li>
+<li dir="auto">You can tune the amount of voting replicas and place them physically closer</li>
+<li dir="auto">Read only - can&#39;t vote, only allow for scaling reads</li>
+<li dir="auto">Witness - Vote for the leader and commit write transactions, but don&#39;t keep a copy of the data. Can&#39;t serve as read leaders</li>
+<li dir="auto">Read-write replicas - Does both, can be a leader</li>
 </ul>
 </li>
-<li>Geographic placement of replicas</li>
+<li dir="auto">Geographic placement of replicas</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-42"><summary aria-label="12.3. Data Model" data-title="Data Model" data-number="12.3"><header><h3 class="tree-heading"><span class="taxon">12.3. </span><span class="section-title">Data Model</span></h3></header></summary><ul>
-<li>SQL-like, but Megastore had poor performance</li>
+</details></section><section class="block branch" id="r51-section-42"><details open=""><summary aria-label="12.3. Data Model" data-title="Data Model" data-number="12.3"><header><h3 class="tree-heading"><span class="taxon">12.3. </span><span class="section-title">Data Model</span></h3></header></summary><ul>
+<li dir="auto">SQL-like, but Megastore had poor performance</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-43"><summary aria-label="12.4. truetime" data-title="truetime" data-number="12.4"><header><h3 class="tree-heading"><span class="taxon">12.4. </span><span class="section-title"><a class="link local" href="/notes/1e49e40d-75e2-41df-a47a-44da6254568a/">truetime</a></span></h3></header></summary><ul>
-<li>With truetime, any two transactions T1 and T2,m if T2 begins to commit after T1 completes committing, then T2&#39;s timestamp is &gt; T1&#39;s timestamp</li>
-<li>Consistent timestamp allows easy snapshot isolation, since we can just read at a point in tiem</li>
-<li>Liskov, Barbara. “Practical Usesof Synchronized Clocks Undistributed Systems,” n.d.</li>
+</details></section><section class="block branch" id="r51-section-43"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">12.4. </span><span class="section-title"><a class="link local" href="/notes/1e49e40d-75e2-41df-a47a-44da6254568a/">truetime</a></span></h3></header><details open=""><summary aria-label="12.4. truetime" data-title="truetime" data-number="12.4"></summary><ul>
+<li dir="auto">With truetime, any two transactions T1 and T2,m if T2 begins to commit after T1 completes committing, then T2&#39;s timestamp is &gt; T1&#39;s timestamp</li>
+<li dir="auto">Consistent timestamp allows easy snapshot isolation, since we can just read at a point in tiem</li>
+<li dir="auto">Liskov, Barbara. “Practical Usesof Synchronized Clocks Undistributed Systems,” n.d.</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-44"><summary aria-label="12.5. CAP theorem and spanner" data-title="CAP theorem and spanner" data-number="12.5"><header><h3 class="tree-heading"><span class="taxon">12.5. </span><span class="section-title">CAP theorem and spanner</span></h3></header></summary><ul>
-<li>does not guarentee uptime, but real databases need maint anyways, so it is &#34;essentially CA&#34;</li>
-<li>Since paxos is used, it opts for consistency over availability, as paxos is possible to livelock</li>
+</details></section><section class="block branch" id="r51-section-44"><details open=""><summary aria-label="12.5. CAP theorem and spanner" data-title="CAP theorem and spanner" data-number="12.5"><header><h3 class="tree-heading"><span class="taxon">12.5. </span><span class="section-title">CAP theorem and spanner</span></h3></header></summary><ul>
+<li dir="auto">does not guarentee uptime, but real databases need maint anyways, so it is &#34;essentially CA&#34;</li>
+<li dir="auto">Since paxos is used, it opts for consistency over availability, as paxos is possible to livelock</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-45"><summary aria-label="12.6. DB Transactions" data-title="DB Transactions" data-number="12.6"><header><h3 class="tree-heading"><span class="taxon">12.6. </span><span class="section-title">DB Transactions</span></h3></header></summary><section class="block branch"><details open="" id="r51-section-46"><summary aria-label="12.6.1. Read Transactions" data-title="Read Transactions" data-number="12.6.1"><header><h4 class="tree-heading"><span class="taxon">12.6.1. </span><span class="section-title">Read Transactions</span></h4></header></summary><ul>
-<li>For read transactions, we buffer them on the client side until commits.</li>
-<li>Transactions writes are not visible to subsequent reads inside the same transaction</li>
-<li>
-<p>Uses wound-wait to prevent deadlocks</p>
+</details></section><section class="block branch" id="r51-section-45"><details open=""><summary aria-label="12.6. DB Transactions" data-title="DB Transactions" data-number="12.6"><header><h3 class="tree-heading"><span class="taxon">12.6. </span><span class="section-title">DB Transactions</span></h3></header></summary><section class="block branch" id="r51-section-46"><details open=""><summary aria-label="12.6.1. Read Transactions" data-title="Read Transactions" data-number="12.6.1"><header><h4 class="tree-heading"><span class="taxon">12.6.1. </span><span class="section-title">Read Transactions</span></h4></header></summary><ul>
+<li dir="auto">For read transactions, we buffer them on the client side until commits.</li>
+<li dir="auto">Transactions writes are not visible to subsequent reads inside the same transaction</li>
+<li dir="auto">
+<p dir="auto">Uses wound-wait to prevent deadlocks</p>
 <ul>
-<li>Read request</li>
-<li>The lead replica acquires a lock</li>
-<li>Read to update to date data from the replicas</li>
+<li dir="auto">Read request</li>
+<li dir="auto">The lead replica acquires a lock</li>
+<li dir="auto">Read to update to date data from the replicas</li>
 </ul>
 </li>
-<li>
-<p>For read-only transactions</p>
+<li dir="auto">
+<p dir="auto">For read-only transactions</p>
 <ul>
-<li>within a single paxos groups: just send the read transaction to the group&#39;s leader</li>
-<li>
-<p>if it&#39;s multiple paxos groups: then determine the <span class="org-math" data-display="false" data-tex="s_{read}">$s_{read}$</span> value on the last timestamp by doing consensus with leaders</p>
+<li dir="auto">within a single paxos groups: just send the read transaction to the group&#39;s leader</li>
+<li dir="auto">
+<p dir="auto">if it&#39;s multiple paxos groups: then determine the <span class="org-math" data-display="false" data-tex="s_{read}">$s_{read}$</span> value on the last timestamp by doing consensus with leaders</p>
 <ul>
-<li>Or avoid the consensus round</li>
+<li dir="auto">Or avoid the consensus round</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-47"><summary aria-label="12.6.2. Uses a 2PC" data-title="Uses a 2PC" data-number="12.6.2"><header><h4 class="tree-heading"><span class="taxon">12.6.2. </span><span class="section-title">Uses a 2PC</span></h4></header></summary><ul>
-<li>Guarentees isolation and strong consistency</li>
-<li>If participants in a 2PC are physically nearby, then it selects paxos groups closer</li>
-<li>Leader who aren&#39;t coordinators gets access to write locks, and then also does prepare timestamps</li>
-<li>
-<p>Coordinator roles</p>
+</details></section><section class="block branch" id="r51-section-47"><details open=""><summary aria-label="12.6.2. Uses a 2PC" data-title="Uses a 2PC" data-number="12.6.2"><header><h4 class="tree-heading"><span class="taxon">12.6.2. </span><span class="section-title">Uses a 2PC</span></h4></header></summary><ul>
+<li dir="auto">Guarentees isolation and strong consistency</li>
+<li dir="auto">If participants in a 2PC are physically nearby, then it selects paxos groups closer</li>
+<li dir="auto">Leader who aren&#39;t coordinators gets access to write locks, and then also does prepare timestamps</li>
+<li dir="auto">
+<p dir="auto">Coordinator roles</p>
 <ul>
-<li>The coordinator bypasses the prepare step and gets locks for writes, and recieves inputs from all the group&#39;s leaders</li>
-<li>
-<p>Commit transactions</p>
+<li dir="auto">The coordinator bypasses the prepare step and gets locks for writes, and recieves inputs from all the group&#39;s leaders</li>
+<li dir="auto">
+<p dir="auto">Commit transactions</p>
 <ul>
-<li>Greater than or equal all prepare timestamps to satisfy the invariants of read-write transactions</li>
-<li>Greater than TT.now().latest</li>
-<li>Greater than the timestamps of all the transactions that the leader coordinator has assigned previously</li>
+<li dir="auto">Greater than or equal all prepare timestamps to satisfy the invariants of read-write transactions</li>
+<li dir="auto">Greater than TT.now().latest</li>
+<li dir="auto">Greater than the timestamps of all the transactions that the leader coordinator has assigned previously</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/13cdddd7860f994eb39934bf4cb3bc81.png" alt="2024-02-27_20-44-32_screenshot.png" width="1240" height="1076"/></p>
-</details></section><section class="block branch"><details open="" id="r51-section-48"><summary aria-label="12.6.3. Schema Change Transactions" data-title="Schema Change Transactions" data-number="12.6.3"><header><h4 class="tree-heading"><span class="taxon">12.6.3. </span><span class="section-title">Schema Change Transactions</span></h4></header></summary><ul>
-<li>
-<p>Changing the schema in Spanner</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/13cdddd7860f994eb39934bf4cb3bc81.png" alt="2024-02-27_20-44-32_screenshot.png" width="1240" height="1076"/></p>
+</details></section><section class="block branch" id="r51-section-48"><details open=""><summary aria-label="12.6.3. Schema Change Transactions" data-title="Schema Change Transactions" data-number="12.6.3"><header><h4 class="tree-heading"><span class="taxon">12.6.3. </span><span class="section-title">Schema Change Transactions</span></h4></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Changing the schema in Spanner</p>
 <ol>
-<li>A future timestamp is determined in the prepare phase</li>
-<li>Consider that the t is the timestamp of a registered schema change transaction</li>
+<li dir="auto">A future timestamp is determined in the prepare phase</li>
+<li dir="auto">Consider that the t is the timestamp of a registered schema change transaction</li>
 </ol>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r51-section-49"><summary aria-label="12.7. Eval" data-title="Eval" data-number="12.7"><header><h3 class="tree-heading"><span class="taxon">12.7. </span><span class="section-title">Eval</span></h3></header></summary><ul>
-<li>Important thing to understand about spanner is TrueTime, by putting bounds on clock drift, you acn get transactions</li>
+</details></section></details></section><section class="block branch" id="r51-section-49"><details open=""><summary aria-label="12.7. Eval" data-title="Eval" data-number="12.7"><header><h3 class="tree-heading"><span class="taxon">12.7. </span><span class="section-title">Eval</span></h3></header></summary><ul>
+<li dir="auto">Important thing to understand about spanner is TrueTime, by putting bounds on clock drift, you acn get transactions</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r51-section-50"><summary aria-label="12.8. Spanner SWE Tea Series" data-title="Spanner SWE Tea Series" data-number="12.8"><header><h3 class="tree-heading"><span class="taxon">12.8. </span><span class="section-title">Spanner SWE Tea Series</span></h3></header></summary><ul>
-<li>
-<p>Spanner was ultimately based off of F1, which had implemented quite a bit of this before</p>
+</details></section><section class="block branch" id="r51-section-50"><details open=""><summary aria-label="12.8. Spanner SWE Tea Series" data-title="Spanner SWE Tea Series" data-number="12.8"><header><h3 class="tree-heading"><span class="taxon">12.8. </span><span class="section-title">Spanner SWE Tea Series</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Spanner was ultimately based off of F1, which had implemented quite a bit of this before</p>
 <ul>
-<li>Shute, Jeff, Radek Vingralek, Bart Samwel, Ben Handy, Chad Whipkey, Eric Rollins, Mircea Oancea, et al. “F1: A Distributed SQL Database That Scales.” Proceedings of the VLDB Endowment 6, no. 11 (August 27, 2013): 1068–79. <a class="link external bare-url" href="https://doi.org/10.14778/2536222.2536232" title="https://doi.org/10.14778/2536222.2536232">doi.org/10.14778/2536222.2536232</a>.</li>
-<li>interesting secret sauce was about how they retry requests</li>
-<li>F1 previous had to fetch the entire protobuf value to do a partial decode</li>
-<li>Spanner wasn&#39;t originally SQL, but they decided to do quite a bit of pushdown as a result</li>
-</ul>
-</li>
-<li>
-<p>Becoming a SQL system (Bacon, David F., Nathan Bales, Nico Bruno, Brian F. Cooper, Adam Dickinson, Andrew Fikes, Campbell Fraser, et al. “Spanner: Becoming a SQL System.” In Proceedings of the 2017 ACM International Conference on Management of Data, 331–43. Chicago Illinois USA: ACM, 2017. <a class="link external bare-url" href="https://doi.org/10.1145/3035918.3056103.)" title="https://doi.org/10.1145/3035918.3056103.)">doi.org/10.1145/3035918.3056103.)</a></p>
-<ul>
-<li>
-<p>range extraction and pushdown</p>
-<ul>
-<li>
-<p>static decomposition of SQL down into <code>scan</code>, <code>filter</code>, and <code>apply</code> primitives</p>
-<p><img loading="lazy" decoding="async" src="/assets/4f372cd82b710560f82fa1e53cdc548c.png" alt="2025-03-09_16-43-34_screenshot.png" width="1038" height="638"/></p>
-</li>
+<li dir="auto">Shute, Jeff, Radek Vingralek, Bart Samwel, Ben Handy, Chad Whipkey, Eric Rollins, Mircea Oancea, et al. “F1: A Distributed SQL Database That Scales.” Proceedings of the VLDB Endowment 6, no. 11 (August 27, 2013): 1068–79. <a class="link external bare-url" href="https://doi.org/10.14778/2536222.2536232" title="https://doi.org/10.14778/2536222.2536232">doi.org/10.14778/2536222.2536232</a>.</li>
+<li dir="auto">interesting secret sauce was about how they retry requests</li>
+<li dir="auto">F1 previous had to fetch the entire protobuf value to do a partial decode</li>
+<li dir="auto">Spanner wasn&#39;t originally SQL, but they decided to do quite a bit of pushdown as a result</li>
 </ul>
 </li>
-<li>ressi</li>
-<li>
-<p>shard pruning</p>
+<li dir="auto">
+<p dir="auto">Becoming a SQL system (Bacon, David F., Nathan Bales, Nico Bruno, Brian F. Cooper, Adam Dickinson, Andrew Fikes, Campbell Fraser, et al. “Spanner: Becoming a SQL System.” In Proceedings of the 2017 ACM International Conference on Management of Data, 331–43. Chicago Illinois USA: ACM, 2017. <a class="link external bare-url" href="https://doi.org/10.1145/3035918.3056103.)" title="https://doi.org/10.1145/3035918.3056103.)">doi.org/10.1145/3035918.3056103.)</a></p>
 <ul>
-<li>location hints about the location of a particular shard</li>
+<li dir="auto">
+<p dir="auto">range extraction and pushdown</p>
+<ul>
+<li dir="auto">
+<p dir="auto">static decomposition of SQL down into <code>scan</code>, <code>filter</code>, and <code>apply</code> primitives</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/4f372cd82b710560f82fa1e53cdc548c.png" alt="2025-03-09_16-43-34_screenshot.png" width="1038" height="638"/></p>
+</li>
 </ul>
 </li>
-<li>
-<p>restart token</p>
+<li dir="auto">ressi</li>
+<li dir="auto">
+<p dir="auto">shard pruning</p>
 <ul>
-<li>not much mentioned but this seems to be the secret sauce here</li>
+<li dir="auto">location hints about the location of a particular shard</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">restart token</p>
+<ul>
+<li dir="auto">not much mentioned but this seems to be the secret sauce here</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
 </details></section></details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">8</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">Cassandra</a></li><li><a class="link local" href="/notes/89bcb0b1-6c3a-423d-a756-ef32ed382b31/">dataflow</a></li><li><a class="link local" href="/notes/97688c96-bd46-4d4d-a598-e7530583527e/">DBSP: Automatic Incremental View Maintenance for Rich Query Languages</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">distributed systems</a></li><li><a class="link local" href="/notes/9a4127a0-2ea8-46b9-a0c2-da6bb24b1405/">k/v stores</a></li><li><a class="link local" href="/notes/812ab3d6-cc8b-4f88-b19a-7afccb25e3b2/">Paging</a> <span class="index-context">in linux</span></li><li><a class="link local" href="/notes/8e06fda6-a305-4833-9e55-97d68ef86d35/">philips: introducing operators</a></li><li><a class="link local" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/">postgres</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">4</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-97688c96-bd46-4d4d-a598-e7530583527e">
+        
+        <div class="fold-label"><a class="link local" href="/notes/97688c96-bd46-4d4d-a598-e7530583527e/" dir="auto">DBSP: Automatic Incremental View Maintenance for Rich Query Languages</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in DBSP: Automatic Incremental View Maintenance for Rich Query Languages"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/97688c96-bd46-4d4d-a598-e7530583527e/#ref-4d8f680d-3043-42f2-8635-12ee3f560c8b-1">
+              <span class="excerpt" dir="auto">papers, <mark>Databases</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-60e89de2-2826-4c7f-9df6-69a0c00f11a2">
+        
+        <div class="fold-label"><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in distributed systems"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/#ref-4d8f680d-3043-42f2-8635-12ee3f560c8b-1">
+              
+              <span class="locator">§ 9.2  Databases <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-812ab3d6-cc8b-4f88-b19a-7afccb25e3b2">
+        
+        <div class="fold-label"><a class="link local" href="/notes/812ab3d6-cc8b-4f88-b19a-7afccb25e3b2/" dir="auto">Paging</a> <span class="index-context">in <bdi>linux</bdi></span></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Paging"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/812ab3d6-cc8b-4f88-b19a-7afccb25e3b2/#ref-4d8f680d-3043-42f2-8635-12ee3f560c8b-1">
+              <span class="excerpt" dir="auto"><mark>Databases</mark> engines</span>
+              <span class="locator">§ 4  Huge TLB (hugetlbfs) <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-8e06fda6-a305-4833-9e55-97d68ef86d35">
+        
+        <div class="fold-label"><a class="link local" href="/notes/8e06fda6-a305-4833-9e55-97d68ef86d35/" dir="auto">philips: introducing operators</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in philips: introducing operators"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/8e06fda6-a305-4833-9e55-97d68ef86d35/#ref-4d8f680d-3043-42f2-8635-12ee3f560c8b-1">
+              <span class="excerpt" dir="auto">…with applications that need to manage state across multiple pods, such as <mark>Databases</mark>, monitoring systems, and API services</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" dir="auto">Cassandra</a></li><li><a class="link local" href="/notes/89bcb0b1-6c3a-423d-a756-ef32ed382b31/" dir="auto">dataflow</a></li><li><a class="link local" href="/notes/9a4127a0-2ea8-46b9-a0c2-da6bb24b1405/" dir="auto">k/v stores</a></li><li><a class="link local" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/" dir="auto">postgres</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r51-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-1" title="papers"><span class="taxon">1. </span>papers</a></li><li class="toc-depth-0" data-target="r51-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-2" title="Class"><span class="taxon">2. </span>Class</a></li><li class="toc-depth-0" data-target="r51-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-3" title="MariaDB"><span class="taxon">3. </span>MariaDB</a></li><li class="toc-depth-0" data-target="r51-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-4" title="Calcite"><span class="taxon">4. </span>Calcite</a></li><li class="toc-depth-0" data-target="r51-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-5" title="Query optimizers"><span class="taxon">5. </span>Query optimizers</a></li><li class="toc-depth-0" data-target="r51-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-6" title="Query Pushdown"><span class="taxon">6. </span>Query Pushdown</a></li><li class="toc-depth-0" data-target="r51-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-7" title="Foundation DB"><span class="taxon">7. </span>Foundation DB</a></li><li class="toc-depth-0" data-target="r51-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-8" title="DynamoDB"><span class="taxon">8. </span>DynamoDB</a></li><li class="toc-depth-1" data-target="r51-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-9" title="Partitioning"><span class="taxon">8.1. </span>Partitioning</a></li><li class="toc-depth-1" data-target="r51-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-10" title="Replication"><span class="taxon">8.2. </span>Replication</a></li><li class="toc-depth-1" data-target="r51-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-11" title="Availability"><span class="taxon">8.3. </span>Availability</a></li><li class="toc-depth-0" data-target="r51-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-12" title="BigTable"><span class="taxon">9. </span>BigTable</a></li><li class="toc-depth-1" data-target="r51-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-13" title="Components"><span class="taxon">9.1. </span>Components</a></li><li class="toc-depth-2" data-target="r51-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-14" title="Memtable"><span class="taxon">9.1.1. </span>Memtable</a></li><li class="toc-depth-2" data-target="r51-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-15" title="SSTable (Sorted String Table)"><span class="taxon">9.1.2. </span>SSTable (Sorted String Table)</a></li><li class="toc-depth-2" data-target="r51-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-16" title="Chubby"><span class="taxon">9.1.3. </span>Chubby</a></li><li class="toc-depth-1" data-target="r51-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-17" title="Operations"><span class="taxon">9.2. </span>Operations</a></li><li class="toc-depth-2" data-target="r51-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-18" title="Writes"><span class="taxon">9.2.1. </span>Writes</a></li><li class="toc-depth-2" data-target="r51-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-19" title="Reads"><span class="taxon">9.2.2. </span>Reads</a></li><li class="toc-depth-1" data-target="r51-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-20" title="Minor, Merging, and Major Compactions"><span class="taxon">9.3. </span>Minor, Merging, and Major Compactions</a></li><li class="toc-depth-1" data-target="r51-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-21" title="Design Refinements"><span class="taxon">9.4. </span>Design Refinements</a></li><li class="toc-depth-1" data-target="r51-section-22"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-22" title="System Design Wisdom"><span class="taxon">9.5. </span>System Design Wisdom</a></li><li class="toc-depth-0" data-target="r51-section-23"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-23" title="Megastore"><span class="taxon">10. </span>Megastore</a></li><li class="toc-depth-1" data-target="r51-section-24"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-24" title="Design"><span class="taxon">10.1. </span>Design</a></li><li class="toc-depth-1" data-target="r51-section-25"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-25" title="Replication Strats"><span class="taxon">10.2. </span>Replication Strats</a></li><li class="toc-depth-1" data-target="r51-section-26"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-26" title="Paxos"><span class="taxon">10.3. </span>Paxos</a></li><li class="toc-depth-1" data-target="r51-section-27"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-27" title="Megastore Data Model"><span class="taxon">10.4. </span>Megastore Data Model</a></li><li class="toc-depth-1" data-target="r51-section-28"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-28" title="Replication in Megastore"><span class="taxon">10.5. </span>Replication in Megastore</a></li><li class="toc-depth-2" data-target="r51-section-29"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-29" title="Replicated Logs"><span class="taxon">10.5.1. </span>Replicated Logs</a></li><li class="toc-depth-0" data-target="r51-section-30"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-30" title="Scaling Memcache"><span class="taxon">11. </span>Scaling Memcache</a></li><li class="toc-depth-1" data-target="r51-section-31"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-31" title="Main data structures of memcache"><span class="taxon">11.1. </span>Main data structures of memcache</a></li><li class="toc-depth-1" data-target="r51-section-32"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-32" title="Memcache Design"><span class="taxon">11.2. </span>Memcache Design</a></li><li class="toc-depth-1" data-target="r51-section-33"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-33" title="Memcache Clustering"><span class="taxon">11.3. </span>Memcache Clustering</a></li><li class="toc-depth-1" data-target="r51-section-34"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-34" title="Regional Level Memcache"><span class="taxon">11.4. </span>Regional Level Memcache</a></li><li class="toc-depth-1" data-target="r51-section-35"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-35" title="Controlling replication in regional pools"><span class="taxon">11.5. </span>Controlling replication in regional pools</a></li><li class="toc-depth-1" data-target="r51-section-36"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-36" title="Bringing up new pools"><span class="taxon">11.6. </span>Bringing up new pools</a></li><li class="toc-depth-1" data-target="r51-section-37"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-37" title="Cross Regional Memcached"><span class="taxon">11.7. </span>Cross Regional Memcached</a></li><li class="toc-depth-0" data-target="r51-section-38"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-38" title="Spanner"><span class="taxon">12. </span>Spanner</a></li><li class="toc-depth-1" data-target="r51-section-39"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-39" title="Design"><span class="taxon">12.1. </span>Design</a></li><li class="toc-depth-2" data-target="r51-section-40"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-40" title="Writes and Reads"><span class="taxon">12.1.1. </span>Writes and Reads</a></li><li class="toc-depth-1" data-target="r51-section-41"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-41" title="Database Buckets"><span class="taxon">12.2. </span>Database Buckets</a></li><li class="toc-depth-1" data-target="r51-section-42"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-42" title="Data Model"><span class="taxon">12.3. </span>Data Model</a></li><li class="toc-depth-1" data-target="r51-section-43"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-43" title="truetime"><span class="taxon">12.4. </span>truetime</a></li><li class="toc-depth-1" data-target="r51-section-44"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-44" title="CAP theorem and spanner"><span class="taxon">12.5. </span>CAP theorem and spanner</a></li><li class="toc-depth-1" data-target="r51-section-45"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-45" title="DB Transactions"><span class="taxon">12.6. </span>DB Transactions</a></li><li class="toc-depth-2" data-target="r51-section-46"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-46" title="Read Transactions"><span class="taxon">12.6.1. </span>Read Transactions</a></li><li class="toc-depth-2" data-target="r51-section-47"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-47" title="Uses a 2PC"><span class="taxon">12.6.2. </span>Uses a 2PC</a></li><li class="toc-depth-2" data-target="r51-section-48"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-48" title="Schema Change Transactions"><span class="taxon">12.6.3. </span>Schema Change Transactions</a></li><li class="toc-depth-1" data-target="r51-section-49"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-49" title="Eval"><span class="taxon">12.7. </span>Eval</a></li><li class="toc-depth-1" data-target="r51-section-50"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-50" title="Spanner SWE Tea Series"><span class="taxon">12.8. </span>Spanner SWE Tea Series</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r51-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-1" title="papers"><span class="taxon">1. </span><bdi>papers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-2" title="Class"><span class="taxon">2. </span><bdi>Class</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-3" title="MariaDB"><span class="taxon">3. </span><bdi>MariaDB</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-4" title="Calcite"><span class="taxon">4. </span><bdi>Calcite</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-5" title="Query optimizers"><span class="taxon">5. </span><bdi>Query optimizers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-6" title="Query Pushdown"><span class="taxon">6. </span><bdi>Query Pushdown</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-7" title="Foundation DB"><span class="taxon">7. </span><bdi>Foundation DB</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-8" title="DynamoDB"><span class="taxon">8. </span><bdi>DynamoDB</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-9" title="Partitioning"><span class="taxon">8.1. </span><bdi>Partitioning</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-10" title="Replication"><span class="taxon">8.2. </span><bdi>Replication</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-11" title="Availability"><span class="taxon">8.3. </span><bdi>Availability</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-12" title="BigTable"><span class="taxon">9. </span><bdi>BigTable</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-13" title="Components"><span class="taxon">9.1. </span><bdi>Components</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-14" title="Memtable"><span class="taxon">9.1.1. </span><bdi>Memtable</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-15" title="SSTable (Sorted String Table)"><span class="taxon">9.1.2. </span><bdi>SSTable (Sorted String Table)</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-16" title="Chubby"><span class="taxon">9.1.3. </span><bdi>Chubby</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-17" title="Operations"><span class="taxon">9.2. </span><bdi>Operations</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-18" title="Writes"><span class="taxon">9.2.1. </span><bdi>Writes</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-19" title="Reads"><span class="taxon">9.2.2. </span><bdi>Reads</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-20" title="Minor, Merging, and Major Compactions"><span class="taxon">9.3. </span><bdi>Minor, Merging, and Major Compactions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-21" title="Design Refinements"><span class="taxon">9.4. </span><bdi>Design Refinements</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-22"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-22" title="System Design Wisdom"><span class="taxon">9.5. </span><bdi>System Design Wisdom</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-23"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-23" title="Megastore"><span class="taxon">10. </span><bdi>Megastore</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-24"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-24" title="Design"><span class="taxon">10.1. </span><bdi>Design</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-25"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-25" title="Replication Strats"><span class="taxon">10.2. </span><bdi>Replication Strats</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-26"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-26" title="Paxos"><span class="taxon">10.3. </span><bdi>Paxos</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-27"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-27" title="Megastore Data Model"><span class="taxon">10.4. </span><bdi>Megastore Data Model</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-28"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-28" title="Replication in Megastore"><span class="taxon">10.5. </span><bdi>Replication in Megastore</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-29"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-29" title="Replicated Logs"><span class="taxon">10.5.1. </span><bdi>Replicated Logs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-30"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-30" title="Scaling Memcache"><span class="taxon">11. </span><bdi>Scaling Memcache</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-31"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-31" title="Main data structures of memcache"><span class="taxon">11.1. </span><bdi>Main data structures of memcache</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-32"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-32" title="Memcache Design"><span class="taxon">11.2. </span><bdi>Memcache Design</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-33"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-33" title="Memcache Clustering"><span class="taxon">11.3. </span><bdi>Memcache Clustering</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-34"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-34" title="Regional Level Memcache"><span class="taxon">11.4. </span><bdi>Regional Level Memcache</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-35"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-35" title="Controlling replication in regional pools"><span class="taxon">11.5. </span><bdi>Controlling replication in regional pools</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-36"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-36" title="Bringing up new pools"><span class="taxon">11.6. </span><bdi>Bringing up new pools</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-37"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-37" title="Cross Regional Memcached"><span class="taxon">11.7. </span><bdi>Cross Regional Memcached</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r51-section-38"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-38" title="Spanner"><span class="taxon">12. </span><bdi>Spanner</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-39"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-39" title="Design"><span class="taxon">12.1. </span><bdi>Design</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-40"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-40" title="Writes and Reads"><span class="taxon">12.1.1. </span><bdi>Writes and Reads</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-41"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-41" title="Database Buckets"><span class="taxon">12.2. </span><bdi>Database Buckets</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-42"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-42" title="Data Model"><span class="taxon">12.3. </span><bdi>Data Model</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-43"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-43" title="truetime"><span class="taxon">12.4. </span><bdi>truetime</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-44"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-44" title="CAP theorem and spanner"><span class="taxon">12.5. </span><bdi>CAP theorem and spanner</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-45"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-45" title="DB Transactions"><span class="taxon">12.6. </span><bdi>DB Transactions</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-46"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-46" title="Read Transactions"><span class="taxon">12.6.1. </span><bdi>Read Transactions</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-47"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-47" title="Uses a 2PC"><span class="taxon">12.6.2. </span><bdi>Uses a 2PC</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r51-section-48"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-48" title="Schema Change Transactions"><span class="taxon">12.6.3. </span><bdi>Schema Change Transactions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-49"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-49" title="Eval"><span class="taxon">12.7. </span><bdi>Eval</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r51-section-50"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r51-section-50" title="Spanner SWE Tea Series"><span class="taxon">12.8. </span><bdi>Spanner SWE Tea Series</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 4</a>
+      <a href="#filed">Filed here 4</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-60e89de2-2826-4c7f-9df6-69a0c00f11a2">
+        <summary><bdi>distributed systems</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-60e89de2-2826-4c7f-9df6-69a0c00f11a2.5e6d1746-a542-4380-961e-1d323a5f1601" class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" dir="auto">Cassandra</a></li>
+        
+          <li><a id="with-60e89de2-2826-4c7f-9df6-69a0c00f11a2.89bcb0b1-6c3a-423d-a756-ef32ed382b31" class="link local" href="/notes/89bcb0b1-6c3a-423d-a756-ef32ed382b31/" dir="auto">dataflow</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">All of <bdi>distributed systems</bdi> →</a>
+      </details>
+      
+      <details id="with-0c832bad-e9a5-4b04-8a2a-851647119a10">
+        <summary><bdi>computers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-0c832bad-e9a5-4b04-8a2a-851647119a10.1076478c-ba87-4c59-bf16-93eb1832cfcc" class="link local" href="/notes/1076478c-ba87-4c59-bf16-93eb1832cfcc/" dir="auto">postgres</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">All of <bdi>computers</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

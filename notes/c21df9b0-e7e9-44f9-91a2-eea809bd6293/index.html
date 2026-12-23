@@ -1,50 +1,282 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>libya · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>libya · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">libya</span> <a class="slug" href="/notes/c21df9b0-e7e9-44f9-91a2-eea809bd6293/" title="C21DF9B0-E7E9-44F9-91A2-EEA809BD6293" aria-label="Permanent link to libya">[c21df9b0]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/">middle east</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="c21df9b0-e7e9-44f9-91a2-eea809bd6293">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">libya</span> <a class="slug" href="/notes/c21df9b0-e7e9-44f9-91a2-eea809bd6293/" title="C21DF9B0-E7E9-44F9-91A2-EEA809BD6293" aria-label="Permanent link to libya">[c21df9b0]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/" data-mention="c61c3fe4-06c6-4621-818b-503e36e83b7c" title="middle east" dir="auto">middle east</a></p>
+<p dir="auto">
 https://www.researchgate.net/publication/332719042_Conflict_resolution_in_Libya_What_works</p>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Sidi abdulsalam - ziytan close to misrata" data-title="Sidi abdulsalam - ziytan close to misrata" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Sidi abdulsalam - ziytan close to misrata</span></h2></header></summary></details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Libya August 2026" data-title="Libya August 2026" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Libya August 2026</span></h2></header></summary><ul>
-<li>Tripoli is significantly safer than expected</li>
-<li>also way more fun, very free and cheap?</li>
-<li>Tourism most of the cost?</li>
-<li>Oil is all in the east, you can sort of see this</li>
-<li>No visible guns in the west?</li>
-<li>Also more amaziegh stuff in the west?</li>
-<li>Misrata war museum is intense</li>
-<li>Lots of culutral stuff to do in misrata</li>
-<li>Saw a horse back competition</li>
-<li>Tripoli is a large, modern city</li>
-<li>
-<p>Beaches are quite nice, but split between really ugly (shabab ones) and family friendly ones</p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Sidi abdulsalam - ziytan close to misrata" data-title="Sidi abdulsalam - ziytan close to misrata" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Sidi abdulsalam - ziytan close to misrata</span></h2></header></summary></details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Libya August 2026" data-title="Libya August 2026" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Libya August 2026</span></h2></header></summary><ul>
+<li dir="auto">Tripoli is significantly safer than expected</li>
+<li dir="auto">also way more fun, very free and cheap?</li>
+<li dir="auto">Tourism most of the cost?</li>
+<li dir="auto">Oil is all in the east, you can sort of see this</li>
+<li dir="auto">No visible guns in the west?</li>
+<li dir="auto">Also more amaziegh stuff in the west?</li>
+<li dir="auto">Misrata war museum is intense</li>
+<li dir="auto">Lots of culutral stuff to do in misrata</li>
+<li dir="auto">Saw a horse back competition</li>
+<li dir="auto">Tripoli is a large, modern city</li>
+<li dir="auto">
+<p dir="auto">Beaches are quite nice, but split between really ugly (shabab ones) and family friendly ones</p>
 <ul>
-<li>Private beach clubs seem quite common?</li>
+<li dir="auto">Private beach clubs seem quite common?</li>
 </ul>
 </li>
-<li>Very clear that there&#39;s lots of byzantine infleunces, early churches, roman baptisms. The west is largely roman while the east is very greek.</li>
-<li>Leptis Manga, Sabratha, Al Kuhms</li>
-<li>More diversity than expected</li>
-<li>And very little stares when it comes for foreigners, definitely not expected</li>
-<li>Electricity seems quite good?</li>
-<li>m3adla, adjusted, for coffee</li>
-<li>eastern libya was definitely rougher</li>
-<li>Signs of Haftar everywhere, definitely more central and personality based</li>
-<li>People said infrastructure was better in the east but seems no? Roads are worse, maybe electricity is better</li>
-<li>Way less tourists in the east, partially because of the 600 dollar visa fee?</li>
-<li>Met some archeologists from italy who were digging stuff up</li>
-<li>Otherwise I had a pretty good time, things that surprised me was the lack of care for foreigners? In Iraq, I&#39;d spend way more time avoiding stares, but that seemed to not be a problem here. Unclear why?</li>
+<li dir="auto">Very clear that there&#39;s lots of byzantine infleunces, early churches, roman baptisms. The west is largely roman while the east is very greek.</li>
+<li dir="auto">Leptis Manga, Sabratha, Al Kuhms</li>
+<li dir="auto">More diversity than expected</li>
+<li dir="auto">And very little stares when it comes for foreigners, definitely not expected</li>
+<li dir="auto">Electricity seems quite good?</li>
+<li dir="auto">m3adla, adjusted, for coffee</li>
+<li dir="auto">eastern libya was definitely rougher</li>
+<li dir="auto">Signs of Haftar everywhere, definitely more central and personality based</li>
+<li dir="auto">People said infrastructure was better in the east but seems no? Roads are worse, maybe electricity is better</li>
+<li dir="auto">Way less tourists in the east, partially because of the 600 dollar visa fee?</li>
+<li dir="auto">Met some archeologists from italy who were digging stuff up</li>
+<li dir="auto">Otherwise I had a pretty good time, things that surprised me was the lack of care for foreigners? In Iraq, I&#39;d spend way more time avoiding stares, but that seemed to not be a problem here. Unclear why?</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">18</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/ca1ea832-614a-4720-a87e-04cad3716e0a/">Barnett et al: International Organizations and the Diffusions of Power</a></li><li><a class="link local" href="/notes/9eed7ec0-e91d-4644-a232-d426d44a6fe3/">constitution making (research handbook)</a></li><li><a class="link local" href="/notes/bbc22504-8425-436c-aa69-0bb5b6cf08bc/">gaddafi</a></li><li><a class="link local" href="/notes/9d053476-2134-4c8c-a711-4c4a958c372f/">government of national accord (GNA)</a></li><li><a class="link local" href="/notes/f0e23d3c-e685-4ebd-a3d4-8b1698114a0c/">khalifa haftar</a></li><li><a class="link local" href="/notes/d73a67be-5b2e-4e32-a802-aa229a8a2c50/">law 37 amnesty</a></li><li><a class="link local" href="/notes/c7879811-258a-477c-ba5a-23afdd3c9448/">libyan national army (LNA)</a></li><li><a class="link local" href="/notes/6029cffb-9331-4a6f-a7b6-b43af373ca05/">mishasha</a></li><li><a class="link local" href="/notes/ff16bc57-9df4-4262-9f83-4f443bddf2c4/">misrata</a></li><li><a class="link local" href="/notes/d7f872fe-2bdf-49f1-b1bc-bd02ed0da540/">Munive and Stepputat - Rethinking Disarmament, Demobilization, and Reintegration Programs</a></li><li><a class="link local" href="/notes/f9481eed-99a7-4478-b3a7-1d1aa3c43d2c/">next generation disarmament, demobilization, and reintegration</a></li><li><a class="link local" href="/notes/acd3a73c-86f6-4c98-8e36-cb608ac43f8f/">Rayburn - Iraq After America</a></li><li><a class="link local" href="/notes/9d00315d-acf5-4940-bc72-1621ba3e766b/">sanusiya</a></li><li><a class="link local" href="/notes/4e914f0a-664d-40a6-9d45-67324c38fc51/">tawargha</a></li><li><a class="link local" href="/notes/1aebb9a3-6649-4fed-8c4c-bc33bfa55149/">tebu</a></li><li><a class="link local" href="/notes/87db6c1a-2828-40af-923c-3d673fc52c99/">thubactics battlion</a></li><li><a class="link local" href="/notes/affcd4be-51ef-4405-99c4-f6844b0cc863/">tuareg</a></li><li><a class="link local" href="/notes/ead052a2-6a80-4aa0-9c3f-0440c053443a/">zintan</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/">middle east</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">6</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-ca1ea832-614a-4720-a87e-04cad3716e0a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/ca1ea832-614a-4720-a87e-04cad3716e0a/" dir="auto">Barnett et al: International Organizations and the Diffusions of Power</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Barnett et al: International Organizations and the Diffusions of Power"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/ca1ea832-614a-4720-a87e-04cad3716e0a/#ref-c21df9b0-e7e9-44f9-91a2-eea809bd6293-1">
+              <span class="excerpt" dir="auto"><mark>libya</mark>&#39;s endless debate about who gets a seat at the table is anotehr</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-9eed7ec0-e91d-4644-a232-d426d44a6fe3">
+        
+        <div class="fold-label"><a class="link local" href="/notes/9eed7ec0-e91d-4644-a232-d426d44a6fe3/" dir="auto">constitution making (research handbook)</a> <span class="relation-count">2 mentions</span></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in constitution making (research handbook)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/9eed7ec0-e91d-4644-a232-d426d44a6fe3/#ref-c21df9b0-e7e9-44f9-91a2-eea809bd6293-1">
+              
+              <span class="locator">§ 1.3.1  libya <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/9eed7ec0-e91d-4644-a232-d426d44a6fe3/#ref-c21df9b0-e7e9-44f9-91a2-eea809bd6293-2">
+              
+              <span class="locator">§ 1.4.3.2  libya <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d7f872fe-2bdf-49f1-b1bc-bd02ed0da540">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d7f872fe-2bdf-49f1-b1bc-bd02ed0da540/" dir="auto">Munive and Stepputat - Rethinking Disarmament, Demobilization, and Reintegration Programs</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Munive and Stepputat - Rethinking Disarmament, Demobilization, and Reintegration Programs"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d7f872fe-2bdf-49f1-b1bc-bd02ed0da540/#ref-c21df9b0-e7e9-44f9-91a2-eea809bd6293-1">
+              <span class="excerpt" dir="auto">states that afghanistan, <mark>libya</mark>, syria, and iraq will mean bypassing the standard DDR templates and focussing instead on…</span>
+              <span class="locator">§ 3  Assumptions about Demobilization and Disarmament of ANSAs <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-f9481eed-99a7-4478-b3a7-1d1aa3c43d2c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f9481eed-99a7-4478-b3a7-1d1aa3c43d2c/" dir="auto">next generation disarmament, demobilization, and reintegration</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in next generation disarmament, demobilization, and reintegration"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f9481eed-99a7-4478-b3a7-1d1aa3c43d2c/#ref-c21df9b0-e7e9-44f9-91a2-eea809bd6293-1">
+              <span class="excerpt" dir="auto">…soldiers, rebels and miltias, in place like the central african republic (CAR), <mark>libya</mark>, mali and the niger delta</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-acd3a73c-86f6-4c98-8e36-cb608ac43f8f">
+        
+        <div class="fold-label"><a class="link local" href="/notes/acd3a73c-86f6-4c98-8e36-cb608ac43f8f/" dir="auto">Rayburn - Iraq After America</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Rayburn - Iraq After America"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/acd3a73c-86f6-4c98-8e36-cb608ac43f8f/#ref-c21df9b0-e7e9-44f9-91a2-eea809bd6293-1">
+              <span class="excerpt" dir="auto">Kirkuk&#39;s proven reserves = <mark>libya</mark></span>
+              <span class="locator">§ 7  Chapter 6: The Kurdish Maximalists <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-9d00315d-acf5-4940-bc72-1621ba3e766b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/9d00315d-acf5-4940-bc72-1621ba3e766b/" dir="auto">sanusiya</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in sanusiya"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/9d00315d-acf5-4940-bc72-1621ba3e766b/#ref-c21df9b0-e7e9-44f9-91a2-eea809bd6293-1">
+              <span class="excerpt" dir="auto">sufism, <mark>libya</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">12</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/bbc22504-8425-436c-aa69-0bb5b6cf08bc/" dir="auto">gaddafi</a></li><li><a class="link local" href="/notes/9d053476-2134-4c8c-a711-4c4a958c372f/" dir="auto">government of national accord (GNA)</a></li><li><a class="link local" href="/notes/f0e23d3c-e685-4ebd-a3d4-8b1698114a0c/" dir="auto">khalifa haftar</a></li><li><a class="link local" href="/notes/d73a67be-5b2e-4e32-a802-aa229a8a2c50/" dir="auto">law 37 amnesty</a></li><li><a class="link local" href="/notes/c7879811-258a-477c-ba5a-23afdd3c9448/" dir="auto">libyan national army (LNA)</a></li><li><a class="link local" href="/notes/6029cffb-9331-4a6f-a7b6-b43af373ca05/" dir="auto">mishasha</a></li><li><a class="link local" href="/notes/ff16bc57-9df4-4262-9f83-4f443bddf2c4/" dir="auto">misrata</a></li><li><a class="link local" href="/notes/4e914f0a-664d-40a6-9d45-67324c38fc51/" dir="auto">tawargha</a></li><li><a class="link local" href="/notes/1aebb9a3-6649-4fed-8c4c-bc33bfa55149/" dir="auto">tebu</a></li><li><a class="link local" href="/notes/87db6c1a-2828-40af-923c-3d673fc52c99/" dir="auto">thubactics battlion</a></li><li><a class="link local" href="/notes/affcd4be-51ef-4405-99c4-f6844b0cc863/" dir="auto">tuareg</a></li><li><a class="link local" href="/notes/ead052a2-6a80-4aa0-9c3f-0440c053443a/" dir="auto">zintan</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/c61c3fe4-06c6-4621-818b-503e36e83b7c/" dir="auto">middle east</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Sidi abdulsalam - ziytan close to misrata"><span class="taxon">1. </span>Sidi abdulsalam - ziytan close to misrata</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Libya August 2026"><span class="taxon">2. </span>Libya August 2026</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Sidi abdulsalam - ziytan close to misrata"><span class="taxon">1. </span><bdi>Sidi abdulsalam - ziytan close to misrata</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Libya August 2026"><span class="taxon">2. </span><bdi>Libya August 2026</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 6</a>
+      <a href="#filed">Filed here 12</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb">
+        <summary><bdi>people</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb.f0e23d3c-e685-4ebd-a3d4-8b1698114a0c" class="link local" href="/notes/f0e23d3c-e685-4ebd-a3d4-8b1698114a0c/" dir="auto">khalifa haftar</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/">All of <bdi>people</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

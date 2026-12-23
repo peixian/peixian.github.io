@@ -1,85 +1,193 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>containerd · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>containerd · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">containerd</span> <a class="slug" href="/notes/f2a68fd0-36b2-4f11-88c9-508128d887a4/" title="F2A68FD0-36B2-4F11-88C9-508128D887A4" aria-label="Permanent link to containerd">[f2a68fd0]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/">kubernetes (k8s)</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="f2a68fd0-36b2-4f11-88c9-508128d887a4">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">containerd</span> <a class="slug" href="/notes/f2a68fd0-36b2-4f11-88c9-508128d887a4/" title="F2A68FD0-36B2-4F11-88C9-508128D887A4" aria-label="Permanent link to containerd">[f2a68fd0]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" data-mention="a0a37a5e-a266-46b3-8148-d7a40a5f1f78" title="kubernetes (k8s)" dir="auto">kubernetes (k8s)</a></p>
 <ul>
-<li>&#34;Container runtime&#34;</li>
-<li>below docker and kube</li>
-<li>above runc, Kata, Firecracker, gVisor</li>
-<li>Extensible resource manager</li>
-<li>originally built up alongisde docker</li>
-<li>new interface for managing containers and images</li>
-<li>most memory efficient and stable</li>
-<li>most stuff flows through the core</li>
-<li>communicates with grpc</li>
+<li dir="auto">&#34;Container runtime&#34;</li>
+<li dir="auto">below docker and kube</li>
+<li dir="auto">above runc, Kata, Firecracker, gVisor</li>
+<li dir="auto">Extensible resource manager</li>
+<li dir="auto">originally built up alongisde docker</li>
+<li dir="auto">new interface for managing containers and images</li>
+<li dir="auto">most memory efficient and stable</li>
+<li dir="auto">most stuff flows through the core</li>
+<li dir="auto">communicates with grpc</li>
 </ul>
-<section class="block branch"><details open="" id="r8-section-1"><summary aria-label="1. CRI" data-title="CRI" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">CRI</span></h2></header></summary><ul>
-<li>Two grpc services</li>
-<li>image and runtime</li>
-<li>responsible for defining the pod and all cgroups</li>
-<li>invokes CNI after the first container is created</li>
+<section class="block branch" id="r8-section-1"><details open=""><summary aria-label="1. CRI" data-title="CRI" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">CRI</span></h2></header></summary><ul>
+<li dir="auto">Two grpc services</li>
+<li dir="auto">image and runtime</li>
+<li dir="auto">responsible for defining the pod and all cgroups</li>
+<li dir="auto">invokes CNI after the first container is created</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r8-section-2"><summary aria-label="2. Resource management" data-title="Resource management" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Resource management</span></h2></header></summary><ul>
-<li>
-<p>current</p>
+</details></section><section class="block branch" id="r8-section-2"><details open=""><summary aria-label="2. Resource management" data-title="Resource management" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Resource management</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">current</p>
 <ul>
-<li>CPU manager in kubelet</li>
-<li>strange, difficult to use</li>
-</ul>
-</li>
-<li>
-<p>NRI</p>
-<ul>
-<li>kubelet abstraction is too blurry</li>
-<li>hook into container lifecycle is the correct way</li>
-<li>dynamic topology and cpu pinning with NRI</li>
+<li dir="auto">CPU manager in kubelet</li>
+<li dir="auto">strange, difficult to use</li>
 </ul>
 </li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r8-section-3"><summary aria-label="3. Runtime" data-title="Runtime" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Runtime</span></h2></header></summary><ul>
-<li>
-<p>Starts up new runtime shims</p>
+<li dir="auto">
+<p dir="auto">NRI</p>
 <ul>
-<li>
-<p>OCI runtime shims</p>
-<ul>
-<li>runc/kata/Firecracker</li>
+<li dir="auto">kubelet abstraction is too blurry</li>
+<li dir="auto">hook into container lifecycle is the correct way</li>
+<li dir="auto">dynamic topology and cpu pinning with NRI</li>
 </ul>
 </li>
 </ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r8-section-4"><summary aria-label="4. Plugin System" data-title="Plugin System" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Plugin System</span></h2></header></summary><ul>
-<li>
-<p>OCI spec outlines how to run a unpacked filesystem bundle</p>
+</details></section><section class="block branch" id="r8-section-3"><details open=""><summary aria-label="3. Runtime" data-title="Runtime" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Runtime</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Starts up new runtime shims</p>
 <ul>
-<li>tar/gzip + overlayFS + runC</li>
+<li dir="auto">
+<p dir="auto">OCI runtime shims</p>
+<ul>
+<li dir="auto">runc/kata/Firecracker</li>
 </ul>
 </li>
-<li>containerd makes external plugins as backend</li>
 </ul>
-<section class="block branch"><details open="" id="r8-section-5"><summary aria-label="4.1. Generic image layer support" data-title="Generic image layer support" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Generic image layer support</span></h3></header></summary><ul>
-<li>OCI image layer described the media type</li>
+</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r8-section-6"><summary aria-label="4.2. ShimV2 for runtime implementation" data-title="ShimV2 for runtime implementation" data-number="4.2"><header><h3 class="tree-heading"><span class="taxon">4.2. </span><span class="section-title">ShimV2 for runtime implementation</span></h3></header></summary><ul>
-<li>First class shim API</li>
+</details></section><section class="block branch" id="r8-section-4"><details open=""><summary aria-label="4. Plugin System" data-title="Plugin System" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Plugin System</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">OCI spec outlines how to run a unpacked filesystem bundle</p>
+<ul>
+<li dir="auto">tar/gzip + overlayFS + runC</li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r8-section-7"><summary aria-label="5. Arch" data-title="Arch" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Arch</span></h2></header></summary><ul>
-<li>Shim has the most state</li>
-<li>API and client have the least state</li>
-<li>1.4 is the most recent release</li>
+</li>
+<li dir="auto">containerd makes external plugins as backend</li>
+</ul>
+<section class="block branch" id="r8-section-5"><details open=""><summary aria-label="4.1. Generic image layer support" data-title="Generic image layer support" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Generic image layer support</span></h3></header></summary><ul>
+<li dir="auto">OCI image layer described the media type</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-6"><details open=""><summary aria-label="4.2. ShimV2 for runtime implementation" data-title="ShimV2 for runtime implementation" data-number="4.2"><header><h3 class="tree-heading"><span class="taxon">4.2. </span><span class="section-title">ShimV2 for runtime implementation</span></h3></header></summary><ul>
+<li dir="auto">First class shim API</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r8-section-7"><details open=""><summary aria-label="5. Arch" data-title="Arch" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Arch</span></h2></header></summary><ul>
+<li dir="auto">Shim has the most state</li>
+<li dir="auto">API and client have the least state</li>
+<li dir="auto">1.4 is the most recent release</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/">kubernetes (k8s)</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" dir="auto">kubernetes (k8s)</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r8-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-1" title="CRI"><span class="taxon">1. </span>CRI</a></li><li class="toc-depth-0" data-target="r8-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-2" title="Resource management"><span class="taxon">2. </span>Resource management</a></li><li class="toc-depth-0" data-target="r8-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-3" title="Runtime"><span class="taxon">3. </span>Runtime</a></li><li class="toc-depth-0" data-target="r8-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-4" title="Plugin System"><span class="taxon">4. </span>Plugin System</a></li><li class="toc-depth-1" data-target="r8-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-5" title="Generic image layer support"><span class="taxon">4.1. </span>Generic image layer support</a></li><li class="toc-depth-1" data-target="r8-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-6" title="ShimV2 for runtime implementation"><span class="taxon">4.2. </span>ShimV2 for runtime implementation</a></li><li class="toc-depth-0" data-target="r8-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-7" title="Arch"><span class="taxon">5. </span>Arch</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r8-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-1" title="CRI"><span class="taxon">1. </span><bdi>CRI</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-2" title="Resource management"><span class="taxon">2. </span><bdi>Resource management</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-3" title="Runtime"><span class="taxon">3. </span><bdi>Runtime</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-4" title="Plugin System"><span class="taxon">4. </span><bdi>Plugin System</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r8-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-5" title="Generic image layer support"><span class="taxon">4.1. </span><bdi>Generic image layer support</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r8-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-6" title="ShimV2 for runtime implementation"><span class="taxon">4.2. </span><bdi>ShimV2 for runtime implementation</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r8-section-7" title="Arch"><span class="taxon">5. </span><bdi>Arch</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

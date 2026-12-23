@@ -1,32 +1,155 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>hagiography · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>hagiography · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">hagiography</span> <a class="slug" href="/notes/4ba6fc83-eae6-4826-9068-f2f9452bfd86/" title="4BA6FC83-EAE6-4826-9068-F2F9452BFD86" aria-label="Permanent link to hagiography">[4ba6fc83]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">grad school</a></p>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. textbooks" data-title="textbooks" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title"><a class="link local" href="/notes/76e118fe-5862-4d37-9b0e-89fb2a3aa715/">textbooks</a></span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.degruyter.com/search?query=hagiography&amp;startItem=110&amp;pageSize=10&amp;sortBy=relevance&amp;documentTypeFacet=book" title="https://www.degruyter.com/search?query=hagiography&amp;startItem=110&amp;pageSize=10&amp;sortBy=relevance&amp;documentTypeFacet=book">www.degruyter.com/search?query=hagiography&amp;startItem=110&amp;pageSize=10&amp;sortBy=relevance&amp;documentTypeFacet=book</a></li>
-<li><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9780691233239/html" title="https://www.degruyter.com/document/doi/10.1515/9780691233239/html">www.degruyter.com/document/doi/10.1515/9780691233239/html</a></li>
-<li><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9781503616066/html" title="https://www.degruyter.com/document/doi/10.1515/9781503616066/html">www.degruyter.com/document/doi/10.1515/9781503616066/html</a></li>
-<li><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9780824890216/html" title="https://www.degruyter.com/document/doi/10.1515/9780824890216/html">www.degruyter.com/document/doi/10.1515/9780824890216/html</a></li>
-<li><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9783112208991/html" title="https://www.degruyter.com/document/doi/10.1515/9783112208991/html">www.degruyter.com/document/doi/10.1515/9783112208991/html</a></li>
-<li><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9783110689686/html" title="https://www.degruyter.com/document/doi/10.1515/9783110689686/html">www.degruyter.com/document/doi/10.1515/9783110689686/html</a></li>
-<li><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9780691184180/html" title="https://www.degruyter.com/document/doi/10.1515/9780691184180/html">www.degruyter.com/document/doi/10.1515/9780691184180/html</a></li>
-<li><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9783110419221/html" title="https://www.degruyter.com/document/doi/10.1515/9783110419221/html">www.degruyter.com/document/doi/10.1515/9783110419221/html</a></li>
-<li><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9780691191126/html" title="https://www.degruyter.com/document/doi/10.1515/9780691191126/html">www.degruyter.com/document/doi/10.1515/9780691191126/html</a></li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="4ba6fc83-eae6-4826-9068-f2f9452bfd86">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">hagiography</span> <a class="slug" href="/notes/4ba6fc83-eae6-4826-9068-f2f9452bfd86/" title="4BA6FC83-EAE6-4826-9068-F2F9452BFD86" aria-label="Permanent link to hagiography">[4ba6fc83]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/" data-mention="08700b30-6476-438a-a1cb-8452db3dea4f" title="grad school" id="ref-08700b30-6476-438a-a1cb-8452db3dea4f-1">grad school</a></p>
+<section class="block branch" id="r3-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title"><a class="link local" href="/notes/76e118fe-5862-4d37-9b0e-89fb2a3aa715/" data-mention="76e118fe-5862-4d37-9b0e-89fb2a3aa715" title="textbooks" id="ref-76e118fe-5862-4d37-9b0e-89fb2a3aa715-1">textbooks</a></span></h2></header><details open=""><summary aria-label="1. textbooks" data-title="textbooks" data-number="1"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/search?query=hagiography&amp;startItem=110&amp;pageSize=10&amp;sortBy=relevance&amp;documentTypeFacet=book" title="https://www.degruyter.com/search?query=hagiography&amp;startItem=110&amp;pageSize=10&amp;sortBy=relevance&amp;documentTypeFacet=book">www.degruyter.com/search?query=hagiography&amp;startItem=110&amp;pageSize=10&amp;sortBy=relevance&amp;documentTypeFacet=book</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9780691233239/html" title="https://www.degruyter.com/document/doi/10.1515/9780691233239/html">www.degruyter.com/document/doi/10.1515/9780691233239/html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9781503616066/html" title="https://www.degruyter.com/document/doi/10.1515/9781503616066/html">www.degruyter.com/document/doi/10.1515/9781503616066/html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9780824890216/html" title="https://www.degruyter.com/document/doi/10.1515/9780824890216/html">www.degruyter.com/document/doi/10.1515/9780824890216/html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9783112208991/html" title="https://www.degruyter.com/document/doi/10.1515/9783112208991/html">www.degruyter.com/document/doi/10.1515/9783112208991/html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9783110689686/html" title="https://www.degruyter.com/document/doi/10.1515/9783110689686/html">www.degruyter.com/document/doi/10.1515/9783110689686/html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9780691184180/html" title="https://www.degruyter.com/document/doi/10.1515/9780691184180/html">www.degruyter.com/document/doi/10.1515/9780691184180/html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9783110419221/html" title="https://www.degruyter.com/document/doi/10.1515/9783110419221/html">www.degruyter.com/document/doi/10.1515/9783110419221/html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.degruyter.com/document/doi/10.1515/9780691191126/html" title="https://www.degruyter.com/document/doi/10.1515/9780691191126/html">www.degruyter.com/document/doi/10.1515/9780691191126/html</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Votum (vows)" data-title="Votum (vows)" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Votum (vows)</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Votum" title="https://en.wikipedia.org/wiki/Votum">en.wikipedia.org/wiki/Votum</a></li>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Votum (vows)" data-title="Votum (vows)" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Votum (vows)</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Votum" title="https://en.wikipedia.org/wiki/Votum">en.wikipedia.org/wiki/Votum</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/4f61840d-e492-4e4e-80e0-cd599cb255cc/">Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">grad school</a></li><li><a class="link local" href="/notes/76e118fe-5862-4d37-9b0e-89fb2a3aa715/">textbooks</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-4f61840d-e492-4e4e-80e0-cd599cb255cc">
+        
+        <div class="fold-label"><a class="link local" href="/notes/4f61840d-e492-4e4e-80e0-cd599cb255cc/" dir="auto">Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/4f61840d-e492-4e4e-80e0-cd599cb255cc/#ref-4ba6fc83-eae6-4826-9068-f2f9452bfd86-1">
+              <span class="excerpt" dir="auto">Saint making is a central part of the way, the myth of Kobo Daishi and <mark>hagiography</mark></span>
+              <span class="locator">§ 1  Notes <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/" dir="auto">grad school</a></li><li><a class="link local" href="/notes/76e118fe-5862-4d37-9b0e-89fb2a3aa715/" dir="auto">textbooks</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="textbooks"><span class="taxon">1. </span>textbooks</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Votum (vows)"><span class="taxon">2. </span>Votum (vows)</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="textbooks"><span class="taxon">1. </span><bdi>textbooks</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Votum (vows)"><span class="taxon">2. </span><bdi>Votum (vows)</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

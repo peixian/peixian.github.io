@@ -1,41 +1,115 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>kyoto tycoon · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>kyoto tycoon · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">kyoto tycoon</span> <a class="slug" href="/notes/90d769ed-5d0b-4148-9200-8c99c97bb28c/" title="90D769ED-5D0B-4148-9200-8C99C97BB28C" aria-label="Permanent link to kyoto tycoon">[90d769ed]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
-<p>
-KV store like <a class="link local" href="/notes/7d815c05-c23b-40cb-807c-27e749c56c27/">redis</a>, except on disk, similar to LMDB</p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="90d769ed-5d0b-4148-9200-8c99c97bb28c">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">kyoto tycoon</span> <a class="slug" href="/notes/90d769ed-5d0b-4148-9200-8c99c97bb28c/" title="90D769ED-5D0B-4148-9200-8C99C97BB28C" aria-label="Permanent link to kyoto tycoon">[90d769ed]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
+<p dir="auto">
+KV store like <a class="link local" href="/notes/7d815c05-c23b-40cb-807c-27e749c56c27/" data-mention="7d815c05-c23b-40cb-807c-27e749c56c27" title="redis" id="ref-7d815c05-c23b-40cb-807c-27e749c56c27-1">redis</a>, except on disk, similar to LMDB</p>
+<p dir="auto">
 Kyoto Cabinet is the frontend, Kyoto tycoon is the backend, kyoto tycoon is a follow up to tokyo tyrant</p>
 <ul>
-<li><a class="link external bare-url" href="https://fallabs.com/kyototycoon/" title="https://fallabs.com/kyototycoon/">fallabs.com/kyototycoon/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://fallabs.com/kyototycoon/" title="https://fallabs.com/kyototycoon/">fallabs.com/kyototycoon/</a></li>
 </ul>
-<p>Current usage can be found on <a class="link external bare-url" href="http://charlesleifer.com/blog/kyoto-tycoon-in-2019/" title="http://charlesleifer.com/blog/kyoto-tycoon-in-2019/">charlesleifer.com/blog/kyoto-tycoon-in-2019/</a></p>
+<p dir="auto">Current usage can be found on <a class="link external bare-url" href="http://charlesleifer.com/blog/kyoto-tycoon-in-2019/" title="http://charlesleifer.com/blog/kyoto-tycoon-in-2019/">charlesleifer.com/blog/kyoto-tycoon-in-2019/</a></p>
 <ul>
-<li>
-<p>Used by cloudflare back in the day <a class="link external bare-url" href="https://github.com/cloudflarearchive/kyotocabinet" title="https://github.com/cloudflarearchive/kyotocabinet">github.com/cloudflarearchive/kyotocabinet</a></p>
+<li dir="auto">
+<p dir="auto">Used by cloudflare back in the day <a class="link external bare-url" href="https://github.com/cloudflarearchive/kyotocabinet" title="https://github.com/cloudflarearchive/kyotocabinet">github.com/cloudflarearchive/kyotocabinet</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://news.ycombinator.com/item?id=18892634" title="https://news.ycombinator.com/item?id=18892634">news.ycombinator.com/item?id=18892634</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://news.ycombinator.com/item?id=18892634" title="https://news.ycombinator.com/item?id=18892634">news.ycombinator.com/item?id=18892634</a></li>
 </ul>
 </li>
-<li>&#34;Current&#34; builds by Altice Labs: <a class="link external bare-url" href="https://github.com/alticelabs/kyoto/releases" title="https://github.com/alticelabs/kyoto/releases">github.com/alticelabs/kyoto/releases</a></li>
-<li>vs leveldb: <a class="link external bare-url" href="https://maxpert.tumblr.com/post/8330476086/leveldb-vs-kyoto-cabinet-my-findings" title="https://maxpert.tumblr.com/post/8330476086/leveldb-vs-kyoto-cabinet-my-findings">maxpert.tumblr.com/post/8330476086/leveldb-vs-kyoto-cabinet-my-findings</a></li>
-<li><a class="link external bare-url" href="https://news.ycombinator.com/item?id=18891764" title="https://news.ycombinator.com/item?id=18891764">news.ycombinator.com/item?id=18891764</a></li>
-<li>Similar to Aerospike (<a class="link external bare-url" href="https://www.aerospike.com/)?" title="https://www.aerospike.com/)?">www.aerospike.com/)?</a></li>
-<li><a class="link external bare-url" href="https://www.anchor.com.au/blog/2013/05/second-strike-with-lightning/" title="https://www.anchor.com.au/blog/2013/05/second-strike-with-lightning/">www.anchor.com.au/blog/2013/05/second-strike-with-lightning/</a></li>
-<li><a class="link external bare-url" href="http://www.lmdb.tech/bench/microbench/benchmark.html" title="http://www.lmdb.tech/bench/microbench/benchmark.html">www.lmdb.tech/bench/microbench/benchmark.html</a></li>
-<li><a class="link external bare-url" href="http://www.lmdb.tech/bench/microbench/" title="http://www.lmdb.tech/bench/microbench/">www.lmdb.tech/bench/microbench/</a></li>
+<li dir="auto">&#34;Current&#34; builds by Altice Labs: <a class="link external bare-url" href="https://github.com/alticelabs/kyoto/releases" title="https://github.com/alticelabs/kyoto/releases">github.com/alticelabs/kyoto/releases</a></li>
+<li dir="auto">vs leveldb: <a class="link external bare-url" href="https://maxpert.tumblr.com/post/8330476086/leveldb-vs-kyoto-cabinet-my-findings" title="https://maxpert.tumblr.com/post/8330476086/leveldb-vs-kyoto-cabinet-my-findings">maxpert.tumblr.com/post/8330476086/leveldb-vs-kyoto-cabinet-my-findings</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://news.ycombinator.com/item?id=18891764" title="https://news.ycombinator.com/item?id=18891764">news.ycombinator.com/item?id=18891764</a></li>
+<li dir="auto">Similar to Aerospike (<a class="link external bare-url" href="https://www.aerospike.com/)?" title="https://www.aerospike.com/)?">www.aerospike.com/)?</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.anchor.com.au/blog/2013/05/second-strike-with-lightning/" title="https://www.anchor.com.au/blog/2013/05/second-strike-with-lightning/">www.anchor.com.au/blog/2013/05/second-strike-with-lightning/</a></li>
+<li dir="auto"><a class="link external bare-url" href="http://www.lmdb.tech/bench/microbench/benchmark.html" title="http://www.lmdb.tech/bench/microbench/benchmark.html">www.lmdb.tech/bench/microbench/benchmark.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="http://www.lmdb.tech/bench/microbench/" title="http://www.lmdb.tech/bench/microbench/">www.lmdb.tech/bench/microbench/</a></li>
 </ul>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/7d815c05-c23b-40cb-807c-27e749c56c27/">redis</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/7d815c05-c23b-40cb-807c-27e749c56c27/" dir="auto">redis</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

@@ -1,30 +1,88 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>programming kubernetes chapter 3 - client-go · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>programming kubernetes chapter 3 - client-go · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">programming kubernetes chapter 3 - client-go</span> <a class="slug" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/" title="C45D33E0-E996-47BE-BD16-A0DE8D4979BE" aria-label="Permanent link to programming kubernetes chapter 3 - client-go">[c45d33e0]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/">hausenblas - programming kubernetes</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="c45d33e0-e996-47be-bd16-a0de8d4979be">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">programming kubernetes chapter 3 - client-go</span> <a class="slug" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/" title="C45D33E0-E996-47BE-BD16-A0DE8D4979BE" aria-label="Permanent link to programming kubernetes chapter 3 - client-go">[c45d33e0]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" data-mention="565a859a-81c4-493b-83c9-cb96d65c479b" title="hausenblas - programming kubernetes" dir="auto">hausenblas - programming kubernetes</a></p>
 <ul>
-<li>Overview: controllers can be constructed by calling the client-go library, which provides a set of sensible defaults such as work queues and informers</li>
-<li>
-<p><a class="link external bare-url" href="https://github.com/kubernetes/client-go" title="https://github.com/kubernetes/client-go">github.com/kubernetes/client-go</a></p>
+<li dir="auto">Overview: controllers can be constructed by calling the client-go library, which provides a set of sensible defaults such as work queues and informers</li>
+<li dir="auto">
+<p dir="auto"><a class="link external bare-url" href="https://github.com/kubernetes/client-go" title="https://github.com/kubernetes/client-go">github.com/kubernetes/client-go</a></p>
 <ul>
-<li>most api types can be found under <a class="link external bare-url" href="https://github.com/kubernetes/client-go/tree/master/listers" title="https://github.com/kubernetes/client-go/tree/master/listers">github.com/kubernetes/client-go/tree/master/listers</a></li>
+<li dir="auto">most api types can be found under <a class="link external bare-url" href="https://github.com/kubernetes/client-go/tree/master/listers" title="https://github.com/kubernetes/client-go/tree/master/listers">github.com/kubernetes/client-go/tree/master/listers</a></li>
 </ul>
 </li>
-<li>api definitions: <a class="link external bare-url" href="https://github.com/kubernetes/api" title="https://github.com/kubernetes/api">github.com/kubernetes/api</a></li>
-<li>
-<p><a class="link external bare-url" href="https://github.com/kubernetes/apimachinery" title="https://github.com/kubernetes/apimachinery">github.com/kubernetes/apimachinery</a> - generic building blocks to kube-like API, not restricted to container management</p>
+<li dir="auto">api definitions: <a class="link external bare-url" href="https://github.com/kubernetes/api" title="https://github.com/kubernetes/api">github.com/kubernetes/api</a></li>
+<li dir="auto">
+<p dir="auto"><a class="link external bare-url" href="https://github.com/kubernetes/apimachinery" title="https://github.com/kubernetes/apimachinery">github.com/kubernetes/apimachinery</a> - generic building blocks to kube-like API, not restricted to container management</p>
 <ul>
-<li>most of the generic API types (<code>ObjectMeta</code>, <code>TypeMeta</code>, <code>GetOptions</code>, <code>ListOptions</code>) are in <a class="link external bare-url" href="https://github.com/kubernetes/apimachinery/tree/master/pkg/apis/meta/v1" title="https://github.com/kubernetes/apimachinery/tree/master/pkg/apis/meta/v1">github.com/kubernetes/apimachinery/tree/master/pkg/apis/meta/v1</a></li>
+<li dir="auto">most of the generic API types (<code>ObjectMeta</code>, <code>TypeMeta</code>, <code>GetOptions</code>, <code>ListOptions</code>) are in <a class="link external bare-url" href="https://github.com/kubernetes/apimachinery/tree/master/pkg/apis/meta/v1" title="https://github.com/kubernetes/apimachinery/tree/master/pkg/apis/meta/v1">github.com/kubernetes/apimachinery/tree/master/pkg/apis/meta/v1</a></li>
 </ul>
 </li>
 </ul>
@@ -47,27 +105,27 @@ Tags: <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/">
 </pre>
 </div>
 </div>
-<p>
+<p dir="auto">
 This parses the appropriate kubeconfig and then gets the pods using the <code>GetOptions</code></p>
-<p>
+<p dir="auto">
 If you run a binary inside of a pod inside a cluster, <code>kubelet</code> automatically mounts a sservice account into <code>/var/run/secrets/kubernetes.io/serviceaccount</code></p>
-<p>
+<p dir="auto">
 CRUD operations are run through the <code>XOptions</code>, such as <code>CreateOptions</code> or <code>DeleteOptions</code>. ALl of htem are part of <code>ObjectMeta</code></p>
 <ul>
-<li>alpha/beta/vN verisons are what you would expect (alpha changes, beta is unlikely to break, vN is stable)</li>
-<li>each object stored in etcd is stored as a specific version known as the <em>storage version</em> of that resource</li>
-<li>
-<p>anything served as a kind is a struct</p>
+<li dir="auto">alpha/beta/vN verisons are what you would expect (alpha changes, beta is unlikely to break, vN is stable)</li>
+<li dir="auto">each object stored in etcd is stored as a specific version known as the <em>storage version</em> of that resource</li>
+<li dir="auto">
+<p dir="auto">anything served as a kind is a struct</p>
 <ul>
-<li>all objects can be retrived and deepcopied</li>
-<li>each object stores its groupversionkind</li>
+<li dir="auto">all objects can be retrived and deepcopied</li>
+<li dir="auto">each object stores its groupversionkind</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r12-section-1"><summary aria-label="1. type meta" data-title="type meta" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">type meta</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/kubernetes/apimachinery/blob/10b38829b6211c0d672e14a126479221312d3368/pkg/apis/meta/v1/types.go#L41" title="https://github.com/kubernetes/apimachinery/blob/10b38829b6211c0d672e14a126479221312d3368/pkg/apis/meta/v1/types.go#L41">github.com/kubernetes/apimachinery/blob/10b38829b6211c0d672e14a126479221312d3368/pkg/apis/meta/v1/types.go#L41</a></li>
+<section class="block branch" id="r12-section-1"><details open=""><summary aria-label="1. type meta" data-title="type meta" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">type meta</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/kubernetes/apimachinery/blob/10b38829b6211c0d672e14a126479221312d3368/pkg/apis/meta/v1/types.go#L41" title="https://github.com/kubernetes/apimachinery/blob/10b38829b6211c0d672e14a126479221312d3368/pkg/apis/meta/v1/types.go#L41">github.com/kubernetes/apimachinery/blob/10b38829b6211c0d672e14a126479221312d3368/pkg/apis/meta/v1/types.go#L41</a></li>
 </ul>
-<p>example of a pod declaration</p>
+<p dir="auto">example of a pod declaration</p>
 <div class="src src-go">
 <div class="highlight">
 <pre>  type Pod struct {
@@ -82,49 +140,107 @@ CRUD operations are run through the <code>XOptions</code>, such as <code>CreateO
 </pre>
 </div>
 </div>
-<p>
+<p dir="auto">
 Note that the type and version are not set by the user, they are set when being marshaled in the versionserializer</p>
-</details></section><section class="block branch"><details open="" id="r12-section-2"><summary aria-label="2. ObjectMeta" data-title="ObjectMeta" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title"><code>ObjectMeta</code></span></h2></header></summary><ul>
-<li>corresponds to the <code>metadata</code> section in yaml</li>
-<li>rarely read or written from in client-go code, but very key to the system</li>
+</details></section><section class="block branch" id="r12-section-2"><details open=""><summary aria-label="2. ObjectMeta" data-title="ObjectMeta" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title"><code>ObjectMeta</code></span></h2></header></summary><ul>
+<li dir="auto">corresponds to the <code>metadata</code> section in yaml</li>
+<li dir="auto">rarely read or written from in client-go code, but very key to the system</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-3"><summary aria-label="3. Client Sets" data-title="Client Sets" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Client Sets</span></h2></header></summary><ul>
-<li>gives access to multiple API groups and resources</li>
-<li>also gives access to the discovery client</li>
+</details></section><section class="block branch" id="r12-section-3"><details open=""><summary aria-label="3. Client Sets" data-title="Client Sets" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Client Sets</span></h2></header></summary><ul>
+<li dir="auto">gives access to multiple API groups and resources</li>
+<li dir="auto">also gives access to the discovery client</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-4"><summary aria-label="4. Status subresources" data-title="Status subresources" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Status subresources</span></h2></header></summary><ul>
-<li>each deployment has a status subresource, updatestatus uses an additional http endpoint with <code>/status</code></li>
-<li>used with <code>/apis/apps/v1beta1/namespaces/ns/deployments/name/status</code> can change the status of an object</li>
+</details></section><section class="block branch" id="r12-section-4"><details open=""><summary aria-label="4. Status subresources" data-title="Status subresources" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Status subresources</span></h2></header></summary><ul>
+<li dir="auto">each deployment has a status subresource, updatestatus uses an additional http endpoint with <code>/status</code></li>
+<li dir="auto">used with <code>/apis/apps/v1beta1/namespaces/ns/deployments/name/status</code> can change the status of an object</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-5"><summary aria-label="5. Listing and Deletions" data-title="Listing and Deletions" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Listing and Deletions</span></h2></header></summary><ul>
-<li>ALlows to delete multiple objects of a namespace at once</li>
+</details></section><section class="block branch" id="r12-section-5"><details open=""><summary aria-label="5. Listing and Deletions" data-title="Listing and Deletions" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Listing and Deletions</span></h2></header></summary><ul>
+<li dir="auto">ALlows to delete multiple objects of a namespace at once</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-6"><summary aria-label="6. Watches" data-title="Watches" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Watches</span></h2></header></summary><ul>
-<li>
-<p>Gives an event interface for all changes, returns a channel</p>
+</details></section><section class="block branch" id="r12-section-6"><details open=""><summary aria-label="6. Watches" data-title="Watches" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Watches</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Gives an event interface for all changes, returns a channel</p>
 <ul>
-<li>actually discouraged, should try to use <a class="link local" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/">informers (k8s)</a> instead</li>
+<li dir="auto">actually discouraged, should try to use <a class="link local" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/" data-mention="a65ba6e5-654c-4520-8293-966a010b5f5c" title="informers (k8s)" id="ref-a65ba6e5-654c-4520-8293-966a010b5f5c-1">informers (k8s)</a> instead</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-7"><summary aria-label="7. Client Options" data-title="Client Options" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Client Options</span></h2></header></summary><ul>
-<li>
-<p>can set:</p>
+</details></section><section class="block branch" id="r12-section-7"><details open=""><summary aria-label="7. Client Options" data-title="Client Options" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Client Options</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">can set:</p>
 <ul>
-<li>the version</li>
-<li>wire format</li>
-<li>user agent (allows for debugging and better log readability)</li>
+<li dir="auto">the version</li>
+<li dir="auto">wire format</li>
+<li dir="auto">user agent (allows for debugging and better log readability)</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-8"><summary aria-label="8. informers (k8s) and caching" data-title="informers (k8s) and caching" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title"><a class="link local" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/">informers (k8s)</a> and caching</span></h2></header></summary></details></section><section class="block branch"><details open="" id="r12-section-9"><summary aria-label="9. work queue" data-title="work queue" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">work queue</span></h2></header></summary><ul>
-<li>example: <a class="link external bare-url" href="https://github.com/kubernetes/client-go/blob/master/examples/workqueue/main.go" title="https://github.com/kubernetes/client-go/blob/master/examples/workqueue/main.go">github.com/kubernetes/client-go/blob/master/examples/workqueue/main.go</a></li>
-<li>premade implementation of queue for building controllers</li>
+</details></section><section class="block branch" id="r12-section-8"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title"><a class="link local" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/" data-mention="a65ba6e5-654c-4520-8293-966a010b5f5c" title="informers (k8s)" id="ref-a65ba6e5-654c-4520-8293-966a010b5f5c-2">informers (k8s)</a> and caching</span></h2></header><details open=""><summary aria-label="8. informers (k8s) and caching" data-title="informers (k8s) and caching" data-number="8"></summary></details></section><section class="block branch" id="r12-section-9"><details open=""><summary aria-label="9. work queue" data-title="work queue" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">work queue</span></h2></header></summary><ul>
+<li dir="auto">example: <a class="link external bare-url" href="https://github.com/kubernetes/client-go/blob/master/examples/workqueue/main.go" title="https://github.com/kubernetes/client-go/blob/master/examples/workqueue/main.go">github.com/kubernetes/client-go/blob/master/examples/workqueue/main.go</a></li>
+<li dir="auto">premade implementation of queue for building controllers</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-10"><summary aria-label="10. api machinery (k8s)" data-title="api machinery (k8s)" data-number="10"><header><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title"><a class="link local" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/">api machinery (k8s)</a></span></h2></header></summary></details></section><section class="block branch"><details open="" id="r12-section-11"><summary aria-label="11. vendoring" data-title="vendoring" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">vendoring</span></h2></header></summary><ul>
-<li>typical golang vendoring, or modules</li>
+</details></section><section class="block branch" id="r12-section-10"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">10. </span><span class="section-title"><a class="link local" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/" data-mention="e77cac60-0dab-41bd-9be6-91958f86c4ac" title="api machinery (k8s)" id="ref-e77cac60-0dab-41bd-9be6-91958f86c4ac-1">api machinery (k8s)</a></span></h2></header><details open=""><summary aria-label="10. api machinery (k8s)" data-title="api machinery (k8s)" data-number="10"></summary></details></section><section class="block branch" id="r12-section-11"><details open=""><summary aria-label="11. vendoring" data-title="vendoring" data-number="11"><header><h2 class="tree-heading"><span class="taxon">11. </span><span class="section-title">vendoring</span></h2></header></summary><ul>
+<li dir="auto">typical golang vendoring, or modules</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/">api machinery (k8s)</a></li><li><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/">hausenblas - programming kubernetes</a></li><li><a class="link local" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/">informers (k8s)</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/" dir="auto">api machinery (k8s)</a></li><li><a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" dir="auto">hausenblas - programming kubernetes</a></li><li><a class="link local" href="/notes/a65ba6e5-654c-4520-8293-966a010b5f5c/" dir="auto">informers (k8s)</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r12-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-1" title="type meta"><span class="taxon">1. </span>type meta</a></li><li class="toc-depth-0" data-target="r12-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-2" title="ObjectMeta"><span class="taxon">2. </span>ObjectMeta</a></li><li class="toc-depth-0" data-target="r12-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-3" title="Client Sets"><span class="taxon">3. </span>Client Sets</a></li><li class="toc-depth-0" data-target="r12-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-4" title="Status subresources"><span class="taxon">4. </span>Status subresources</a></li><li class="toc-depth-0" data-target="r12-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-5" title="Listing and Deletions"><span class="taxon">5. </span>Listing and Deletions</a></li><li class="toc-depth-0" data-target="r12-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-6" title="Watches"><span class="taxon">6. </span>Watches</a></li><li class="toc-depth-0" data-target="r12-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-7" title="Client Options"><span class="taxon">7. </span>Client Options</a></li><li class="toc-depth-0" data-target="r12-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-8" title="informers (k8s) and caching"><span class="taxon">8. </span>informers (k8s) and caching</a></li><li class="toc-depth-0" data-target="r12-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-9" title="work queue"><span class="taxon">9. </span>work queue</a></li><li class="toc-depth-0" data-target="r12-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-10" title="api machinery (k8s)"><span class="taxon">10. </span>api machinery (k8s)</a></li><li class="toc-depth-0" data-target="r12-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-11" title="vendoring"><span class="taxon">11. </span>vendoring</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r12-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-1" title="type meta"><span class="taxon">1. </span><bdi>type meta</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-2" title="ObjectMeta"><span class="taxon">2. </span><bdi>ObjectMeta</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-3" title="Client Sets"><span class="taxon">3. </span><bdi>Client Sets</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-4" title="Status subresources"><span class="taxon">4. </span><bdi>Status subresources</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-5" title="Listing and Deletions"><span class="taxon">5. </span><bdi>Listing and Deletions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-6" title="Watches"><span class="taxon">6. </span><bdi>Watches</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-7" title="Client Options"><span class="taxon">7. </span><bdi>Client Options</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-8" title="informers (k8s) and caching"><span class="taxon">8. </span><bdi>informers (k8s) and caching</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-9" title="work queue"><span class="taxon">9. </span><bdi>work queue</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-10" title="api machinery (k8s)"><span class="taxon">10. </span><bdi>api machinery (k8s)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-11" title="vendoring"><span class="taxon">11. </span><bdi>vendoring</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

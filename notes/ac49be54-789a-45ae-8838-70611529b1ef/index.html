@@ -1,37 +1,96 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>ml · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>ml · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">ml</span> <a class="slug" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" title="AC49BE54-789A-45AE-8838-70611529B1EF" aria-label="Permanent link to ml">[ac49be54]</a></h1></header>
-<div id="note"><p>Tags: <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">Computers</a>, <a class="link local" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/">math</a></p>
-<section class="block branch"><details open="" id="r10-section-1"><summary aria-label="1. Neural Architecture Search" data-title="Neural Architecture Search" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Neural Architecture Search</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background" title="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background">docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background</a></li>
-<li>Usually not that high reward and quite costly</li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="ac49be54-789a-45ae-8838-70611529b1ef">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">ml</span> <a class="slug" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" title="AC49BE54-789A-45AE-8838-70611529B1EF" aria-label="Permanent link to ml">[ac49be54]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">Computers</a> · <a class="link local" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/" data-mention="0c55e344-f9ae-4584-b54f-83ec2fce9062" title="math" dir="auto">math</a></p>
+<section class="block branch" id="r10-section-1"><details open=""><summary aria-label="1. Neural Architecture Search" data-title="Neural Architecture Search" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Neural Architecture Search</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background" title="https://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background">docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/training/neural-architecture-search/overview#background</a></li>
+<li dir="auto">Usually not that high reward and quite costly</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-2"><summary aria-label="2. Failures" data-title="Failures" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Failures</span></h2></header></summary><ul>
-<li>Zillow winds down their ml model house flipping scheme: <a class="link external bare-url" href="https://www.prnewswire.com/news-releases/zillow-group-reports-third-quarter-2021-financial-results--shares-plan-to-wind-down-zillow-offers-operations-301414460.html?tc=eml_cleartime" title="https://www.prnewswire.com/news-releases/zillow-group-reports-third-quarter-2021-financial-results--shares-plan-to-wind-down-zillow-offers-operations-301414460.html?tc=eml_cleartime">www.prnewswire.com/news-releases/zillow-group-reports-third-quarter-2021-financial-results--shares-plan-to-wind-down-zillow-offers-operations-301414460.html?tc=eml_cleartime</a></li>
+</details></section><section class="block branch" id="r10-section-2"><details open=""><summary aria-label="2. Failures" data-title="Failures" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Failures</span></h2></header></summary><ul>
+<li dir="auto">Zillow winds down their ml model house flipping scheme: <a class="link external bare-url" href="https://www.prnewswire.com/news-releases/zillow-group-reports-third-quarter-2021-financial-results--shares-plan-to-wind-down-zillow-offers-operations-301414460.html?tc=eml_cleartime" title="https://www.prnewswire.com/news-releases/zillow-group-reports-third-quarter-2021-financial-results--shares-plan-to-wind-down-zillow-offers-operations-301414460.html?tc=eml_cleartime">www.prnewswire.com/news-releases/zillow-group-reports-third-quarter-2021-financial-results--shares-plan-to-wind-down-zillow-offers-operations-301414460.html?tc=eml_cleartime</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-3"><summary aria-label="3. ML Tools" data-title="ML Tools" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">ML Tools</span> <a class="slug" href="/notes/8b46fb82-e7ef-47b3-b0a9-c596cbb7b5fe/" title="8B46FB82-E7EF-47B3-B0A9-C596CBB7B5FE" aria-label="Open this section on its own">[8b46fb82]</a></h2></header></summary><ul>
-<li>visualizer: <a class="link external bare-url" href="https://github.com/lutzroeder/netron" title="https://github.com/lutzroeder/netron">github.com/lutzroeder/netron</a></li>
-<li>voice coloning: <a class="link external bare-url" href="https://git.ecker.tech/mrq/ai-voice-cloning/wiki/Installation" title="https://git.ecker.tech/mrq/ai-voice-cloning/wiki/Installation">git.ecker.tech/mrq/ai-voice-cloning/wiki/Installation</a></li>
-<li>
-<p><a class="link external bare-url" href="https://seamless.metademolab.com/expressive/?utm_source=metaai&amp;utm_medium=web&amp;utm_campaign=seamless&amp;utm_content=landing_page" title="https://seamless.metademolab.com/expressive/?utm_source=metaai&amp;utm_medium=web&amp;utm_campaign=seamless&amp;utm_content=landing_page">seamless.metademolab.com/expressive/?utm_source=metaai&amp;utm_medium=web&amp;utm_campaign=seamless&amp;utm_content=landing_page</a></p>
+</details></section><section class="block branch" id="r10-section-3"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">ML Tools</span> <a class="slug" href="/notes/8b46fb82-e7ef-47b3-b0a9-c596cbb7b5fe/" title="8B46FB82-E7EF-47B3-B0A9-C596CBB7B5FE" aria-label="Open this section on its own">[8b46fb82]</a></h2></header><details open="" data-context="/notes/8b46fb82-e7ef-47b3-b0a9-c596cbb7b5fe/"><summary aria-label="3. ML Tools" data-title="ML Tools" data-number="3"></summary><ul>
+<li dir="auto">visualizer: <a class="link external bare-url" href="https://github.com/lutzroeder/netron" title="https://github.com/lutzroeder/netron">github.com/lutzroeder/netron</a></li>
+<li dir="auto">voice coloning: <a class="link external bare-url" href="https://git.ecker.tech/mrq/ai-voice-cloning/wiki/Installation" title="https://git.ecker.tech/mrq/ai-voice-cloning/wiki/Installation">git.ecker.tech/mrq/ai-voice-cloning/wiki/Installation</a></li>
+<li dir="auto">
+<p dir="auto"><a class="link external bare-url" href="https://seamless.metademolab.com/expressive/?utm_source=metaai&amp;utm_medium=web&amp;utm_campaign=seamless&amp;utm_content=landing_page" title="https://seamless.metademolab.com/expressive/?utm_source=metaai&amp;utm_medium=web&amp;utm_campaign=seamless&amp;utm_content=landing_page">seamless.metademolab.com/expressive/?utm_source=metaai&amp;utm_medium=web&amp;utm_campaign=seamless&amp;utm_content=landing_page</a></p>
 <ul>
-<li>seamless voice models from FB</li>
+<li dir="auto">seamless voice models from FB</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-4"><summary aria-label="4. Tree Based Models" data-title="Tree Based Models" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Tree Based Models</span> <a class="slug" href="/notes/c8173637-8224-4194-b8a6-eb7bb2beb6ba/" title="C8173637-8224-4194-B8A6-EB7BB2BEB6BA" aria-label="Open this section on its own">[c8173637]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://arxiv.org/abs/2207.08815" title="https://arxiv.org/abs/2207.08815">arxiv.org/abs/2207.08815</a></li>
+</details></section><section class="block branch" id="r10-section-4"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Tree Based Models</span> <a class="slug" href="/notes/c8173637-8224-4194-b8a6-eb7bb2beb6ba/" title="C8173637-8224-4194-B8A6-EB7BB2BEB6BA" aria-label="Open this section on its own">[c8173637]</a></h2></header><details open="" data-context="/notes/c8173637-8224-4194-b8a6-eb7bb2beb6ba/"><summary aria-label="4. Tree Based Models" data-title="Tree Based Models" data-number="4"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://arxiv.org/abs/2207.08815" title="https://arxiv.org/abs/2207.08815">arxiv.org/abs/2207.08815</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-5"><summary aria-label="5. Post Training Methods" data-title="Post Training Methods" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Post Training Methods</span></h2></header></summary><table>
+</details></section><section class="block branch" id="r10-section-5"><details open=""><summary aria-label="5. Post Training Methods" data-title="Post Training Methods" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Post Training Methods</span></h2></header></summary><table>
 <thead>
 <tr>
 <th>Method</th>
@@ -67,17 +126,17 @@
 </tr>
 </tbody>
 </table>
-<p class="caption">RLHF / RLAIF / d‑RLAIF / DPO — quick comparison</p></details></section><section class="block branch"><details open="" id="r10-section-6"><summary aria-label="6. DPO (direct preference optimization)" data-title="DPO (direct preference optimization)" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">DPO (direct preference optimization)</span> <a class="slug" href="/notes/ccc946a5-837a-484c-b541-d3e8783a3b2e/" title="CCC946A5-837A-484C-B541-D3E8783A3B2E" aria-label="Open this section on its own">[ccc946a5]</a></h2></header></summary><ul>
-<li>Rafailov, Rafael, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, and Chelsea Finn. “Direct Preference Optimization: Your Language Model Is Secretly a Reward Model.” arXiv:2305.18290. Preprint, arXiv, July 29, 2024. <a class="link external bare-url" href="https://doi.org/10.48550/arXiv.2305.18290" title="https://doi.org/10.48550/arXiv.2305.18290">doi.org/10.48550/arXiv.2305.18290</a>. - <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li>
-<li>Used generally now, llama 4 was done with a combination of online RL (where we have ground truths) and then DPO</li>
-<li>DPO saves you the effort of having to do any specific RM training</li>
-<li>Core claim: the standard RLHF objective (maximize learned reward under a KL constraint to a reference policy) can be optimized <strong><strong>exactly</strong></strong> with a simple <strong><strong>binary cross-entropy</strong></strong> on preference pairs—no actor–critic loop, no on-policy sampling, minimal tuning. (Fig. 1, p.2)</li>
-<li>
-<p>Reparameterization (the “LM is a reward model” insight):</p>
+<p class="caption" dir="auto">RLHF / RLAIF / d‑RLAIF / DPO — quick comparison</p></details></section><section class="block branch" id="r10-section-6"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">DPO (direct preference optimization)</span> <a class="slug" href="/notes/ccc946a5-837a-484c-b541-d3e8783a3b2e/" title="CCC946A5-837A-484C-B541-D3E8783A3B2E" aria-label="Open this section on its own">[ccc946a5]</a></h2></header><details open="" data-context="/notes/ccc946a5-837a-484c-b541-d3e8783a3b2e/"><summary aria-label="6. DPO (direct preference optimization)" data-title="DPO (direct preference optimization)" data-number="6"></summary><ul>
+<li dir="auto">Rafailov, Rafael, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, and Chelsea Finn. “Direct Preference Optimization: Your Language Model Is Secretly a Reward Model.” arXiv:2305.18290. Preprint, arXiv, July 29, 2024. <a class="link external bare-url" href="https://doi.org/10.48550/arXiv.2305.18290" title="https://doi.org/10.48550/arXiv.2305.18290">doi.org/10.48550/arXiv.2305.18290</a>. - <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li>
+<li dir="auto">Used generally now, llama 4 was done with a combination of online RL (where we have ground truths) and then DPO</li>
+<li dir="auto">DPO saves you the effort of having to do any specific RM training</li>
+<li dir="auto">Core claim: the standard RLHF objective (maximize learned reward under a KL constraint to a reference policy) can be optimized <strong><strong>exactly</strong></strong> with a simple <strong><strong>binary cross-entropy</strong></strong> on preference pairs—no actor–critic loop, no on-policy sampling, minimal tuning. (Fig. 1, p.2)</li>
+<li dir="auto">
+<p dir="auto">Reparameterization (the “LM is a reward model” insight):</p>
 <ul>
-<li>Optimal policy under KL control: $ \pi^\star(y \mid x) \propto \pi_{\text{ref}}(y \mid x)\exp\!\left(\tfrac{1}{\beta} r(x,y)\right) $.</li>
-<li>Invert to express reward via policy: $ r(x,y) = \beta \log \tfrac{\pi^\star(y \mid x)}{\pi_{\text{ref}}(y \mid x)} + \beta \log Z(x) $.</li>
-<li>Bradley–Terry preference prob becomes a function of <strong><strong>policy log-ratio</strong></strong> only; the partition cancels. Resulting DPO loss:
+<li dir="auto">Optimal policy under KL control: $ \pi^\star(y \mid x) \propto \pi_{\text{ref}}(y \mid x)\exp\!\left(\tfrac{1}{\beta} r(x,y)\right) $.</li>
+<li dir="auto">Invert to express reward via policy: $ r(x,y) = \beta \log \tfrac{\pi^\star(y \mid x)}{\pi_{\text{ref}}(y \mid x)} + \beta \log Z(x) $.</li>
+<li dir="auto">Bradley–Terry preference prob becomes a function of <strong><strong>policy log-ratio</strong></strong> only; the partition cancels. Resulting DPO loss:
 <span class="org-math" data-display="true" data-tex="
 L_{\text{DPO}}(\pi_\theta;\pi_{\text{ref}})= -\mathbb{E}_{(x,y_w,y_l)\sim D}\log\sigma\!\Big(\beta\big[\log\tfrac{\pi_\theta(y_w\mid x)}{\pi_{\text{ref}}(y_w\mid x)}-\log\tfrac{\pi_\theta(y_l\mid x)}{\pi_{\text{ref}}(y_l\mid x)}\big]\Big).
 ">$$
@@ -85,64 +144,423 @@ L_{\text{DPO}}(\pi_\theta;\pi_{\text{ref}})= -\mathbb{E}_{(x,y_w,y_l)\sim D}\log
 $$</span></li>
 </ul>
 </li>
-<li>Why this avoids degeneration: the gradient <strong><strong>upweights</strong></strong> examples where the current implicit reward <span class="org-math" data-display="false" data-tex="\hat r_\theta(x,y)=\beta\log\tfrac{\pi_\theta}{\pi_{\text{ref}}}">$\hat r_\theta(x,y)=\beta\log\tfrac{\pi_\theta}{\pi_{\text{ref}}}$</span> ranks the loser above the winner:
+<li dir="auto">Why this avoids degeneration: the gradient <strong><strong>upweights</strong></strong> examples where the current implicit reward <span class="org-math" data-display="false" data-tex="\hat r_\theta(x,y)=\beta\log\tfrac{\pi_\theta}{\pi_{\text{ref}}}">$\hat r_\theta(x,y)=\beta\log\tfrac{\pi_\theta}{\pi_{\text{ref}}}$</span> ranks the loser above the winner:
 <span class="org-math" data-display="true" data-tex="
 \nabla_\theta L_{\text{DPO}} = -\beta\,\mathbb{E}\!\left[\sigma\!\left(\hat r_\theta(x,y_l)-\hat r_\theta(x,y_w)\right)\,\big(\nabla\log\pi(y_w\!\mid\!x)-\nabla\log\pi(y_l\!\mid\!x)\big)\right].
 ">$$
 \nabla_\theta L_{\text{DPO}} = -\beta\,\mathbb{E}\!\left[\sigma\!\left(\hat r_\theta(x,y_l)-\hat r_\theta(x,y_w)\right)\,\big(\nabla\log\pi(y_w\!\mid\!x)-\nabla\log\pi(y_l\!\mid\!x)\big)\right].
 $$</span>
 The per-example weight curbs the naive “push ratios” failure mode observed with unweighted objectives. (pp.4–5)</li>
-<li>
-<p>Theoretical framing:</p>
+<li dir="auto">
+<p dir="auto">Theoretical framing:</p>
 <ul>
-<li>Rewards differing by any <span class="org-math" data-display="false" data-tex="f(x)">$f(x)$</span> are <strong><strong>equivalent</strong></strong> for both preference likelihood and the induced KL-constrained optimal policy. DPO picks the unique representative in each equivalence class with $ \sum_y \pi_{\text{ref}}(y\mid x)\exp(\tfrac{1}{\beta}r(x,y))=1 $, i.e., one whose optimal policy is directly <span class="org-math" data-display="false" data-tex="\pi_\theta">$\pi_\theta$</span>. (pp.5–6)</li>
-<li>Actor–critic diagnosis: PPO needs a baseline/“soft value” (normalizer) for stability; DPO’s reparameterization <strong><strong>bakes in</strong></strong> that normalization, avoiding variance/baseline hacks. (p.6)</li>
+<li dir="auto">Rewards differing by any <span class="org-math" data-display="false" data-tex="f(x)">$f(x)$</span> are <strong><strong>equivalent</strong></strong> for both preference likelihood and the induced KL-constrained optimal policy. DPO picks the unique representative in each equivalence class with $ \sum_y \pi_{\text{ref}}(y\mid x)\exp(\tfrac{1}{\beta}r(x,y))=1 $, i.e., one whose optimal policy is directly <span class="org-math" data-display="false" data-tex="\pi_\theta">$\pi_\theta$</span>. (pp.5–6)</li>
+<li dir="auto">Actor–critic diagnosis: PPO needs a baseline/“soft value” (normalizer) for stability; DPO’s reparameterization <strong><strong>bakes in</strong></strong> that normalization, avoiding variance/baseline hacks. (p.6)</li>
 </ul>
 </li>
-<li>
-<p>Practical recipe:</p>
+<li dir="auto">
+<p dir="auto">Practical recipe:</p>
 <ul>
-<li>Data: <span class="org-math" data-display="false" data-tex="(x,y_w,y_l)">$(x,y_w,y_l)$</span> from human (or AI) preferences.</li>
-<li>Reference: use <span class="org-math" data-display="false" data-tex="\pi_{\text{SFT}}">$\pi_{\text{SFT}}$</span> if available; otherwise fit <span class="org-math" data-display="false" data-tex="\pi_{\text{ref}}">$\pi_{\text{ref}}$</span> by MLE on <span class="org-math" data-display="false" data-tex="y_w">$y_w$</span> only to reduce ref–data shift. (p.5)</li>
-<li>One loss, no rollouts, no separate RM training, no KL penalties at sequence time—KL pressure is implicit via the log-ratios.</li>
+<li dir="auto">Data: <span class="org-math" data-display="false" data-tex="(x,y_w,y_l)">$(x,y_w,y_l)$</span> from human (or AI) preferences.</li>
+<li dir="auto">Reference: use <span class="org-math" data-display="false" data-tex="\pi_{\text{SFT}}">$\pi_{\text{SFT}}$</span> if available; otherwise fit <span class="org-math" data-display="false" data-tex="\pi_{\text{ref}}">$\pi_{\text{ref}}$</span> by MLE on <span class="org-math" data-display="false" data-tex="y_w">$y_w$</span> only to reduce ref–data shift. (p.5)</li>
+<li dir="auto">One loss, no rollouts, no separate RM training, no KL penalties at sequence time—KL pressure is implicit via the log-ratios.</li>
 </ul>
 </li>
-<li>
-<p>Empirical signals (paper-scale models up to ~6B):</p>
+<li dir="auto">
+<p dir="auto">Empirical signals (paper-scale models up to ~6B):</p>
 <ul>
-<li><strong><strong>Reward–KL frontier</strong></strong> (IMDb sentiment): DPO strictly dominates PPO (even PPO with ground-truth reward). (Fig. 2 left, p.7)</li>
-<li><strong><strong>Summarization (Reddit TL;DR):</strong></strong> DPO ≈ <strong><strong>61%</strong></strong> GPT‑4 win rate vs ref at temp 0.0 vs PPO ≈ <strong><strong>57%</strong></strong> at its best temp; more robust to sampling temperature. (Fig. 2 right, p.7; p.9)</li>
-<li><strong><strong>Dialogue (Anthropic HH, 1‑turn):</strong></strong> DPO is the only efficient method that <strong><strong>beats the dataset “chosen” responses</strong></strong>; roughly matches or exceeds “best‑of‑128” sampling without its test‑time cost. (Fig. 3, p.8; p.9)</li>
-<li><strong><strong>OOD generalization (CNN/DailyMail):</strong></strong> DPO &gt; PPO on GPT‑4 win rate when evaluated off‑distribution. (Table 1, p.9)</li>
-<li><strong><strong>Best‑of‑N plateau:</strong></strong> gains saturate around N≈64–128; DPO rivals this without expensive sampling. (Fig. 4, p.23)</li>
+<li dir="auto"><strong><strong>Reward–KL frontier</strong></strong> (IMDb sentiment): DPO strictly dominates PPO (even PPO with ground-truth reward). (Fig. 2 left, p.7)</li>
+<li dir="auto"><strong><strong>Summarization (Reddit TL;DR):</strong></strong> DPO ≈ <strong><strong>61%</strong></strong> GPT‑4 win rate vs ref at temp 0.0 vs PPO ≈ <strong><strong>57%</strong></strong> at its best temp; more robust to sampling temperature. (Fig. 2 right, p.7; p.9)</li>
+<li dir="auto"><strong><strong>Dialogue (Anthropic HH, 1‑turn):</strong></strong> DPO is the only efficient method that <strong><strong>beats the dataset “chosen” responses</strong></strong>; roughly matches or exceeds “best‑of‑128” sampling without its test‑time cost. (Fig. 3, p.8; p.9)</li>
+<li dir="auto"><strong><strong>OOD generalization (CNN/DailyMail):</strong></strong> DPO &gt; PPO on GPT‑4 win rate when evaluated off‑distribution. (Table 1, p.9)</li>
+<li dir="auto"><strong><strong>Best‑of‑N plateau:</strong></strong> gains saturate around N≈64–128; DPO rivals this without expensive sampling. (Fig. 4, p.23)</li>
 </ul>
 </li>
-<li>
-<p>Hyperparams the authors actually used (sanity defaults, not sacred):</p>
+<li dir="auto">
+<p dir="auto">Hyperparams the authors actually used (sanity defaults, not sacred):</p>
 <ul>
-<li><span class="org-math" data-display="false" data-tex="\beta">$\beta$</span> often <span class="org-math" data-display="false" data-tex="0.1">$0.1$</span>; TL;DR used <span class="org-math" data-display="false" data-tex="\beta=0.5">$\beta=0.5$</span>.</li>
-<li>Batch 64; RMSProp; LR <span class="org-math" data-display="false" data-tex="1\mathrm{e}{-6}">$1\mathrm{e}{-6}$</span> with 150‑step linear warmup. (App. B, p.20)</li>
+<li dir="auto"><span class="org-math" data-display="false" data-tex="\beta">$\beta$</span> often <span class="org-math" data-display="false" data-tex="0.1">$0.1$</span>; TL;DR used <span class="org-math" data-display="false" data-tex="\beta=0.5">$\beta=0.5$</span>.</li>
+<li dir="auto">Batch 64; RMSProp; LR <span class="org-math" data-display="false" data-tex="1\mathrm{e}{-6}">$1\mathrm{e}{-6}$</span> with 150‑step linear warmup. (App. B, p.20)</li>
 </ul>
 </li>
-<li>
-<p>Caveats / limits worth remembering:</p>
+<li dir="auto">
+<p dir="auto">Caveats / limits worth remembering:</p>
 <ul>
-<li>OOD and self‑labeling dynamics need more study; reward over‑optimization can still bite (small late‑training dips). Scaling beyond 6B left for future work. (p.10)</li>
-<li>Unlikelihood training is unstable on open‑ended tasks (degenerate text). (App. C/D; Table on p.22)</li>
+<li dir="auto">OOD and self‑labeling dynamics need more study; reward over‑optimization can still bite (small late‑training dips). Scaling beyond 6B left for future work. (p.10)</li>
+<li dir="auto">Unlikelihood training is unstable on open‑ended tasks (degenerate text). (App. C/D; Table on p.22)</li>
 </ul>
 </li>
-<li>TL;DR of the TL;DR: Train one model; treat <span class="org-math" data-display="false" data-tex="\log\frac{\pi_\theta}{\pi_{\text{ref}}}">$\log\frac{\pi_\theta}{\pi_{\text{ref}}}$</span> as the implicit reward; fit it with BCE on pairwise prefs. You get PPO‑level (often better) alignment without PPO’s brittleness or cost. (Fig. 1–3, pp.2,7–8)</li>
+<li dir="auto">TL;DR of the TL;DR: Train one model; treat <span class="org-math" data-display="false" data-tex="\log\frac{\pi_\theta}{\pi_{\text{ref}}}">$\log\frac{\pi_\theta}{\pi_{\text{ref}}}$</span> as the implicit reward; fit it with BCE on pairwise prefs. You get PPO‑level (often better) alignment without PPO’s brittleness or cost. (Fig. 1–3, pp.2,7–8)</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-7"><summary aria-label="7. RL" data-title="RL" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">RL</span> <a class="slug" href="/notes/41f4c898-7ad6-46a5-a646-4cab709b62f9/" title="41F4C898-7AD6-46A5-A646-4CAB709B62F9" aria-label="Open this section on its own">[41f4c898]</a></h2></header></summary><ul>
-<li>Fisher information matrix?</li>
+</details></section><section class="block branch" id="r10-section-7"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">RL</span> <a class="slug" href="/notes/41f4c898-7ad6-46a5-a646-4cab709b62f9/" title="41F4C898-7AD6-46A5-A646-4CAB709B62F9" aria-label="Open this section on its own">[41f4c898]</a></h2></header><details open="" data-context="/notes/41f4c898-7ad6-46a5-a646-4cab709b62f9/"><summary aria-label="7. RL" data-title="RL" data-number="7"></summary><ul>
+<li dir="auto">Fisher information matrix?</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-8"><summary aria-label="8. Computer Vision" data-title="Computer Vision" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Computer Vision</span> <a class="slug" href="/notes/d80858bf-2779-4979-b80c-ac633ebfb55a/" title="D80858BF-2779-4979-B80C-AC633EBFB55A" aria-label="Open this section on its own">[d80858bf]</a></h2></header></summary><ul>
-<li>Upperbound25 talk notes: <a class="link external bare-url" href="https://docs.google.com/document/d/1-Fqc6R6FdngRlxe9gi49PRvU97R83O7ZTN_KFXo_jf0/edit?tab=t.0#heading=h.tkn06ftelkp4" title="https://docs.google.com/document/d/1-Fqc6R6FdngRlxe9gi49PRvU97R83O7ZTN_KFXo_jf0/edit?tab=t.0#heading=h.tkn06ftelkp4">docs.google.com/document/d/1-Fqc6R6FdngRlxe9gi49PRvU97R83O7ZTN_KFXo_jf0/edit?tab=t.0#heading=h.tkn06ftelkp4</a></li>
+</details></section><section class="block branch" id="r10-section-8"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Computer Vision</span> <a class="slug" href="/notes/d80858bf-2779-4979-b80c-ac633ebfb55a/" title="D80858BF-2779-4979-B80C-AC633EBFB55A" aria-label="Open this section on its own">[d80858bf]</a></h2></header><details open="" data-context="/notes/d80858bf-2779-4979-b80c-ac633ebfb55a/"><summary aria-label="8. Computer Vision" data-title="Computer Vision" data-number="8"></summary><ul>
+<li dir="auto">Upperbound25 talk notes: <a class="link external bare-url" href="https://docs.google.com/document/d/1-Fqc6R6FdngRlxe9gi49PRvU97R83O7ZTN_KFXo_jf0/edit?tab=t.0#heading=h.tkn06ftelkp4" title="https://docs.google.com/document/d/1-Fqc6R6FdngRlxe9gi49PRvU97R83O7ZTN_KFXo_jf0/edit?tab=t.0#heading=h.tkn06ftelkp4">docs.google.com/document/d/1-Fqc6R6FdngRlxe9gi49PRvU97R83O7ZTN_KFXo_jf0/edit?tab=t.0#heading=h.tkn06ftelkp4</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r10-section-9"><summary aria-label="9. Running Models Locally" data-title="Running Models Locally" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Running Models Locally</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.canirun.ai/" title="https://www.canirun.ai/">www.canirun.ai/</a></li>
+</details></section><section class="block branch" id="r10-section-9"><details open=""><summary aria-label="9. Running Models Locally" data-title="Running Models Locally" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Running Models Locally</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.canirun.ai/" title="https://www.canirun.ai/">www.canirun.ai/</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">55</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/25b78822-4c7f-41b6-8948-50caf4e2222d/">adam optimizer</a></li><li><a class="link local" href="/notes/d0afe47e-ff75-4f51-99f9-293d1df97b8a/">annotations</a></li><li><a class="link local" href="/notes/6d58f45f-d8da-497d-ab13-b42791369996/">approximate nearest neighbor</a></li><li><a class="link local" href="/notes/05cefe4a-e9bd-40ba-900d-52bb4f60dc56/">atomic</a></li><li><a class="link local" href="/notes/189cfb68-ffc5-4e1f-af8f-f03d6829ae67/">automatic differentiation</a></li><li><a class="link local" href="/notes/ad3866dd-db5c-4418-8471-db1de6f33dc0/">backprop</a></li><li><a class="link local" href="/notes/368d0903-0dff-422e-bc19-7c60383ef9bc/">chatgpt</a></li><li><a class="link local" href="/notes/49986cdc-e33b-416d-ac4c-6e0f1817995f/">clustering</a></li><li><a class="link local" href="/notes/d010b569-6f86-4109-a6cd-5fb0b6d97e70/">convolutional neural networks (cnn)</a></li><li><a class="link local" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/">convolutions</a></li><li><a class="link local" href="/notes/0e236cf0-3f8e-4dd0-85f1-42b99b45efeb/">cyc</a></li><li><a class="link local" href="/notes/a904921d-f574-41fc-b41c-4b6114932ac5/">datasets</a></li><li><a class="link local" href="/notes/752931e3-e592-49d3-bf89-617fcdd816f6/">deep learning</a></li><li><a class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/">embedding text into vector spaces</a></li><li><a class="link local" href="/notes/11bb1191-4df1-44a7-a352-b3331c960f69/">energy based models</a></li><li><a class="link local" href="/notes/1ef4930a-7eb6-42bc-aa58-dcd337e65dc4/">ensemble learning</a></li><li><a class="link local" href="/notes/4aab32c7-f826-40b2-be99-ff72bda54abe/">ESIM model</a></li><li><a class="link local" href="/notes/3b27de30-954d-4a53-9724-765e4c0bb15c/">explaining away</a></li><li><a class="link local" href="/notes/4a510681-307f-4e80-8575-609eb1e1f9c0/">Fact Extraction and Verification (2018)</a></li><li><a class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/">fasttext</a></li><li><a class="link local" href="/notes/8836d2a6-95fd-40db-a8ab-911b780a695a/">federenko - EMNLP Keynote</a></li><li><a class="link local" href="/notes/40ada9b4-2f0c-414e-a9a9-83197bc043b1/">glue</a></li><li><a class="link local" href="/notes/efee9127-7c20-42ce-aeaf-c220d4e794d2/">Goode: Artifical Intelligence and the Future of Nationalism</a></li><li><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/">gpt2</a></li><li><a class="link local" href="/notes/954a6637-b199-4082-a388-c6ff5bd9653b/">gradient descent</a></li><li><a class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/">hierarchical navigable small-world graph (HNSW)</a></li><li><a class="link local" href="/notes/e2bcd142-a8b3-4d68-a551-c72491c42bb4/">higher (fb library)</a></li><li><a class="link local" href="/notes/8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7/">jupyter notebooks</a></li><li><a class="link local" href="/notes/716c6b3c-d028-47cd-98e9-e1ea0eaf9d05/">kubeflow</a></li><li><a class="link local" href="/notes/ff3dba92-02a4-41fe-bea9-6757cf336101/">llms</a></li><li><a class="link local" href="/notes/dfda3b4e-6216-4463-a8b3-37a0cb0f5b93/">loss function</a></li><li><a class="link local" href="/notes/0399f774-27f5-42ec-97af-71fc882e0ce3/">misinterpretations of what ai is</a></li><li><a class="link local" href="/notes/3269433f-81a7-4f67-b781-3b9969240615/">ml conferences</a></li><li><a class="link local" href="/notes/28daf769-0d18-4f01-9ce3-f6d47ee70dfa/">multi-level IR</a></li><li><a class="link local" href="/notes/2f913183-69d2-4b13-8314-3239d3619918/">MultiRC</a></li><li><a class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/">nearest neighbor</a></li><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/">nlp</a></li><li><a class="link local" href="/notes/e9ebafb4-4e59-42e6-a0c4-9cf3dc31e70a/">OpenBook</a></li><li><a class="link local" href="/notes/8124fc24-fb7b-48bf-8165-77614cfc2e4b/">optuna</a></li><li><a class="link local" href="/notes/e898d280-0e18-478f-be20-1dc110b2273f/">pandas</a></li><li><a class="link local" href="/notes/4a6485d4-ad85-437c-84bd-843ce81e80ce/">positive labeling</a></li><li><a class="link local" href="/notes/8cf9a0f7-2e51-4922-b6b7-2c42e8e2be16/">pytorch</a></li><li><a class="link local" href="/notes/9546b108-efcc-478a-9957-1e377efbbc1d/">recurrent neural networks (rnn)</a></li><li><a class="link local" href="/notes/00cdca2c-4f7d-47cc-bf89-ad2a95e126cf/">relu</a></li><li><a class="link local" href="/notes/61808419-d9f7-451f-8b87-f4c675f320af/">sacred</a></li><li><a class="link local" href="/notes/7e61fe14-4288-48b6-a496-417817ed69ea/">softmax</a></li><li><a class="link local" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/">structured space modeling</a></li><li><a class="link local" href="/notes/1e597fd3-d60c-4ebe-8eaa-fa0ebcb0be7e/">superintelligence as an infohazard</a></li><li><a class="link local" href="/notes/1a1f511e-b83e-4906-9757-52950602551a/">Sutton: The Bitter Lesson</a></li><li><a class="link local" href="/notes/437a2714-8902-44e6-abad-cad246e7c57d/">tensorboard</a></li><li><a class="link local" href="/notes/dfa9e03b-c9ea-474b-b8e0-9923154b91ff/">tensorflow</a></li><li><a class="link local" href="/notes/cd85a4a6-ca4d-428e-b397-b625ce9abc48/">training, validation, and tests sets</a></li><li><a class="link local" href="/notes/d059e2cb-5863-4ea0-b24a-02ee6a7d50eb/">visual question answering</a></li><li><a class="link local" href="/notes/b61bd731-989d-415f-b6e1-1011c6cd69b2/">winograd schemas</a></li><li><a class="link local" href="/notes/388f17bd-c28e-4e76-927e-6448b49b5ec1/">Zhang et al: Tropical Geometry of Deep Neural Networks</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/">math</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">9</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-368d0903-0dff-422e-bc19-7c60383ef9bc">
+        
+        <div class="fold-label"><a class="link local" href="/notes/368d0903-0dff-422e-bc19-7c60383ef9bc/" dir="auto">chatgpt</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in chatgpt"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/368d0903-0dff-422e-bc19-7c60383ef9bc/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-49986cdc-e33b-416d-ac4c-6e0f1817995f">
+        
+        <div class="fold-label"><a class="link local" href="/notes/49986cdc-e33b-416d-ac4c-6e0f1817995f/" dir="auto">clustering</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in clustering"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/49986cdc-e33b-416d-ac4c-6e0f1817995f/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d010b569-6f86-4109-a6cd-5fb0b6d97e70">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d010b569-6f86-4109-a6cd-5fb0b6d97e70/" dir="auto">convolutional neural networks (cnn)</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in convolutional neural networks (cnn)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d010b569-6f86-4109-a6cd-5fb0b6d97e70/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              <span class="excerpt" dir="auto">Tags: <mark>ml</mark> A CNN is designed for working with two dimensional image data, but can be used with one or…</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-8836d2a6-95fd-40db-a8ab-911b780a695a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/8836d2a6-95fd-40db-a8ab-911b780a695a/" dir="auto">federenko - EMNLP Keynote</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in federenko - EMNLP Keynote"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/8836d2a6-95fd-40db-a8ab-911b780a695a/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7">
+        
+        <div class="fold-label"><a class="link local" href="/notes/8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7/" dir="auto">jupyter notebooks</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in jupyter notebooks"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/8fc99945-12d9-4f7e-8c88-43d9a7ec9cf7/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              <span class="excerpt" dir="auto">python, <mark>ml</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-ff3dba92-02a4-41fe-bea9-6757cf336101">
+        
+        <div class="fold-label"><a class="link local" href="/notes/ff3dba92-02a4-41fe-bea9-6757cf336101/" dir="auto">llms</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in llms"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/ff3dba92-02a4-41fe-bea9-6757cf336101/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-4a6485d4-ad85-437c-84bd-843ce81e80ce">
+        
+        <div class="fold-label"><a class="link local" href="/notes/4a6485d4-ad85-437c-84bd-843ce81e80ce/" dir="auto">positive labeling</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in positive labeling"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/4a6485d4-ad85-437c-84bd-843ce81e80ce/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              <span class="excerpt" dir="auto">statistics, <mark>ml</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-f263b2d9-bf92-411b-ba51-a12944b3f367">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/" dir="auto">structured space modeling</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in structured space modeling"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f263b2d9-bf92-411b-ba51-a12944b3f367/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-d059e2cb-5863-4ea0-b24a-02ee6a7d50eb">
+        
+        <div class="fold-label"><a class="link local" href="/notes/d059e2cb-5863-4ea0-b24a-02ee6a7d50eb/" dir="auto">visual question answering</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in visual question answering"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/d059e2cb-5863-4ea0-b24a-02ee6a7d50eb/#ref-ac49be54-789a-45ae-8838-70611529b1ef-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Filed here <span class="relation-count">46</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/25b78822-4c7f-41b6-8948-50caf4e2222d/" dir="auto">adam optimizer</a></li><li><a class="link local" href="/notes/d0afe47e-ff75-4f51-99f9-293d1df97b8a/" dir="auto">annotations</a></li><li><a class="link local" href="/notes/6d58f45f-d8da-497d-ab13-b42791369996/" dir="auto">approximate nearest neighbor</a></li><li><a class="link local" href="/notes/05cefe4a-e9bd-40ba-900d-52bb4f60dc56/" dir="auto">atomic</a></li><li><a class="link local" href="/notes/189cfb68-ffc5-4e1f-af8f-f03d6829ae67/" dir="auto">automatic differentiation</a></li><li><a class="link local" href="/notes/ad3866dd-db5c-4418-8471-db1de6f33dc0/" dir="auto">backprop</a></li><li><a class="link local" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/" dir="auto">convolutions</a></li><li><a class="link local" href="/notes/0e236cf0-3f8e-4dd0-85f1-42b99b45efeb/" dir="auto">cyc</a></li><li><a class="link local" href="/notes/a904921d-f574-41fc-b41c-4b6114932ac5/" dir="auto">datasets</a></li><li><a class="link local" href="/notes/752931e3-e592-49d3-bf89-617fcdd816f6/" dir="auto">deep learning</a></li><li><a class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" dir="auto">embedding text into vector spaces</a></li><li><a class="link local" href="/notes/11bb1191-4df1-44a7-a352-b3331c960f69/" dir="auto">energy based models</a></li><li><a class="link local" href="/notes/1ef4930a-7eb6-42bc-aa58-dcd337e65dc4/" dir="auto">ensemble learning</a></li><li><a class="link local" href="/notes/4aab32c7-f826-40b2-be99-ff72bda54abe/" dir="auto">ESIM model</a></li><li><a class="link local" href="/notes/3b27de30-954d-4a53-9724-765e4c0bb15c/" dir="auto">explaining away</a></li><li><a class="link local" href="/notes/4a510681-307f-4e80-8575-609eb1e1f9c0/" dir="auto">Fact Extraction and Verification (2018)</a></li><li><a class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" dir="auto">fasttext</a></li><li><a class="link local" href="/notes/40ada9b4-2f0c-414e-a9a9-83197bc043b1/" dir="auto">glue</a></li><li><a class="link local" href="/notes/efee9127-7c20-42ce-aeaf-c220d4e794d2/" dir="auto">Goode: Artifical Intelligence and the Future of Nationalism</a></li><li><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/" dir="auto">gpt2</a></li><li><a class="link local" href="/notes/954a6637-b199-4082-a388-c6ff5bd9653b/" dir="auto">gradient descent</a></li><li><a class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/" dir="auto">hierarchical navigable small-world graph (HNSW)</a></li><li><a class="link local" href="/notes/e2bcd142-a8b3-4d68-a551-c72491c42bb4/" dir="auto">higher (fb library)</a></li><li><a class="link local" href="/notes/716c6b3c-d028-47cd-98e9-e1ea0eaf9d05/" dir="auto">kubeflow</a></li><li><a class="link local" href="/notes/dfda3b4e-6216-4463-a8b3-37a0cb0f5b93/" dir="auto">loss function</a></li><li><a class="link local" href="/notes/0399f774-27f5-42ec-97af-71fc882e0ce3/" dir="auto">misinterpretations of what ai is</a></li><li><a class="link local" href="/notes/3269433f-81a7-4f67-b781-3b9969240615/" dir="auto">ml conferences</a></li><li><a class="link local" href="/notes/28daf769-0d18-4f01-9ce3-f6d47ee70dfa/" dir="auto">multi-level IR</a></li><li><a class="link local" href="/notes/2f913183-69d2-4b13-8314-3239d3619918/" dir="auto">MultiRC</a></li><li><a class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/" dir="auto">nearest neighbor</a></li><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" dir="auto">nlp</a></li><li><a class="link local" href="/notes/e9ebafb4-4e59-42e6-a0c4-9cf3dc31e70a/" dir="auto">OpenBook</a></li><li><a class="link local" href="/notes/8124fc24-fb7b-48bf-8165-77614cfc2e4b/" dir="auto">optuna</a></li><li><a class="link local" href="/notes/e898d280-0e18-478f-be20-1dc110b2273f/" dir="auto">pandas</a></li><li><a class="link local" href="/notes/8cf9a0f7-2e51-4922-b6b7-2c42e8e2be16/" dir="auto">pytorch</a></li><li><a class="link local" href="/notes/9546b108-efcc-478a-9957-1e377efbbc1d/" dir="auto">recurrent neural networks (rnn)</a></li><li><a class="link local" href="/notes/00cdca2c-4f7d-47cc-bf89-ad2a95e126cf/" dir="auto">relu</a></li><li><a class="link local" href="/notes/61808419-d9f7-451f-8b87-f4c675f320af/" dir="auto">sacred</a></li><li><a class="link local" href="/notes/7e61fe14-4288-48b6-a496-417817ed69ea/" dir="auto">softmax</a></li><li><a class="link local" href="/notes/1e597fd3-d60c-4ebe-8eaa-fa0ebcb0be7e/" dir="auto">superintelligence as an infohazard</a></li><li><a class="link local" href="/notes/1a1f511e-b83e-4906-9757-52950602551a/" dir="auto">Sutton: The Bitter Lesson</a></li><li><a class="link local" href="/notes/437a2714-8902-44e6-abad-cad246e7c57d/" dir="auto">tensorboard</a></li><li><a class="link local" href="/notes/dfa9e03b-c9ea-474b-b8e0-9923154b91ff/" dir="auto">tensorflow</a></li><li><a class="link local" href="/notes/cd85a4a6-ca4d-428e-b397-b625ce9abc48/" dir="auto">training, validation, and tests sets</a></li><li><a class="link local" href="/notes/b61bd731-989d-415f-b6e1-1011c6cd69b2/" dir="auto">winograd schemas</a></li><li><a class="link local" href="/notes/388f17bd-c28e-4e76-927e-6448b49b5ec1/" dir="auto">Zhang et al: Tropical Geometry of Deep Neural Networks</a></li></ul>
+  </details>
+</section>
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">4</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a> <span class="index-context" dir="auto">computers · math</span></li>
+  
+    <li><a class="link local" href="/notes/a07603af-95cb-44f7-a19b-0b09c18c4470/" dir="auto">information theory</a> <span class="index-context" dir="auto">computers · math</span></li>
+  
+    <li><a class="link local" href="/notes/3bd7f49f-4ff5-4576-82a1-bd28421bcb38/" dir="auto">mechanized proofs</a> <span class="index-context" dir="auto">computers · math</span></li>
+  
+    <li><a class="link local" href="/notes/3e0b9612-fc1c-486c-85c5-f1f6bb60e53a/" dir="auto">Shannon - A Mathematical Theory of Communication</a> <span class="index-context" dir="auto">computers · math</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/" dir="auto">math</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="Neural Architecture Search"><span class="taxon">1. </span>Neural Architecture Search</a></li><li class="toc-depth-0" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="Failures"><span class="taxon">2. </span>Failures</a></li><li class="toc-depth-0" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="ML Tools"><span class="taxon">3. </span>ML Tools</a></li><li class="toc-depth-0" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="Tree Based Models"><span class="taxon">4. </span>Tree Based Models</a></li><li class="toc-depth-0" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="Post Training Methods"><span class="taxon">5. </span>Post Training Methods</a></li><li class="toc-depth-0" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="DPO (direct preference optimization)"><span class="taxon">6. </span>DPO (direct preference optimization)</a></li><li class="toc-depth-0" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="RL"><span class="taxon">7. </span>RL</a></li><li class="toc-depth-0" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Computer Vision"><span class="taxon">8. </span>Computer Vision</a></li><li class="toc-depth-0" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Running Models Locally"><span class="taxon">9. </span>Running Models Locally</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r10-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-1" title="Neural Architecture Search"><span class="taxon">1. </span><bdi>Neural Architecture Search</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-2" title="Failures"><span class="taxon">2. </span><bdi>Failures</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-3" title="ML Tools"><span class="taxon">3. </span><bdi>ML Tools</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-4" title="Tree Based Models"><span class="taxon">4. </span><bdi>Tree Based Models</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-5" title="Post Training Methods"><span class="taxon">5. </span><bdi>Post Training Methods</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-6" title="DPO (direct preference optimization)"><span class="taxon">6. </span><bdi>DPO (direct preference optimization)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-7" title="RL"><span class="taxon">7. </span><bdi>RL</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-8" title="Computer Vision"><span class="taxon">8. </span><bdi>Computer Vision</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r10-section-9" title="Running Models Locally"><span class="taxon">9. </span><bdi>Running Models Locally</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 9</a>
+      <a href="#filed">Filed here 46</a>
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-2c626284-f74c-4110-83a7-ae07b6d0a451">
+        <summary><bdi>algorithms</bdi><span class="relation-count">3</span></summary>
+        <ol>
+          <li><a id="with-2c626284-f74c-4110-83a7-ae07b6d0a451.6d58f45f-d8da-497d-ab13-b42791369996" class="link local" href="/notes/6d58f45f-d8da-497d-ab13-b42791369996/" dir="auto">approximate nearest neighbor</a></li>
+        
+          <li><a id="with-2c626284-f74c-4110-83a7-ae07b6d0a451.fc370333-2ea5-47ef-b9d1-8e5291b7eea8" class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/" dir="auto">hierarchical navigable small-world graph (HNSW)</a></li>
+        
+          <li><a id="with-2c626284-f74c-4110-83a7-ae07b6d0a451.e57bd040-b5ee-4482-be9b-728cddf168cb" class="link local" href="/notes/e57bd040-b5ee-4482-be9b-728cddf168cb/" dir="auto">nearest neighbor</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/2c626284-f74c-4110-83a7-ae07b6d0a451/">All of <bdi>algorithms</bdi> →</a>
+      </details>
+      
+      <details id="with-48350662-53e9-4a91-9adb-2bc9dfea6098">
+        <summary><bdi>nlp</bdi><span class="relation-count">3</span></summary>
+        <ol>
+          <li><a id="with-48350662-53e9-4a91-9adb-2bc9dfea6098.a9ca6de4-cf43-4b36-8ac5-2c804aff55da" class="link local" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" dir="auto">fasttext</a></li>
+        
+          <li><a id="with-48350662-53e9-4a91-9adb-2bc9dfea6098.16f392e7-63a2-419e-9afc-9bf823027b3b" class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/" dir="auto">gpt2</a></li>
+        
+          <li><a id="with-48350662-53e9-4a91-9adb-2bc9dfea6098.61808419-d9f7-451f-8b87-f4c675f320af" class="link local" href="/notes/61808419-d9f7-451f-8b87-f4c675f320af/" dir="auto">sacred</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/">All of <bdi>nlp</bdi> →</a>
+      </details>
+      
+      <details id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d">
+        <summary><bdi>articles</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d.00e21b40-64c5-4fee-b54b-4962fadc29c7" class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" dir="auto">embedding text into vector spaces</a></li>
+        
+          <li><a id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d.1a1f511e-b83e-4906-9757-52950602551a" class="link local" href="/notes/1a1f511e-b83e-4906-9757-52950602551a/" dir="auto">Sutton: The Bitter Lesson</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">All of <bdi>articles</bdi> →</a>
+      </details>
+      
+      <details id="with-a904921d-f574-41fc-b41c-4b6114932ac5">
+        <summary><bdi>datasets</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-a904921d-f574-41fc-b41c-4b6114932ac5.05cefe4a-e9bd-40ba-900d-52bb4f60dc56" class="link local" href="/notes/05cefe4a-e9bd-40ba-900d-52bb4f60dc56/" dir="auto">atomic</a></li>
+        
+          <li><a id="with-a904921d-f574-41fc-b41c-4b6114932ac5.0e236cf0-3f8e-4dd0-85f1-42b99b45efeb" class="link local" href="/notes/0e236cf0-3f8e-4dd0-85f1-42b99b45efeb/" dir="auto">cyc</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/a904921d-f574-41fc-b41c-4b6114932ac5/">All of <bdi>datasets</bdi> →</a>
+      </details>
+      
+      <details id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062">
+        <summary><bdi>math</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.189cfb68-ffc5-4e1f-af8f-f03d6829ae67" class="link local" href="/notes/189cfb68-ffc5-4e1f-af8f-f03d6829ae67/" dir="auto">automatic differentiation</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.db1ddd46-1bd1-4218-be12-f882489d6392" class="link local" href="/notes/db1ddd46-1bd1-4218-be12-f882489d6392/" dir="auto">convolutions</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/">All of <bdi>math</bdi> →</a>
+      </details>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.efee9127-7c20-42ce-aeaf-c220d4e794d2" class="link local" href="/notes/efee9127-7c20-42ce-aeaf-c220d4e794d2/" dir="auto">Goode: Artifical Intelligence and the Future of Nationalism</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.388f17bd-c28e-4e76-927e-6448b49b5ec1" class="link local" href="/notes/388f17bd-c28e-4e76-927e-6448b49b5ec1/" dir="auto">Zhang et al: Tropical Geometry of Deep Neural Networks</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+      <details id="with-6d58f45f-d8da-497d-ab13-b42791369996">
+        <summary><bdi>approximate nearest neighbor</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-6d58f45f-d8da-497d-ab13-b42791369996.fc370333-2ea5-47ef-b9d1-8e5291b7eea8" class="link local" href="/notes/fc370333-2ea5-47ef-b9d1-8e5291b7eea8/" dir="auto">hierarchical navigable small-world graph (HNSW)</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/6d58f45f-d8da-497d-ab13-b42791369996/">All of <bdi>approximate nearest neighbor</bdi> →</a>
+      </details>
+      
+      <details id="with-5b3fa555-7c9b-47b1-a463-983a682072fc">
+        <summary><bdi>compilers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-5b3fa555-7c9b-47b1-a463-983a682072fc.28daf769-0d18-4f01-9ce3-f6d47ee70dfa" class="link local" href="/notes/28daf769-0d18-4f01-9ce3-f6d47ee70dfa/" dir="auto">multi-level IR</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/5b3fa555-7c9b-47b1-a463-983a682072fc/">All of <bdi>compilers</bdi> →</a>
+      </details>
+      
+      <details id="with-572ea03c-52da-4bc3-bfd5-bb73eb49042c">
+        <summary><bdi>hardware</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-572ea03c-52da-4bc3-bfd5-bb73eb49042c.1a1f511e-b83e-4906-9757-52950602551a" class="link local" href="/notes/1a1f511e-b83e-4906-9757-52950602551a/" dir="auto">Sutton: The Bitter Lesson</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/572ea03c-52da-4bc3-bfd5-bb73eb49042c/">All of <bdi>hardware</bdi> →</a>
+      </details>
+      
+      <details id="with-a0a37a5e-a266-46b3-8148-d7a40a5f1f78">
+        <summary><bdi>kubernetes (k8s)</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-a0a37a5e-a266-46b3-8148-d7a40a5f1f78.716c6b3c-d028-47cd-98e9-e1ea0eaf9d05" class="link local" href="/notes/716c6b3c-d028-47cd-98e9-e1ea0eaf9d05/" dir="auto">kubeflow</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/">All of <bdi>kubernetes (k8s)</bdi> →</a>
+      </details>
+      
+      <details id="with-ab300662-3e3e-4452-a29d-468522b35c3e">
+        <summary><bdi>languages/linguistics</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-ab300662-3e3e-4452-a29d-468522b35c3e.48350662-53e9-4a91-9adb-2bc9dfea6098" class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" dir="auto">nlp</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ab300662-3e3e-4452-a29d-468522b35c3e/">All of <bdi>languages/linguistics</bdi> →</a>
+      </details>
+      
+      <details id="with-3a151692-5786-4f5e-b755-165cdfa29bb9">
+        <summary><bdi>political science</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-3a151692-5786-4f5e-b755-165cdfa29bb9.efee9127-7c20-42ce-aeaf-c220d4e794d2" class="link local" href="/notes/efee9127-7c20-42ce-aeaf-c220d4e794d2/" dir="auto">Goode: Artifical Intelligence and the Future of Nationalism</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/3a151692-5786-4f5e-b755-165cdfa29bb9/">All of <bdi>political science</bdi> →</a>
+      </details>
+      
+      <details id="with-9217175f-ec79-4828-9a53-fd9f1fd8c09c">
+        <summary><bdi>python</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-9217175f-ec79-4828-9a53-fd9f1fd8c09c.8cf9a0f7-2e51-4922-b6b7-2c42e8e2be16" class="link local" href="/notes/8cf9a0f7-2e51-4922-b6b7-2c42e8e2be16/" dir="auto">pytorch</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/9217175f-ec79-4828-9a53-fd9f1fd8c09c/">All of <bdi>python</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

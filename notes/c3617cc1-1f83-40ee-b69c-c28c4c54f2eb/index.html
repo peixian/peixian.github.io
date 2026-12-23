@@ -1,18 +1,684 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>people · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>people · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">people</span> <a class="slug" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/" title="C3617CC1-1F83-40EE-B69C-C28C4C54F2EB" aria-label="Permanent link to people">[c3617cc1]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/173c5c8b-9d57-432d-9896-41db95a56ea7/">root</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="c3617cc1-1f83-40ee-b69c-c28c4c54f2eb">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">people</span> <a class="slug" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/" title="C3617CC1-1F83-40EE-B69C-C28C4C54F2EB" aria-label="Permanent link to people">[c3617cc1]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto"><a href="/#backlink-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb" class="link local start-return">‹ Starting points</a></p>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">101</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/52cf19e4-8646-4564-a388-5c978f380bfb/">abd al-karim al-uzri</a></li><li><a class="link local" href="/notes/c4fd3722-e791-40c0-adca-0147de914032/">abdul hadi al-darraji</a></li><li><a class="link local" href="/notes/6f62aaa8-8fe6-495c-a9a4-00ccc6af62d2/">abdul karim qasim</a></li><li><a class="link local" href="/notes/5066caa4-a73a-4f48-8535-c71b388e8504/">abu ali al-basri/adnan ibrahim al-najjar</a></li><li><a class="link local" href="/notes/e04e75bc-3e9e-4115-8af8-0d9276510fff/">abu hamid al-ghazali</a></li><li><a class="link local" href="/notes/b4495945-1a3f-4927-967a-03c0d2992069/">abu mahdi al-muhandis</a></li><li><a class="link local" href="/notes/9a2b4f6e-5773-4054-97bf-d4bf3f2ddd75/">abu ubyad</a></li><li><a class="link local" href="/notes/e155da42-9c5d-45f4-8b03-51b9d88754c5/">abu zainab al-lami/hussein falal aziz al-lami</a></li><li><a class="link local" href="/notes/40d8f42b-f69f-4a51-8f60-b5771ff99f86/">adil abdul-mahdi</a></li><li><a class="link local" href="/notes/eada020d-3020-4971-bcc5-589259b1ce26/">al-Juwayni</a></li><li><a class="link local" href="/notes/b574e542-4791-4291-a64e-7f25073e1ba9/">alfred north whitehead</a></li><li><a class="link local" href="/notes/b48a4c18-13c4-4975-a88b-fe670a1107e6/">Ali Abdullah Saleh</a></li><li><a class="link local" href="/notes/794ba7c3-9f9f-4191-8b36-bba73a6acf1c/">ali al-wardi</a></li><li><a class="link local" href="/notes/eec025e4-7a8a-428b-ae4c-662ba736f2b2/">ali shakir al-khafaf</a></li><li><a class="link local" href="/notes/3040a268-b128-4755-b9ac-0853cb9cff1c/">Ali Shariati</a></li><li><a class="link local" href="/notes/95867cc1-e58d-4a76-9f9a-08e6ba7fef67/">Anastasio Somoza</a></li><li><a class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/">andrei kolmogorov</a></li><li><a class="link local" href="/notes/5f94b031-05e0-4207-acad-139e344a05f4/">&#39;Arif brothers</a></li><li><a class="link local" href="/notes/58cd1dfe-7787-43c2-a66b-9c73790fcedf/">arthur young</a></li><li><a class="link local" href="/notes/a681ef56-eb06-4e58-b722-fe5539b455bb/">ashraf qazi</a></li><li><a class="link local" href="/notes/9e8e5375-3849-407c-b376-ba758fe8033c/">Ayatollah al-Khoei</a></li><li><a class="link local" href="/notes/07742b44-93a2-48c3-9fe2-0425b1516e05/">aynas naji al-maksusi</a></li><li><a class="link local" href="/notes/a2f29b2b-7ee3-492f-8d5b-c37ddf777feb/">bertrand russel</a></li><li><a class="link local" href="/notes/66f03ea9-e909-4d55-b5bd-de7c4ebc5863/">Charles Taylor</a></li><li><a class="link local" href="/notes/9c061a51-c534-41ad-9088-f1be1e5aad70/">chomsky</a></li><li><a class="link local" href="/notes/af26e0b2-4566-4a3d-825d-085020ccddd2/">david ricardo</a></li><li><a class="link local" href="/notes/4c8f7c01-8a9a-41d2-a99e-5f594d261f14/">Durkheim</a></li><li><a class="link local" href="/notes/35ada899-337e-4430-bf61-b828fef0db5f/">Elias Khoury</a></li><li><a class="link local" href="/notes/9d5a77df-ef89-4da3-b9c4-ca80b260edd5/">faleh al-fayyad</a></li><li><a class="link local" href="/notes/4d27ad68-7737-47e3-a5d0-65470467d5a3/">falih al-khazali</a></li><li><a class="link local" href="/notes/5b11645b-8579-40d5-a125-7bdf1ced5a02/">foucault</a></li><li><a class="link local" href="/notes/2ae1e1f1-fd4c-406d-8455-cc867cf5afbf/">francis fukuyama</a></li><li><a class="link local" href="/notes/344670ed-ba2a-4dbc-a485-316e8bf12c8d/">Ghassan Kanafani</a></li><li><a class="link local" href="/notes/a949047f-19d9-46e8-ace5-1b4c7a7558d8/">giorgio agamben</a></li><li><a class="link local" href="/notes/e831f133-8e08-4532-b0c1-d923c7e12bc1/">giulio tononi</a></li><li><a class="link local" href="/notes/fc44d1c5-85b1-4b42-a03c-5d91c0c11fad/">hadi al-ameri</a></li><li><a class="link local" href="/notes/95da0d77-6fc2-4bd5-9c16-20b037dcb31e/">haider al-abadi</a></li><li><a class="link local" href="/notes/77049dfd-f9b9-453b-9fd5-a5fd026fba5a/">haider al-furaiji</a></li><li><a class="link local" href="/notes/8181bd02-b1b0-4ab5-acb2-32a0bcc479c6/">hamid al-shatri</a></li><li><a class="link local" href="/notes/3f2a99e7-506d-4f02-bad4-3e977ca1c2a9/">Hanna Batatu</a></li><li><a class="link local" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/">hassan al-banna</a></li><li><a class="link local" href="/notes/a0afa0c3-750c-4d18-ba67-6639c44bb294/">hassan al-kaabi</a></li><li><a class="link local" href="/notes/568b32dd-b2ec-4b13-a75a-7c47ba97de1a/">hassan shakir al-kaabi</a></li><li><a class="link local" href="/notes/8fc5dfbb-2c77-440c-923e-4529f117a602/">hilbert</a></li><li><a class="link local" href="/notes/f8a39fff-405c-4aa9-a869-745c9ba8f153/">hisham al-hashimi</a></li><li><a class="link local" href="/notes/8b3339f5-33b9-4d86-ac83-c5991bc9a044/">hussein ismail khalil</a></li><li><a class="link local" href="/notes/44a22d1b-8486-4a01-9b5c-d275a848cc97/">ibn khaldun</a></li><li><a class="link local" href="/notes/b22bbc85-0e06-4e7b-ac8b-ccd849fc57d4/">ismail haniyeh</a></li><li><a class="link local" href="/notes/1662f688-f1ba-4c04-bd8b-927e2b771a68/">jacques lacan</a></li><li><a class="link local" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/">Jamal al-Din Afghani</a></li><li><a class="link local" href="/notes/a420ced3-2184-4707-a28e-86345107541b/">jamal kawjar</a></li><li><a class="link local" href="/notes/a4e24613-8a53-4eea-9833-743d58052dea/">jonathan mason</a></li><li><a class="link local" href="/notes/71659966-3924-4400-8bff-5dcd8d416bf0/">Jose Casanova</a></li><li><a class="link local" href="/notes/de9ff48f-b8d4-436d-993b-c16f72a1d310/">judea pearl</a></li><li><a class="link local" href="/notes/aa06366e-f34a-43aa-a1d1-6776f31418ef/">Kant</a></li><li><a class="link local" href="/notes/2d638ea9-b94d-4dbf-84cd-c52827d0c07b/">Kawase Hasui</a></li><li><a class="link local" href="/notes/f0e23d3c-e685-4ebd-a3d4-8b1698114a0c/">khalifa haftar</a></li><li><a class="link local" href="/notes/f865749e-fe10-4d67-b256-a742d9fa1490/">khamis al-khajar</a></li><li><a class="link local" href="/notes/2693bdf5-2b59-4269-b489-99fc653c5acc/">krippendorf</a></li><li><a class="link local" href="/notes/ce83eb56-b1c0-4552-8688-b5a895b91923/">kurt godel</a></li><li><a class="link local" href="/notes/bd56bd03-7dc7-4118-9f87-fd51d4e912f2/">Mahmoud Darwish</a></li><li><a class="link local" href="/notes/343394d8-5885-491f-9abb-596b6b1cf00b/">Majd al-Khoei</a></li><li><a class="link local" href="/notes/4395a565-2f21-4a65-bce8-5dea51dcdcda/">majida al-tamimi</a></li><li><a class="link local" href="/notes/f270f2e9-c565-4efd-96d8-5fae0f8430f1/">Makram Ebeid</a></li><li><a class="link local" href="/notes/a8b5b6b9-d6cb-48ff-acef-e1fe4ee4edf3/">malthus</a></li><li><a class="link local" href="/notes/a93822c1-5f85-46ee-b9c7-95f7fd1f5f30/">Martin Riesebrodt</a></li><li><a class="link local" href="/notes/115a1830-680e-4e8e-a5d8-bc68e20897be/">marx</a></li><li><a class="link local" href="/notes/d14efe4a-a27f-441c-846f-1c53b16ea670/">Michel Aflaq</a></li><li><a class="link local" href="/notes/6005e7cc-3c52-420a-b99a-8531be324c8e/">Mohamed Bouazizi</a></li><li><a class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/">Muhammad Abduh</a></li><li><a class="link local" href="/notes/c82a3553-9e7b-4459-bb83-bea09ba4e675/">muhammad al-haidari</a></li><li><a class="link local" href="/notes/37b037fc-1597-4d96-86e5-dac5a959946c/">muhammad al-halbusi</a></li><li><a class="link local" href="/notes/b0e61bf5-9c5c-4cfb-97aa-df7b390c8ba8/">Muhammad Sadiq al-Sadr</a></li><li><a class="link local" href="/notes/1c572c65-6cde-4e41-b351-e9c8311d8812/">muhannad al-aqabi</a></li><li><a class="link local" href="/notes/19f17eaa-8177-431d-8e34-fd911841545f/">muhsin abu-tbikh</a></li><li><a class="link local" href="/notes/1053a6d7-2fd0-415e-a1aa-c8d3ba8497a6/">mulla mustafa barzani</a></li><li><a class="link local" href="/notes/01180eb9-83f9-458f-9a9e-b22a24502a8b/">nahjul balaghah</a></li><li><a class="link local" href="/notes/551974da-a83d-409f-8426-61de3a40d43f/">nouri al-maliki</a></li><li><a class="link local" href="/notes/d3f84b74-ed9e-454a-a0b2-061677fa3db5/">paul dirac</a></li><li><a class="link local" href="/notes/693f2c8a-deaf-4672-9fa8-945842865527/">paul feyerabend</a></li><li><a class="link local" href="/notes/f159a5ee-a701-4c1d-8391-c88b919924c0/">qassim dahif al-zubaidi</a></li><li><a class="link local" href="/notes/6ed7643b-b77f-4699-b86e-98de6b52f238/">Rabindranath Tagore</a></li><li><a class="link local" href="/notes/7a588d77-a824-4dec-b7a2-b7f9db9b53d8/">ramon erra</a></li><li><a class="link local" href="/notes/0c5fe8e4-7a56-430c-9749-986f2bb85665/">roger penrose</a></li><li><a class="link local" href="/notes/0a3e969c-bc56-488f-bd84-be841cb7bd69/">ruhollah khomeini</a></li><li><a class="link local" href="/notes/34323de9-b0fc-4a85-93a4-6dc542deed92/">sabah al-saadi</a></li><li><a class="link local" href="/notes/2b734785-0430-4d6f-9d40-a92b3a220ff0/">Salah ud-Din al-Bitar</a></li><li><a class="link local" href="/notes/55a17177-6381-40f4-b95d-4558a177db4a/">sati al-husri</a></li><li><a class="link local" href="/notes/36c7666b-f1b8-4f40-9ed2-6e6d456c3759/">sheikh abdul rahman al-kakhimi</a></li><li><a class="link local" href="/notes/dd861c6e-4018-4d79-9819-eb01ff2874b9/">simon kuznets</a></li><li><a class="link local" href="/notes/3f2ee985-63c3-42ad-95c0-8add543fcf21/">sistani</a></li><li><a class="link local" href="/notes/53fb7ecd-9775-468d-8692-95085cd61e4a/">stuart hamaroff</a></li><li><a class="link local" href="/notes/07cd7bea-bcd8-4606-94df-f5c7de4c1866/">sultan al-musawi</a></li><li><a class="link local" href="/notes/51650f08-1893-4406-aaa3-cde8dbb06647/">Tariq al-Hashemi</a></li><li><a class="link local" href="/notes/b0b17d02-c93a-4c87-b2a0-0b277a3b22af/">thamir al-tamimi</a></li><li><a class="link local" href="/notes/e9343736-371f-418e-bc47-52a88b1df0ef/">thomas kuhn</a></li><li><a class="link local" href="/notes/e170ea8d-a342-4ce1-903c-d8219d2a10b4/">tim palmer</a></li><li><a class="link local" href="/notes/c0f2c571-45db-49a9-a80d-dcc13f9b95ed/">Walid Jumblatt</a></li><li><a class="link local" href="/notes/63886bb7-8489-4bd3-bd62-346a47dc8a6c/">Yasser al-Habib</a></li><li><a class="link local" href="/notes/f2622494-7fd0-4ce3-9afc-f550c35ab972/">Yusuf Salman Yusuf</a></li><li><a class="link local" href="/notes/6b7c7b43-5f44-48f1-942e-c86568cc959d/">zine el abidine ben ali</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/173c5c8b-9d57-432d-9896-41db95a56ea7/">root</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">18</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-794ba7c3-9f9f-4191-8b36-bba73a6acf1c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/794ba7c3-9f9f-4191-8b36-bba73a6acf1c/" dir="auto">ali al-wardi</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in ali al-wardi"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/794ba7c3-9f9f-4191-8b36-bba73a6acf1c/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, iraqi shia</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-66f03ea9-e909-4d55-b5bd-de7c4ebc5863">
+        
+        <div class="fold-label"><a class="link local" href="/notes/66f03ea9-e909-4d55-b5bd-de7c4ebc5863/" dir="auto">Charles Taylor</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Charles Taylor"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/66f03ea9-e909-4d55-b5bd-de7c4ebc5863/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, religion</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-9c061a51-c534-41ad-9088-f1be1e5aad70">
+        
+        <div class="fold-label"><a class="link local" href="/notes/9c061a51-c534-41ad-9088-f1be1e5aad70/" dir="auto">chomsky</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in chomsky"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/9c061a51-c534-41ad-9088-f1be1e5aad70/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, computational linguistics</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-4c8f7c01-8a9a-41d2-a99e-5f594d261f14">
+        
+        <div class="fold-label"><a class="link local" href="/notes/4c8f7c01-8a9a-41d2-a99e-5f594d261f14/" dir="auto">Durkheim</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Durkheim"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/4c8f7c01-8a9a-41d2-a99e-5f594d261f14/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto">sociology, <mark>people</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-3f2a99e7-506d-4f02-bad4-3e977ca1c2a9">
+        
+        <div class="fold-label"><a class="link local" href="/notes/3f2a99e7-506d-4f02-bad4-3e977ca1c2a9/" dir="auto">Hanna Batatu</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Hanna Batatu"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/3f2a99e7-506d-4f02-bad4-3e977ca1c2a9/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, iraq</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-04ed6102-353d-403d-83f0-a03079f882c7">
+        
+        <div class="fold-label"><a class="link local" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/" dir="auto">hassan al-banna</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in hassan al-banna"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto">muslim brotherhood, <mark>people</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-44a22d1b-8486-4a01-9b5c-d275a848cc97">
+        
+        <div class="fold-label"><a class="link local" href="/notes/44a22d1b-8486-4a01-9b5c-d275a848cc97/" dir="auto">ibn khaldun</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in ibn khaldun"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/44a22d1b-8486-4a01-9b5c-d275a848cc97/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-6f514dcf-edf1-4462-a8f5-c112d5980c14">
+        
+        <div class="fold-label"><a class="link local" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/" dir="auto">Jamal al-Din Afghani</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Jamal al-Din Afghani"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-71659966-3924-4400-8bff-5dcd8d416bf0">
+        
+        <div class="fold-label"><a class="link local" href="/notes/71659966-3924-4400-8bff-5dcd8d416bf0/" dir="auto">Jose Casanova</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Jose Casanova"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/71659966-3924-4400-8bff-5dcd8d416bf0/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, religion</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-de9ff48f-b8d4-436d-993b-c16f72a1d310">
+        
+        <div class="fold-label"><a class="link local" href="/notes/de9ff48f-b8d4-436d-993b-c16f72a1d310/" dir="auto">judea pearl</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in judea pearl"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/de9ff48f-b8d4-436d-993b-c16f72a1d310/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, computers</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-aa06366e-f34a-43aa-a1d1-6776f31418ef">
+        
+        <div class="fold-label"><a class="link local" href="/notes/aa06366e-f34a-43aa-a1d1-6776f31418ef/" dir="auto">Kant</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Kant"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/aa06366e-f34a-43aa-a1d1-6776f31418ef/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, continental philosphy</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-2d638ea9-b94d-4dbf-84cd-c52827d0c07b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/2d638ea9-b94d-4dbf-84cd-c52827d0c07b/" dir="auto">Kawase Hasui</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Kawase Hasui"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/2d638ea9-b94d-4dbf-84cd-c52827d0c07b/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, japan</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-2693bdf5-2b59-4269-b489-99fc653c5acc">
+        
+        <div class="fold-label"><a class="link local" href="/notes/2693bdf5-2b59-4269-b489-99fc653c5acc/" dir="auto">krippendorf</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in krippendorf"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/2693bdf5-2b59-4269-b489-99fc653c5acc/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, math</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-343394d8-5885-491f-9abb-596b6b1cf00b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/343394d8-5885-491f-9abb-596b6b1cf00b/" dir="auto">Majd al-Khoei</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Majd al-Khoei"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/343394d8-5885-491f-9abb-596b6b1cf00b/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-a93822c1-5f85-46ee-b9c7-95f7fd1f5f30">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a93822c1-5f85-46ee-b9c7-95f7fd1f5f30/" dir="auto">Martin Riesebrodt</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Martin Riesebrodt"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a93822c1-5f85-46ee-b9c7-95f7fd1f5f30/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, religion</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-6ed7643b-b77f-4699-b86e-98de6b52f238">
+        
+        <div class="fold-label"><a class="link local" href="/notes/6ed7643b-b77f-4699-b86e-98de6b52f238/" dir="auto">Rabindranath Tagore</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in Rabindranath Tagore"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/6ed7643b-b77f-4699-b86e-98de6b52f238/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto">bangladesh, <mark>people</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-0a3e969c-bc56-488f-bd84-be841cb7bd69">
+        
+        <div class="fold-label"><a class="link local" href="/notes/0a3e969c-bc56-488f-bd84-be841cb7bd69/" dir="auto">ruhollah khomeini</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in ruhollah khomeini"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/0a3e969c-bc56-488f-bd84-be841cb7bd69/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, iran</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-55a17177-6381-40f4-b95d-4558a177db4a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/55a17177-6381-40f4-b95d-4558a177db4a/" dir="auto">sati al-husri</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in sati al-husri"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/55a17177-6381-40f4-b95d-4558a177db4a/#ref-c3617cc1-1f83-40ee-b69c-c28c4c54f2eb-1">
+              <span class="excerpt" dir="auto"><mark>people</mark>, iraq</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Filed here <span class="relation-count">83</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/52cf19e4-8646-4564-a388-5c978f380bfb/" dir="auto">abd al-karim al-uzri</a></li><li><a class="link local" href="/notes/c4fd3722-e791-40c0-adca-0147de914032/" dir="auto">abdul hadi al-darraji</a></li><li><a class="link local" href="/notes/6f62aaa8-8fe6-495c-a9a4-00ccc6af62d2/" dir="auto">abdul karim qasim</a></li><li><a class="link local" href="/notes/5066caa4-a73a-4f48-8535-c71b388e8504/" dir="auto">abu ali al-basri/adnan ibrahim al-najjar</a></li><li><a class="link local" href="/notes/e04e75bc-3e9e-4115-8af8-0d9276510fff/" dir="auto">abu hamid al-ghazali</a></li><li><a class="link local" href="/notes/b4495945-1a3f-4927-967a-03c0d2992069/" dir="auto">abu mahdi al-muhandis</a></li><li><a class="link local" href="/notes/9a2b4f6e-5773-4054-97bf-d4bf3f2ddd75/" dir="auto">abu ubyad</a></li><li><a class="link local" href="/notes/e155da42-9c5d-45f4-8b03-51b9d88754c5/" dir="auto">abu zainab al-lami/hussein falal aziz al-lami</a></li><li><a class="link local" href="/notes/40d8f42b-f69f-4a51-8f60-b5771ff99f86/" dir="auto">adil abdul-mahdi</a></li><li><a class="link local" href="/notes/eada020d-3020-4971-bcc5-589259b1ce26/" dir="auto">al-Juwayni</a></li><li><a class="link local" href="/notes/b574e542-4791-4291-a64e-7f25073e1ba9/" dir="auto">alfred north whitehead</a></li><li><a class="link local" href="/notes/b48a4c18-13c4-4975-a88b-fe670a1107e6/" dir="auto">Ali Abdullah Saleh</a></li><li><a class="link local" href="/notes/eec025e4-7a8a-428b-ae4c-662ba736f2b2/" dir="auto">ali shakir al-khafaf</a></li><li><a class="link local" href="/notes/3040a268-b128-4755-b9ac-0853cb9cff1c/" dir="auto">Ali Shariati</a></li><li><a class="link local" href="/notes/95867cc1-e58d-4a76-9f9a-08e6ba7fef67/" dir="auto">Anastasio Somoza</a></li><li><a class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a></li><li><a class="link local" href="/notes/5f94b031-05e0-4207-acad-139e344a05f4/" dir="auto">&#39;Arif brothers</a></li><li><a class="link local" href="/notes/58cd1dfe-7787-43c2-a66b-9c73790fcedf/" dir="auto">arthur young</a></li><li><a class="link local" href="/notes/a681ef56-eb06-4e58-b722-fe5539b455bb/" dir="auto">ashraf qazi</a></li><li><a class="link local" href="/notes/9e8e5375-3849-407c-b376-ba758fe8033c/" dir="auto">Ayatollah al-Khoei</a></li><li><a class="link local" href="/notes/07742b44-93a2-48c3-9fe2-0425b1516e05/" dir="auto">aynas naji al-maksusi</a></li><li><a class="link local" href="/notes/a2f29b2b-7ee3-492f-8d5b-c37ddf777feb/" dir="auto">bertrand russel</a></li><li><a class="link local" href="/notes/af26e0b2-4566-4a3d-825d-085020ccddd2/" dir="auto">david ricardo</a></li><li><a class="link local" href="/notes/35ada899-337e-4430-bf61-b828fef0db5f/" dir="auto">Elias Khoury</a></li><li><a class="link local" href="/notes/9d5a77df-ef89-4da3-b9c4-ca80b260edd5/" dir="auto">faleh al-fayyad</a></li><li><a class="link local" href="/notes/4d27ad68-7737-47e3-a5d0-65470467d5a3/" dir="auto">falih al-khazali</a></li><li><a class="link local" href="/notes/5b11645b-8579-40d5-a125-7bdf1ced5a02/" dir="auto">foucault</a></li><li><a class="link local" href="/notes/2ae1e1f1-fd4c-406d-8455-cc867cf5afbf/" dir="auto">francis fukuyama</a></li><li><a class="link local" href="/notes/344670ed-ba2a-4dbc-a485-316e8bf12c8d/" dir="auto">Ghassan Kanafani</a></li><li><a class="link local" href="/notes/a949047f-19d9-46e8-ace5-1b4c7a7558d8/" dir="auto">giorgio agamben</a></li><li><a class="link local" href="/notes/e831f133-8e08-4532-b0c1-d923c7e12bc1/" dir="auto">giulio tononi</a></li><li><a class="link local" href="/notes/fc44d1c5-85b1-4b42-a03c-5d91c0c11fad/" dir="auto">hadi al-ameri</a></li><li><a class="link local" href="/notes/95da0d77-6fc2-4bd5-9c16-20b037dcb31e/" dir="auto">haider al-abadi</a></li><li><a class="link local" href="/notes/77049dfd-f9b9-453b-9fd5-a5fd026fba5a/" dir="auto">haider al-furaiji</a></li><li><a class="link local" href="/notes/8181bd02-b1b0-4ab5-acb2-32a0bcc479c6/" dir="auto">hamid al-shatri</a></li><li><a class="link local" href="/notes/a0afa0c3-750c-4d18-ba67-6639c44bb294/" dir="auto">hassan al-kaabi</a></li><li><a class="link local" href="/notes/568b32dd-b2ec-4b13-a75a-7c47ba97de1a/" dir="auto">hassan shakir al-kaabi</a></li><li><a class="link local" href="/notes/8fc5dfbb-2c77-440c-923e-4529f117a602/" dir="auto">hilbert</a></li><li><a class="link local" href="/notes/f8a39fff-405c-4aa9-a869-745c9ba8f153/" dir="auto">hisham al-hashimi</a></li><li><a class="link local" href="/notes/8b3339f5-33b9-4d86-ac83-c5991bc9a044/" dir="auto">hussein ismail khalil</a></li><li><a class="link local" href="/notes/b22bbc85-0e06-4e7b-ac8b-ccd849fc57d4/" dir="auto">ismail haniyeh</a></li><li><a class="link local" href="/notes/1662f688-f1ba-4c04-bd8b-927e2b771a68/" dir="auto">jacques lacan</a></li><li><a class="link local" href="/notes/a420ced3-2184-4707-a28e-86345107541b/" dir="auto">jamal kawjar</a></li><li><a class="link local" href="/notes/a4e24613-8a53-4eea-9833-743d58052dea/" dir="auto">jonathan mason</a></li><li><a class="link local" href="/notes/f0e23d3c-e685-4ebd-a3d4-8b1698114a0c/" dir="auto">khalifa haftar</a></li><li><a class="link local" href="/notes/f865749e-fe10-4d67-b256-a742d9fa1490/" dir="auto">khamis al-khajar</a></li><li><a class="link local" href="/notes/ce83eb56-b1c0-4552-8688-b5a895b91923/" dir="auto">kurt godel</a></li><li><a class="link local" href="/notes/bd56bd03-7dc7-4118-9f87-fd51d4e912f2/" dir="auto">Mahmoud Darwish</a></li><li><a class="link local" href="/notes/4395a565-2f21-4a65-bce8-5dea51dcdcda/" dir="auto">majida al-tamimi</a></li><li><a class="link local" href="/notes/f270f2e9-c565-4efd-96d8-5fae0f8430f1/" dir="auto">Makram Ebeid</a></li><li><a class="link local" href="/notes/a8b5b6b9-d6cb-48ff-acef-e1fe4ee4edf3/" dir="auto">malthus</a></li><li><a class="link local" href="/notes/115a1830-680e-4e8e-a5d8-bc68e20897be/" dir="auto">marx</a></li><li><a class="link local" href="/notes/d14efe4a-a27f-441c-846f-1c53b16ea670/" dir="auto">Michel Aflaq</a></li><li><a class="link local" href="/notes/6005e7cc-3c52-420a-b99a-8531be324c8e/" dir="auto">Mohamed Bouazizi</a></li><li><a class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/" dir="auto">Muhammad Abduh</a></li><li><a class="link local" href="/notes/c82a3553-9e7b-4459-bb83-bea09ba4e675/" dir="auto">muhammad al-haidari</a></li><li><a class="link local" href="/notes/37b037fc-1597-4d96-86e5-dac5a959946c/" dir="auto">muhammad al-halbusi</a></li><li><a class="link local" href="/notes/b0e61bf5-9c5c-4cfb-97aa-df7b390c8ba8/" dir="auto">Muhammad Sadiq al-Sadr</a></li><li><a class="link local" href="/notes/1c572c65-6cde-4e41-b351-e9c8311d8812/" dir="auto">muhannad al-aqabi</a></li><li><a class="link local" href="/notes/19f17eaa-8177-431d-8e34-fd911841545f/" dir="auto">muhsin abu-tbikh</a></li><li><a class="link local" href="/notes/1053a6d7-2fd0-415e-a1aa-c8d3ba8497a6/" dir="auto">mulla mustafa barzani</a></li><li><a class="link local" href="/notes/01180eb9-83f9-458f-9a9e-b22a24502a8b/" dir="auto">nahjul balaghah</a></li><li><a class="link local" href="/notes/551974da-a83d-409f-8426-61de3a40d43f/" dir="auto">nouri al-maliki</a></li><li><a class="link local" href="/notes/d3f84b74-ed9e-454a-a0b2-061677fa3db5/" dir="auto">paul dirac</a></li><li><a class="link local" href="/notes/693f2c8a-deaf-4672-9fa8-945842865527/" dir="auto">paul feyerabend</a></li><li><a class="link local" href="/notes/f159a5ee-a701-4c1d-8391-c88b919924c0/" dir="auto">qassim dahif al-zubaidi</a></li><li><a class="link local" href="/notes/7a588d77-a824-4dec-b7a2-b7f9db9b53d8/" dir="auto">ramon erra</a></li><li><a class="link local" href="/notes/0c5fe8e4-7a56-430c-9749-986f2bb85665/" dir="auto">roger penrose</a></li><li><a class="link local" href="/notes/34323de9-b0fc-4a85-93a4-6dc542deed92/" dir="auto">sabah al-saadi</a></li><li><a class="link local" href="/notes/2b734785-0430-4d6f-9d40-a92b3a220ff0/" dir="auto">Salah ud-Din al-Bitar</a></li><li><a class="link local" href="/notes/36c7666b-f1b8-4f40-9ed2-6e6d456c3759/" dir="auto">sheikh abdul rahman al-kakhimi</a></li><li><a class="link local" href="/notes/dd861c6e-4018-4d79-9819-eb01ff2874b9/" dir="auto">simon kuznets</a></li><li><a class="link local" href="/notes/3f2ee985-63c3-42ad-95c0-8add543fcf21/" dir="auto">sistani</a></li><li><a class="link local" href="/notes/53fb7ecd-9775-468d-8692-95085cd61e4a/" dir="auto">stuart hamaroff</a></li><li><a class="link local" href="/notes/07cd7bea-bcd8-4606-94df-f5c7de4c1866/" dir="auto">sultan al-musawi</a></li><li><a class="link local" href="/notes/51650f08-1893-4406-aaa3-cde8dbb06647/" dir="auto">Tariq al-Hashemi</a></li><li><a class="link local" href="/notes/b0b17d02-c93a-4c87-b2a0-0b277a3b22af/" dir="auto">thamir al-tamimi</a></li><li><a class="link local" href="/notes/e9343736-371f-418e-bc47-52a88b1df0ef/" dir="auto">thomas kuhn</a></li><li><a class="link local" href="/notes/e170ea8d-a342-4ce1-903c-d8219d2a10b4/" dir="auto">tim palmer</a></li><li><a class="link local" href="/notes/c0f2c571-45db-49a9-a80d-dcc13f9b95ed/" dir="auto">Walid Jumblatt</a></li><li><a class="link local" href="/notes/63886bb7-8489-4bd3-bd62-346a47dc8a6c/" dir="auto">Yasser al-Habib</a></li><li><a class="link local" href="/notes/f2622494-7fd0-4ce3-9afc-f550c35ab972/" dir="auto">Yusuf Salman Yusuf</a></li><li><a class="link local" href="/notes/6b7c7b43-5f44-48f1-942e-c86568cc959d/" dir="auto">zine el abidine ben ali</a></li></ul>
+  </details>
+</section>
+
+
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Topic index</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 18</a>
+      <a href="#filed">Filed here 83</a>
+      
+      
+    </div>
+    
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-3d669c14-9c67-43a0-9580-04e5eeb10849">
+        <summary><bdi>iraq</bdi><span class="relation-count">23</span></summary>
+        <ol>
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.52cf19e4-8646-4564-a388-5c978f380bfb" class="link local" href="/notes/52cf19e4-8646-4564-a388-5c978f380bfb/" dir="auto">abd al-karim al-uzri</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.c4fd3722-e791-40c0-adca-0147de914032" class="link local" href="/notes/c4fd3722-e791-40c0-adca-0147de914032/" dir="auto">abdul hadi al-darraji</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.5066caa4-a73a-4f48-8535-c71b388e8504" class="link local" href="/notes/5066caa4-a73a-4f48-8535-c71b388e8504/" dir="auto">abu ali al-basri/adnan ibrahim al-najjar</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.e155da42-9c5d-45f4-8b03-51b9d88754c5" class="link local" href="/notes/e155da42-9c5d-45f4-8b03-51b9d88754c5/" dir="auto">abu zainab al-lami/hussein falal aziz al-lami</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.eec025e4-7a8a-428b-ae4c-662ba736f2b2" class="link local" href="/notes/eec025e4-7a8a-428b-ae4c-662ba736f2b2/" dir="auto">ali shakir al-khafaf</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.9e8e5375-3849-407c-b376-ba758fe8033c" class="link local" href="/notes/9e8e5375-3849-407c-b376-ba758fe8033c/" dir="auto">Ayatollah al-Khoei</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.fc44d1c5-85b1-4b42-a03c-5d91c0c11fad" class="link local" href="/notes/fc44d1c5-85b1-4b42-a03c-5d91c0c11fad/" dir="auto">hadi al-ameri</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.95da0d77-6fc2-4bd5-9c16-20b037dcb31e" class="link local" href="/notes/95da0d77-6fc2-4bd5-9c16-20b037dcb31e/" dir="auto">haider al-abadi</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.77049dfd-f9b9-453b-9fd5-a5fd026fba5a" class="link local" href="/notes/77049dfd-f9b9-453b-9fd5-a5fd026fba5a/" dir="auto">haider al-furaiji</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.8181bd02-b1b0-4ab5-acb2-32a0bcc479c6" class="link local" href="/notes/8181bd02-b1b0-4ab5-acb2-32a0bcc479c6/" dir="auto">hamid al-shatri</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.f8a39fff-405c-4aa9-a869-745c9ba8f153" class="link local" href="/notes/f8a39fff-405c-4aa9-a869-745c9ba8f153/" dir="auto">hisham al-hashimi</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.8b3339f5-33b9-4d86-ac83-c5991bc9a044" class="link local" href="/notes/8b3339f5-33b9-4d86-ac83-c5991bc9a044/" dir="auto">hussein ismail khalil</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.a420ced3-2184-4707-a28e-86345107541b" class="link local" href="/notes/a420ced3-2184-4707-a28e-86345107541b/" dir="auto">jamal kawjar</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.f865749e-fe10-4d67-b256-a742d9fa1490" class="link local" href="/notes/f865749e-fe10-4d67-b256-a742d9fa1490/" dir="auto">khamis al-khajar</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.c82a3553-9e7b-4459-bb83-bea09ba4e675" class="link local" href="/notes/c82a3553-9e7b-4459-bb83-bea09ba4e675/" dir="auto">muhammad al-haidari</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.37b037fc-1597-4d96-86e5-dac5a959946c" class="link local" href="/notes/37b037fc-1597-4d96-86e5-dac5a959946c/" dir="auto">muhammad al-halbusi</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.1c572c65-6cde-4e41-b351-e9c8311d8812" class="link local" href="/notes/1c572c65-6cde-4e41-b351-e9c8311d8812/" dir="auto">muhannad al-aqabi</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.19f17eaa-8177-431d-8e34-fd911841545f" class="link local" href="/notes/19f17eaa-8177-431d-8e34-fd911841545f/" dir="auto">muhsin abu-tbikh</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.551974da-a83d-409f-8426-61de3a40d43f" class="link local" href="/notes/551974da-a83d-409f-8426-61de3a40d43f/" dir="auto">nouri al-maliki</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.36c7666b-f1b8-4f40-9ed2-6e6d456c3759" class="link local" href="/notes/36c7666b-f1b8-4f40-9ed2-6e6d456c3759/" dir="auto">sheikh abdul rahman al-kakhimi</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.3f2ee985-63c3-42ad-95c0-8add543fcf21" class="link local" href="/notes/3f2ee985-63c3-42ad-95c0-8add543fcf21/" dir="auto">sistani</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.07cd7bea-bcd8-4606-94df-f5c7de4c1866" class="link local" href="/notes/07cd7bea-bcd8-4606-94df-f5c7de4c1866/" dir="auto">sultan al-musawi</a></li>
+        
+          <li><a id="with-3d669c14-9c67-43a0-9580-04e5eeb10849.b0b17d02-c93a-4c87-b2a0-0b277a3b22af" class="link local" href="/notes/b0b17d02-c93a-4c87-b2a0-0b277a3b22af/" dir="auto">thamir al-tamimi</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">All of <bdi>iraq</bdi> →</a>
+      </details>
+      
+      <details id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062">
+        <summary><bdi>math</bdi><span class="relation-count">6</span></summary>
+        <ol>
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.b574e542-4791-4291-a64e-7f25073e1ba9" class="link local" href="/notes/b574e542-4791-4291-a64e-7f25073e1ba9/" dir="auto">alfred north whitehead</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.45d20e51-f38e-4a83-8db1-db8442811e30" class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.a2f29b2b-7ee3-492f-8d5b-c37ddf777feb" class="link local" href="/notes/a2f29b2b-7ee3-492f-8d5b-c37ddf777feb/" dir="auto">bertrand russel</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.8fc5dfbb-2c77-440c-923e-4529f117a602" class="link local" href="/notes/8fc5dfbb-2c77-440c-923e-4529f117a602/" dir="auto">hilbert</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.a4e24613-8a53-4eea-9833-743d58052dea" class="link local" href="/notes/a4e24613-8a53-4eea-9833-743d58052dea/" dir="auto">jonathan mason</a></li>
+        
+          <li><a id="with-0c55e344-f9ae-4584-b54f-83ec2fce9062.ce83eb56-b1c0-4552-8688-b5a895b91923" class="link local" href="/notes/ce83eb56-b1c0-4552-8688-b5a895b91923/" dir="auto">kurt godel</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c55e344-f9ae-4584-b54f-83ec2fce9062/">All of <bdi>math</bdi> →</a>
+      </details>
+      
+      <details id="with-85cce0eb-e358-4a63-a947-423cf92d79a2">
+        <summary><bdi>economics</bdi><span class="relation-count">5</span></summary>
+        <ol>
+          <li><a id="with-85cce0eb-e358-4a63-a947-423cf92d79a2.58cd1dfe-7787-43c2-a66b-9c73790fcedf" class="link local" href="/notes/58cd1dfe-7787-43c2-a66b-9c73790fcedf/" dir="auto">arthur young</a></li>
+        
+          <li><a id="with-85cce0eb-e358-4a63-a947-423cf92d79a2.af26e0b2-4566-4a3d-825d-085020ccddd2" class="link local" href="/notes/af26e0b2-4566-4a3d-825d-085020ccddd2/" dir="auto">david ricardo</a></li>
+        
+          <li><a id="with-85cce0eb-e358-4a63-a947-423cf92d79a2.a8b5b6b9-d6cb-48ff-acef-e1fe4ee4edf3" class="link local" href="/notes/a8b5b6b9-d6cb-48ff-acef-e1fe4ee4edf3/" dir="auto">malthus</a></li>
+        
+          <li><a id="with-85cce0eb-e358-4a63-a947-423cf92d79a2.115a1830-680e-4e8e-a5d8-bc68e20897be" class="link local" href="/notes/115a1830-680e-4e8e-a5d8-bc68e20897be/" dir="auto">marx</a></li>
+        
+          <li><a id="with-85cce0eb-e358-4a63-a947-423cf92d79a2.dd861c6e-4018-4d79-9819-eb01ff2874b9" class="link local" href="/notes/dd861c6e-4018-4d79-9819-eb01ff2874b9/" dir="auto">simon kuznets</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/85cce0eb-e358-4a63-a947-423cf92d79a2/">All of <bdi>economics</bdi> →</a>
+      </details>
+      
+      <details id="with-5e5e8287-6677-468a-8b62-7aa634a3e5cc">
+        <summary><bdi>islam</bdi><span class="relation-count">4</span></summary>
+        <ol>
+          <li><a id="with-5e5e8287-6677-468a-8b62-7aa634a3e5cc.e04e75bc-3e9e-4115-8af8-0d9276510fff" class="link local" href="/notes/e04e75bc-3e9e-4115-8af8-0d9276510fff/" dir="auto">abu hamid al-ghazali</a></li>
+        
+          <li><a id="with-5e5e8287-6677-468a-8b62-7aa634a3e5cc.eada020d-3020-4971-bcc5-589259b1ce26" class="link local" href="/notes/eada020d-3020-4971-bcc5-589259b1ce26/" dir="auto">al-Juwayni</a></li>
+        
+          <li><a id="with-5e5e8287-6677-468a-8b62-7aa634a3e5cc.3040a268-b128-4755-b9ac-0853cb9cff1c" class="link local" href="/notes/3040a268-b128-4755-b9ac-0853cb9cff1c/" dir="auto">Ali Shariati</a></li>
+        
+          <li><a id="with-5e5e8287-6677-468a-8b62-7aa634a3e5cc.01180eb9-83f9-458f-9a9e-b22a24502a8b" class="link local" href="/notes/01180eb9-83f9-458f-9a9e-b22a24502a8b/" dir="auto">nahjul balaghah</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/5e5e8287-6677-468a-8b62-7aa634a3e5cc/">All of <bdi>islam</bdi> →</a>
+      </details>
+      
+      <details id="with-7a929556-f8fe-4588-9440-655f9368b1f0">
+        <summary><bdi>physics</bdi><span class="relation-count">4</span></summary>
+        <ol>
+          <li><a id="with-7a929556-f8fe-4588-9440-655f9368b1f0.d3f84b74-ed9e-454a-a0b2-061677fa3db5" class="link local" href="/notes/d3f84b74-ed9e-454a-a0b2-061677fa3db5/" dir="auto">paul dirac</a></li>
+        
+          <li><a id="with-7a929556-f8fe-4588-9440-655f9368b1f0.0c5fe8e4-7a56-430c-9749-986f2bb85665" class="link local" href="/notes/0c5fe8e4-7a56-430c-9749-986f2bb85665/" dir="auto">roger penrose</a></li>
+        
+          <li><a id="with-7a929556-f8fe-4588-9440-655f9368b1f0.53fb7ecd-9775-468d-8692-95085cd61e4a" class="link local" href="/notes/53fb7ecd-9775-468d-8692-95085cd61e4a/" dir="auto">stuart hamaroff</a></li>
+        
+          <li><a id="with-7a929556-f8fe-4588-9440-655f9368b1f0.e170ea8d-a342-4ce1-903c-d8219d2a10b4" class="link local" href="/notes/e170ea8d-a342-4ce1-903c-d8219d2a10b4/" dir="auto">tim palmer</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/7a929556-f8fe-4588-9440-655f9368b1f0/">All of <bdi>physics</bdi> →</a>
+      </details>
+      
+      <details id="with-f24757a4-56c4-49d0-9151-15ca0e1e3a2f">
+        <summary><bdi>cognition</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-f24757a4-56c4-49d0-9151-15ca0e1e3a2f.e831f133-8e08-4532-b0c1-d923c7e12bc1" class="link local" href="/notes/e831f133-8e08-4532-b0c1-d923c7e12bc1/" dir="auto">giulio tononi</a></li>
+        
+          <li><a id="with-f24757a4-56c4-49d0-9151-15ca0e1e3a2f.7a588d77-a824-4dec-b7a2-b7f9db9b53d8" class="link local" href="/notes/7a588d77-a824-4dec-b7a2-b7f9db9b53d8/" dir="auto">ramon erra</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/f24757a4-56c4-49d0-9151-15ca0e1e3a2f/">All of <bdi>cognition</bdi> →</a>
+      </details>
+      
+      <details id="with-a75e8675-6fa2-427f-ac64-64d3f4dee1f1">
+        <summary><bdi>philosophy of science</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-a75e8675-6fa2-427f-ac64-64d3f4dee1f1.693f2c8a-deaf-4672-9fa8-945842865527" class="link local" href="/notes/693f2c8a-deaf-4672-9fa8-945842865527/" dir="auto">paul feyerabend</a></li>
+        
+          <li><a id="with-a75e8675-6fa2-427f-ac64-64d3f4dee1f1.e9343736-371f-418e-bc47-52a88b1df0ef" class="link local" href="/notes/e9343736-371f-418e-bc47-52a88b1df0ef/" dir="auto">thomas kuhn</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/a75e8675-6fa2-427f-ac64-64d3f4dee1f1/">All of <bdi>philosophy of science</bdi> →</a>
+      </details>
+      
+      <details id="with-1c1df648-3dae-40f7-9202-96cade041578">
+        <summary><bdi>sairun (sadr political party)</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-1c1df648-3dae-40f7-9202-96cade041578.a0afa0c3-750c-4d18-ba67-6639c44bb294" class="link local" href="/notes/a0afa0c3-750c-4d18-ba67-6639c44bb294/" dir="auto">hassan al-kaabi</a></li>
+        
+          <li><a id="with-1c1df648-3dae-40f7-9202-96cade041578.34323de9-b0fc-4a85-93a4-6dc542deed92" class="link local" href="/notes/34323de9-b0fc-4a85-93a4-6dc542deed92/" dir="auto">sabah al-saadi</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/1c1df648-3dae-40f7-9202-96cade041578/">All of <bdi>sairun (sadr political party)</bdi> →</a>
+      </details>
+      
+      <details id="with-0c832bad-e9a5-4b04-8a2a-851647119a10">
+        <summary><bdi>computers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-0c832bad-e9a5-4b04-8a2a-851647119a10.45d20e51-f38e-4a83-8db1-db8442811e30" class="link local" href="/notes/45d20e51-f38e-4a83-8db1-db8442811e30/" dir="auto">andrei kolmogorov</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">All of <bdi>computers</bdi> →</a>
+      </details>
+      
+      <details id="with-bc69bd6d-62de-4309-a194-59223fc65039">
+        <summary><bdi>continental philosphy</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-bc69bd6d-62de-4309-a194-59223fc65039.5b11645b-8579-40d5-a125-7bdf1ced5a02" class="link local" href="/notes/5b11645b-8579-40d5-a125-7bdf1ced5a02/" dir="auto">foucault</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/bc69bd6d-62de-4309-a194-59223fc65039/">All of <bdi>continental philosphy</bdi> →</a>
+      </details>
+      
+      <details id="with-da59fda7-a1b8-4bb1-8592-c9eb9014cf5c">
+        <summary><bdi>fatah (political party)</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-da59fda7-a1b8-4bb1-8592-c9eb9014cf5c.4d27ad68-7737-47e3-a5d0-65470467d5a3" class="link local" href="/notes/4d27ad68-7737-47e3-a5d0-65470467d5a3/" dir="auto">falih al-khazali</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/da59fda7-a1b8-4bb1-8592-c9eb9014cf5c/">All of <bdi>fatah (political party)</bdi> →</a>
+      </details>
+      
+      <details id="with-9ddce3fc-7518-4c9f-b6d7-231a8b2ac27c">
+        <summary><bdi>hamas</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-9ddce3fc-7518-4c9f-b6d7-231a8b2ac27c.b22bbc85-0e06-4e7b-ac8b-ccd849fc57d4" class="link local" href="/notes/b22bbc85-0e06-4e7b-ac8b-ccd849fc57d4/" dir="auto">ismail haniyeh</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/9ddce3fc-7518-4c9f-b6d7-231a8b2ac27c/">All of <bdi>hamas</bdi> →</a>
+      </details>
+      
+      <details id="with-adfae0cb-d584-4ce9-9965-4e76c474546e">
+        <summary><bdi>hashd al-shaabi (PMF)</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-adfae0cb-d584-4ce9-9965-4e76c474546e.f159a5ee-a701-4c1d-8391-c88b919924c0" class="link local" href="/notes/f159a5ee-a701-4c1d-8391-c88b919924c0/" dir="auto">qassim dahif al-zubaidi</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/adfae0cb-d584-4ce9-9965-4e76c474546e/">All of <bdi>hashd al-shaabi (PMF)</bdi> →</a>
+      </details>
+      
+      <details id="with-9e5e0478-4353-45d3-a480-0aed0a7ad64b">
+        <summary><bdi>hashd commission</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-9e5e0478-4353-45d3-a480-0aed0a7ad64b.9d5a77df-ef89-4da3-b9c4-ca80b260edd5" class="link local" href="/notes/9d5a77df-ef89-4da3-b9c4-ca80b260edd5/" dir="auto">faleh al-fayyad</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/9e5e0478-4353-45d3-a480-0aed0a7ad64b/">All of <bdi>hashd commission</bdi> →</a>
+      </details>
+      
+      <details id="with-4f59d34b-7839-4fa8-a61f-97bce0e62359">
+        <summary><bdi>iraqi prime minister</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-4f59d34b-7839-4fa8-a61f-97bce0e62359.40d8f42b-f69f-4a51-8f60-b5771ff99f86" class="link local" href="/notes/40d8f42b-f69f-4a51-8f60-b5771ff99f86/" dir="auto">adil abdul-mahdi</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/4f59d34b-7839-4fa8-a61f-97bce0e62359/">All of <bdi>iraqi prime minister</bdi> →</a>
+      </details>
+      
+      <details id="with-bb2783b7-0e6b-4886-8007-ec63a9c67096">
+        <summary><bdi>islamic jurisprudence</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-bb2783b7-0e6b-4886-8007-ec63a9c67096.9a2b4f6e-5773-4054-97bf-d4bf3f2ddd75" class="link local" href="/notes/9a2b4f6e-5773-4054-97bf-d4bf3f2ddd75/" dir="auto">abu ubyad</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/bb2783b7-0e6b-4886-8007-ec63a9c67096/">All of <bdi>islamic jurisprudence</bdi> →</a>
+      </details>
+      
+      <details id="with-42f0a616-7195-4034-8a0c-53bba045a294">
+        <summary><bdi>islamic political thought</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-42f0a616-7195-4034-8a0c-53bba045a294.236e3e9f-4804-49d2-aa86-e372768d9682" class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/" dir="auto">Muhammad Abduh</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/42f0a616-7195-4034-8a0c-53bba045a294/">All of <bdi>islamic political thought</bdi> →</a>
+      </details>
+      
+      <details id="with-d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac">
+        <summary><bdi>lebanon</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac.c0f2c571-45db-49a9-a80d-dcc13f9b95ed" class="link local" href="/notes/c0f2c571-45db-49a9-a80d-dcc13f9b95ed/" dir="auto">Walid Jumblatt</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/">All of <bdi>lebanon</bdi> →</a>
+      </details>
+      
+      <details id="with-c21df9b0-e7e9-44f9-91a2-eea809bd6293">
+        <summary><bdi>libya</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-c21df9b0-e7e9-44f9-91a2-eea809bd6293.f0e23d3c-e685-4ebd-a3d4-8b1698114a0c" class="link local" href="/notes/f0e23d3c-e685-4ebd-a3d4-8b1698114a0c/" dir="auto">khalifa haftar</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/c21df9b0-e7e9-44f9-91a2-eea809bd6293/">All of <bdi>libya</bdi> →</a>
+      </details>
+      
+      <details id="with-b7920589-79cc-4353-a685-8c5dae0aeab4">
+        <summary><bdi>tunisia</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-b7920589-79cc-4353-a685-8c5dae0aeab4.6b7c7b43-5f44-48f1-942e-c86568cc959d" class="link local" href="/notes/6b7c7b43-5f44-48f1-942e-c86568cc959d/" dir="auto">zine el abidine ben ali</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/b7920589-79cc-4353-a685-8c5dae0aeab4/">All of <bdi>tunisia</bdi> →</a>
+      </details>
+      
+      <details id="with-7c05085a-564d-4186-b4e7-ad9dc612310a">
+        <summary><bdi>un</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-7c05085a-564d-4186-b4e7-ad9dc612310a.a681ef56-eb06-4e58-b722-fe5539b455bb" class="link local" href="/notes/a681ef56-eb06-4e58-b722-fe5539b455bb/" dir="auto">ashraf qazi</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/7c05085a-564d-4186-b4e7-ad9dc612310a/">All of <bdi>un</bdi> →</a>
+      </details>
+      
+      <details id="with-87825e0d-cf52-42bd-ac39-4eac4b565ea3">
+        <summary><bdi>yemen</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-87825e0d-cf52-42bd-ac39-4eac4b565ea3.b48a4c18-13c4-4975-a88b-fe670a1107e6" class="link local" href="/notes/b48a4c18-13c4-4975-a88b-fe670a1107e6/" dir="auto">Ali Abdullah Saleh</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/87825e0d-cf52-42bd-ac39-4eac4b565ea3/">All of <bdi>yemen</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

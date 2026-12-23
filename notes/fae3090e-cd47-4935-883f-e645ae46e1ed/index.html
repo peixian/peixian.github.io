@@ -1,295 +1,354 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Language and the Brain (class) · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Language and the Brain (class) · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Language and the Brain (class)</span> <a class="slug" href="/notes/fae3090e-cd47-4935-883f-e645ae46e1ed/" title="FAE3090E-CD47-4935-883F-E645AE46E1ED" aria-label="Permanent link to Language and the Brain (class)">[fae3090e]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a></p>
-<section class="block branch"><details open="" id="r7-section-1"><summary aria-label="1. Class 1" data-title="Class 1" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Class 1</span></h2></header></summary><ul>
-<li>What do linguists do?</li>
-<li>
-<p>Linguists as part of cognitive science</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="fae3090e-cd47-4935-883f-e645ae46e1ed">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Language and the Brain (class)</span> <a class="slug" href="/notes/fae3090e-cd47-4935-883f-e645ae46e1ed/" title="FAE3090E-CD47-4935-883F-E645AE46E1ED" aria-label="Permanent link to Language and the Brain (class)">[fae3090e]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" data-mention="12580bab-8366-47ad-a690-bab8b773fa85" title="fall 2021 classes" id="ref-12580bab-8366-47ad-a690-bab8b773fa85-1">fall 2021 classes</a></p>
+<section class="block branch" id="r7-section-1"><details open=""><summary aria-label="1. Class 1" data-title="Class 1" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Class 1</span></h2></header></summary><ul>
+<li dir="auto">What do linguists do?</li>
+<li dir="auto">
+<p dir="auto">Linguists as part of cognitive science</p>
 <ul>
-<li>What is the consquences of this view?</li>
-<li><a class="link local" href="/notes/a47a6c46-2ab7-4845-bad2-e5197e5148d9/">Chomsky - Syntatic Structures</a> as the dawn of generative grammar</li>
+<li dir="auto">What is the consquences of this view?</li>
+<li dir="auto"><a class="link local" href="/notes/a47a6c46-2ab7-4845-bad2-e5197e5148d9/" data-mention="a47a6c46-2ab7-4845-bad2-e5197e5148d9" title="Chomsky - Syntatic Structures" id="ref-a47a6c46-2ab7-4845-bad2-e5197e5148d9-1">Chomsky - Syntatic Structures</a> as the dawn of generative grammar</li>
 </ul>
 </li>
-<li>There exists some sentences of setnences such that it allows for recursive composition</li>
-<li>So once we setup the idea that English cannot be a FSM, what is the data?</li>
-<li>
-<p>Langauges that use case markings</p>
+<li dir="auto">There exists some sentences of setnences such that it allows for recursive composition</li>
+<li dir="auto">So once we setup the idea that English cannot be a FSM, what is the data?</li>
+<li dir="auto">
+<p dir="auto">Langauges that use case markings</p>
 <ul>
-<li>case markings allow it to mtaintain a more consistent structure modulo case marking</li>
+<li dir="auto">case markings allow it to mtaintain a more consistent structure modulo case marking</li>
 </ul>
 </li>
-<li>
-<p>chomsky is unconcerned with the statistical metadata that arises from a corpus</p>
+<li dir="auto">
+<p dir="auto">chomsky is unconcerned with the statistical metadata that arises from a corpus</p>
 <ul>
-<li>&#34;internalist&#34; - grammars and structures within a single sentence</li>
-<li>&#34;externalist&#34; - set of sentences within a corpus</li>
+<li dir="auto">&#34;internalist&#34; - grammars and structures within a single sentence</li>
+<li dir="auto">&#34;externalist&#34; - set of sentences within a corpus</li>
 </ul>
 </li>
-<li>
-<p>for sentences to make sense, we assign a phoronlogical structure to pronounce sentences</p>
+<li dir="auto">
+<p dir="auto">for sentences to make sense, we assign a phoronlogical structure to pronounce sentences</p>
 <ul>
-<li>
-<p>which then means a sentence makes sense iff:</p>
+<li dir="auto">
+<p dir="auto">which then means a sentence makes sense iff:</p>
 <ul>
-<li>syntax (chomsky is here) is correct</li>
-<li>phoronological sufficent (this can be derived from statistics)</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>&#34;there exists a faculty of language&#34; - but is there a <span>single</span> faculty of langauge</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r7-section-2"><summary aria-label="2. Class 2 - 9/13" data-title="Class 2 - 9/13" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Class 2 - 9/13</span></h2></header></summary><ul>
-<li>what is the neo-durkheimian relationship between langauge and thought?</li>
-<li>
-<p>is language just a set of sentences?</p>
-<ul>
-<li>in the 70&#39;s, they thought that sentences are a sequence of words or sounds</li>
-<li>
-<p>what does this leave out? -&gt; hidden syntax and semantics</p>
-<ul>
-<li>syntax cannot directly be seen</li>
-<li>semantics sometimes contain a truth value</li>
-<li>oftentimes this forms the <span class="org-math" data-display="false" data-tex="\{form/sound, meaning\}">$\{form/sound, meaning\}$</span></li>
-<li>chomsky identified this as a triplet of <span class="org-math" data-display="false" data-tex="\{form, syntax, meaning\}">$\{form, syntax, meaning\}$</span></li>
+<li dir="auto">syntax (chomsky is here) is correct</li>
+<li dir="auto">phoronological sufficent (this can be derived from statistics)</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>sentences in english are infinite due to recursion (aka not finite structured)_</p>
+<li dir="auto">&#34;there exists a faculty of language&#34; - but is there a <span>single</span> faculty of langauge</li>
+</ul>
+</details></section><section class="block branch" id="r7-section-2"><details open=""><summary aria-label="2. Class 2 - 9/13" data-title="Class 2 - 9/13" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Class 2 - 9/13</span></h2></header></summary><ul>
+<li dir="auto">what is the neo-durkheimian relationship between langauge and thought?</li>
+<li dir="auto">
+<p dir="auto">is language just a set of sentences?</p>
 <ul>
-<li>chomsky also distinguished between &#34;lists&#34; and &#34;conjunctions&#34;</li>
-<li>lists as <span class="org-math" data-display="false" data-tex="\mathbb{N}">$\mathbb{N}$</span></li>
-<li>
-<p>however, langauge (or at least english) is &#34;uninterestingly&#34; infinite</p>
+<li dir="auto">in the 70&#39;s, they thought that sentences are a sequence of words or sounds</li>
+<li dir="auto">
+<p dir="auto">what does this leave out? -&gt; hidden syntax and semantics</p>
 <ul>
-<li>as you push further out and generate more sentences, the sentences themselves become regularized</li>
+<li dir="auto">syntax cannot directly be seen</li>
+<li dir="auto">semantics sometimes contain a truth value</li>
+<li dir="auto">oftentimes this forms the <span class="org-math" data-display="false" data-tex="\{form/sound, meaning\}">$\{form/sound, meaning\}$</span></li>
+<li dir="auto">chomsky identified this as a triplet of <span class="org-math" data-display="false" data-tex="\{form, syntax, meaning\}">$\{form, syntax, meaning\}$</span></li>
 </ul>
 </li>
 </ul>
 </li>
-<li>for chomsky, grammar is the compression of language, and if you memorize words you can generate an infinite set of sentences</li>
-<li>
-<p>also must make a distinction between &#34;actual&#34; and &#34;potential&#34;</p>
+<li dir="auto">
+<p dir="auto">sentences in english are infinite due to recursion (aka not finite structured)_</p>
 <ul>
-<li>&#34;actual&#34; sentences are bound by the maximum speaker time or computation time</li>
-<li>&#34;potential&#34; sentences are the infinite set of all sentences generatable</li>
-</ul>
-</li>
-<li>
-<p>what are the grammatical rules for telling us if a word is an actual word?</p>
+<li dir="auto">chomsky also distinguished between &#34;lists&#34; and &#34;conjunctions&#34;</li>
+<li dir="auto">lists as <span class="org-math" data-display="false" data-tex="\mathbb{N}">$\mathbb{N}$</span></li>
+<li dir="auto">
+<p dir="auto">however, langauge (or at least english) is &#34;uninterestingly&#34; infinite</p>
 <ul>
-<li>&#34;moak&#34; -&gt; is this a word?</li>
-<li>we have grammars to say this is a potential word, but to reject a word, we actually do a semi-exhaustive search through our internal dictionaries to find out</li>
-</ul>
-</li>
-<li>
-<p>some words enter the vernacular after it is used</p>
-<ul>
-<li>&#34;jabberwocky&#34;, for example</li>
-</ul>
-</li>
-<li>
-<p>how do we distinguish words that are archaeic/low frequency from words that are incorrect?</p>
-<ul>
-<li>side note <a class="link local" href="/notes/ace0cb1e-b2c4-4057-ba71-8754cf588d4c/">finite state languages</a> can delinate infinite sets</li>
-<li>this is known as the &#34;<a class="link local" href="/notes/3c4fc419-136f-4e3d-9ce7-9250895a9649/">strong and weak generative capacity</a>&#34;</li>
-</ul>
-</li>
-<li>
-<p>what was the theory of cognitive science before the 60&#39;s?</p>
-<ul>
-<li>behavioralism</li>
-</ul>
-</li>
-<li><span>learning is the intentional modification of the environment in order to produce different future behaviors</span></li>
-<li>
-<p>what is actually being &#34;learned&#34; when you acquire a langauge?</p>
-<ul>
-<li>a child does not do a blind word/object association (i.e. this is a ball)</li>
-<li>the faculty of langauge extends beyond this into &#34;teaching&#34; or &#34;learning&#34; a grammar and a generative capacity</li>
-</ul>
-</li>
-<li>
-<p>grammars have variance built in</p>
-<ul>
-<li>this is why we speak differently</li>
-<li><a class="link local" href="/notes/dbf4e5c3-d7c8-4e4e-b881-a0257faa345e/">language accomodation in arabic</a></li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r7-section-3"><summary aria-label="3. Class 3 - 9/15" data-title="Class 3 - 9/15" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Class 3 - 9/15</span></h2></header></summary><ul>
-<li>
-<p>Mendel&#39;s laws - laws of inheritances that require abstract concepts like genes</p>
-<ul>
-<li>organized in such a way that gives rise to laws</li>
-</ul>
-</li>
-<li>
-<p>linguistic laws</p>
-<ul>
-<li>grimm&#39;s law - stated in terms of independent sounds - phonemes</li>
-<li>werner&#39;s law</li>
-<li>before these system laws, the idea that sound changes happened consistently/completely across langauges</li>
-</ul>
-</li>
-<li>
-<p>when chomsky says linguistics as a cognitive science</p>
-<ul>
-<li>this is not to reject the generalization finding tools</li>
-</ul>
-</li>
-<li>
-<p>dan everett - linguist in piraha</p>
-<ul>
-<li>no recursion in this language</li>
-<li>he proposes it comes from culture</li>
-</ul>
-</li>
-<li>many things are understood about linguistics via numbers and color systems</li>
-<li>
-<p>how to understand rules?</p>
-<ul>
-<li>
-<p>through the enforcement of cultural roles</p>
-<ul>
-<li>how are the roles communicated and enforced?</li>
-<li>
-<p>what happens if you violate it?</p>
-<ul>
-<li>shades of similarity to <a class="link local" href="/notes/dbe91307-ade7-443a-a72c-75ed3a701770/">hart&#39;s theory of law</a></li>
+<li dir="auto">as you push further out and generate more sentences, the sentences themselves become regularized</li>
 </ul>
 </li>
 </ul>
 </li>
-</ul>
-</li>
-<li>studies about generalizablity of specific groups have never been totally innocent - largely driven by social policy</li>
-<li>
-<p>does grimm&#39;s law focus on the right things?</p>
+<li dir="auto">for chomsky, grammar is the compression of language, and if you memorize words you can generate an infinite set of sentences</li>
+<li dir="auto">
+<p dir="auto">also must make a distinction between &#34;actual&#34; and &#34;potential&#34;</p>
 <ul>
-<li>are phonemes the correct unit of generalization?</li>
-<li>the persuasion of a generalization lies in the correlation of its properties</li>
+<li dir="auto">&#34;actual&#34; sentences are bound by the maximum speaker time or computation time</li>
+<li dir="auto">&#34;potential&#34; sentences are the infinite set of all sentences generatable</li>
 </ul>
 </li>
-<li>
-<p>future is tied up with the concept of &#34;irrealis&#34;</p>
+<li dir="auto">
+<p dir="auto">what are the grammatical rules for telling us if a word is an actual word?</p>
 <ul>
-<li>modals, conditions</li>
-<li>future</li>
-<li>counterfactuals</li>
+<li dir="auto">&#34;moak&#34; -&gt; is this a word?</li>
+<li dir="auto">we have grammars to say this is a potential word, but to reject a word, we actually do a semi-exhaustive search through our internal dictionaries to find out</li>
 </ul>
 </li>
-<li>future tense does not seem to be a a fundalmental building blocks of language</li>
-<li>present tense is a mess because stateive and others</li>
-<li>grimm&#39;s laws are simple, but the explanation could be complicated</li>
-<li>&#34;laws&#34; of languages often end up generalizing idiosyncratic effects to that languge</li>
-<li>
-<p>anthropoligists suggest that systematic study of langauge by pieces that exhibit discontinuities reflect culture</p>
+<li dir="auto">
+<p dir="auto">some words enter the vernacular after it is used</p>
 <ul>
-<li>is culture downstream of langauge?</li>
+<li dir="auto">&#34;jabberwocky&#34;, for example</li>
 </ul>
 </li>
-<li>
-<p>compositionality</p>
+<li dir="auto">
+<p dir="auto">how do we distinguish words that are archaeic/low frequency from words that are incorrect?</p>
 <ul>
-<li>meaning is composition</li>
-<li>labels can be generated from the hash of meaning</li>
-<li>label is the form/shape/demarker of the word?</li>
+<li dir="auto">side note <a class="link local" href="/notes/ace0cb1e-b2c4-4057-ba71-8754cf588d4c/" data-mention="ace0cb1e-b2c4-4057-ba71-8754cf588d4c" title="finite state languages" id="ref-ace0cb1e-b2c4-4057-ba71-8754cf588d4c-1">finite state languages</a> can delinate infinite sets</li>
+<li dir="auto">this is known as the &#34;<a class="link local" href="/notes/3c4fc419-136f-4e3d-9ce7-9250895a9649/" data-mention="3c4fc419-136f-4e3d-9ce7-9250895a9649" title="strong and weak generative capacity" id="ref-3c4fc419-136f-4e3d-9ce7-9250895a9649-1">strong and weak generative capacity</a>&#34;</li>
 </ul>
 </li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r7-section-4"><summary aria-label="4. Class 5 - 9/22" data-title="Class 5 - 9/22" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Class 5 - 9/22</span></h2></header></summary><ul>
-<li>
-<p>Is phornology finite state?</p>
+<li dir="auto">
+<p dir="auto">what was the theory of cognitive science before the 60&#39;s?</p>
 <ul>
-<li>is it less powerful than finite state?</li>
+<li dir="auto">behavioralism</li>
 </ul>
 </li>
-<li>
-<p>why do we care where in the brain something happens</p>
+<li dir="auto"><span>learning is the intentional modification of the environment in order to produce different future behaviors</span></li>
+<li dir="auto">
+<p dir="auto">what is actually being &#34;learned&#34; when you acquire a langauge?</p>
 <ul>
-<li>it matters how the brain recongizes faces, but to do so, we must first learn where</li>
+<li dir="auto">a child does not do a blind word/object association (i.e. this is a ball)</li>
+<li dir="auto">the faculty of langauge extends beyond this into &#34;teaching&#34; or &#34;learning&#34; a grammar and a generative capacity</li>
 </ul>
 </li>
-<li>
-<p>jakobson</p>
+<li dir="auto">
+<p dir="auto">grammars have variance built in</p>
 <ul>
-<li>invariance</li>
-<li><code>/t/</code> - phoneme, slashes denote an obstruct t</li>
-<li><code>/t/</code> - goes into <span class="org-math" data-display="false" data-tex="[t^h]">$[t^h]$</span> (as in &#34;top&#34;) and <span class="org-math" data-display="false" data-tex="[t]">$[t]$</span> (as in &#34;stop&#34;, this doesn&#39;t actually exist in mandarin)</li>
+<li dir="auto">this is why we speak differently</li>
+<li dir="auto"><a class="link local" href="/notes/dbf4e5c3-d7c8-4e4e-b881-a0257faa345e/" data-mention="dbf4e5c3-d7c8-4e4e-b881-a0257faa345e" title="language accomodation in arabic" id="ref-dbf4e5c3-d7c8-4e4e-b881-a0257faa345e-1">language accomodation in arabic</a></li>
 </ul>
 </li>
-<li>the other inviariance is when you have two different phonemmes, but how do we know what the nominative case is?</li>
-<li>
-<p>Jakobson says it is meaning</p>
+</ul>
+</details></section><section class="block branch" id="r7-section-3"><details open=""><summary aria-label="3. Class 3 - 9/15" data-title="Class 3 - 9/15" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Class 3 - 9/15</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Mendel&#39;s laws - laws of inheritances that require abstract concepts like genes</p>
 <ul>
-<li>the features are semantic ones</li>
-<li>therefore, it was incorrect to think of this as the level of the phoneme, but rather we should look at it from the meaning</li>
+<li dir="auto">organized in such a way that gives rise to laws</li>
 </ul>
 </li>
-<li>
-<p>internal/eternal</p>
+<li dir="auto">
+<p dir="auto">linguistic laws</p>
 <ul>
-<li>
-<p>prinicple of contrast</p>
+<li dir="auto">grimm&#39;s law - stated in terms of independent sounds - phonemes</li>
+<li dir="auto">werner&#39;s law</li>
+<li dir="auto">before these system laws, the idea that sound changes happened consistently/completely across langauges</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">when chomsky says linguistics as a cognitive science</p>
 <ul>
-<li>example: &#34;top&#34; vs &#34;(t^)hop&#34; - your pronouncation of &#34;t&#34; does not change the menaining, therefore the asperation is not used to define meaning</li>
+<li dir="auto">this is not to reject the generalization finding tools</li>
 </ul>
 </li>
-<li>feature grounding - in terms of articulation, Jakobson thought we should use acoustics (wrong)</li>
-</ul>
-</li>
-<li>
-<p>paper fights with sausser</p>
+<li dir="auto">
+<p dir="auto">dan everett - linguist in piraha</p>
 <ul>
-<li>
-<p>meaning is distinct because it arises from the rest of the words</p>
+<li dir="auto">no recursion in this language</li>
+<li dir="auto">he proposes it comes from culture</li>
+</ul>
+</li>
+<li dir="auto">many things are understood about linguistics via numbers and color systems</li>
+<li dir="auto">
+<p dir="auto">how to understand rules?</p>
 <ul>
-<li>cat vs dog, elephant, etc</li>
-</ul>
-</li>
-<li>sausser says language is ungrounded and that it arises from scarcity</li>
-<li>it is because meaning can be generated through differences, like a hash function</li>
-<li>
-<p>what about <a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/">religion</a>?</p>
+<li dir="auto">
+<p dir="auto">through the enforcement of cultural roles</p>
 <ul>
-<li>what does the invariance come from?</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>jakobson is still a version of structuralism</li>
-<li>are word embeddings structuralist?</li>
-<li>quine - early sentence embeddings -&gt; the context is what matters, the company it keeps</li>
-<li>
-<p>possiblies of derivational frequencies</p>
+<li dir="auto">how are the roles communicated and enforced?</li>
+<li dir="auto">
+<p dir="auto">what happens if you violate it?</p>
 <ul>
-<li>derevational family entropy says there is neural reponse</li>
-<li>why do generalizations happen in suffixes in english?</li>
+<li dir="auto">shades of similarity to <a class="link local" href="/notes/dbe91307-ade7-443a-a72c-75ed3a701770/" data-mention="dbe91307-ade7-443a-a72c-75ed3a701770" title="hart&#39;s theory of law" id="ref-dbe91307-ade7-443a-a72c-75ed3a701770-1">hart&#39;s theory of law</a></li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-5"><summary aria-label="5. Class 6 - 9/27" data-title="Class 6 - 9/27" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Class 6 - 9/27</span></h2></header></summary><ul>
-<li>
-<p>Standard linguistics metholdogy is the method of contrast principles</p>
+</li>
+</ul>
+</li>
+<li dir="auto">studies about generalizablity of specific groups have never been totally innocent - largely driven by social policy</li>
+<li dir="auto">
+<p dir="auto">does grimm&#39;s law focus on the right things?</p>
 <ul>
-<li>contrast structures that are parallels</li>
+<li dir="auto">are phonemes the correct unit of generalization?</li>
+<li dir="auto">the persuasion of a generalization lies in the correlation of its properties</li>
 </ul>
 </li>
-<li>examples:</li>
+<li dir="auto">
+<p dir="auto">future is tied up with the concept of &#34;irrealis&#34;</p>
+<ul>
+<li dir="auto">modals, conditions</li>
+<li dir="auto">future</li>
+<li dir="auto">counterfactuals</li>
+</ul>
+</li>
+<li dir="auto">future tense does not seem to be a a fundalmental building blocks of language</li>
+<li dir="auto">present tense is a mess because stateive and others</li>
+<li dir="auto">grimm&#39;s laws are simple, but the explanation could be complicated</li>
+<li dir="auto">&#34;laws&#34; of languages often end up generalizing idiosyncratic effects to that languge</li>
+<li dir="auto">
+<p dir="auto">anthropoligists suggest that systematic study of langauge by pieces that exhibit discontinuities reflect culture</p>
+<ul>
+<li dir="auto">is culture downstream of langauge?</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">compositionality</p>
+<ul>
+<li dir="auto">meaning is composition</li>
+<li dir="auto">labels can be generated from the hash of meaning</li>
+<li dir="auto">label is the form/shape/demarker of the word?</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r7-section-4"><details open=""><summary aria-label="4. Class 5 - 9/22" data-title="Class 5 - 9/22" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Class 5 - 9/22</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Is phornology finite state?</p>
+<ul>
+<li dir="auto">is it less powerful than finite state?</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">why do we care where in the brain something happens</p>
+<ul>
+<li dir="auto">it matters how the brain recongizes faces, but to do so, we must first learn where</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">jakobson</p>
+<ul>
+<li dir="auto">invariance</li>
+<li dir="auto"><code>/t/</code> - phoneme, slashes denote an obstruct t</li>
+<li dir="auto"><code>/t/</code> - goes into <span class="org-math" data-display="false" data-tex="[t^h]">$[t^h]$</span> (as in &#34;top&#34;) and <span class="org-math" data-display="false" data-tex="[t]">$[t]$</span> (as in &#34;stop&#34;, this doesn&#39;t actually exist in mandarin)</li>
+</ul>
+</li>
+<li dir="auto">the other inviariance is when you have two different phonemmes, but how do we know what the nominative case is?</li>
+<li dir="auto">
+<p dir="auto">Jakobson says it is meaning</p>
+<ul>
+<li dir="auto">the features are semantic ones</li>
+<li dir="auto">therefore, it was incorrect to think of this as the level of the phoneme, but rather we should look at it from the meaning</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">internal/eternal</p>
+<ul>
+<li dir="auto">
+<p dir="auto">prinicple of contrast</p>
+<ul>
+<li dir="auto">example: &#34;top&#34; vs &#34;(t^)hop&#34; - your pronouncation of &#34;t&#34; does not change the menaining, therefore the asperation is not used to define meaning</li>
+</ul>
+</li>
+<li dir="auto">feature grounding - in terms of articulation, Jakobson thought we should use acoustics (wrong)</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">paper fights with sausser</p>
+<ul>
+<li dir="auto">
+<p dir="auto">meaning is distinct because it arises from the rest of the words</p>
+<ul>
+<li dir="auto">cat vs dog, elephant, etc</li>
+</ul>
+</li>
+<li dir="auto">sausser says language is ungrounded and that it arises from scarcity</li>
+<li dir="auto">it is because meaning can be generated through differences, like a hash function</li>
+<li dir="auto">
+<p dir="auto">what about <a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/" data-mention="4d07a7f6-aa30-415e-b718-b82e4151a482" title="religion" id="ref-4d07a7f6-aa30-415e-b718-b82e4151a482-1">religion</a>?</p>
+<ul>
+<li dir="auto">what does the invariance come from?</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">jakobson is still a version of structuralism</li>
+<li dir="auto">are word embeddings structuralist?</li>
+<li dir="auto">quine - early sentence embeddings -&gt; the context is what matters, the company it keeps</li>
+<li dir="auto">
+<p dir="auto">possiblies of derivational frequencies</p>
+<ul>
+<li dir="auto">derevational family entropy says there is neural reponse</li>
+<li dir="auto">why do generalizations happen in suffixes in english?</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r7-section-5"><details open=""><summary aria-label="5. Class 6 - 9/27" data-title="Class 6 - 9/27" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Class 6 - 9/27</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Standard linguistics metholdogy is the method of contrast principles</p>
+<ul>
+<li dir="auto">contrast structures that are parallels</li>
+</ul>
+</li>
+<li dir="auto">examples:</li>
 </ul>
 <table>
 <tbody>
@@ -321,141 +380,230 @@
 </tbody>
 </table>
 <ul>
-<li>
-<p>the (/) suffix is somethimes null, which contrasts with the existence sometimes</p>
+<li dir="auto">
+<p dir="auto">the (/) suffix is somethimes null, which contrasts with the existence sometimes</p>
 <ul>
-<li>sometimes the metholodgy tells you the suffix is null</li>
+<li dir="auto">sometimes the metholodgy tells you the suffix is null</li>
 </ul>
 </li>
-<li>
-<p>when you read toler[ate|ance|able] your brain generates the frequency distribution</p>
+<li dir="auto">
+<p dir="auto">when you read toler[ate|ance|able] your brain generates the frequency distribution</p>
 <ul>
-<li>we have entropy/uncertainty over the continuities, called derivational family entropy</li>
+<li dir="auto">we have entropy/uncertainty over the continuities, called derivational family entropy</li>
 </ul>
 </li>
-<li>derivational family entropy on mandarin?</li>
-<li>
-<p>example:</p>
+<li dir="auto">derivational family entropy on mandarin?</li>
+<li dir="auto">
+<p dir="auto">example:</p>
 <ul>
-<li>unflush(/) - no</li>
-<li>unflushable - yes</li>
-<li>why does (un) require a suffix?</li>
+<li dir="auto">unflush(/) - no</li>
+<li dir="auto">unflushable - yes</li>
+<li dir="auto">why does (un) require a suffix?</li>
 </ul>
 </li>
-<li>what does linguistics look like with implementation within the brain?</li>
-<li>context free - a sentence consists of a noun phrase and a verb phrase</li>
-<li>
-<p>case markings - NP-&gt; NPACC/v-</p>
+<li dir="auto">what does linguistics look like with implementation within the brain?</li>
+<li dir="auto">context free - a sentence consists of a noun phrase and a verb phrase</li>
+<li dir="auto">
+<p dir="auto">case markings - NP-&gt; NPACC/v-</p>
 <ul>
-<li>when a noun phrase is accusative when its next to a verb, which are context sensitive</li>
+<li dir="auto">when a noun phrase is accusative when its next to a verb, which are context sensitive</li>
 </ul>
 </li>
-<li>A context free grammar cannot be duplicated. Lanugages like Yoruba which exhibits duplication, &#34;buildhouse-buildhouse&#34; -&gt; builder</li>
-<li>Swiss german is the only clear examples of midly context-sensitive</li>
-<li>
-<p>Context-free is recursive (no memory)</p>
+<li dir="auto">A context free grammar cannot be duplicated. Lanugages like Yoruba which exhibits duplication, &#34;buildhouse-buildhouse&#34; -&gt; builder</li>
+<li dir="auto">Swiss german is the only clear examples of midly context-sensitive</li>
+<li dir="auto">
+<p dir="auto">Context-free is recursive (no memory)</p>
 <ul>
-<li>
-<p>for some languages, context sensitivy is used only for certain features, like reduplication in Yoruba</p>
+<li dir="auto">
+<p dir="auto">for some languages, context sensitivy is used only for certain features, like reduplication in Yoruba</p>
 <ul>
-<li>
-<p>why is this a problem?</p>
+<li dir="auto">
+<p dir="auto">why is this a problem?</p>
 <ul>
-<li>this points to an issue where human langauges have certain mathematical properties that map to the brain</li>
-<li>langauges are not evenly distributed between context free &amp; context sensitive distribution</li>
-<li>maybe we can&#39;t process certain context sensitivity</li>
+<li dir="auto">this points to an issue where human langauges have certain mathematical properties that map to the brain</li>
+<li dir="auto">langauges are not evenly distributed between context free &amp; context sensitive distribution</li>
+<li dir="auto">maybe we can&#39;t process certain context sensitivity</li>
 </ul>
 </li>
-<li>finite -&gt; computablably enumerable are rough categories</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>pholonogy is theorized to be subregular</li>
-<li>morpohology and syntax are much more complicated</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r7-section-6"><summary aria-label="6. Class 7 - 9/29" data-title="Class 7 - 9/29" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Class 7 - 9/29</span></h2></header></summary><ul>
-<li>
-<p>repetition implies context sensitivty</p>
-<ul>
-<li>does english have similar properties?</li>
-<li>
-<p>np by np construction</p>
-<ul>
-<li>
-<p>&#34;dog after dog&#34; is different than &#34;little by little&#34;</p>
-<ul>
-<li>little by little is not a noun phrase</li>
-</ul>
-</li>
-<li>noun phrases are potentially infinite</li>
+<li dir="auto">finite -&gt; computablably enumerable are rough categories</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>heinz and isardi claim that phronology is sub-regular</li>
-<li>
-<p>constraints on grammar</p>
+<li dir="auto">pholonogy is theorized to be subregular</li>
+<li dir="auto">morpohology and syntax are much more complicated</li>
+</ul>
+</details></section><section class="block branch" id="r7-section-6"><details open=""><summary aria-label="6. Class 7 - 9/29" data-title="Class 7 - 9/29" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Class 7 - 9/29</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">repetition implies context sensitivty</p>
 <ul>
-<li>generally deal with locality</li>
+<li dir="auto">does english have similar properties?</li>
+<li dir="auto">
+<p dir="auto">np by np construction</p>
+<ul>
+<li dir="auto">
+<p dir="auto">&#34;dog after dog&#34; is different than &#34;little by little&#34;</p>
+<ul>
+<li dir="auto">little by little is not a noun phrase</li>
 </ul>
 </li>
-<li>grammar trees can show you how things block locality</li>
-<li>regular, natural, and CFG&#39;s circle layering</li>
-<li>
-<p>stabler</p>
-<ul>
-<li>for each grammar of a specific type (MC) there eixists an efficient parser</li>
-<li>stabler - subregularity of syntax gives you constraints on languages</li>
-<li>
-<p>some sentences cannot be extracted from subject and adjunct</p>
-<ul>
-<li>called CED by J Huang</li>
-<li>for langauges can do subextraction from subject</li>
-<li>example: &#34;what did pictures of fall on Fred&#34; -&gt; &#34;what&#34; must be extracted from subject</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>merge ops</p>
-<ul>
-<li>
-<p>even if you limit ones to subregular, the merge operations does whatever you want</p>
-<ul>
-<li>noun-phrase is equivilant to a noun-prep phrase, since a noun-phrase is a merge of noun-prep</li>
+<li dir="auto">noun phrases are potentially infinite</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>let us assume subregular grammar math is the math used for human language -&gt; formal universal</li>
-<li>langauges have nouns and verbs as invariants -&gt; Jakobson</li>
-<li>
-<p>Stabler sees that we parse strings of words: word by word</p>
+<li dir="auto">heinz and isardi claim that phronology is sub-regular</li>
+<li dir="auto">
+<p dir="auto">constraints on grammar</p>
 <ul>
-<li>
-<p>do you</p>
-<ul>
-<li>
-<p>generate sentences on your own until you find a match?</p>
-<ul>
-<li>inefficient and non-deterministic</li>
+<li dir="auto">generally deal with locality</li>
 </ul>
 </li>
-<li>
-<p>since we do not wait until the end of a sentence before parsing it, model a sentence interpretation as a probability distribution that&#39;s incremental</p>
+<li dir="auto">grammar trees can show you how things block locality</li>
+<li dir="auto">regular, natural, and CFG&#39;s circle layering</li>
+<li dir="auto">
+<p dir="auto">stabler</p>
 <ul>
-<li>lineraly porportional to the number of words</li>
-<li>using the finite set of words and finite set of rules: the cross product of both gives you the search space</li>
+<li dir="auto">for each grammar of a specific type (MC) there eixists an efficient parser</li>
+<li dir="auto">stabler - subregularity of syntax gives you constraints on languages</li>
+<li dir="auto">
+<p dir="auto">some sentences cannot be extracted from subject and adjunct</p>
+<ul>
+<li dir="auto">called CED by J Huang</li>
+<li dir="auto">for langauges can do subextraction from subject</li>
+<li dir="auto">example: &#34;what did pictures of fall on Fred&#34; -&gt; &#34;what&#34; must be extracted from subject</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">merge ops</p>
+<ul>
+<li dir="auto">
+<p dir="auto">even if you limit ones to subregular, the merge operations does whatever you want</p>
+<ul>
+<li dir="auto">noun-phrase is equivilant to a noun-prep phrase, since a noun-phrase is a merge of noun-prep</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">let us assume subregular grammar math is the math used for human language -&gt; formal universal</li>
+<li dir="auto">langauges have nouns and verbs as invariants -&gt; Jakobson</li>
+<li dir="auto">
+<p dir="auto">Stabler sees that we parse strings of words: word by word</p>
+<ul>
+<li dir="auto">
+<p dir="auto">do you</p>
+<ul>
+<li dir="auto">
+<p dir="auto">generate sentences on your own until you find a match?</p>
+<ul>
+<li dir="auto">inefficient and non-deterministic</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">since we do not wait until the end of a sentence before parsing it, model a sentence interpretation as a probability distribution that&#39;s incremental</p>
+<ul>
+<li dir="auto">lineraly porportional to the number of words</li>
+<li dir="auto">using the finite set of words and finite set of rules: the cross product of both gives you the search space</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
 </li>
-<li></li>
+<li dir="auto"></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/">Duara - The Crisis of Global Modernity</a></li><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">7</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/a47a6c46-2ab7-4845-bad2-e5197e5148d9/">Chomsky - Syntatic Structures</a></li><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a></li><li><a class="link local" href="/notes/ace0cb1e-b2c4-4057-ba71-8754cf588d4c/">finite state languages</a></li><li><a class="link local" href="/notes/dbe91307-ade7-443a-a72c-75ed3a701770/">hart&#39;s theory of law</a></li><li><a class="link local" href="/notes/dbf4e5c3-d7c8-4e4e-b881-a0257faa345e/">language accomodation in arabic</a></li><li><a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/">religion</a></li><li><a class="link local" href="/notes/3c4fc419-136f-4e3d-9ce7-9250895a9649/">strong and weak generative capacity</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-bf9ce2a0-7f15-4176-8cd7-605dacb9188b">
+        
+        <div class="fold-label"><a class="link local" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/" dir="auto">Duara - The Crisis of Global Modernity</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Duara - The Crisis of Global Modernity"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/bf9ce2a0-7f15-4176-8cd7-605dacb9188b/#ref-fae3090e-cd47-4935-883f-e645ae46e1ed-1">
+              <span class="excerpt" dir="auto">…when words are not real, but have a hard time with the passing words (class 2 in <mark>Language and the Brain</mark>)</span>
+              <span class="locator">§ 1.1  china <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-12580bab-8366-47ad-a690-bab8b773fa85">
+        
+        <div class="fold-label"><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" dir="auto">fall 2021 classes</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in fall 2021 classes"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/#ref-fae3090e-cd47-4935-883f-e645ae46e1ed-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">7</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a47a6c46-2ab7-4845-bad2-e5197e5148d9/" dir="auto">Chomsky - Syntatic Structures</a></li><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" dir="auto">fall 2021 classes</a></li><li><a class="link local" href="/notes/ace0cb1e-b2c4-4057-ba71-8754cf588d4c/" dir="auto">finite state languages</a></li><li><a class="link local" href="/notes/dbe91307-ade7-443a-a72c-75ed3a701770/" dir="auto">hart&#39;s theory of law</a></li><li><a class="link local" href="/notes/dbf4e5c3-d7c8-4e4e-b881-a0257faa345e/" dir="auto">language accomodation in arabic</a></li><li><a class="link local" href="/notes/4d07a7f6-aa30-415e-b718-b82e4151a482/" dir="auto">religion</a></li><li><a class="link local" href="/notes/3c4fc419-136f-4e3d-9ce7-9250895a9649/" dir="auto">strong and weak generative capacity</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Class 1"><span class="taxon">1. </span>Class 1</a></li><li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Class 2 - 9/13"><span class="taxon">2. </span>Class 2 - 9/13</a></li><li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Class 3 - 9/15"><span class="taxon">3. </span>Class 3 - 9/15</a></li><li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Class 5 - 9/22"><span class="taxon">4. </span>Class 5 - 9/22</a></li><li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Class 6 - 9/27"><span class="taxon">5. </span>Class 6 - 9/27</a></li><li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Class 7 - 9/29"><span class="taxon">6. </span>Class 7 - 9/29</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Class 1"><span class="taxon">1. </span><bdi>Class 1</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Class 2 - 9/13"><span class="taxon">2. </span><bdi>Class 2 - 9/13</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Class 3 - 9/15"><span class="taxon">3. </span><bdi>Class 3 - 9/15</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Class 5 - 9/22"><span class="taxon">4. </span><bdi>Class 5 - 9/22</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Class 6 - 9/27"><span class="taxon">5. </span><bdi>Class 6 - 9/27</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Class 7 - 9/29"><span class="taxon">6. </span><bdi>Class 7 - 9/29</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

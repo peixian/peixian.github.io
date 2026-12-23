@@ -1,123 +1,241 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>un and global governance lecture 11 · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>un and global governance lecture 11 · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">un and global governance lecture 11</span> <a class="slug" href="/notes/656f5351-43b5-4f7b-9dbf-50febff23c18/" title="656F5351-43B5-4F7B-9DBF-50FEBFF23C18" aria-label="Permanent link to un and global governance lecture 11">[656f5351]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/">UN and Global Governance</a></p>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Anou Borrey - Somalia" data-title="Anou Borrey - Somalia" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Anou Borrey - Somalia</span></h2></header></summary><ul>
-<li>governance and peacebuilding of international settings</li>
-<li>
-<p>IO&#39;s do not hold the solutions!</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="656f5351-43b5-4f7b-9dbf-50febff23c18">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">un and global governance lecture 11</span> <a class="slug" href="/notes/656f5351-43b5-4f7b-9dbf-50febff23c18/" title="656F5351-43B5-4F7B-9DBF-50FEBFF23C18" aria-label="Permanent link to un and global governance lecture 11">[656f5351]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/" data-mention="6377293c-2556-4797-9a2b-fed088e549ba" title="UN and Global Governance" dir="auto">UN and Global Governance</a></p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Anou Borrey - Somalia" data-title="Anou Borrey - Somalia" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Anou Borrey - Somalia</span></h2></header></summary><ul>
+<li dir="auto">governance and peacebuilding of international settings</li>
+<li dir="auto">
+<p dir="auto">IO&#39;s do not hold the solutions!</p>
 <ul>
-<li><a class="link local" href="/notes/ea3d0fa6-d3e6-4497-8c42-c082f27653fc/">UNSCR 1325</a></li>
-<li>noticing that 1325 is insufficient</li>
+<li dir="auto"><a class="link local" href="/notes/ea3d0fa6-d3e6-4497-8c42-c082f27653fc/" data-mention="ea3d0fa6-d3e6-4497-8c42-c082f27653fc" title="UNSCR 1325" id="ref-ea3d0fa6-d3e6-4497-8c42-c082f27653fc-1">UNSCR 1325</a></li>
+<li dir="auto">noticing that 1325 is insufficient</li>
 </ul>
 </li>
-<li>
-<p>requires us to move beyond the checklist problems</p>
+<li dir="auto">
+<p dir="auto">requires us to move beyond the checklist problems</p>
 <ul>
-<li>can we think through rules of law without aggressive policing?</li>
+<li dir="auto">can we think through rules of law without aggressive policing?</li>
 </ul>
 </li>
-<li>
-<p><a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/">rwanda</a> - women outnumbered men following the genocide, which meant that they had to take on certain roles</p>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/" data-mention="c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb" title="rwanda" id="ref-c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb-1">rwanda</a> - women outnumbered men following the genocide, which meant that they had to take on certain roles</p>
 <ul>
-<li>poverty rates of women and sexual violence is very high, large power imbalance between the genders</li>
+<li dir="auto">poverty rates of women and sexual violence is very high, large power imbalance between the genders</li>
 </ul>
 </li>
-<li>
-<p><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a> - women had to have funding to run for parliment</p>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" data-mention="3d669c14-9c67-43a0-9580-04e5eeb10849" title="iraq" id="ref-3d669c14-9c67-43a0-9580-04e5eeb10849-1">iraq</a> - women had to have funding to run for parliment</p>
 <ul>
-<li>in post conflict countries, money speaks</li>
-<li>war economies are hard to let go</li>
+<li dir="auto">in post conflict countries, money speaks</li>
+<li dir="auto">war economies are hard to let go</li>
 </ul>
 </li>
-<li>
-<p>G7 feminist development agenda principles</p>
+<li dir="auto">
+<p dir="auto">G7 feminist development agenda principles</p>
 <ul>
-<li>many unresolved questions (youth, minorities)</li>
-<li>
-<p>4 main elements</p>
+<li dir="auto">many unresolved questions (youth, minorities)</li>
+<li dir="auto">
+<p dir="auto">4 main elements</p>
 <ul>
-<li>
-<p>transformative change</p>
+<li dir="auto">
+<p dir="auto">transformative change</p>
 <ul>
-<li>aims to redress the historical power imbalances between mena nd women</li>
+<li dir="auto">aims to redress the historical power imbalances between mena nd women</li>
 </ul>
 </li>
-<li>
-<p>intersectionality</p>
+<li dir="auto">
+<p dir="auto">intersectionality</p>
 <ul>
-<li>multiple aspects of identity that play out in people&#39;s lives</li>
+<li dir="auto">multiple aspects of identity that play out in people&#39;s lives</li>
 </ul>
 </li>
-<li>
-<p>agency</p>
+<li dir="auto">
+<p dir="auto">agency</p>
 <ul>
-<li>importance of agency, either an individual or group&#39;s ability to make choices to transform those choices into desired outcomes</li>
-<li>UN is often seen as a part of government</li>
+<li dir="auto">importance of agency, either an individual or group&#39;s ability to make choices to transform those choices into desired outcomes</li>
+<li dir="auto">UN is often seen as a part of government</li>
 </ul>
 </li>
-<li>
-<p>process</p>
+<li dir="auto">
+<p dir="auto">process</p>
 <ul>
-<li>feminist aid prioritizes not only reuslts, but the process used to achieve them</li>
-<li>marlyin strathrone</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>silos have very limited impact</li>
-</ul>
-</li>
-<li>
-<p>training local staff to go out and collect information in somalia</p>
-<ul>
-<li>found out 74% of women were breadwinners</li>
+<li dir="auto">feminist aid prioritizes not only reuslts, but the process used to achieve them</li>
+<li dir="auto">marlyin strathrone</li>
 </ul>
 </li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/ec72d586677c23de47236fc539f5cfca.png" alt="2021-04-14_16-27-38_screenshot.png" width="876" height="522"/></p>
-<ul>
-<li>the UN thinks it brings solutions, but does not look carefully enough at the coping mechanisms developed in communities</li>
-<li>a women is always refered to wrt to their relationship to men</li>
-<li>UNDP - local governance project being looked at</li>
-<li>most interesting work are happening in the communities</li>
-<li>not enough engagement with the local community and local history</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Gender" data-title="Gender" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Gender</span></h2></header></summary><ul>
-<li>
-<p>Notions of &#34;masculinity&#34; - peace as feminine and war as masculine</p>
-<ul>
-<li>which leads to the idea that women are more active in peacebuilding activites then they actually are</li>
-<li>the partipation of women in the peace process</li>
-<li>requires speciifc advocacy of women following the conflict</li>
+</li>
+<li dir="auto">silos have very limited impact</li>
 </ul>
 </li>
-<li>
-<p>views on sexual violence are extremely skewed towards women</p>
+<li dir="auto">
+<p dir="auto">training local staff to go out and collect information in somalia</p>
 <ul>
-<li>pregent women, mothers, and victims of sexual violence</li>
+<li dir="auto">found out 74% of women were breadwinners</li>
 </ul>
 </li>
-<li>women are entering an institution where the binary of masculinity and feminity are bound</li>
-<li>
-<p>gender mainstreaming -&gt; how do you make the topic of gender dead?</p>
+</ul>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/ec72d586677c23de47236fc539f5cfca.png" alt="2021-04-14_16-27-38_screenshot.png" width="876" height="522"/></p>
 <ul>
-<li>you make it a mechanical bureacratic process,</li>
-<li>this is difficult to assess within a particular organization</li>
+<li dir="auto">the UN thinks it brings solutions, but does not look carefully enough at the coping mechanisms developed in communities</li>
+<li dir="auto">a women is always refered to wrt to their relationship to men</li>
+<li dir="auto">UNDP - local governance project being looked at</li>
+<li dir="auto">most interesting work are happening in the communities</li>
+<li dir="auto">not enough engagement with the local community and local history</li>
+</ul>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Gender" data-title="Gender" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Gender</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Notions of &#34;masculinity&#34; - peace as feminine and war as masculine</p>
+<ul>
+<li dir="auto">which leads to the idea that women are more active in peacebuilding activites then they actually are</li>
+<li dir="auto">the partipation of women in the peace process</li>
+<li dir="auto">requires speciifc advocacy of women following the conflict</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">views on sexual violence are extremely skewed towards women</p>
+<ul>
+<li dir="auto">pregent women, mothers, and victims of sexual violence</li>
+</ul>
+</li>
+<li dir="auto">women are entering an institution where the binary of masculinity and feminity are bound</li>
+<li dir="auto">
+<p dir="auto">gender mainstreaming -&gt; how do you make the topic of gender dead?</p>
+<ul>
+<li dir="auto">you make it a mechanical bureacratic process,</li>
+<li dir="auto">this is difficult to assess within a particular organization</li>
 </ul>
 </li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/882ff7a3-2584-4e0d-9cfc-7d82a9460eed/">Ellerby: A Seat at the Table is not Enough: Understanding Women&#39;s Substantive Representation in Peace Processes</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></li><li><a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/">rwanda</a></li><li><a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/">UN and Global Governance</a></li><li><a class="link local" href="/notes/ea3d0fa6-d3e6-4497-8c42-c082f27653fc/">UNSCR 1325</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/882ff7a3-2584-4e0d-9cfc-7d82a9460eed/" dir="auto">Ellerby: A Seat at the Table is not Enough: Understanding Women&#39;s Substantive Representation in Peace Processes</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" dir="auto">iraq</a></li><li><a class="link local" href="/notes/c8c5d0b0-c8fd-437b-ac1c-8cad30c7d9cb/" dir="auto">rwanda</a></li><li><a class="link local" href="/notes/6377293c-2556-4797-9a2b-fed088e549ba/" dir="auto">UN and Global Governance</a></li><li><a class="link local" href="/notes/ea3d0fa6-d3e6-4497-8c42-c082f27653fc/" dir="auto">UNSCR 1325</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Anou Borrey - Somalia"><span class="taxon">1. </span>Anou Borrey - Somalia</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Gender"><span class="taxon">2. </span>Gender</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Anou Borrey - Somalia"><span class="taxon">1. </span><bdi>Anou Borrey - Somalia</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Gender"><span class="taxon">2. </span><bdi>Gender</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.882ff7a3-2584-4e0d-9cfc-7d82a9460eed" class="link local" href="/notes/882ff7a3-2584-4e0d-9cfc-7d82a9460eed/" dir="auto">Ellerby: A Seat at the Table is not Enough: Understanding Women&#39;s Substantive Representation in Peace Processes</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

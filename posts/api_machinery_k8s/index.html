@@ -1,46 +1,172 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>api machinery (k8s) · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>api machinery (k8s) · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">api machinery (k8s)</span> <a class="slug" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/" title="E77CAC60-0DAB-41BD-9BE6-91958F86C4AC" aria-label="Permanent link to api machinery (k8s)">[e77cac60]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/">kubernetes (k8s)</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="e77cac60-0dab-41bd-9be6-91958f86c4ac">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">api machinery (k8s)</span> <a class="slug" href="/notes/e77cac60-0dab-41bd-9be6-91958f86c4ac/" title="E77CAC60-0DAB-41BD-9BE6-91958F86C4AC" aria-label="Permanent link to api machinery (k8s)">[e77cac60]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" data-mention="a0a37a5e-a266-46b3-8148-d7a40a5f1f78" title="kubernetes (k8s)" dir="auto">kubernetes (k8s)</a></p>
+<p dir="auto">
 https://github.com/kubernetes/apimachinery</p>
 <ul>
-<li>Implements the basics of the type system</li>
+<li dir="auto">Implements the basics of the type system</li>
 </ul>
-<section class="block branch"><details open="" id="r5-section-1"><summary aria-label="1. Kinds" data-title="Kinds" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Kinds</span></h2></header></summary><ul>
-<li>Divided into API groups and versioned, leading to GroupVersionKind (GVK)</li>
-<li>Each GVK maps to a single Go type, while a Go type can map to multiple GVK&#39;s</li>
-<li>Do not formally map to 1-1 HTTP paths</li>
-<li>
-<p>Many kinds have HTTP rest endpoints used to access objects of the given kind</p>
+<section class="block branch" id="r5-section-1"><details open=""><summary aria-label="1. Kinds" data-title="Kinds" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Kinds</span></h2></header></summary><ul>
+<li dir="auto">Divided into API groups and versioned, leading to GroupVersionKind (GVK)</li>
+<li dir="auto">Each GVK maps to a single Go type, while a Go type can map to multiple GVK&#39;s</li>
+<li dir="auto">Do not formally map to 1-1 HTTP paths</li>
+<li dir="auto">
+<p dir="auto">Many kinds have HTTP rest endpoints used to access objects of the given kind</p>
 <ul>
-<li>some do not</li>
+<li dir="auto">some do not</li>
 </ul>
 </li>
-<li>by convention kinds use CamelCase</li>
+<li dir="auto">by convention kinds use CamelCase</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-2"><summary aria-label="2. Resources" data-title="Resources" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Resources</span></h2></header></summary><ul>
-<li>Grouped and versioned, leading to the term GroupVersionResource (GVR)</li>
-<li>Each GVR corresponds to a base HTTP path, used to identify REST endpoints</li>
-<li>By convention resources use lowercase</li>
+</details></section><section class="block branch" id="r5-section-2"><details open=""><summary aria-label="2. Resources" data-title="Resources" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Resources</span></h2></header></summary><ul>
+<li dir="auto">Grouped and versioned, leading to the term GroupVersionResource (GVR)</li>
+<li dir="auto">Each GVR corresponds to a base HTTP path, used to identify REST endpoints</li>
+<li dir="auto">By convention resources use lowercase</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-3"><summary aria-label="3. Rest Mapping" data-title="Rest Mapping" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Rest Mapping</span></h2></header></summary><ul>
-<li>Mapping of a GVK to GVR</li>
+</details></section><section class="block branch" id="r5-section-3"><details open=""><summary aria-label="3. Rest Mapping" data-title="Rest Mapping" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Rest Mapping</span></h2></header></summary><ul>
+<li dir="auto">Mapping of a GVK to GVR</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-4"><summary aria-label="4. Scheme" data-title="Scheme" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Scheme</span></h2></header></summary><ul>
-<li>Scheme connects Go with GVK, mapping of golang types to possible GVK&#39;s</li>
+</details></section><section class="block branch" id="r5-section-4"><details open=""><summary aria-label="4. Scheme" data-title="Scheme" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Scheme</span></h2></header></summary><ul>
+<li dir="auto">Scheme connects Go with GVK, mapping of golang types to possible GVK&#39;s</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/">programming kubernetes chapter 3 - client-go</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/">kubernetes (k8s)</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-c45d33e0-e996-47be-bd16-a0de8d4979be">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/" dir="auto">programming kubernetes chapter 3 - client-go</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in programming kubernetes chapter 3 - client-go"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c45d33e0-e996-47be-bd16-a0de8d4979be/#ref-e77cac60-0dab-41bd-9be6-91958f86c4ac-1">
+              
+              <span class="locator">§ 10  api machinery (k8s) <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" dir="auto">kubernetes (k8s)</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Kinds"><span class="taxon">1. </span>Kinds</a></li><li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Resources"><span class="taxon">2. </span>Resources</a></li><li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Rest Mapping"><span class="taxon">3. </span>Rest Mapping</a></li><li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Scheme"><span class="taxon">4. </span>Scheme</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Kinds"><span class="taxon">1. </span><bdi>Kinds</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Resources"><span class="taxon">2. </span><bdi>Resources</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Rest Mapping"><span class="taxon">3. </span><bdi>Rest Mapping</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Scheme"><span class="taxon">4. </span><bdi>Scheme</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

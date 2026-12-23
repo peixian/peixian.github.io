@@ -1,42 +1,164 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>next generation disarmament, demobilization, and reintegration · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>next generation disarmament, demobilization, and reintegration · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">next generation disarmament, demobilization, and reintegration</span> <a class="slug" href="/notes/f9481eed-99a7-4478-b3a7-1d1aa3c43d2c/" title="F9481EED-99A7-4478-B3A7-1D1AA3C43D2C" aria-label="Permanent link to next generation disarmament, demobilization, and reintegration">[f9481eed]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/">ddr</a>, <a class="link local" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/">militias</a>, <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">articles</a></p>
-<p>
-DDR continues to rely on outdated principles and requires a rethink. The third generation of DDR is around, involving the integration of local elites alongside soldiers, rebels and miltias, in place like the <a class="link local" href="/notes/394d057c-5937-4cf2-9587-3f14238485e4/">central african republic (CAR)</a>, <a class="link local" href="/notes/c21df9b0-e7e9-44f9-91a2-eea809bd6293/">libya</a>, <a class="link local" href="/notes/24347b84-1571-47cf-8225-14d7c357b1ac/">mali</a> and the <a class="link local" href="/notes/223dad28-ae76-42f8-bfd2-b598398171ef/">niger delta</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="f9481eed-99a7-4478-b3a7-1d1aa3c43d2c">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">next generation disarmament, demobilization, and reintegration</span> <a class="slug" href="/notes/f9481eed-99a7-4478-b3a7-1d1aa3c43d2c/" title="F9481EED-99A7-4478-B3A7-1D1AA3C43D2C" aria-label="Permanent link to next generation disarmament, demobilization, and reintegration">[f9481eed]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/" data-mention="e900796c-250a-474b-9054-c0c109c94a24" title="ddr" dir="auto">ddr</a> · <a class="link local" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/" data-mention="44848562-7f27-4906-95f4-6a9bfec7a473" title="militias" dir="auto">militias</a> · <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" data-mention="5d4fd56c-329e-4881-aebc-efe6ddf0f29d" title="articles" dir="auto">articles</a></p>
+<p dir="auto">
+DDR continues to rely on outdated principles and requires a rethink. The third generation of DDR is around, involving the integration of local elites alongside soldiers, rebels and miltias, in place like the <a class="link local" href="/notes/394d057c-5937-4cf2-9587-3f14238485e4/" data-mention="394d057c-5937-4cf2-9587-3f14238485e4" title="central african republic (CAR)" id="ref-394d057c-5937-4cf2-9587-3f14238485e4-1">central african republic (CAR)</a>, <a class="link local" href="/notes/c21df9b0-e7e9-44f9-91a2-eea809bd6293/" data-mention="c21df9b0-e7e9-44f9-91a2-eea809bd6293" title="libya" id="ref-c21df9b0-e7e9-44f9-91a2-eea809bd6293-1">libya</a>, <a class="link local" href="/notes/24347b84-1571-47cf-8225-14d7c357b1ac/" data-mention="24347b84-1571-47cf-8225-14d7c357b1ac" title="mali" id="ref-24347b84-1571-47cf-8225-14d7c357b1ac-1">mali</a> and the <a class="link local" href="/notes/223dad28-ae76-42f8-bfd2-b598398171ef/" data-mention="223dad28-ae76-42f8-bfd2-b598398171ef" title="niger delta" id="ref-223dad28-ae76-42f8-bfd2-b598398171ef-1">niger delta</a></p>
+<p dir="auto">
 Examples in Haiti and the DRC, with greater experimental design: <a class="link external bare-url" href="https://journals.sagepub.com/doi/abs/10.1177/0022002707302790" title="https://journals.sagepub.com/doi/abs/10.1177/0022002707302790">journals.sagepub.com/doi/abs/10.1177/0022002707302790</a></p>
-<p>
-<a class="link local" href="/notes/de06e988-c805-48a4-973a-7128c7971835/">integrated ddr standards</a> has helped fusion of DDR with wider recovery and reconstruction strats</p>
-<p>
+<p dir="auto">
+<a class="link local" href="/notes/de06e988-c805-48a4-973a-7128c7971835/" data-mention="de06e988-c805-48a4-973a-7128c7971835" title="integrated ddr standards" id="ref-de06e988-c805-48a4-973a-7128c7971835-1">integrated ddr standards</a> has helped fusion of DDR with wider recovery and reconstruction strats</p>
+<p dir="auto">
 <span>Although there appears to be consensus on the imperative for DDR from Colombia and Haiti to Afghanistan and Libya, there are still many outstanding questions about how this ought to be pursued</span></p>
-<p>
-<a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/">maoist fighters in nepal</a> have rejected the discourse of DDR, but they have successfully integrated into the government</p>
-<p>
+<p dir="auto">
+<a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/" data-mention="0e683482-1aa6-4de1-9c07-4f52f96caede" title="maoist fighters in nepal" id="ref-0e683482-1aa6-4de1-9c07-4f52f96caede-1">maoist fighters in nepal</a> have rejected the discourse of DDR, but they have successfully integrated into the government</p>
+<p dir="auto">
 DDR has not adapted to engage with terrorist groups, reoccurring problem is the effective &#34;targeting&#34; of assistance.</p>
-<p>
-Important to also realize the difference between &#34;local ownership&#34; and &#34;local particpation&#34; - from <a class="link local" href="/notes/b056e87f-e805-4b20-a4ac-7202993aadd3/">Subedi - Combatants to Civilians</a></p>
-<p>
+<p dir="auto">
+Important to also realize the difference between &#34;local ownership&#34; and &#34;local particpation&#34; - from <a class="link local" href="/notes/b056e87f-e805-4b20-a4ac-7202993aadd3/" data-mention="b056e87f-e805-4b20-a4ac-7202993aadd3" title="Subedi - Combatants to Civilians" id="ref-b056e87f-e805-4b20-a4ac-7202993aadd3-1">Subedi - Combatants to Civilians</a></p>
+<p dir="auto">
 next gen DDR takes place before peace agreements have been reached</p>
-<p>
+<p dir="auto">
 targets groups that may not be explicit parties in eventual peace agreement</p>
-<p>
+<p dir="auto">
 attempts to force and revisits the voluntary nature</p>
-<p>
-<a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/">ddr</a> and <a class="link local" href="/notes/5c5ef2e8-8ca2-4082-a6de-933c82f35383/">security sector reform (ssr)</a> are seen as intimately related, alongside <a class="link local" href="/notes/3a6bc162-b42f-4c25-9ee2-935c8ec5bab7/">transitional justice</a></p>
-<p>
+<p dir="auto">
+<a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/" data-mention="e900796c-250a-474b-9054-c0c109c94a24" title="ddr" id="ref-e900796c-250a-474b-9054-c0c109c94a24-1">ddr</a> and <a class="link local" href="/notes/5c5ef2e8-8ca2-4082-a6de-933c82f35383/" data-mention="5c5ef2e8-8ca2-4082-a6de-933c82f35383" title="security sector reform (ssr)" id="ref-5c5ef2e8-8ca2-4082-a6de-933c82f35383-1">security sector reform (ssr)</a> are seen as intimately related, alongside <a class="link local" href="/notes/3a6bc162-b42f-4c25-9ee2-935c8ec5bab7/" data-mention="3a6bc162-b42f-4c25-9ee2-935c8ec5bab7" title="transitional justice" id="ref-3a6bc162-b42f-4c25-9ee2-935c8ec5bab7-1">transitional justice</a></p>
+<p dir="auto">
 ddr is reconcieved as a dynamic political process that has to be negotiated with each context and fundalmentally connected to local conditions</p>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/2d7bd1ce-5f50-4847-8e7a-5e5cbe83b8f9/">Idris - Lessons from DDR Programs</a></li><li><a class="link local" href="/notes/b056e87f-e805-4b20-a4ac-7202993aadd3/">Subedi - Combatants to Civilians</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">12</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">articles</a></li><li><a class="link local" href="/notes/394d057c-5937-4cf2-9587-3f14238485e4/">central african republic (CAR)</a></li><li><a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/">ddr</a></li><li><a class="link local" href="/notes/de06e988-c805-48a4-973a-7128c7971835/">integrated ddr standards</a></li><li><a class="link local" href="/notes/c21df9b0-e7e9-44f9-91a2-eea809bd6293/">libya</a></li><li><a class="link local" href="/notes/24347b84-1571-47cf-8225-14d7c357b1ac/">mali</a></li><li><a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/">maoist fighters in nepal</a></li><li><a class="link local" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/">militias</a></li><li><a class="link local" href="/notes/223dad28-ae76-42f8-bfd2-b598398171ef/">niger delta</a></li><li><a class="link local" href="/notes/5c5ef2e8-8ca2-4082-a6de-933c82f35383/">security sector reform (ssr)</a></li><li><a class="link local" href="/notes/b056e87f-e805-4b20-a4ac-7202993aadd3/">Subedi - Combatants to Civilians</a></li><li><a class="link local" href="/notes/3a6bc162-b42f-4c25-9ee2-935c8ec5bab7/">transitional justice</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-2d7bd1ce-5f50-4847-8e7a-5e5cbe83b8f9">
+        
+        <div class="fold-label"><a class="link local" href="/notes/2d7bd1ce-5f50-4847-8e7a-5e5cbe83b8f9/" dir="auto">Idris - Lessons from DDR Programs</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Idris - Lessons from DDR Programs"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/2d7bd1ce-5f50-4847-8e7a-5e5cbe83b8f9/#ref-f9481eed-99a7-4478-b3a7-1d1aa3c43d2c-1">
+              <span class="excerpt" dir="auto"><mark>next generation disarmament, demobilization, and reintegration</mark>next</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-b056e87f-e805-4b20-a4ac-7202993aadd3">
+        
+        <div class="fold-label"><a class="link local" href="/notes/b056e87f-e805-4b20-a4ac-7202993aadd3/" dir="auto">Subedi - Combatants to Civilians</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Subedi - Combatants to Civilians"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/b056e87f-e805-4b20-a4ac-7202993aadd3/#ref-f9481eed-99a7-4478-b3a7-1d1aa3c43d2c-1">
+              <span class="excerpt" dir="auto"><mark>next generation disarmament, demobilization, and reintegration</mark>, national governments taking the lead</span>
+              <span class="locator">§ 1.1  Chapter 1 <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">1</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/" dir="auto">maoist fighters in nepal</a> <span class="index-context" dir="auto">ddr · militias</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">12</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" dir="auto">articles</a></li><li><a class="link local" href="/notes/394d057c-5937-4cf2-9587-3f14238485e4/" dir="auto">central african republic (CAR)</a></li><li><a class="link local" href="/notes/e900796c-250a-474b-9054-c0c109c94a24/" dir="auto">ddr</a></li><li><a class="link local" href="/notes/de06e988-c805-48a4-973a-7128c7971835/" dir="auto">integrated ddr standards</a></li><li><a class="link local" href="/notes/c21df9b0-e7e9-44f9-91a2-eea809bd6293/" dir="auto">libya</a></li><li><a class="link local" href="/notes/24347b84-1571-47cf-8225-14d7c357b1ac/" dir="auto">mali</a></li><li><a class="link local" href="/notes/0e683482-1aa6-4de1-9c07-4f52f96caede/" dir="auto">maoist fighters in nepal</a></li><li><a class="link local" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/" dir="auto">militias</a></li><li><a class="link local" href="/notes/223dad28-ae76-42f8-bfd2-b598398171ef/" dir="auto">niger delta</a></li><li><a class="link local" href="/notes/5c5ef2e8-8ca2-4082-a6de-933c82f35383/" dir="auto">security sector reform (ssr)</a></li><li><a class="link local" href="/notes/b056e87f-e805-4b20-a4ac-7202993aadd3/" dir="auto">Subedi - Combatants to Civilians</a></li><li><a class="link local" href="/notes/3a6bc162-b42f-4c25-9ee2-935c8ec5bab7/" dir="auto">transitional justice</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

@@ -1,154 +1,263 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Haddad - Understanding Sectarianism · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Haddad - Understanding Sectarianism · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Haddad - Understanding Sectarianism</span> <a class="slug" href="/notes/cf8beb8d-b9f0-47d7-a838-7a0473f1907b/" title="CF8BEB8D-B9F0-47D7-A838-7A0473F1907B" aria-label="Permanent link to Haddad - Understanding Sectarianism">[cf8beb8d]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a>, <a class="link local" href="/notes/5fa1ee8f-1114-4c3a-b5b4-ba4753ed2e15/">sectarianism</a></p>
-<section class="block branch"><details open="" id="r5-section-1"><summary aria-label="1. Overview" data-title="Overview" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Overview</span></h2></header></summary><ul>
-<li>&#39;sectarianism&#39; as a term is too broad and doesn&#39;t mean anything</li>
-<li>
-<p>he suggests a 4 pillar approach, building on top of <a class="link local" href="/notes/41916275-b19e-48af-90c7-ec4c38d7bada/">Hinnebusch - Identity and State Formation in Multi‐sectarian Societies</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="cf8beb8d-b9f0-47d7-a838-7a0473f1907b">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Haddad - Understanding Sectarianism</span> <a class="slug" href="/notes/cf8beb8d-b9f0-47d7-a838-7a0473f1907b/" title="CF8BEB8D-B9F0-47D7-A838-7A0473F1907B" aria-label="Permanent link to Haddad - Understanding Sectarianism">[cf8beb8d]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" dir="auto">books</a> · <a class="link local" href="/notes/5fa1ee8f-1114-4c3a-b5b4-ba4753ed2e15/" data-mention="5fa1ee8f-1114-4c3a-b5b4-ba4753ed2e15" title="sectarianism" dir="auto">sectarianism</a></p>
+<section class="block branch" id="r5-section-1"><details open=""><summary aria-label="1. Overview" data-title="Overview" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Overview</span></h2></header></summary><ul>
+<li dir="auto">&#39;sectarianism&#39; as a term is too broad and doesn&#39;t mean anything</li>
+<li dir="auto">
+<p dir="auto">he suggests a 4 pillar approach, building on top of <a class="link local" href="/notes/41916275-b19e-48af-90c7-ec4c38d7bada/" data-mention="41916275-b19e-48af-90c7-ec4c38d7bada" title="Hinnebusch - Identity and State Formation in Multi‐sectarian Societies" id="ref-41916275-b19e-48af-90c7-ec4c38d7bada-1">Hinnebusch - Identity and State Formation in Multi‐sectarian Societies</a></p>
 <ol>
-<li>doctrinal</li>
-<li>substate</li>
-<li>state</li>
-<li>suprastate</li>
+<li dir="auto">doctrinal</li>
+<li dir="auto">substate</li>
+<li dir="auto">state</li>
+<li dir="auto">suprastate</li>
 </ol>
 </li>
-<li><a class="link local" href="/notes/f732bbd9-72c1-4ec9-9ff5-d05feff50582/">Brubaker: Religious Dimensions of Political Conflict and Violence</a></li>
-<li>Religion is a necessary but not sufficient event for the formation of sectarian identities</li>
-<li>Skip past the fetishization doctrine and the pervasive binary of Sunni/Shia</li>
-<li>
-<p>Also poor debates that unity is a manichean good that opposes sectarianism</p>
+<li dir="auto"><a class="link local" href="/notes/f732bbd9-72c1-4ec9-9ff5-d05feff50582/" data-mention="f732bbd9-72c1-4ec9-9ff5-d05feff50582" title="Brubaker: Religious Dimensions of Political Conflict and Violence" id="ref-f732bbd9-72c1-4ec9-9ff5-d05feff50582-1">Brubaker: Religious Dimensions of Political Conflict and Violence</a></li>
+<li dir="auto">Religion is a necessary but not sufficient event for the formation of sectarian identities</li>
+<li dir="auto">Skip past the fetishization doctrine and the pervasive binary of Sunni/Shia</li>
+<li dir="auto">
+<p dir="auto">Also poor debates that unity is a manichean good that opposes sectarianism</p>
 <ul>
-<li>coexistence, intermarriage, and kinship are not a bar to the outbreak of hostilities</li>
+<li dir="auto">coexistence, intermarriage, and kinship are not a bar to the outbreak of hostilities</li>
 </ul>
 </li>
-<li>
-<p>context, flebility, and salience</p>
+<li dir="auto">
+<p dir="auto">context, flebility, and salience</p>
 <ul>
-<li>enough for raw symbolisism for everything to be framed</li>
-<li><a class="link local" href="/notes/0abcf41e-52bc-460b-a884-f32ea5803a5b/">everything is correlated</a> - the context, flexibility, and salience make religious markers easy to adapt</li>
+<li dir="auto">enough for raw symbolisism for everything to be framed</li>
+<li dir="auto"><a class="link local" href="/notes/0abcf41e-52bc-460b-a884-f32ea5803a5b/" data-mention="0abcf41e-52bc-460b-a884-f32ea5803a5b" title="everything is correlated" id="ref-0abcf41e-52bc-460b-a884-f32ea5803a5b-1">everything is correlated</a> - the context, flexibility, and salience make religious markers easy to adapt</li>
 </ul>
 </li>
-<li>we cannot view things as a dichmoety of above/below, for elites are also the product of their own systems, so the cynical view of elites manipulating their system is false</li>
+<li dir="auto">we cannot view things as a dichmoety of above/below, for elites are also the product of their own systems, so the cynical view of elites manipulating their system is false</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-2"><summary aria-label="2. Formations of Sectarian identities" data-title="Formations of Sectarian identities" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Formations of Sectarian identities</span></h2></header></summary><ul>
-<li>
-<p>Identity is a difference between contest vs contestation</p>
+</details></section><section class="block branch" id="r5-section-2"><details open=""><summary aria-label="2. Formations of Sectarian identities" data-title="Formations of Sectarian identities" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Formations of Sectarian identities</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Identity is a difference between contest vs contestation</p>
 <ul>
-<li><a class="link local" href="/notes/d0aeb1c0-1f1d-431f-9e6e-57bf1b3757fc/">Weiss - In the Shadows of Sectarianism</a></li>
+<li dir="auto"><a class="link local" href="/notes/d0aeb1c0-1f1d-431f-9e6e-57bf1b3757fc/" data-mention="d0aeb1c0-1f1d-431f-9e6e-57bf1b3757fc" title="Weiss - In the Shadows of Sectarianism" id="ref-d0aeb1c0-1f1d-431f-9e6e-57bf1b3757fc-1">Weiss - In the Shadows of Sectarianism</a></li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/3388bfb5-46d9-4c53-9a09-d70f82b8471a/">amman message (2005)</a> and <a class="link local" href="/notes/c5e56873-2f9d-4cfc-b734-61274bfe5297/">mecca declaration (2006)</a> were doctrinal and had clerical buy in, but did bridge sectarian divisions</li>
-<li>religion is often times not the main driver but can fan the flames, schisms can create legitimacy for divisions</li>
+<li dir="auto"><a class="link local" href="/notes/3388bfb5-46d9-4c53-9a09-d70f82b8471a/" data-mention="3388bfb5-46d9-4c53-9a09-d70f82b8471a" title="amman message (2005)" id="ref-3388bfb5-46d9-4c53-9a09-d70f82b8471a-1">amman message (2005)</a> and <a class="link local" href="/notes/c5e56873-2f9d-4cfc-b734-61274bfe5297/" data-mention="c5e56873-2f9d-4cfc-b734-61274bfe5297" title="mecca declaration (2006)" id="ref-c5e56873-2f9d-4cfc-b734-61274bfe5297-1">mecca declaration (2006)</a> were doctrinal and had clerical buy in, but did bridge sectarian divisions</li>
+<li dir="auto">religion is often times not the main driver but can fan the flames, schisms can create legitimacy for divisions</li>
 </ul>
 <blockquote>
-<p>&#34;To ask if sectarian dynamics are driven by religion or politics is to ask the wrong question. Seldom is it clearly one or the other: when it comes to how sectarian identities and sectarian relations are produced, both religious doctrine and politics are inescapable factors, with the balance between the two being dictated by context. A particular facet of sectarian identity - for example, personal status codes - may become a political issue, but this is neither inevitable nor impossible. Indeed, rather than a strict binary, politics and religion exist often in a reciprocal relationship characterized by circularity rather than antagonism or exclusivity - two separate but nevertheless intertwined concepts, to borrow from Brubaker&#39;s analysis of religion and nationalism&#34; (Haddad 2020:68)</p>
+<p dir="auto">&#34;To ask if sectarian dynamics are driven by religion or politics is to ask the wrong question. Seldom is it clearly one or the other: when it comes to how sectarian identities and sectarian relations are produced, both religious doctrine and politics are inescapable factors, with the balance between the two being dictated by context. A particular facet of sectarian identity - for example, personal status codes - may become a political issue, but this is neither inevitable nor impossible. Indeed, rather than a strict binary, politics and religion exist often in a reciprocal relationship characterized by circularity rather than antagonism or exclusivity - two separate but nevertheless intertwined concepts, to borrow from Brubaker&#39;s analysis of religion and nationalism&#34; (Haddad 2020:68)</p>
 </blockquote>
 <ul>
-<li>sectarian problems are not reducible to religion</li>
-<li>
-<p><a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/">shia</a>&#39;s are less than 20% of all muslims</p>
+<li dir="auto">sectarian problems are not reducible to religion</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/" data-mention="9b83b603-b44d-48ff-a154-e6c36f7d2225" title="shia" id="ref-9b83b603-b44d-48ff-a154-e6c36f7d2225-1">shia</a>&#39;s are less than 20% of all muslims</p>
 <ul>
-<li>excluding <a class="link local" href="/notes/6300b463-204f-4cb8-9404-8b1ffb1cb275/">zaidi</a>, less than 11%</li>
+<li dir="auto">excluding <a class="link local" href="/notes/6300b463-204f-4cb8-9404-8b1ffb1cb275/" data-mention="6300b463-204f-4cb8-9404-8b1ffb1cb275" title="zaidi" id="ref-6300b463-204f-4cb8-9404-8b1ffb1cb275-1">zaidi</a>, less than 11%</li>
 </ul>
 </li>
-<li>60% of <a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/">shia</a>&#39;s are <a class="link local" href="/notes/a0834c86-f136-4f49-8139-77b077e65fbc/">iraqi shia</a></li>
-<li>salience of identity does not match with the salience of politics</li>
-<li>the <a class="link local" href="/notes/a92caa9f-7e0a-4ad3-a915-e621510fd037/">sunni</a> sect is rooted in more opportunism, the <a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/">shia</a> idea is rooted in their persecution as a sect</li>
-<li><a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/">shia</a>&#39;s then put a premimum on their minority status</li>
-<li>terms like <em>nawasib</em> and <a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/">Wahhabi</a> are used to demarcate who is a &#34;good Sunni&#34; and &#34;bad Sunni&#34;</li>
-<li>Shia polemics rarely ever frame ordinary Sunnis as a threat, even <a class="link local" href="/notes/63886bb7-8489-4bd3-bd62-346a47dc8a6c/">Yasser al-Habib</a> refrains from this</li>
-<li>shia are often protrayed as a threat in sunni culture, but this is not the same</li>
-<li>
-<p>This is because Shiis need the sunni recongition, while sunnis do not need shia recongition</p>
+<li dir="auto">60% of <a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/" data-mention="9b83b603-b44d-48ff-a154-e6c36f7d2225" title="shia" id="ref-9b83b603-b44d-48ff-a154-e6c36f7d2225-2">shia</a>&#39;s are <a class="link local" href="/notes/a0834c86-f136-4f49-8139-77b077e65fbc/" data-mention="a0834c86-f136-4f49-8139-77b077e65fbc" title="iraqi shia" id="ref-a0834c86-f136-4f49-8139-77b077e65fbc-1">iraqi shia</a></li>
+<li dir="auto">salience of identity does not match with the salience of politics</li>
+<li dir="auto">the <a class="link local" href="/notes/a92caa9f-7e0a-4ad3-a915-e621510fd037/" data-mention="a92caa9f-7e0a-4ad3-a915-e621510fd037" title="sunni" id="ref-a92caa9f-7e0a-4ad3-a915-e621510fd037-1">sunni</a> sect is rooted in more opportunism, the <a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/" data-mention="9b83b603-b44d-48ff-a154-e6c36f7d2225" title="shia" id="ref-9b83b603-b44d-48ff-a154-e6c36f7d2225-3">shia</a> idea is rooted in their persecution as a sect</li>
+<li dir="auto"><a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/" data-mention="9b83b603-b44d-48ff-a154-e6c36f7d2225" title="shia" id="ref-9b83b603-b44d-48ff-a154-e6c36f7d2225-4">shia</a>&#39;s then put a premimum on their minority status</li>
+<li dir="auto">terms like <em>nawasib</em> and <a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/" data-mention="b56b5651-a789-4470-83ec-71b852796046" title="Wahhabi" id="ref-b56b5651-a789-4470-83ec-71b852796046-1">Wahhabi</a> are used to demarcate who is a &#34;good Sunni&#34; and &#34;bad Sunni&#34;</li>
+<li dir="auto">Shia polemics rarely ever frame ordinary Sunnis as a threat, even <a class="link local" href="/notes/63886bb7-8489-4bd3-bd62-346a47dc8a6c/" data-mention="63886bb7-8489-4bd3-bd62-346a47dc8a6c" title="Yasser al-Habib" id="ref-63886bb7-8489-4bd3-bd62-346a47dc8a6c-1">Yasser al-Habib</a> refrains from this</li>
+<li dir="auto">shia are often protrayed as a threat in sunni culture, but this is not the same</li>
+<li dir="auto">
+<p dir="auto">This is because Shiis need the sunni recongition, while sunnis do not need shia recongition</p>
 <ul>
-<li><a class="link local" href="/notes/5e8a9793-6de6-4e2c-a33b-d85714a3c06c/">iran</a> portrays itself as the vanguard of Islam</li>
-<li>sunni led pan-Islam does not need shiis</li>
-<li>shii-led pan-Islam does need Sunniso</li>
+<li dir="auto"><a class="link local" href="/notes/5e8a9793-6de6-4e2c-a33b-d85714a3c06c/" data-mention="5e8a9793-6de6-4e2c-a33b-d85714a3c06c" title="iran" id="ref-5e8a9793-6de6-4e2c-a33b-d85714a3c06c-1">iran</a> portrays itself as the vanguard of Islam</li>
+<li dir="auto">sunni led pan-Islam does not need shiis</li>
+<li dir="auto">shii-led pan-Islam does need Sunniso</li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/08575a90-1002-48e6-9ee5-6f165faea275/">Maher - Salafi-Jihadism: The History of an Idea</a></li>
-<li>not every binary is balanced!</li>
-<li>
-<p>leads to the question of how states shape sectarian relations?</p>
+<li dir="auto"><a class="link local" href="/notes/08575a90-1002-48e6-9ee5-6f165faea275/" data-mention="08575a90-1002-48e6-9ee5-6f165faea275" title="Maher - Salafi-Jihadism: The History of an Idea" id="ref-08575a90-1002-48e6-9ee5-6f165faea275-1">Maher - Salafi-Jihadism: The History of an Idea</a></li>
+<li dir="auto">not every binary is balanced!</li>
+<li dir="auto">
+<p dir="auto">leads to the question of how states shape sectarian relations?</p>
 <ul>
-<li><a class="link local" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/">lebanon</a> - lacking a strong central state</li>
-<li><a class="link local" href="/notes/69e391ec-184c-497c-992c-0f488e069418/">Mervin - The Shi&#39;a worlds and Iran</a> - Olivier Roy makes the point that Sunni/Shia tensions are more likely to be state-led than mass-led in current era, although this is not exclusively a state policy</li>
-<li>Azmi Bishara rejects the idea that the Sunnis are even a sect</li>
-<li><a class="link local" href="/notes/b006f3a4-8853-4df5-905f-fb960643dd97/">Hanf - Coexistence in Wartime Lebanon</a> - intergroup conflict is more common in the clash of Jacobinistic, culturally blind views</li>
-<li><a class="link local" href="/notes/8f61067f-15f8-48a1-a77f-67f1571f0ae1/">Safouan - Why are the Arabs Not Free?</a> - unconditional attachment to unity treats difference as a threat to life</li>
+<li dir="auto"><a class="link local" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/" data-mention="d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac" title="lebanon" id="ref-d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac-1">lebanon</a> - lacking a strong central state</li>
+<li dir="auto"><a class="link local" href="/notes/69e391ec-184c-497c-992c-0f488e069418/" data-mention="69e391ec-184c-497c-992c-0f488e069418" title="Mervin - The Shi&#39;a worlds and Iran" id="ref-69e391ec-184c-497c-992c-0f488e069418-1">Mervin - The Shi&#39;a worlds and Iran</a> - Olivier Roy makes the point that Sunni/Shia tensions are more likely to be state-led than mass-led in current era, although this is not exclusively a state policy</li>
+<li dir="auto">Azmi Bishara rejects the idea that the Sunnis are even a sect</li>
+<li dir="auto"><a class="link local" href="/notes/b006f3a4-8853-4df5-905f-fb960643dd97/" data-mention="b006f3a4-8853-4df5-905f-fb960643dd97" title="Hanf - Coexistence in Wartime Lebanon" id="ref-b006f3a4-8853-4df5-905f-fb960643dd97-1">Hanf - Coexistence in Wartime Lebanon</a> - intergroup conflict is more common in the clash of Jacobinistic, culturally blind views</li>
+<li dir="auto"><a class="link local" href="/notes/8f61067f-15f8-48a1-a77f-67f1571f0ae1/" data-mention="8f61067f-15f8-48a1-a77f-67f1571f0ae1" title="Safouan - Why are the Arabs Not Free?" id="ref-8f61067f-15f8-48a1-a77f-67f1571f0ae1-1">Safouan - Why are the Arabs Not Free?</a> - unconditional attachment to unity treats difference as a threat to life</li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/f270f2e9-c565-4efd-96d8-5fae0f8430f1/">Makram Ebeid</a></li>
-<li>2003 and the sectarian wave</li>
-<li>fears of group identity extinction by assimilation</li>
-<li><a class="link local" href="/notes/027f5d13-55a2-43da-81fc-c3973988904d/">Khan - The Great Partition</a></li>
-<li>sectarian identities become seklf reinforcing once tied to political, social, economic good</li>
-<li>21st century emergence of sunni victim identity</li>
-<li>
-<p>tedency for regimes to securitize identities that treat them as foreign identities</p>
+<li dir="auto"><a class="link local" href="/notes/f270f2e9-c565-4efd-96d8-5fae0f8430f1/" data-mention="f270f2e9-c565-4efd-96d8-5fae0f8430f1" title="Makram Ebeid" id="ref-f270f2e9-c565-4efd-96d8-5fae0f8430f1-1">Makram Ebeid</a></li>
+<li dir="auto">2003 and the sectarian wave</li>
+<li dir="auto">fears of group identity extinction by assimilation</li>
+<li dir="auto"><a class="link local" href="/notes/027f5d13-55a2-43da-81fc-c3973988904d/" data-mention="027f5d13-55a2-43da-81fc-c3973988904d" title="Khan - The Great Partition" id="ref-027f5d13-55a2-43da-81fc-c3973988904d-1">Khan - The Great Partition</a></li>
+<li dir="auto">sectarian identities become seklf reinforcing once tied to political, social, economic good</li>
+<li dir="auto">21st century emergence of sunni victim identity</li>
+<li dir="auto">
+<p dir="auto">tedency for regimes to securitize identities that treat them as foreign identities</p>
 <ul>
-<li>shias as iranian fourth pillars as examples</li>
+<li dir="auto">shias as iranian fourth pillars as examples</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-3"><summary aria-label="3. iraq - 2003-2008" data-title="iraq - 2003-2008" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title"><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a> - 2003-2008</span></h2></header></summary><ul>
-<li>shia centraic statebuilding</li>
-<li>
-<p><a class="link local" href="/notes/e9ef11d0-1311-44e6-b1c7-64ec32e8108d/">Bouillion et al - Iraq: Preventing Another Generation of Conflict</a></p>
+</details></section><section class="block branch" id="r5-section-3"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title"><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" data-mention="3d669c14-9c67-43a0-9580-04e5eeb10849" title="iraq" id="ref-3d669c14-9c67-43a0-9580-04e5eeb10849-1">iraq</a> - 2003-2008</span></h2></header><details open=""><summary aria-label="3. iraq - 2003-2008" data-title="iraq - 2003-2008" data-number="3"></summary><ul>
+<li dir="auto">shia centraic statebuilding</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/e9ef11d0-1311-44e6-b1c7-64ec32e8108d/" data-mention="e9ef11d0-1311-44e6-b1c7-64ec32e8108d" title="Bouillion et al - Iraq: Preventing Another Generation of Conflict" id="ref-e9ef11d0-1311-44e6-b1c7-64ec32e8108d-1">Bouillion et al - Iraq: Preventing Another Generation of Conflict</a></p>
 <ul>
-<li>vacauum of statea empowers sectarian entrepeurs</li>
+<li dir="auto">vacauum of statea empowers sectarian entrepeurs</li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/06db4234-a5c2-408c-9c0c-1d3a783e8462/">Blaydes - State of Repression</a></li>
-<li>shia cleric @ independence called for half of cabinet seats to be reserved for shias</li>
-<li><a class="link local" href="/notes/19f17eaa-8177-431d-8e34-fd911841545f/">muhsin abu-tbikh</a> and <a class="link local" href="/notes/52cf19e4-8646-4564-a388-5c978f380bfb/">abd al-karim al-uzri</a> all emphasized the shia minority identity</li>
-<li>1990&#39;s opposition in exile was dominated by Kurdish ethno-nationalism and shia-sect centrism</li>
-<li><a class="link local" href="/notes/3d7f6932-51db-425b-8eae-e81e5e1539f9/">declaration of the shia in iraq</a></li>
-<li>
-<p>post 2015</p>
+<li dir="auto"><a class="link local" href="/notes/06db4234-a5c2-408c-9c0c-1d3a783e8462/" data-mention="06db4234-a5c2-408c-9c0c-1d3a783e8462" title="Blaydes - State of Repression" id="ref-06db4234-a5c2-408c-9c0c-1d3a783e8462-1">Blaydes - State of Repression</a></li>
+<li dir="auto">shia cleric @ independence called for half of cabinet seats to be reserved for shias</li>
+<li dir="auto"><a class="link local" href="/notes/19f17eaa-8177-431d-8e34-fd911841545f/" data-mention="19f17eaa-8177-431d-8e34-fd911841545f" title="muhsin abu-tbikh" id="ref-19f17eaa-8177-431d-8e34-fd911841545f-1">muhsin abu-tbikh</a> and <a class="link local" href="/notes/52cf19e4-8646-4564-a388-5c978f380bfb/" data-mention="52cf19e4-8646-4564-a388-5c978f380bfb" title="abd al-karim al-uzri" id="ref-52cf19e4-8646-4564-a388-5c978f380bfb-1">abd al-karim al-uzri</a> all emphasized the shia minority identity</li>
+<li dir="auto">1990&#39;s opposition in exile was dominated by Kurdish ethno-nationalism and shia-sect centrism</li>
+<li dir="auto"><a class="link local" href="/notes/3d7f6932-51db-425b-8eae-e81e5e1539f9/" data-mention="3d7f6932-51db-425b-8eae-e81e5e1539f9" title="declaration of the shia in iraq" id="ref-3d7f6932-51db-425b-8eae-e81e5e1539f9-1">declaration of the shia in iraq</a></li>
+<li dir="auto">
+<p dir="auto">post 2015</p>
 <ul>
-<li>diminishing relevance of sectarian identity</li>
-<li>less conflation of shia == iran</li>
+<li dir="auto">diminishing relevance of sectarian identity</li>
+<li dir="auto">less conflation of shia == iran</li>
 </ul>
 </li>
-<li>
-<p>2 cycles</p>
+<li dir="auto">
+<p dir="auto">2 cycles</p>
 <ul>
-<li>03-05 - entrenchment</li>
-<li>05-07 - war</li>
-<li>08-10 - retreat</li>
-<li>11-12 - entrenchment</li>
-<li>13-15 - war</li>
-<li>16-18 - retreat</li>
+<li dir="auto">03-05 - entrenchment</li>
+<li dir="auto">05-07 - war</li>
+<li dir="auto">08-10 - retreat</li>
+<li dir="auto">11-12 - entrenchment</li>
+<li dir="auto">13-15 - war</li>
+<li dir="auto">16-18 - retreat</li>
 </ul>
 </li>
-<li>shia symbols have become banal in the modern age</li>
-<li><a class="link local" href="/notes/57de1ba8-c534-4994-b5de-4bf89c74f9ce/">muhasasa</a></li>
-<li>2005 elections were was sect census</li>
-<li><a class="link local" href="/notes/d5049e3d-4c2c-432f-b5cd-c10b4100e099/">Harmes: Political Marketing in Post Conflict Elections</a></li>
-<li><a class="link local" href="/notes/d565ee03-b588-489c-bdb7-dacd67fa5f8a/">islamic state (is/isis/isil)</a> forced an ambivilant sunni political actors to align with the state</li>
-<li><a class="link local" href="/notes/f865749e-fe10-4d67-b256-a742d9fa1490/">khamis al-khajar</a></li>
-<li>shia politicians now has as much to fear from shia public</li>
-<li>shift from sect to class</li>
+<li dir="auto">shia symbols have become banal in the modern age</li>
+<li dir="auto"><a class="link local" href="/notes/57de1ba8-c534-4994-b5de-4bf89c74f9ce/" data-mention="57de1ba8-c534-4994-b5de-4bf89c74f9ce" title="muhasasa" id="ref-57de1ba8-c534-4994-b5de-4bf89c74f9ce-1">muhasasa</a></li>
+<li dir="auto">2005 elections were was sect census</li>
+<li dir="auto"><a class="link local" href="/notes/d5049e3d-4c2c-432f-b5cd-c10b4100e099/" data-mention="d5049e3d-4c2c-432f-b5cd-c10b4100e099" title="Harmes: Political Marketing in Post Conflict Elections" id="ref-d5049e3d-4c2c-432f-b5cd-c10b4100e099-1">Harmes: Political Marketing in Post Conflict Elections</a></li>
+<li dir="auto"><a class="link local" href="/notes/d565ee03-b588-489c-bdb7-dacd67fa5f8a/" data-mention="d565ee03-b588-489c-bdb7-dacd67fa5f8a" title="islamic state (is/isis/isil)" id="ref-d565ee03-b588-489c-bdb7-dacd67fa5f8a-1">islamic state (is/isis/isil)</a> forced an ambivilant sunni political actors to align with the state</li>
+<li dir="auto"><a class="link local" href="/notes/f865749e-fe10-4d67-b256-a742d9fa1490/" data-mention="f865749e-fe10-4d67-b256-a742d9fa1490" title="khamis al-khajar" id="ref-f865749e-fe10-4d67-b256-a742d9fa1490-1">khamis al-khajar</a></li>
+<li dir="auto">shia politicians now has as much to fear from shia public</li>
+<li dir="auto">shift from sect to class</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-4"><summary aria-label="4. Conclusion" data-title="Conclusion" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Conclusion</span></h2></header></summary><ul>
-<li>sectarianism stigmatizes real greviances based on class and ethnic lines</li>
-<li>sects are often more accomodating than non-sectarian countries</li>
-<li>&#34;sectarianism&#34; is often instrumentalized</li>
-<li>each part of sectarianism requires a different theory</li>
+</details></section><section class="block branch" id="r5-section-4"><details open=""><summary aria-label="4. Conclusion" data-title="Conclusion" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Conclusion</span></h2></header></summary><ul>
+<li dir="auto">sectarianism stigmatizes real greviances based on class and ethnic lines</li>
+<li dir="auto">sects are often more accomodating than non-sectarian countries</li>
+<li dir="auto">&#34;sectarianism&#34; is often instrumentalized</li>
+<li dir="auto">each part of sectarianism requires a different theory</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">32</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/52cf19e4-8646-4564-a388-5c978f380bfb/">abd al-karim al-uzri</a></li><li><a class="link local" href="/notes/3388bfb5-46d9-4c53-9a09-d70f82b8471a/">amman message (2005)</a></li><li><a class="link local" href="/notes/06db4234-a5c2-408c-9c0c-1d3a783e8462/">Blaydes - State of Repression</a></li><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></li><li><a class="link local" href="/notes/e9ef11d0-1311-44e6-b1c7-64ec32e8108d/">Bouillion et al - Iraq: Preventing Another Generation of Conflict</a></li><li><a class="link local" href="/notes/f732bbd9-72c1-4ec9-9ff5-d05feff50582/">Brubaker: Religious Dimensions of Political Conflict and Violence</a></li><li><a class="link local" href="/notes/3d7f6932-51db-425b-8eae-e81e5e1539f9/">declaration of the shia in iraq</a></li><li><a class="link local" href="/notes/0abcf41e-52bc-460b-a884-f32ea5803a5b/">everything is correlated</a></li><li><a class="link local" href="/notes/b006f3a4-8853-4df5-905f-fb960643dd97/">Hanf - Coexistence in Wartime Lebanon</a></li><li><a class="link local" href="/notes/d5049e3d-4c2c-432f-b5cd-c10b4100e099/">Harmes: Political Marketing in Post Conflict Elections</a></li><li><a class="link local" href="/notes/41916275-b19e-48af-90c7-ec4c38d7bada/">Hinnebusch - Identity and State Formation in Multi‐sectarian Societies</a></li><li><a class="link local" href="/notes/5e8a9793-6de6-4e2c-a33b-d85714a3c06c/">iran</a></li><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></li><li><a class="link local" href="/notes/a0834c86-f136-4f49-8139-77b077e65fbc/">iraqi shia</a></li><li><a class="link local" href="/notes/d565ee03-b588-489c-bdb7-dacd67fa5f8a/">islamic state (is/isis/isil)</a></li><li><a class="link local" href="/notes/f865749e-fe10-4d67-b256-a742d9fa1490/">khamis al-khajar</a></li><li><a class="link local" href="/notes/027f5d13-55a2-43da-81fc-c3973988904d/">Khan - The Great Partition</a></li><li><a class="link local" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/">lebanon</a></li><li><a class="link local" href="/notes/08575a90-1002-48e6-9ee5-6f165faea275/">Maher - Salafi-Jihadism: The History of an Idea</a></li><li><a class="link local" href="/notes/f270f2e9-c565-4efd-96d8-5fae0f8430f1/">Makram Ebeid</a></li><li><a class="link local" href="/notes/c5e56873-2f9d-4cfc-b734-61274bfe5297/">mecca declaration (2006)</a></li><li><a class="link local" href="/notes/69e391ec-184c-497c-992c-0f488e069418/">Mervin - The Shi&#39;a worlds and Iran</a></li><li><a class="link local" href="/notes/57de1ba8-c534-4994-b5de-4bf89c74f9ce/">muhasasa</a></li><li><a class="link local" href="/notes/19f17eaa-8177-431d-8e34-fd911841545f/">muhsin abu-tbikh</a></li><li><a class="link local" href="/notes/8f61067f-15f8-48a1-a77f-67f1571f0ae1/">Safouan - Why are the Arabs Not Free?</a></li><li><a class="link local" href="/notes/5fa1ee8f-1114-4c3a-b5b4-ba4753ed2e15/">sectarianism</a></li><li><a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/">shia</a></li><li><a class="link local" href="/notes/a92caa9f-7e0a-4ad3-a915-e621510fd037/">sunni</a></li><li><a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/">Wahhabi</a></li><li><a class="link local" href="/notes/d0aeb1c0-1f1d-431f-9e6e-57bf1b3757fc/">Weiss - In the Shadows of Sectarianism</a></li><li><a class="link local" href="/notes/63886bb7-8489-4bd3-bd62-346a47dc8a6c/">Yasser al-Habib</a></li><li><a class="link local" href="/notes/6300b463-204f-4cb8-9404-8b1ffb1cb275/">zaidi</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">1</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/d0aeb1c0-1f1d-431f-9e6e-57bf1b3757fc/" dir="auto">Weiss - In the Shadows of Sectarianism</a> <span class="index-context" dir="auto">books · sectarianism</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">32</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/52cf19e4-8646-4564-a388-5c978f380bfb/" dir="auto">abd al-karim al-uzri</a></li><li><a class="link local" href="/notes/3388bfb5-46d9-4c53-9a09-d70f82b8471a/" dir="auto">amman message (2005)</a></li><li><a class="link local" href="/notes/06db4234-a5c2-408c-9c0c-1d3a783e8462/" dir="auto">Blaydes - State of Repression</a></li><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" dir="auto">books</a></li><li><a class="link local" href="/notes/e9ef11d0-1311-44e6-b1c7-64ec32e8108d/" dir="auto">Bouillion et al - Iraq: Preventing Another Generation of Conflict</a></li><li><a class="link local" href="/notes/f732bbd9-72c1-4ec9-9ff5-d05feff50582/" dir="auto">Brubaker: Religious Dimensions of Political Conflict and Violence</a></li><li><a class="link local" href="/notes/3d7f6932-51db-425b-8eae-e81e5e1539f9/" dir="auto">declaration of the shia in iraq</a></li><li><a class="link local" href="/notes/0abcf41e-52bc-460b-a884-f32ea5803a5b/" dir="auto">everything is correlated</a></li><li><a class="link local" href="/notes/b006f3a4-8853-4df5-905f-fb960643dd97/" dir="auto">Hanf - Coexistence in Wartime Lebanon</a></li><li><a class="link local" href="/notes/d5049e3d-4c2c-432f-b5cd-c10b4100e099/" dir="auto">Harmes: Political Marketing in Post Conflict Elections</a></li><li><a class="link local" href="/notes/41916275-b19e-48af-90c7-ec4c38d7bada/" dir="auto">Hinnebusch - Identity and State Formation in Multi‐sectarian Societies</a></li><li><a class="link local" href="/notes/5e8a9793-6de6-4e2c-a33b-d85714a3c06c/" dir="auto">iran</a></li><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" dir="auto">iraq</a></li><li><a class="link local" href="/notes/a0834c86-f136-4f49-8139-77b077e65fbc/" dir="auto">iraqi shia</a></li><li><a class="link local" href="/notes/d565ee03-b588-489c-bdb7-dacd67fa5f8a/" dir="auto">islamic state (is/isis/isil)</a></li><li><a class="link local" href="/notes/f865749e-fe10-4d67-b256-a742d9fa1490/" dir="auto">khamis al-khajar</a></li><li><a class="link local" href="/notes/027f5d13-55a2-43da-81fc-c3973988904d/" dir="auto">Khan - The Great Partition</a></li><li><a class="link local" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/" dir="auto">lebanon</a></li><li><a class="link local" href="/notes/08575a90-1002-48e6-9ee5-6f165faea275/" dir="auto">Maher - Salafi-Jihadism: The History of an Idea</a></li><li><a class="link local" href="/notes/f270f2e9-c565-4efd-96d8-5fae0f8430f1/" dir="auto">Makram Ebeid</a></li><li><a class="link local" href="/notes/c5e56873-2f9d-4cfc-b734-61274bfe5297/" dir="auto">mecca declaration (2006)</a></li><li><a class="link local" href="/notes/69e391ec-184c-497c-992c-0f488e069418/" dir="auto">Mervin - The Shi&#39;a worlds and Iran</a></li><li><a class="link local" href="/notes/57de1ba8-c534-4994-b5de-4bf89c74f9ce/" dir="auto">muhasasa</a></li><li><a class="link local" href="/notes/19f17eaa-8177-431d-8e34-fd911841545f/" dir="auto">muhsin abu-tbikh</a></li><li><a class="link local" href="/notes/8f61067f-15f8-48a1-a77f-67f1571f0ae1/" dir="auto">Safouan - Why are the Arabs Not Free?</a></li><li><a class="link local" href="/notes/5fa1ee8f-1114-4c3a-b5b4-ba4753ed2e15/" dir="auto">sectarianism</a></li><li><a class="link local" href="/notes/9b83b603-b44d-48ff-a154-e6c36f7d2225/" dir="auto">shia</a></li><li><a class="link local" href="/notes/a92caa9f-7e0a-4ad3-a915-e621510fd037/" dir="auto">sunni</a></li><li><a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/" dir="auto">Wahhabi</a></li><li><a class="link local" href="/notes/d0aeb1c0-1f1d-431f-9e6e-57bf1b3757fc/" dir="auto">Weiss - In the Shadows of Sectarianism</a></li><li><a class="link local" href="/notes/63886bb7-8489-4bd3-bd62-346a47dc8a6c/" dir="auto">Yasser al-Habib</a></li><li><a class="link local" href="/notes/6300b463-204f-4cb8-9404-8b1ffb1cb275/" dir="auto">zaidi</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Overview"><span class="taxon">1. </span>Overview</a></li><li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Formations of Sectarian identities"><span class="taxon">2. </span>Formations of Sectarian identities</a></li><li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="iraq - 2003-2008"><span class="taxon">3. </span>iraq - 2003-2008</a></li><li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Conclusion"><span class="taxon">4. </span>Conclusion</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Overview"><span class="taxon">1. </span><bdi>Overview</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="Formations of Sectarian identities"><span class="taxon">2. </span><bdi>Formations of Sectarian identities</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="iraq - 2003-2008"><span class="taxon">3. </span><bdi>iraq - 2003-2008</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Conclusion"><span class="taxon">4. </span><bdi>Conclusion</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

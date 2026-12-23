@@ -1,62 +1,188 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>zotero · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>zotero · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">zotero</span> <a class="slug" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/" title="CCB1D7C2-7514-4350-A59E-CF2D523B4C63" aria-label="Permanent link to zotero">[ccb1d7c2]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">grad school</a>, <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></p>
-<section class="block branch"><details open="" id="r5-section-1"><summary aria-label="1. Extensions" data-title="Extensions" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Extensions</span></h2></header></summary><ul>
-<li>
-<p>betterbibtex: <a class="link external bare-url" href="https://retorque.re/zotero-better-bibtex/" title="https://retorque.re/zotero-better-bibtex/">retorque.re/zotero-better-bibtex/</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="ccb1d7c2-7514-4350-a59e-cf2d523b4c63">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">zotero</span> <a class="slug" href="/notes/ccb1d7c2-7514-4350-a59e-cf2d523b4c63/" title="CCB1D7C2-7514-4350-A59E-CF2D523B4C63" aria-label="Permanent link to zotero">[ccb1d7c2]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/" data-mention="08700b30-6476-438a-a1cb-8452db3dea4f" title="grad school" dir="auto">grad school</a> · <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
+<section class="block branch" id="r5-section-1"><details open=""><summary aria-label="1. Extensions" data-title="Extensions" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Extensions</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">betterbibtex: <a class="link external bare-url" href="https://retorque.re/zotero-better-bibtex/" title="https://retorque.re/zotero-better-bibtex/">retorque.re/zotero-better-bibtex/</a></p>
 <ul>
-<li>Autogeneration of .bib files</li>
+<li dir="auto">Autogeneration of .bib files</li>
 </ul>
 </li>
-<li>
-<p>Zotfile: <a class="link external bare-url" href="http://zotfile.com/" title="http://zotfile.com/">zotfile.com/</a></p>
+<li dir="auto">
+<p dir="auto">Zotfile: <a class="link external bare-url" href="http://zotfile.com/" title="http://zotfile.com/">zotfile.com/</a></p>
 <ul>
-<li>Automatic renaming and file management</li>
+<li dir="auto">Automatic renaming and file management</li>
 </ul>
 </li>
-<li>
-<p>Zotxt: <a class="link external bare-url" href="https://github.com/egh/zotxt" title="https://github.com/egh/zotxt">github.com/egh/zotxt</a></p>
+<li dir="auto">
+<p dir="auto">Zotxt: <a class="link external bare-url" href="https://github.com/egh/zotxt" title="https://github.com/egh/zotxt">github.com/egh/zotxt</a></p>
 <ul>
-<li>Supports random text files</li>
-<li><a class="link external bare-url" href="https://github.com/egh/zotxt-emacs" title="https://github.com/egh/zotxt-emacs">github.com/egh/zotxt-emacs</a></li>
+<li dir="auto">Supports random text files</li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/egh/zotxt-emacs" title="https://github.com/egh/zotxt-emacs">github.com/egh/zotxt-emacs</a></li>
 </ul>
 </li>
-<li>
-<p>Zutilo: <a class="link external bare-url" href="https://github.com/willsALMANJ/Zutilo" title="https://github.com/willsALMANJ/Zutilo">github.com/willsALMANJ/Zutilo</a></p>
+<li dir="auto">
+<p dir="auto">Zutilo: <a class="link external bare-url" href="https://github.com/willsALMANJ/Zutilo" title="https://github.com/willsALMANJ/Zutilo">github.com/willsALMANJ/Zutilo</a></p>
 <ul>
-<li>Tagging support</li>
-<li>Notably also allows to to create sections from a book</li>
+<li dir="auto">Tagging support</li>
+<li dir="auto">Notably also allows to to create sections from a book</li>
 </ul>
 </li>
-<li>
-<p>Dark Mode: <a class="link external bare-url" href="https://github.com/ThomasFKJorna/zotero-night" title="https://github.com/ThomasFKJorna/zotero-night">github.com/ThomasFKJorna/zotero-night</a></p>
+<li dir="auto">
+<p dir="auto">Dark Mode: <a class="link external bare-url" href="https://github.com/ThomasFKJorna/zotero-night" title="https://github.com/ThomasFKJorna/zotero-night">github.com/ThomasFKJorna/zotero-night</a></p>
 <ul>
-<li>adds dark mode reading</li>
+<li dir="auto">adds dark mode reading</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-2"><summary aria-label="2. emacs" data-title="emacs" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title"><a class="link local" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/">emacs</a></span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="http://www.mkbehr.com/posts/a-research-workflow-with-zotero-and-org-mode/" title="http://www.mkbehr.com/posts/a-research-workflow-with-zotero-and-org-mode/">www.mkbehr.com/posts/a-research-workflow-with-zotero-and-org-mode/</a></li>
+</details></section><section class="block branch" id="r5-section-2"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title"><a class="link local" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/" data-mention="c6a0de9c-3e50-49c8-9073-69912962d29b" title="emacs" id="ref-c6a0de9c-3e50-49c8-9073-69912962d29b-1">emacs</a></span></h2></header><details open=""><summary aria-label="2. emacs" data-title="emacs" data-number="2"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="http://www.mkbehr.com/posts/a-research-workflow-with-zotero-and-org-mode/" title="http://www.mkbehr.com/posts/a-research-workflow-with-zotero-and-org-mode/">www.mkbehr.com/posts/a-research-workflow-with-zotero-and-org-mode/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-3"><summary aria-label="3. Sqlitedb" data-title="Sqlitedb" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Sqlitedb</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.zotero.org/support/dev/client_coding/direct_sqlite_database_access" title="https://www.zotero.org/support/dev/client_coding/direct_sqlite_database_access">www.zotero.org/support/dev/client_coding/direct_sqlite_database_access</a></li>
-<li>schema: <a class="link external bare-url" href="https://github.com/zotero/zotero-schema/tree/master" title="https://github.com/zotero/zotero-schema/tree/master">github.com/zotero/zotero-schema/tree/master</a></li>
+</details></section><section class="block branch" id="r5-section-3"><details open=""><summary aria-label="3. Sqlitedb" data-title="Sqlitedb" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Sqlitedb</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.zotero.org/support/dev/client_coding/direct_sqlite_database_access" title="https://www.zotero.org/support/dev/client_coding/direct_sqlite_database_access">www.zotero.org/support/dev/client_coding/direct_sqlite_database_access</a></li>
+<li dir="auto">schema: <a class="link external bare-url" href="https://github.com/zotero/zotero-schema/tree/master" title="https://github.com/zotero/zotero-schema/tree/master">github.com/zotero/zotero-schema/tree/master</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r5-section-4"><summary aria-label="4. Papership" data-title="Papership" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Papership</span></h2></header></summary><ul>
-<li>Papership checks for a <code>lastsync.txt</code> file, creating an empty one under the <code>/zotero/</code> dir allows sync</li>
+</details></section><section class="block branch" id="r5-section-4"><details open=""><summary aria-label="4. Papership" data-title="Papership" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Papership</span></h2></header></summary><ul>
+<li dir="auto">Papership checks for a <code>lastsync.txt</code> file, creating an empty one under the <code>/zotero/</code> dir allows sync</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/883b29db-4bdf-4dd0-a615-02b1220889d1/">web</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/">emacs</a></li><li><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">grad school</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-883b29db-4bdf-4dd0-a615-02b1220889d1">
+        
+        <div class="fold-label"><a class="link local" href="/notes/883b29db-4bdf-4dd0-a615-02b1220889d1/" dir="auto">web</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in web"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/883b29db-4bdf-4dd0-a615-02b1220889d1/#ref-ccb1d7c2-7514-4350-a59e-cf2d523b4c63-1">
+              <span class="excerpt" dir="auto">…that the authentication scheme is correct, sometimes webdav is using Basic Auth, <mark>zotero</mark> offical mobile and desktop apps support digest auth</span>
+              <span class="locator">§ 1  Apache WebDav <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></li><li><a class="link local" href="/notes/c6a0de9c-3e50-49c8-9073-69912962d29b/" dir="auto">emacs</a></li><li><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/" dir="auto">grad school</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Extensions"><span class="taxon">1. </span>Extensions</a></li><li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="emacs"><span class="taxon">2. </span>emacs</a></li><li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Sqlitedb"><span class="taxon">3. </span>Sqlitedb</a></li><li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Papership"><span class="taxon">4. </span>Papership</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r5-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-1" title="Extensions"><span class="taxon">1. </span><bdi>Extensions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-2" title="emacs"><span class="taxon">2. </span><bdi>emacs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-3" title="Sqlitedb"><span class="taxon">3. </span><bdi>Sqlitedb</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r5-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r5-section-4" title="Papership"><span class="taxon">4. </span><bdi>Papership</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

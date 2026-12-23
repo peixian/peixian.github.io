@@ -1,27 +1,85 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>notes graph · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>notes graph · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">notes graph</span> <a class="slug" href="/notes/8e65ce1b-55ce-45f4-a621-ef10b64aef9d/" title="8E65CE1B-55CE-45F4-A621-EF10B64AEF9D" aria-label="Permanent link to notes graph">[8e65ce1b]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="8e65ce1b-55ce-45f4-a621-ef10b64aef9d">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">notes graph</span> <a class="slug" href="/notes/8e65ce1b-55ce-45f4-a621-ef10b64aef9d/" title="8E65CE1B-55CE-45F4-A621-EF10B64AEF9D" aria-label="Permanent link to notes graph">[8e65ce1b]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" data-mention="2a85e866-79d8-4271-acfd-90914338ae18" title="episteme" dir="auto">episteme</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://observablehq.com/@mbostock/hello-cola" title="https://observablehq.com/@mbostock/hello-cola">observablehq.com/@mbostock/hello-cola</a></li>
-<li><a class="link external bare-url" href="https://observablehq.com/@d3/force-directed-graph" title="https://observablehq.com/@d3/force-directed-graph">observablehq.com/@d3/force-directed-graph</a></li>
-<li><a class="link external bare-url" href="https://stackoverflow.com/questions/20575026/how-to-make-labels-and-nodes-in-d3-forced-layout-clickable-to-navigate-to-a-url" title="https://stackoverflow.com/questions/20575026/how-to-make-labels-and-nodes-in-d3-forced-layout-clickable-to-navigate-to-a-url">stackoverflow.com/questions/20575026/how-to-make-labels-and-nodes-in-d3-forced-layout-clickable-to-navigate-to-a-url</a></li>
-<li>dendron: <a class="link external bare-url" href="https://wiki.dendron.so/" title="https://wiki.dendron.so/">wiki.dendron.so/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://observablehq.com/@mbostock/hello-cola" title="https://observablehq.com/@mbostock/hello-cola">observablehq.com/@mbostock/hello-cola</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://observablehq.com/@d3/force-directed-graph" title="https://observablehq.com/@d3/force-directed-graph">observablehq.com/@d3/force-directed-graph</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://stackoverflow.com/questions/20575026/how-to-make-labels-and-nodes-in-d3-forced-layout-clickable-to-navigate-to-a-url" title="https://stackoverflow.com/questions/20575026/how-to-make-labels-and-nodes-in-d3-forced-layout-clickable-to-navigate-to-a-url">stackoverflow.com/questions/20575026/how-to-make-labels-and-nodes-in-d3-forced-layout-clickable-to-navigate-to-a-url</a></li>
+<li dir="auto">dendron: <a class="link external bare-url" href="https://wiki.dendron.so/" title="https://wiki.dendron.so/">wiki.dendron.so/</a></li>
 </ul>
-<section class="block branch"><details open="" id="r6-section-1"><summary aria-label="1. Notes" data-title="Notes" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Notes</span></h2></header></summary><ul>
-<li>DB Structure <a class="link external bare-url" href="https://org-roam.discourse.group/t/thoughts-on-db-structure/63" title="https://org-roam.discourse.group/t/thoughts-on-db-structure/63">org-roam.discourse.group/t/thoughts-on-db-structure/63</a></li>
-<li>link can be constructed with the last chunk of the &#39;titles&#39; table, filename == slug</li>
-<li>
+<section class="block branch" id="r6-section-1"><details open=""><summary aria-label="1. Notes" data-title="Notes" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Notes</span></h2></header></summary><ul>
+<li dir="auto">DB Structure <a class="link external bare-url" href="https://org-roam.discourse.group/t/thoughts-on-db-structure/63" title="https://org-roam.discourse.group/t/thoughts-on-db-structure/63">org-roam.discourse.group/t/thoughts-on-db-structure/63</a></li>
+<li dir="auto">link can be constructed with the last chunk of the &#39;titles&#39; table, filename == slug</li>
+<li dir="auto">
 <table>
 <tbody>
 <tr>
@@ -34,41 +92,118 @@ Tags: <a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">
 </table>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r6-section-2"><summary aria-label="1.1. building json" data-title="building json" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">building json</span></h3></header></summary><ul>
-<li>grab all the links</li>
-<li>for each link get the type</li>
-<li>for each link resolve the to/from, swap out with the titles</li>
-<li>
-<p>for specialized things with the root, color these differently</p>
+<section class="block branch" id="r6-section-2"><details open=""><summary aria-label="1.1. building json" data-title="building json" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">building json</span></h3></header></summary><ul>
+<li dir="auto">grab all the links</li>
+<li dir="auto">for each link get the type</li>
+<li dir="auto">for each link resolve the to/from, swap out with the titles</li>
+<li dir="auto">
+<p dir="auto">for specialized things with the root, color these differently</p>
 <ul>
-<li><a class="link external bare-url" href="http://plnkr.co/edit/3fv3IR3S3Kp86rAummnz?p=preview&amp;preview" title="http://plnkr.co/edit/3fv3IR3S3Kp86rAummnz?p=preview&amp;preview">plnkr.co/edit/3fv3IR3S3Kp86rAummnz?p=preview&amp;preview</a></li>
+<li dir="auto"><a class="link external bare-url" href="http://plnkr.co/edit/3fv3IR3S3Kp86rAummnz?p=preview&amp;preview" title="http://plnkr.co/edit/3fv3IR3S3Kp86rAummnz?p=preview&amp;preview">plnkr.co/edit/3fv3IR3S3Kp86rAummnz?p=preview&amp;preview</a></li>
 </ul>
 </li>
-<li>
-<p>iterate through json, generate a nodes and a list</p>
+<li dir="auto">
+<p dir="auto">iterate through json, generate a nodes and a list</p>
 <ul>
-<li>for each node, add the # of links -&gt; color based on links?</li>
+<li dir="auto">for each node, add the # of links -&gt; color based on links?</li>
 </ul>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r6-section-3"><summary aria-label="2. syllabus galaxy" data-title="syllabus galaxy" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">syllabus galaxy</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://galaxy.opensyllabus.org/" title="https://galaxy.opensyllabus.org/">galaxy.opensyllabus.org/</a></li>
-<li><a class="link external bare-url" href="https://blog.opensyllabus.org/galaxy-v2/" title="https://blog.opensyllabus.org/galaxy-v2/">blog.opensyllabus.org/galaxy-v2/</a></li>
+</details></section></details></section><section class="block branch" id="r6-section-3"><details open=""><summary aria-label="2. syllabus galaxy" data-title="syllabus galaxy" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">syllabus galaxy</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://galaxy.opensyllabus.org/" title="https://galaxy.opensyllabus.org/">galaxy.opensyllabus.org/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://blog.opensyllabus.org/galaxy-v2/" title="https://blog.opensyllabus.org/galaxy-v2/">blog.opensyllabus.org/galaxy-v2/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-4"><summary aria-label="3. webgl visualization" data-title="webgl visualization" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title"><a class="link local" href="/notes/51b1fbcc-aace-4654-99c2-24e9b3752850/">webgl</a> visualization</span></h2></header></summary><ul>
-<li>needs a click event, can be found in <a class="link external bare-url" href="https://github.com/kdutia/d3fc/commit/f683cf3f7e70f3fc88869489a4ddf0a1b135efde#diff-a583ec383953418a7580d4415f51a29caf25c0410ef42aca8ac975a040bc537c" title="https://github.com/kdutia/d3fc/commit/f683cf3f7e70f3fc88869489a4ddf0a1b135efde#diff-a583ec383953418a7580d4415f51a29caf25c0410ef42aca8ac975a040bc537c">github.com/kdutia/d3fc/commit/f683cf3f7e70f3fc88869489a4ddf0a1b135efde#diff-a583ec383953418a7580d4415f51a29caf25c0410ef42aca8ac975a040bc537c</a></li>
-<li><a class="link external bare-url" href="https://github.com/ColinEberhardt/d3fc-webgl-hathi-explorer/blob/master/index.js#L152" title="https://github.com/ColinEberhardt/d3fc-webgl-hathi-explorer/blob/master/index.js#L152">github.com/ColinEberhardt/d3fc-webgl-hathi-explorer/blob/master/index.js#L152</a></li>
-<li><a class="link external bare-url" href="https://github.com/d3fc/d3fc/blob/master/examples/annotation-svg-line/index.js" title="https://github.com/d3fc/d3fc/blob/master/examples/annotation-svg-line/index.js">github.com/d3fc/d3fc/blob/master/examples/annotation-svg-line/index.js</a></li>
-<li>turns out the tsne projection is not very good, we might want to do a force projection with <a class="link external bare-url" href="https://networkx.org/documentation/stable/reference/generated/networkx.drawing.layout.spring_layout.html" title="https://networkx.org/documentation/stable/reference/generated/networkx.drawing.layout.spring_layout.html">networkx.org/documentation/stable/reference/generated/networkx.drawing.layout.spring_layout.html</a></li>
-<li></li>
+</details></section><section class="block branch" id="r6-section-4"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title"><a class="link local" href="/notes/51b1fbcc-aace-4654-99c2-24e9b3752850/" data-mention="51b1fbcc-aace-4654-99c2-24e9b3752850" title="webgl" id="ref-51b1fbcc-aace-4654-99c2-24e9b3752850-1">webgl</a> visualization</span></h2></header><details open=""><summary aria-label="3. webgl visualization" data-title="webgl visualization" data-number="3"></summary><ul>
+<li dir="auto">needs a click event, can be found in <a class="link external bare-url" href="https://github.com/kdutia/d3fc/commit/f683cf3f7e70f3fc88869489a4ddf0a1b135efde#diff-a583ec383953418a7580d4415f51a29caf25c0410ef42aca8ac975a040bc537c" title="https://github.com/kdutia/d3fc/commit/f683cf3f7e70f3fc88869489a4ddf0a1b135efde#diff-a583ec383953418a7580d4415f51a29caf25c0410ef42aca8ac975a040bc537c">github.com/kdutia/d3fc/commit/f683cf3f7e70f3fc88869489a4ddf0a1b135efde#diff-a583ec383953418a7580d4415f51a29caf25c0410ef42aca8ac975a040bc537c</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/ColinEberhardt/d3fc-webgl-hathi-explorer/blob/master/index.js#L152" title="https://github.com/ColinEberhardt/d3fc-webgl-hathi-explorer/blob/master/index.js#L152">github.com/ColinEberhardt/d3fc-webgl-hathi-explorer/blob/master/index.js#L152</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/d3fc/d3fc/blob/master/examples/annotation-svg-line/index.js" title="https://github.com/d3fc/d3fc/blob/master/examples/annotation-svg-line/index.js">github.com/d3fc/d3fc/blob/master/examples/annotation-svg-line/index.js</a></li>
+<li dir="auto">turns out the tsne projection is not very good, we might want to do a force projection with <a class="link external bare-url" href="https://networkx.org/documentation/stable/reference/generated/networkx.drawing.layout.spring_layout.html" title="https://networkx.org/documentation/stable/reference/generated/networkx.drawing.layout.spring_layout.html">networkx.org/documentation/stable/reference/generated/networkx.drawing.layout.spring_layout.html</a></li>
+<li dir="auto"></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-5"><summary aria-label="4. projection ideas:" data-title="projection ideas:" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">projection ideas:</span></h2></header></summary><ul>
-<li>generate multidimensional graph from <a class="link external bare-url" href="https://github.com/snap-stanford/snap/tree/master/examples/node2vec" title="https://github.com/snap-stanford/snap/tree/master/examples/node2vec">github.com/snap-stanford/snap/tree/master/examples/node2vec</a></li>
+</details></section><section class="block branch" id="r6-section-5"><details open=""><summary aria-label="4. projection ideas:" data-title="projection ideas:" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">projection ideas:</span></h2></header></summary><ul>
+<li dir="auto">generate multidimensional graph from <a class="link external bare-url" href="https://github.com/snap-stanford/snap/tree/master/examples/node2vec" title="https://github.com/snap-stanford/snap/tree/master/examples/node2vec">github.com/snap-stanford/snap/tree/master/examples/node2vec</a></li>
 </ul>
 <ul>
-<li>possibly the embedding projector? <a class="link external bare-url" href="https://projector.tensorflow.org/?config=https://raw.githubusercontent.com/duarteocarmo/esco-visualizations/master/projector_config.json" title="https://projector.tensorflow.org/?config=https://raw.githubusercontent.com/duarteocarmo/esco-visualizations/master/projector_config.json">projector.tensorflow.org/?config=https://raw.githubusercontent.com/duarteocarmo/esco-visualizations/master/projector_config.json</a></li>
+<li dir="auto">possibly the embedding projector? <a class="link external bare-url" href="https://projector.tensorflow.org/?config=https://raw.githubusercontent.com/duarteocarmo/esco-visualizations/master/projector_config.json" title="https://projector.tensorflow.org/?config=https://raw.githubusercontent.com/duarteocarmo/esco-visualizations/master/projector_config.json">projector.tensorflow.org/?config=https://raw.githubusercontent.com/duarteocarmo/esco-visualizations/master/projector_config.json</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/20f0082f-06b7-4de7-ab5d-f59d818e7df5/">force bundling for graphs</a></li><li><a class="link local" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/">logseq</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/">episteme</a></li><li><a class="link local" href="/notes/51b1fbcc-aace-4654-99c2-24e9b3752850/">webgl</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-9f4eeeca-bc29-451f-be03-45285ededead">
+        
+        <div class="fold-label"><a class="link local" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/" dir="auto">logseq</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in logseq"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/#ref-8e65ce1b-55ce-45f4-a621-ef10b64aef9d-1">
+              <span class="excerpt" dir="auto"><mark>notes graph</mark>, org-roam</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/20f0082f-06b7-4de7-ab5d-f59d818e7df5/" dir="auto">force bundling for graphs</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/2a85e866-79d8-4271-acfd-90914338ae18/" dir="auto">episteme</a></li><li><a class="link local" href="/notes/51b1fbcc-aace-4654-99c2-24e9b3752850/" dir="auto">webgl</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="Notes"><span class="taxon">1. </span>Notes</a></li><li class="toc-depth-1" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="building json"><span class="taxon">1.1. </span>building json</a></li><li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="syllabus galaxy"><span class="taxon">2. </span>syllabus galaxy</a></li><li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="webgl visualization"><span class="taxon">3. </span>webgl visualization</a></li><li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="projection ideas:"><span class="taxon">4. </span>projection ideas:</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="Notes"><span class="taxon">1. </span><bdi>Notes</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="building json"><span class="taxon">1.1. </span><bdi>building json</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="syllabus galaxy"><span class="taxon">2. </span><bdi>syllabus galaxy</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="webgl visualization"><span class="taxon">3. </span><bdi>webgl visualization</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="projection ideas:"><span class="taxon">4. </span><bdi>projection ideas:</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      <a href="#filed">Filed here 1</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

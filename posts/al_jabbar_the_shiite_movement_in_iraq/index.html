@@ -1,263 +1,379 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>al-Jabbar - The Shiite Movement in Iraq · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>al-Jabbar - The Shiite Movement in Iraq · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">al-Jabbar - The Shiite Movement in Iraq</span> <a class="slug" href="/notes/66657944-605b-4c6f-af02-6e8d11790f92/" title="66657944-605B-4C6F-AF02-6E8D11790F92" aria-label="Permanent link to al-Jabbar - The Shiite Movement in Iraq">[66657944]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></p>
-<section class="block branch"><details open="" id="r12-section-1"><summary aria-label="1. Introduction" data-title="Introduction" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Introduction</span></h2></header></summary><ul>
-<li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a> was tarred with the Bush doctrine of pariah states married to Islamic militancy</li>
-<li>Shiites agree that the 1920&#39;s they left themseolves out of the cold with regards to the British, now they sought US patronage (in the forms of the <a class="link local" href="/notes/9619ba86-028f-41a6-a8b2-5c621444900e/">Supreme Council for the Islamic Revolution in Iraq (SCIRI)</a> and <a class="link local" href="/notes/b8b77efa-589b-4393-8f47-75f1eed0e103/">Dawa</a>)</li>
-<li>cultural artifacts were on display in April 9 in 2003, because the vacuum of the state meant that there was no civil society to rely on</li>
-<li><a class="link local" href="/notes/343394d8-5885-491f-9abb-596b6b1cf00b/">Majd al-Khoei</a> was killed on April 10th in <a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/">najaf</a>, where he was neogtiation with the custodian of the shrine</li>
-<li>
-<p><a class="link local" href="/notes/749d4b05-add6-4608-b99b-ad6fd0c6bc07/">Muqtada al-Sadr</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="66657944-605b-4c6f-af02-6e8d11790f92">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">al-Jabbar - The Shiite Movement in Iraq</span> <a class="slug" href="/notes/66657944-605b-4c6f-af02-6e8d11790f92/" title="66657944-605B-4C6F-AF02-6E8D11790F92" aria-label="Permanent link to al-Jabbar - The Shiite Movement in Iraq">[66657944]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" dir="auto">books</a></p>
+<section class="block branch" id="r12-section-1"><details open=""><summary aria-label="1. Introduction" data-title="Introduction" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Introduction</span></h2></header></summary><ul>
+<li dir="auto"><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" data-mention="3d669c14-9c67-43a0-9580-04e5eeb10849" title="iraq" id="ref-3d669c14-9c67-43a0-9580-04e5eeb10849-1">iraq</a> was tarred with the Bush doctrine of pariah states married to Islamic militancy</li>
+<li dir="auto">Shiites agree that the 1920&#39;s they left themseolves out of the cold with regards to the British, now they sought US patronage (in the forms of the <a class="link local" href="/notes/9619ba86-028f-41a6-a8b2-5c621444900e/" data-mention="9619ba86-028f-41a6-a8b2-5c621444900e" title="Supreme Council for the Islamic Revolution in Iraq (SCIRI)" id="ref-9619ba86-028f-41a6-a8b2-5c621444900e-1">Supreme Council for the Islamic Revolution in Iraq (SCIRI)</a> and <a class="link local" href="/notes/b8b77efa-589b-4393-8f47-75f1eed0e103/" data-mention="b8b77efa-589b-4393-8f47-75f1eed0e103" title="Dawa party" id="ref-b8b77efa-589b-4393-8f47-75f1eed0e103-1">Dawa</a>)</li>
+<li dir="auto">cultural artifacts were on display in April 9 in 2003, because the vacuum of the state meant that there was no civil society to rely on</li>
+<li dir="auto"><a class="link local" href="/notes/343394d8-5885-491f-9abb-596b6b1cf00b/" data-mention="343394d8-5885-491f-9abb-596b6b1cf00b" title="Majd al-Khoei" id="ref-343394d8-5885-491f-9abb-596b6b1cf00b-1">Majd al-Khoei</a> was killed on April 10th in <a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/" data-mention="bc73c623-ecaf-40f8-aa75-20140966def6" title="najaf" id="ref-bc73c623-ecaf-40f8-aa75-20140966def6-1">najaf</a>, where he was neogtiation with the custodian of the shrine</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/749d4b05-add6-4608-b99b-ad6fd0c6bc07/" data-mention="749d4b05-add6-4608-b99b-ad6fd0c6bc07" title="Muqtada al-Sadr" id="ref-749d4b05-add6-4608-b99b-ad6fd0c6bc07-1">Muqtada al-Sadr</a></p>
 <ul>
-<li>was in house arrest in the 1999</li>
-<li>his father built a network of novice sheikhs</li>
-<li>2003 had no clear vision of the state as an Islamic entity</li>
-<li>engaged in clerical supreme authority by means of street politics</li>
-<li>&#34;clerical class traditionally constituted of family based leadership with a network of embedded novices&#34;</li>
+<li dir="auto">was in house arrest in the 1999</li>
+<li dir="auto">his father built a network of novice sheikhs</li>
+<li dir="auto">2003 had no clear vision of the state as an Islamic entity</li>
+<li dir="auto">engaged in clerical supreme authority by means of street politics</li>
+<li dir="auto">&#34;clerical class traditionally constituted of family based leadership with a network of embedded novices&#34;</li>
 </ul>
 </li>
-<li>jabbar argues taht religion works as an identity marker</li>
-<li>links the decline of nasserism and the rise of religion in its stead</li>
+<li dir="auto">jabbar argues taht religion works as an identity marker</li>
+<li dir="auto">links the decline of nasserism and the rise of religion in its stead</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-2"><summary aria-label="2. State, Nation, Islam" data-title="State, Nation, Islam" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">State, Nation, Islam</span></h2></header></summary><section class="block branch"><details open="" id="r12-section-3"><summary aria-label="2.1. Overview" data-title="Overview" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Overview</span></h3></header></summary><ul>
-<li>
-<p>Timeline</p>
+</details></section><section class="block branch" id="r12-section-2"><details open=""><summary aria-label="2. State, Nation, Islam" data-title="State, Nation, Islam" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">State, Nation, Islam</span></h2></header></summary><section class="block branch" id="r12-section-3"><details open=""><summary aria-label="2.1. Overview" data-title="Overview" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Overview</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Timeline</p>
 <ul>
-<li>Late 1950&#39;s - start of shia militancy</li>
-<li>Mid 1960&#39;s -&gt; <a class="link local" href="/notes/5f94b031-05e0-4207-acad-139e344a05f4/">&#39;Arif brothers</a> caused Islamic activism to thrive</li>
-<li>1974 -&gt; mass protests and <a class="link local" href="/notes/64817b58-adf7-4fee-83d9-255d9d87194b/">Baath</a>ist executions of shia leaders</li>
-<li>1977 -&gt; Arbaeen demonstrations shook the political elite</li>
-</ul>
-</li>
-<li>
-<p>Argues that there are 3 main theories of shiism in Iraq</p>
-<ul>
-<li>
-<p>Communal</p>
-<ul>
-<li>shia majority vs sunni minority</li>
-<li>issue treats shiism as one monolithic thing</li>
+<li dir="auto">Late 1950&#39;s - start of shia militancy</li>
+<li dir="auto">Mid 1960&#39;s -&gt; <a class="link local" href="/notes/5f94b031-05e0-4207-acad-139e344a05f4/" data-mention="5f94b031-05e0-4207-acad-139e344a05f4" title="&#39;Arif brothers" id="ref-5f94b031-05e0-4207-acad-139e344a05f4-1">&#39;Arif brothers</a> caused Islamic activism to thrive</li>
+<li dir="auto">1974 -&gt; mass protests and <a class="link local" href="/notes/64817b58-adf7-4fee-83d9-255d9d87194b/" data-mention="64817b58-adf7-4fee-83d9-255d9d87194b" title="Baath" id="ref-64817b58-adf7-4fee-83d9-255d9d87194b-1">Baath</a>ist executions of shia leaders</li>
+<li dir="auto">1977 -&gt; Arbaeen demonstrations shook the political elite</li>
 </ul>
 </li>
-<li>
-<p>Cultural-essentialist</p>
+<li dir="auto">
+<p dir="auto">Argues that there are 3 main theories of shiism in Iraq</p>
 <ul>
-<li>largely arose after 1979</li>
-<li>orientalist in outlook</li>
+<li dir="auto">
+<p dir="auto">Communal</p>
+<ul>
+<li dir="auto">shia majority vs sunni minority</li>
+<li dir="auto">issue treats shiism as one monolithic thing</li>
 </ul>
 </li>
-<li>
-<p>Conjunctural</p>
+<li dir="auto">
+<p dir="auto">Cultural-essentialist</p>
 <ul>
-<li>
-<p>two patterns to shia military social movements</p>
-<ul>
-<li>islamist protest is born of common greviences due to modernity, there is nothing inherent about Islam, these are cross-cultural issues given an Islamic flavor</li>
-<li>local: shiite activism is spurred by protest against group discrimination under authoritarian regimes - <a class="link local" href="/notes/06db4234-a5c2-408c-9c0c-1d3a783e8462/">Blaydes - State of Repression</a>?</li>
+<li dir="auto">largely arose after 1979</li>
+<li dir="auto">orientalist in outlook</li>
 </ul>
 </li>
-<li>forms of religiosity differ from one groupo to another</li>
-<li>
-<p>distinguishes between tribal leaders and ulema</p>
+<li dir="auto">
+<p dir="auto">Conjunctural</p>
 <ul>
-<li>islam bridges/substites the unity between these two groups</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>3 major classes</p>
+<li dir="auto">
+<p dir="auto">two patterns to shia military social movements</p>
 <ul>
-<li>clerical class</li>
-<li>mercantile class in <a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/">najaf</a></li>
-<li>modern middle class</li>
+<li dir="auto">islamist protest is born of common greviences due to modernity, there is nothing inherent about Islam, these are cross-cultural issues given an Islamic flavor</li>
+<li dir="auto">local: shiite activism is spurred by protest against group discrimination under authoritarian regimes - <a class="link local" href="/notes/06db4234-a5c2-408c-9c0c-1d3a783e8462/" data-mention="06db4234-a5c2-408c-9c0c-1d3a783e8462" title="Blaydes - State of Repression" id="ref-06db4234-a5c2-408c-9c0c-1d3a783e8462-1">Blaydes - State of Repression</a>?</li>
 </ul>
 </li>
-<li>shias had published regularly after 1979, previously their publications were largely totally obscure</li>
-<li>migration after <a class="link local" href="/notes/192cf3e0-12e4-462e-9bcb-f661286fd1bf/">iran/iraq war</a> to western countries only further encouraged publication</li>
-<li>iraqi security services archives also contain information</li>
+<li dir="auto">forms of religiosity differ from one groupo to another</li>
+<li dir="auto">
+<p dir="auto">distinguishes between tribal leaders and ulema</p>
+<ul>
+<li dir="auto">islam bridges/substites the unity between these two groups</li>
 </ul>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r12-section-4"><summary aria-label="3. Islamism, Fundalmentalism, Communalism, and the Nation-State" data-title="Islamism, Fundalmentalism, Communalism, and the Nation-State" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Islamism, Fundalmentalism, Communalism, and the Nation-State</span></h2></header></summary><ul>
-<li>
-<p>Rise of shia islam is conflated with two things</p>
+</li>
+<li dir="auto">
+<p dir="auto">3 major classes</p>
 <ul>
-<li>1970&#39;s had a broad rise of Sunni/Shia &#34;fundalmentalism&#34;</li>
-<li>a rise in secular militancy</li>
+<li dir="auto">clerical class</li>
+<li dir="auto">mercantile class in <a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/" data-mention="bc73c623-ecaf-40f8-aa75-20140966def6" title="najaf" id="ref-bc73c623-ecaf-40f8-aa75-20140966def6-2">najaf</a></li>
+<li dir="auto">modern middle class</li>
 </ul>
 </li>
-<li>We need to make a clear delination between shiite activism and islamic militancy</li>
-<li>
-<p>Islamic activism dates ot the late 19th century, relating to the major, but not only reformation of Islam</p>
-<ul>
-<li><a class="link local" href="/notes/cb68768d-8621-4f99-a501-c12762f8913a/">Usuli</a> vs <a class="link local" href="/notes/63b00afd-aa5a-4bdc-9f27-67591dd59cb2/">Archbari</a></li>
-<li><a class="link local" href="/notes/4edcf189-9caf-4c2b-b63f-d56ac6136d5c/">Babi</a> vs orthodox</li>
-<li><a class="link local" href="/notes/6ea38002-80a3-4288-9550-754af8dd5f63/">sufism</a> vs the french</li>
-</ul>
-</li>
-<li>
-<p>major religious reformations seek to purify islam, either by:</p>
-<ul>
-<li>stating the tradition is enternal &amp; true</li>
-<li>constructing a paradigm of pure, prisetine Islam</li>
-</ul>
-</li>
-<li>
-<p>An all embracing Islam has been held by <a class="link local" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/">Jamal al-Din Afghani</a>, <a class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/">Muhammad Abduh</a>, <a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/">Wahhabi</a>, <a class="link local" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/">hassan al-banna</a>, <a class="link local" href="/notes/0a3e969c-bc56-488f-bd84-be841cb7bd69/">ruhollah khomeini</a></p>
-<ul>
-<li>all the waves have similar shades &#34;fundalmentalism&#34;</li>
+<li dir="auto">shias had published regularly after 1979, previously their publications were largely totally obscure</li>
+<li dir="auto">migration after <a class="link local" href="/notes/192cf3e0-12e4-462e-9bcb-f661286fd1bf/" data-mention="192cf3e0-12e4-462e-9bcb-f661286fd1bf" title="iran/iraq war" id="ref-192cf3e0-12e4-462e-9bcb-f661286fd1bf-1">iran/iraq war</a> to western countries only further encouraged publication</li>
+<li dir="auto">iraqi security services archives also contain information</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r12-section-5"><summary aria-label="3.1. 19th century Sunnis" data-title="19th century Sunnis" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">19th century Sunnis</span></h3></header></summary><ul>
-<li>
-<p>3 types:</p>
+</details></section></details></section><section class="block branch" id="r12-section-4"><details open=""><summary aria-label="3. Islamism, Fundalmentalism, Communalism, and the Nation-State" data-title="Islamism, Fundalmentalism, Communalism, and the Nation-State" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Islamism, Fundalmentalism, Communalism, and the Nation-State</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Rise of shia islam is conflated with two things</p>
+<ul>
+<li dir="auto">1970&#39;s had a broad rise of Sunni/Shia &#34;fundalmentalism&#34;</li>
+<li dir="auto">a rise in secular militancy</li>
+</ul>
+</li>
+<li dir="auto">We need to make a clear delination between shiite activism and islamic militancy</li>
+<li dir="auto">
+<p dir="auto">Islamic activism dates ot the late 19th century, relating to the major, but not only reformation of Islam</p>
+<ul>
+<li dir="auto"><a class="link local" href="/notes/cb68768d-8621-4f99-a501-c12762f8913a/" data-mention="cb68768d-8621-4f99-a501-c12762f8913a" title="Usuli" id="ref-cb68768d-8621-4f99-a501-c12762f8913a-1">Usuli</a> vs <a class="link local" href="/notes/63b00afd-aa5a-4bdc-9f27-67591dd59cb2/" data-mention="63b00afd-aa5a-4bdc-9f27-67591dd59cb2" title="Akhbari" id="ref-63b00afd-aa5a-4bdc-9f27-67591dd59cb2-1">Archbari</a></li>
+<li dir="auto"><a class="link local" href="/notes/4edcf189-9caf-4c2b-b63f-d56ac6136d5c/" data-mention="4edcf189-9caf-4c2b-b63f-d56ac6136d5c" title="Babi" id="ref-4edcf189-9caf-4c2b-b63f-d56ac6136d5c-1">Babi</a> vs orthodox</li>
+<li dir="auto"><a class="link local" href="/notes/6ea38002-80a3-4288-9550-754af8dd5f63/" data-mention="6ea38002-80a3-4288-9550-754af8dd5f63" title="sufism" id="ref-6ea38002-80a3-4288-9550-754af8dd5f63-1">sufism</a> vs the french</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">major religious reformations seek to purify islam, either by:</p>
+<ul>
+<li dir="auto">stating the tradition is enternal &amp; true</li>
+<li dir="auto">constructing a paradigm of pure, prisetine Islam</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">An all embracing Islam has been held by <a class="link local" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/" data-mention="6f514dcf-edf1-4462-a8f5-c112d5980c14" title="Jamal al-Din Afghani" id="ref-6f514dcf-edf1-4462-a8f5-c112d5980c14-1">Jamal al-Din Afghani</a>, <a class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/" data-mention="236e3e9f-4804-49d2-aa86-e372768d9682" title="Muhammad Abduh" id="ref-236e3e9f-4804-49d2-aa86-e372768d9682-1">Muhammad Abduh</a>, <a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/" data-mention="b56b5651-a789-4470-83ec-71b852796046" title="Wahhabi" id="ref-b56b5651-a789-4470-83ec-71b852796046-1">Wahhabi</a>, <a class="link local" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/" data-mention="04ed6102-353d-403d-83f0-a03079f882c7" title="hassan al-banna" id="ref-04ed6102-353d-403d-83f0-a03079f882c7-1">hassan al-banna</a>, <a class="link local" href="/notes/0a3e969c-bc56-488f-bd84-be841cb7bd69/" data-mention="0a3e969c-bc56-488f-bd84-be841cb7bd69" title="ruhollah khomeini" id="ref-0a3e969c-bc56-488f-bd84-be841cb7bd69-1">ruhollah khomeini</a></p>
+<ul>
+<li dir="auto">all the waves have similar shades &#34;fundalmentalism&#34;</li>
+</ul>
+</li>
+</ul>
+<section class="block branch" id="r12-section-5"><details open=""><summary aria-label="3.1. 19th century Sunnis" data-title="19th century Sunnis" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">19th century Sunnis</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">3 types:</p>
 <ol>
-<li><a class="link local" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/">Jamal al-Din Afghani</a>, <a class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/">Muhammad Abduh</a> reformists</li>
-<li>medival hanbalism - <a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/">Wahhabi</a>sts</li>
-<li><a class="link local" href="/notes/6ea38002-80a3-4288-9550-754af8dd5f63/">sufism</a> or sufi tribal orders of <a class="link local" href="/notes/784fa9e7-f8ed-4f22-a836-478426736cb6/">qadiriya</a>, <a class="link local" href="/notes/5da5d9ce-ec6f-4d6c-b827-3ead88afbd77/">mahdiya</a>, and <a class="link local" href="/notes/9d00315d-acf5-4940-bc72-1621ba3e766b/">sanusiya</a></li>
+<li dir="auto"><a class="link local" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/" data-mention="6f514dcf-edf1-4462-a8f5-c112d5980c14" title="Jamal al-Din Afghani" id="ref-6f514dcf-edf1-4462-a8f5-c112d5980c14-2">Jamal al-Din Afghani</a>, <a class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/" data-mention="236e3e9f-4804-49d2-aa86-e372768d9682" title="Muhammad Abduh" id="ref-236e3e9f-4804-49d2-aa86-e372768d9682-2">Muhammad Abduh</a> reformists</li>
+<li dir="auto">medival hanbalism - <a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/" data-mention="b56b5651-a789-4470-83ec-71b852796046" title="Wahhabi" id="ref-b56b5651-a789-4470-83ec-71b852796046-2">Wahhabi</a>sts</li>
+<li dir="auto"><a class="link local" href="/notes/6ea38002-80a3-4288-9550-754af8dd5f63/" data-mention="6ea38002-80a3-4288-9550-754af8dd5f63" title="sufism" id="ref-6ea38002-80a3-4288-9550-754af8dd5f63-2">sufism</a> or sufi tribal orders of <a class="link local" href="/notes/784fa9e7-f8ed-4f22-a836-478426736cb6/" data-mention="784fa9e7-f8ed-4f22-a836-478426736cb6" title="qadiriya" id="ref-784fa9e7-f8ed-4f22-a836-478426736cb6-1">qadiriya</a>, <a class="link local" href="/notes/5da5d9ce-ec6f-4d6c-b827-3ead88afbd77/" data-mention="5da5d9ce-ec6f-4d6c-b827-3ead88afbd77" title="mahdiya" id="ref-5da5d9ce-ec6f-4d6c-b827-3ead88afbd77-1">mahdiya</a>, and <a class="link local" href="/notes/9d00315d-acf5-4940-bc72-1621ba3e766b/" data-mention="9d00315d-acf5-4940-bc72-1621ba3e766b" title="sanusiya" id="ref-9d00315d-acf5-4940-bc72-1621ba3e766b-1">sanusiya</a></li>
 </ol>
 </li>
-<li>all of these involved new interpretations of Ilsam</li>
+<li dir="auto">all of these involved new interpretations of Ilsam</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-6"><summary aria-label="3.2. Modernity" data-title="Modernity" data-number="3.2"><header><h3 class="tree-heading"><span class="taxon">3.2. </span><span class="section-title">Modernity</span></h3></header></summary><ul>
-<li>port cities were prone to disruption, starting with <a class="link local" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/">hassan al-banna</a></li>
-<li><a class="link local" href="/notes/e48f6d7f-36eb-4f1e-8df6-35af238e024f/">muslim brotherhood</a> and Hahbani&#39;s <a class="link local" href="/notes/3fb1597c-e0b8-4ff8-b62f-3c5852adc21e/">Hizb al-Tahriri al-Islami</a> and <a class="link local" href="/notes/b8b77efa-589b-4393-8f47-75f1eed0e103/">Dawa party</a></li>
-<li>after 1967, nationalist regimes turned to Islamist symbols and themes</li>
-<li>from arab sociallism to liberalized and deregulated economy, Saudi wealth and influence replaces Nasserisms with Oil wealth</li>
-<li>Islamisms development as a populist ideaology of protest against the failures of authoritairan nation-state and nationalist elites, which absorbs an interesting amalgam of concepts</li>
+</details></section><section class="block branch" id="r12-section-6"><details open=""><summary aria-label="3.2. Modernity" data-title="Modernity" data-number="3.2"><header><h3 class="tree-heading"><span class="taxon">3.2. </span><span class="section-title">Modernity</span></h3></header></summary><ul>
+<li dir="auto">port cities were prone to disruption, starting with <a class="link local" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/" data-mention="04ed6102-353d-403d-83f0-a03079f882c7" title="hassan al-banna" id="ref-04ed6102-353d-403d-83f0-a03079f882c7-2">hassan al-banna</a></li>
+<li dir="auto"><a class="link local" href="/notes/e48f6d7f-36eb-4f1e-8df6-35af238e024f/" data-mention="e48f6d7f-36eb-4f1e-8df6-35af238e024f" title="muslim brotherhood" id="ref-e48f6d7f-36eb-4f1e-8df6-35af238e024f-1">muslim brotherhood</a> and Hahbani&#39;s <a class="link local" href="/notes/3fb1597c-e0b8-4ff8-b62f-3c5852adc21e/" data-mention="3fb1597c-e0b8-4ff8-b62f-3c5852adc21e" title="Hizb al-Tahriri al-Islami" id="ref-3fb1597c-e0b8-4ff8-b62f-3c5852adc21e-1">Hizb al-Tahriri al-Islami</a> and <a class="link local" href="/notes/b8b77efa-589b-4393-8f47-75f1eed0e103/" data-mention="b8b77efa-589b-4393-8f47-75f1eed0e103" title="Dawa party" id="ref-b8b77efa-589b-4393-8f47-75f1eed0e103-2">Dawa party</a></li>
+<li dir="auto">after 1967, nationalist regimes turned to Islamist symbols and themes</li>
+<li dir="auto">from arab sociallism to liberalized and deregulated economy, Saudi wealth and influence replaces Nasserisms with Oil wealth</li>
+<li dir="auto">Islamisms development as a populist ideaology of protest against the failures of authoritairan nation-state and nationalist elites, which absorbs an interesting amalgam of concepts</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-7"><summary aria-label="3.3. Liberal Monarchy - 1921-58" data-title="Liberal Monarchy - 1921-58" data-number="3.3"><header><h3 class="tree-heading"><span class="taxon">3.3. </span><span class="section-title">Liberal Monarchy - 1921-58</span></h3></header></summary><ul>
-<li>Dual legal system, development of the <a class="link local" href="/notes/fe9ddd5d-b5d8-468f-b290-8b88b2075a55/">Tribal Disputes Regulation Act</a></li>
-<li>
-<p>1947 census</p>
+</details></section><section class="block branch" id="r12-section-7"><details open=""><summary aria-label="3.3. Liberal Monarchy - 1921-58" data-title="Liberal Monarchy - 1921-58" data-number="3.3"><header><h3 class="tree-heading"><span class="taxon">3.3. </span><span class="section-title">Liberal Monarchy - 1921-58</span></h3></header></summary><ul>
+<li dir="auto">Dual legal system, development of the <a class="link local" href="/notes/fe9ddd5d-b5d8-468f-b290-8b88b2075a55/" data-mention="fe9ddd5d-b5d8-468f-b290-8b88b2075a55" title="Tribal Disputes Regulation Act" id="ref-fe9ddd5d-b5d8-468f-b290-8b88b2075a55-1">Tribal Disputes Regulation Act</a></li>
+<li dir="auto">
+<p dir="auto">1947 census</p>
 <ul>
-<li>
-<p>Ethnic</p>
+<li dir="auto">
+<p dir="auto">Ethnic</p>
 <ul>
-<li>arabs: 3,244,000 - 71.1%</li>
-<li>Kurds: 870,000 - 19%</li>
-<li>Persians: 52k - 1.2%</li>
-<li>Turkomans: 92k - 2%</li>
+<li dir="auto">arabs: 3,244,000 - 71.1%</li>
+<li dir="auto">Kurds: 870,000 - 19%</li>
+<li dir="auto">Persians: 52k - 1.2%</li>
+<li dir="auto">Turkomans: 92k - 2%</li>
 </ul>
 </li>
-<li>
-<p>Religious</p>
+<li dir="auto">
+<p dir="auto">Religious</p>
 <ul>
-<li>Muslims: 93.3%</li>
-<li>Christians (Assyrians, Chaldeans and etc): 3.1%</li>
-<li>Jews: 2.6%</li>
-<li>Yazidis and Shabak: 0.8%</li>
-<li>Sabaeans: 0.2%</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>cities engaged with national spaces more than the tribes</li>
-<li>tribes had to settle down and dissolve large confederations</li>
-<li>state elites were drawn from small upper classes and from different regions, largely geared towards integration</li>
-<li>landed aristocracy and upper mercantile and business and modern elites</li>
-<li>soldier/politicans - Cited by <a class="link local" href="/notes/3f2a99e7-506d-4f02-bad4-3e977ca1c2a9/">Hanna Batatu</a></li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r12-section-8"><summary aria-label="3.4. Revolutionary Period: Military Authoritarian Regimes - 1958-1968" data-title="Revolutionary Period: Military Authoritarian Regimes - 1958-1968" data-number="3.4"><header><h3 class="tree-heading"><span class="taxon">3.4. </span><span class="section-title">Revolutionary Period: Military Authoritarian Regimes - 1958-1968</span></h3></header></summary><ul>
-<li>Monarchy downfall was due to middle and lowerclass rebellion against the small pro-British ruling class that monopolized power and wealth</li>
-<li>Middle class, military dominated, populist and authoritarian regimes assumed power</li>
-<li>Destruction of landed and old ruling classes</li>
-<li>Accelerated the development process but disturbed the processes of national integration</li>
-<li>Increased oil revenues detached the state from the power relations of social wealth</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r12-section-9"><summary aria-label="3.5. Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003" data-title="Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003" data-number="3.5"><header><h3 class="tree-heading"><span class="taxon">3.5. </span><span class="section-title">Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003</span></h3></header></summary><ul>
-<li>schisms and rifts among ruling elites forced a stable system to emerge vial totalitarianism</li>
-<li>single-party system and the single-family/clan system</li>
-<li>Lack of mature and solid base of private property and mature social classes with vested interests independent of the state</li>
-<li>Populist politics with primordial solidarties as unique medium for organization, cohesion, mobilization, control, and regulation is a mix</li>
-<li>
-<p><a class="link local" href="/notes/aa0f0c9a-437e-456d-8b60-e4df45140eda/">Revolutionary Command Council</a> as the leading power function, but the <a class="link local" href="/notes/3ae888be-e2dc-4b12-910b-eddec89a353f/">Regional Leadership (Iraq)</a></p>
-<ul>
-<li>both were subsumed into the same practical identity until the end of the National Assembly was introduced under a controlled ballot as a result of the <a class="link local" href="/notes/941c19f9-29fe-45a8-ac7b-2093849f012b/">iranian revolution</a></li>
-</ul>
-</li>
-<li>the state controlled the bulk of sphers of production and distribution of social wealth, dominated production and distribution of culture, and absorbed most forms of social association</li>
-<li>state employment becomes the final form of distributing economic benefits</li>
-<li>families begin to command private social wealth, but the composition changed, such as the selective inclusion of kurds and certain shi&#39;ite families</li>
-<li>
-<p>modern middle class was structured by state employment, which formed the bulk of the growing party apparatus</p>
-<ul>
-<li>as a result, mass urbanization occured, including in Baghdad</li>
+<li dir="auto">Muslims: 93.3%</li>
+<li dir="auto">Christians (Assyrians, Chaldeans and etc): 3.1%</li>
+<li dir="auto">Jews: 2.6%</li>
+<li dir="auto">Yazidis and Shabak: 0.8%</li>
+<li dir="auto">Sabaeans: 0.2%</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-10"><summary aria-label="3.6. Shi&#39;ite social structures" data-title="Shi&#39;ite social structures" data-number="3.6"><header><h3 class="tree-heading"><span class="taxon">3.6. </span><span class="section-title">Shi&#39;ite social structures</span></h3></header></summary><ul>
-<li>Shi&#39;a in 1921 did not constitute a closely knit body of people, they were originally quite divided</li>
-<li>Tribal confederation emerged during the Mamluik era</li>
-<li>Shia imams were presented as gallant knights and brave warriors, and then guarenteed commerial and property contracts</li>
-<li>Clerical class in shrine cities and the free traveling sayyids emrged as a &#34;bedouin&#34; or &#34;arabic&#34; in opposite with the &#34;sufist&#34; or &#34;persanized&#34; sh&#39;ism of iran</li>
-<li>
-<p><a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/">najaf</a> was governed by armed guilds knowns as the shuri or zuguri, who controlled the city and provided defense against external hazards</p>
+</li>
+<li dir="auto">cities engaged with national spaces more than the tribes</li>
+<li dir="auto">tribes had to settle down and dissolve large confederations</li>
+<li dir="auto">state elites were drawn from small upper classes and from different regions, largely geared towards integration</li>
+<li dir="auto">landed aristocracy and upper mercantile and business and modern elites</li>
+<li dir="auto">soldier/politicans - Cited by <a class="link local" href="/notes/3f2a99e7-506d-4f02-bad4-3e977ca1c2a9/" data-mention="3f2a99e7-506d-4f02-bad4-3e977ca1c2a9" title="Hanna Batatu" id="ref-3f2a99e7-506d-4f02-bad4-3e977ca1c2a9-1">Hanna Batatu</a></li>
+</ul>
+</details></section><section class="block branch" id="r12-section-8"><details open=""><summary aria-label="3.4. Revolutionary Period: Military Authoritarian Regimes - 1958-1968" data-title="Revolutionary Period: Military Authoritarian Regimes - 1958-1968" data-number="3.4"><header><h3 class="tree-heading"><span class="taxon">3.4. </span><span class="section-title">Revolutionary Period: Military Authoritarian Regimes - 1958-1968</span></h3></header></summary><ul>
+<li dir="auto">Monarchy downfall was due to middle and lowerclass rebellion against the small pro-British ruling class that monopolized power and wealth</li>
+<li dir="auto">Middle class, military dominated, populist and authoritarian regimes assumed power</li>
+<li dir="auto">Destruction of landed and old ruling classes</li>
+<li dir="auto">Accelerated the development process but disturbed the processes of national integration</li>
+<li dir="auto">Increased oil revenues detached the state from the power relations of social wealth</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-9"><details open=""><summary aria-label="3.5. Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003" data-title="Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003" data-number="3.5"><header><h3 class="tree-heading"><span class="taxon">3.5. </span><span class="section-title">Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003</span></h3></header></summary><ul>
+<li dir="auto">schisms and rifts among ruling elites forced a stable system to emerge vial totalitarianism</li>
+<li dir="auto">single-party system and the single-family/clan system</li>
+<li dir="auto">Lack of mature and solid base of private property and mature social classes with vested interests independent of the state</li>
+<li dir="auto">Populist politics with primordial solidarties as unique medium for organization, cohesion, mobilization, control, and regulation is a mix</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/aa0f0c9a-437e-456d-8b60-e4df45140eda/" data-mention="aa0f0c9a-437e-456d-8b60-e4df45140eda" title="Revolutionary Command Council" id="ref-aa0f0c9a-437e-456d-8b60-e4df45140eda-1">Revolutionary Command Council</a> as the leading power function, but the <a class="link local" href="/notes/3ae888be-e2dc-4b12-910b-eddec89a353f/" data-mention="3ae888be-e2dc-4b12-910b-eddec89a353f" title="Regional Leadership (Iraq)" id="ref-3ae888be-e2dc-4b12-910b-eddec89a353f-1">Regional Leadership (Iraq)</a></p>
 <ul>
-<li>created a separate exchange-liasons with the clerical class and the artisans, merchants, and pilgrims</li>
+<li dir="auto">both were subsumed into the same practical identity until the end of the National Assembly was introduced under a controlled ballot as a result of the <a class="link local" href="/notes/941c19f9-29fe-45a8-ac7b-2093849f012b/" data-mention="941c19f9-29fe-45a8-ac7b-2093849f012b" title="iranian revolution" id="ref-941c19f9-29fe-45a8-ac7b-2093849f012b-1">iranian revolution</a></li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/">najaf</a> and <a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/">karbala</a> specifically rebelled against the ottomans in 1915 and 1916 respectively</li>
-<li>post-1921 - nomadic tribes lost their significance</li>
-<li>
-<p>deporation of the jews in 1948-1949 caused shiites to emrge as the strong social class, where tribal landlords established firm positions</p>
+<li dir="auto">the state controlled the bulk of sphers of production and distribution of social wealth, dominated production and distribution of culture, and absorbed most forms of social association</li>
+<li dir="auto">state employment becomes the final form of distributing economic benefits</li>
+<li dir="auto">families begin to command private social wealth, but the composition changed, such as the selective inclusion of kurds and certain shi&#39;ite families</li>
+<li dir="auto">
+<p dir="auto">modern middle class was structured by state employment, which formed the bulk of the growing party apparatus</p>
 <ul>
-<li>shifts from the shi&#39;is as rural poor fallahin into poor and middle class city dewllers</li>
+<li dir="auto">as a result, mass urbanization occured, including in Baghdad</li>
 </ul>
 </li>
-<li>sectarian policies of the <a class="link local" href="/notes/5f94b031-05e0-4207-acad-139e344a05f4/">&#39;Arif brothers</a> and the <a class="link local" href="/notes/64817b58-adf7-4fee-83d9-255d9d87194b/">Baath</a> accelerated the development of a coherent shia identity</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r12-section-11"><summary aria-label="3.7. Areas of Conflict: Shi&#39;is and the modern state" data-title="Areas of Conflict: Shi&#39;is and the modern state" data-number="3.7"><header><h3 class="tree-heading"><span class="taxon">3.7. </span><span class="section-title">Areas of Conflict: Shi&#39;is and the modern state</span></h3></header></summary><ul>
-<li>
-<p>political conflict premised on under-representation</p>
+</details></section><section class="block branch" id="r12-section-10"><details open=""><summary aria-label="3.6. Shi&#39;ite social structures" data-title="Shi&#39;ite social structures" data-number="3.6"><header><h3 class="tree-heading"><span class="taxon">3.6. </span><span class="section-title">Shi&#39;ite social structures</span></h3></header></summary><ul>
+<li dir="auto">Shi&#39;a in 1921 did not constitute a closely knit body of people, they were originally quite divided</li>
+<li dir="auto">Tribal confederation emerged during the Mamluik era</li>
+<li dir="auto">Shia imams were presented as gallant knights and brave warriors, and then guarenteed commerial and property contracts</li>
+<li dir="auto">Clerical class in shrine cities and the free traveling sayyids emrged as a &#34;bedouin&#34; or &#34;arabic&#34; in opposite with the &#34;sufist&#34; or &#34;persanized&#34; sh&#39;ism of iran</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/" data-mention="bc73c623-ecaf-40f8-aa75-20140966def6" title="najaf" id="ref-bc73c623-ecaf-40f8-aa75-20140966def6-3">najaf</a> was governed by armed guilds knowns as the shuri or zuguri, who controlled the city and provided defense against external hazards</p>
 <ul>
-<li>first two decades of the monarchy and waned in the last decade, but then resurfaced under &#39;arif and the ba&#39;th</li>
-</ul>
-</li>
-<li>economic grievances based off of landed shi&#39;ite groups that opposed land reforms in 1959</li>
-<li>
-<p>cultural encroachment, arab nationalism replaced islam, such as <a class="link local" href="/notes/55a17177-6381-40f4-b95d-4558a177db4a/">sati al-husri</a>&#39;s cultural nationalism based on language and history</p>
-<ul>
-<li>reduced islam to a predicate to ethnicity, which destroys the centrality of religion</li>
+<li dir="auto">created a separate exchange-liasons with the clerical class and the artisans, merchants, and pilgrims</li>
 </ul>
 </li>
-<li>
-<p>nusuli affair in the late 1920&#39;s</p>
+<li dir="auto"><a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/" data-mention="bc73c623-ecaf-40f8-aa75-20140966def6" title="najaf" id="ref-bc73c623-ecaf-40f8-aa75-20140966def6-4">najaf</a> and <a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/" data-mention="23fad3ac-19a3-404c-89d5-5a123043a582" title="karbala" id="ref-23fad3ac-19a3-404c-89d5-5a123043a582-1">karbala</a> specifically rebelled against the ottomans in 1915 and 1916 respectively</li>
+<li dir="auto">post-1921 - nomadic tribes lost their significance</li>
+<li dir="auto">
+<p dir="auto">deporation of the jews in 1948-1949 caused shiites to emrge as the strong social class, where tribal landlords established firm positions</p>
 <ul>
-<li>nusuli, syrian secondary school teacher glorified the <a class="link local" href="/notes/f5a26740-5bdf-468a-9eae-abe502fa8f65/">ummayad</a> dynasty, which the shia viewed as the usurpers of the caliphate from the rightful Imams</li>
-<li>nusuli&#39;s book caused a political crisis</li>
-<li>1950&#39;s and 1960&#39;s, Abdul Aziz al-Duri, a <a class="link local" href="/notes/d39e518b-12d0-4178-9a36-9f40437ddcc3/">iraqi sunni</a> historian and dean of Baghdad university continued to to raise the idea that the ethnic purity ofthe arabs was not only crucial but was endangered by the persians</li>
+<li dir="auto">shifts from the shi&#39;is as rural poor fallahin into poor and middle class city dewllers</li>
 </ul>
 </li>
-<li>
-<p>citizenship rights</p>
+<li dir="auto">sectarian policies of the <a class="link local" href="/notes/5f94b031-05e0-4207-acad-139e344a05f4/" data-mention="5f94b031-05e0-4207-acad-139e344a05f4" title="&#39;Arif brothers" id="ref-5f94b031-05e0-4207-acad-139e344a05f4-2">&#39;Arif brothers</a> and the <a class="link local" href="/notes/64817b58-adf7-4fee-83d9-255d9d87194b/" data-mention="64817b58-adf7-4fee-83d9-255d9d87194b" title="Baath" id="ref-64817b58-adf7-4fee-83d9-255d9d87194b-2">Baath</a> accelerated the development of a coherent shia identity</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-11"><details open=""><summary aria-label="3.7. Areas of Conflict: Shi&#39;is and the modern state" data-title="Areas of Conflict: Shi&#39;is and the modern state" data-number="3.7"><header><h3 class="tree-heading"><span class="taxon">3.7. </span><span class="section-title">Areas of Conflict: Shi&#39;is and the modern state</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">political conflict premised on under-representation</p>
 <ul>
-<li>persian shias have had different pre-national rights, many arabs sought persian &#34;naturalization&#34; to avoid military service in the <a class="link local" href="/notes/e0568496-6835-438c-a394-b387291a7bda/">ottoman</a> standing army</li>
-<li>shi&#39;ism being equated with persianism reinforces the idea that the shrine cities had persian cultural traits, alongside the strong trade relations and the persian mujitahids</li>
-<li>mass deportations in the early 1970&#39;s under the baath</li>
+<li dir="auto">first two decades of the monarchy and waned in the last decade, but then resurfaced under &#39;arif and the ba&#39;th</li>
 </ul>
 </li>
-<li>
-<p>state control of religious cultural spaces and controlled separation of state and religion</p>
+<li dir="auto">economic grievances based off of landed shi&#39;ite groups that opposed land reforms in 1959</li>
+<li dir="auto">
+<p dir="auto">cultural encroachment, arab nationalism replaced islam, such as <a class="link local" href="/notes/55a17177-6381-40f4-b95d-4558a177db4a/" data-mention="55a17177-6381-40f4-b95d-4558a177db4a" title="sati al-husri" id="ref-55a17177-6381-40f4-b95d-4558a177db4a-1">sati al-husri</a>&#39;s cultural nationalism based on language and history</p>
 <ul>
-<li>since sunni religious establishment was subsumed into the administration, the remaining secularization drive was focused on the shia</li>
+<li dir="auto">reduced islam to a predicate to ethnicity, which destroys the centrality of religion</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">nusuli affair in the late 1920&#39;s</p>
+<ul>
+<li dir="auto">nusuli, syrian secondary school teacher glorified the <a class="link local" href="/notes/f5a26740-5bdf-468a-9eae-abe502fa8f65/" data-mention="f5a26740-5bdf-468a-9eae-abe502fa8f65" title="ummayad" id="ref-f5a26740-5bdf-468a-9eae-abe502fa8f65-1">ummayad</a> dynasty, which the shia viewed as the usurpers of the caliphate from the rightful Imams</li>
+<li dir="auto">nusuli&#39;s book caused a political crisis</li>
+<li dir="auto">1950&#39;s and 1960&#39;s, Abdul Aziz al-Duri, a <a class="link local" href="/notes/d39e518b-12d0-4178-9a36-9f40437ddcc3/" data-mention="d39e518b-12d0-4178-9a36-9f40437ddcc3" title="iraqi sunni" id="ref-d39e518b-12d0-4178-9a36-9f40437ddcc3-1">iraqi sunni</a> historian and dean of Baghdad university continued to to raise the idea that the ethnic purity ofthe arabs was not only crucial but was endangered by the persians</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">citizenship rights</p>
+<ul>
+<li dir="auto">persian shias have had different pre-national rights, many arabs sought persian &#34;naturalization&#34; to avoid military service in the <a class="link local" href="/notes/e0568496-6835-438c-a394-b387291a7bda/" data-mention="e0568496-6835-438c-a394-b387291a7bda" title="ottoman" id="ref-e0568496-6835-438c-a394-b387291a7bda-1">ottoman</a> standing army</li>
+<li dir="auto">shi&#39;ism being equated with persianism reinforces the idea that the shrine cities had persian cultural traits, alongside the strong trade relations and the persian mujitahids</li>
+<li dir="auto">mass deportations in the early 1970&#39;s under the baath</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">state control of religious cultural spaces and controlled separation of state and religion</p>
+<ul>
+<li dir="auto">since sunni religious establishment was subsumed into the administration, the remaining secularization drive was focused on the shia</li>
 </ul>
 </li>
 </ul>
 </details></section></details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">35</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/63b00afd-aa5a-4bdc-9f27-67591dd59cb2/">Akhbari</a></li><li><a class="link local" href="/notes/5f94b031-05e0-4207-acad-139e344a05f4/">&#39;Arif brothers</a></li><li><a class="link local" href="/notes/64817b58-adf7-4fee-83d9-255d9d87194b/">Baath</a></li><li><a class="link local" href="/notes/4edcf189-9caf-4c2b-b63f-d56ac6136d5c/">Babi</a></li><li><a class="link local" href="/notes/06db4234-a5c2-408c-9c0c-1d3a783e8462/">Blaydes - State of Repression</a></li><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></li><li><a class="link local" href="/notes/b8b77efa-589b-4393-8f47-75f1eed0e103/">Dawa party</a></li><li><a class="link local" href="/notes/3f2a99e7-506d-4f02-bad4-3e977ca1c2a9/">Hanna Batatu</a></li><li><a class="link local" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/">hassan al-banna</a></li><li><a class="link local" href="/notes/3fb1597c-e0b8-4ff8-b62f-3c5852adc21e/">Hizb al-Tahriri al-Islami</a></li><li><a class="link local" href="/notes/192cf3e0-12e4-462e-9bcb-f661286fd1bf/">iran/iraq war</a></li><li><a class="link local" href="/notes/941c19f9-29fe-45a8-ac7b-2093849f012b/">iranian revolution</a></li><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></li><li><a class="link local" href="/notes/d39e518b-12d0-4178-9a36-9f40437ddcc3/">iraqi sunni</a></li><li><a class="link local" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/">Jamal al-Din Afghani</a></li><li><a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/">karbala</a></li><li><a class="link local" href="/notes/5da5d9ce-ec6f-4d6c-b827-3ead88afbd77/">mahdiya</a></li><li><a class="link local" href="/notes/343394d8-5885-491f-9abb-596b6b1cf00b/">Majd al-Khoei</a></li><li><a class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/">Muhammad Abduh</a></li><li><a class="link local" href="/notes/749d4b05-add6-4608-b99b-ad6fd0c6bc07/">Muqtada al-Sadr</a></li><li><a class="link local" href="/notes/e48f6d7f-36eb-4f1e-8df6-35af238e024f/">muslim brotherhood</a></li><li><a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/">najaf</a></li><li><a class="link local" href="/notes/e0568496-6835-438c-a394-b387291a7bda/">ottoman</a></li><li><a class="link local" href="/notes/784fa9e7-f8ed-4f22-a836-478426736cb6/">qadiriya</a></li><li><a class="link local" href="/notes/3ae888be-e2dc-4b12-910b-eddec89a353f/">Regional Leadership (Iraq)</a></li><li><a class="link local" href="/notes/aa0f0c9a-437e-456d-8b60-e4df45140eda/">Revolutionary Command Council</a></li><li><a class="link local" href="/notes/0a3e969c-bc56-488f-bd84-be841cb7bd69/">ruhollah khomeini</a></li><li><a class="link local" href="/notes/9d00315d-acf5-4940-bc72-1621ba3e766b/">sanusiya</a></li><li><a class="link local" href="/notes/55a17177-6381-40f4-b95d-4558a177db4a/">sati al-husri</a></li><li><a class="link local" href="/notes/6ea38002-80a3-4288-9550-754af8dd5f63/">sufism</a></li><li><a class="link local" href="/notes/9619ba86-028f-41a6-a8b2-5c621444900e/">Supreme Council for the Islamic Revolution in Iraq (SCIRI)</a></li><li><a class="link local" href="/notes/fe9ddd5d-b5d8-468f-b290-8b88b2075a55/">Tribal Disputes Regulation Act</a></li><li><a class="link local" href="/notes/f5a26740-5bdf-468a-9eae-abe502fa8f65/">ummayad</a></li><li><a class="link local" href="/notes/cb68768d-8621-4f99-a501-c12762f8913a/">Usuli</a></li><li><a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/">Wahhabi</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">35</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/63b00afd-aa5a-4bdc-9f27-67591dd59cb2/" dir="auto">Akhbari</a></li><li><a class="link local" href="/notes/5f94b031-05e0-4207-acad-139e344a05f4/" dir="auto">&#39;Arif brothers</a></li><li><a class="link local" href="/notes/64817b58-adf7-4fee-83d9-255d9d87194b/" dir="auto">Baath</a></li><li><a class="link local" href="/notes/4edcf189-9caf-4c2b-b63f-d56ac6136d5c/" dir="auto">Babi</a></li><li><a class="link local" href="/notes/06db4234-a5c2-408c-9c0c-1d3a783e8462/" dir="auto">Blaydes - State of Repression</a></li><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" dir="auto">books</a></li><li><a class="link local" href="/notes/b8b77efa-589b-4393-8f47-75f1eed0e103/" dir="auto">Dawa party</a></li><li><a class="link local" href="/notes/3f2a99e7-506d-4f02-bad4-3e977ca1c2a9/" dir="auto">Hanna Batatu</a></li><li><a class="link local" href="/notes/04ed6102-353d-403d-83f0-a03079f882c7/" dir="auto">hassan al-banna</a></li><li><a class="link local" href="/notes/3fb1597c-e0b8-4ff8-b62f-3c5852adc21e/" dir="auto">Hizb al-Tahriri al-Islami</a></li><li><a class="link local" href="/notes/192cf3e0-12e4-462e-9bcb-f661286fd1bf/" dir="auto">iran/iraq war</a></li><li><a class="link local" href="/notes/941c19f9-29fe-45a8-ac7b-2093849f012b/" dir="auto">iranian revolution</a></li><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" dir="auto">iraq</a></li><li><a class="link local" href="/notes/d39e518b-12d0-4178-9a36-9f40437ddcc3/" dir="auto">iraqi sunni</a></li><li><a class="link local" href="/notes/6f514dcf-edf1-4462-a8f5-c112d5980c14/" dir="auto">Jamal al-Din Afghani</a></li><li><a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/" dir="auto">karbala</a></li><li><a class="link local" href="/notes/5da5d9ce-ec6f-4d6c-b827-3ead88afbd77/" dir="auto">mahdiya</a></li><li><a class="link local" href="/notes/343394d8-5885-491f-9abb-596b6b1cf00b/" dir="auto">Majd al-Khoei</a></li><li><a class="link local" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/" dir="auto">Muhammad Abduh</a></li><li><a class="link local" href="/notes/749d4b05-add6-4608-b99b-ad6fd0c6bc07/" dir="auto">Muqtada al-Sadr</a></li><li><a class="link local" href="/notes/e48f6d7f-36eb-4f1e-8df6-35af238e024f/" dir="auto">muslim brotherhood</a></li><li><a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/" dir="auto">najaf</a></li><li><a class="link local" href="/notes/e0568496-6835-438c-a394-b387291a7bda/" dir="auto">ottoman</a></li><li><a class="link local" href="/notes/784fa9e7-f8ed-4f22-a836-478426736cb6/" dir="auto">qadiriya</a></li><li><a class="link local" href="/notes/3ae888be-e2dc-4b12-910b-eddec89a353f/" dir="auto">Regional Leadership (Iraq)</a></li><li><a class="link local" href="/notes/aa0f0c9a-437e-456d-8b60-e4df45140eda/" dir="auto">Revolutionary Command Council</a></li><li><a class="link local" href="/notes/0a3e969c-bc56-488f-bd84-be841cb7bd69/" dir="auto">ruhollah khomeini</a></li><li><a class="link local" href="/notes/9d00315d-acf5-4940-bc72-1621ba3e766b/" dir="auto">sanusiya</a></li><li><a class="link local" href="/notes/55a17177-6381-40f4-b95d-4558a177db4a/" dir="auto">sati al-husri</a></li><li><a class="link local" href="/notes/6ea38002-80a3-4288-9550-754af8dd5f63/" dir="auto">sufism</a></li><li><a class="link local" href="/notes/9619ba86-028f-41a6-a8b2-5c621444900e/" dir="auto">Supreme Council for the Islamic Revolution in Iraq (SCIRI)</a></li><li><a class="link local" href="/notes/fe9ddd5d-b5d8-468f-b290-8b88b2075a55/" dir="auto">Tribal Disputes Regulation Act</a></li><li><a class="link local" href="/notes/f5a26740-5bdf-468a-9eae-abe502fa8f65/" dir="auto">ummayad</a></li><li><a class="link local" href="/notes/cb68768d-8621-4f99-a501-c12762f8913a/" dir="auto">Usuli</a></li><li><a class="link local" href="/notes/b56b5651-a789-4470-83ec-71b852796046/" dir="auto">Wahhabi</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r12-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-1" title="Introduction"><span class="taxon">1. </span>Introduction</a></li><li class="toc-depth-0" data-target="r12-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-2" title="State, Nation, Islam"><span class="taxon">2. </span>State, Nation, Islam</a></li><li class="toc-depth-1" data-target="r12-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-3" title="Overview"><span class="taxon">2.1. </span>Overview</a></li><li class="toc-depth-0" data-target="r12-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-4" title="Islamism, Fundalmentalism, Communalism, and the Nation-State"><span class="taxon">3. </span>Islamism, Fundalmentalism, Communalism, and the Nation-State</a></li><li class="toc-depth-1" data-target="r12-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-5" title="19th century Sunnis"><span class="taxon">3.1. </span>19th century Sunnis</a></li><li class="toc-depth-1" data-target="r12-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-6" title="Modernity"><span class="taxon">3.2. </span>Modernity</a></li><li class="toc-depth-1" data-target="r12-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-7" title="Liberal Monarchy - 1921-58"><span class="taxon">3.3. </span>Liberal Monarchy - 1921-58</a></li><li class="toc-depth-1" data-target="r12-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-8" title="Revolutionary Period: Military Authoritarian Regimes - 1958-1968"><span class="taxon">3.4. </span>Revolutionary Period: Military Authoritarian Regimes - 1958-1968</a></li><li class="toc-depth-1" data-target="r12-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-9" title="Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003"><span class="taxon">3.5. </span>Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003</a></li><li class="toc-depth-1" data-target="r12-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-10" title="Shi&#39;ite social structures"><span class="taxon">3.6. </span>Shi&#39;ite social structures</a></li><li class="toc-depth-1" data-target="r12-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-11" title="Areas of Conflict: Shi&#39;is and the modern state"><span class="taxon">3.7. </span>Areas of Conflict: Shi&#39;is and the modern state</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r12-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-1" title="Introduction"><span class="taxon">1. </span><bdi>Introduction</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-2" title="State, Nation, Islam"><span class="taxon">2. </span><bdi>State, Nation, Islam</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-3" title="Overview"><span class="taxon">2.1. </span><bdi>Overview</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r12-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-4" title="Islamism, Fundalmentalism, Communalism, and the Nation-State"><span class="taxon">3. </span><bdi>Islamism, Fundalmentalism, Communalism, and the Nation-State</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-5" title="19th century Sunnis"><span class="taxon">3.1. </span><bdi>19th century Sunnis</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-6" title="Modernity"><span class="taxon">3.2. </span><bdi>Modernity</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-7" title="Liberal Monarchy - 1921-58"><span class="taxon">3.3. </span><bdi>Liberal Monarchy - 1921-58</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-8" title="Revolutionary Period: Military Authoritarian Regimes - 1958-1968"><span class="taxon">3.4. </span><bdi>Revolutionary Period: Military Authoritarian Regimes - 1958-1968</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-9" title="Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003"><span class="taxon">3.5. </span><bdi>Totalitarian-Patrimonial Ba&#39;th Regime: 1968-2003</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-10" title="Shi&#39;ite social structures"><span class="taxon">3.6. </span><bdi>Shi&#39;ite social structures</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r12-section-11" title="Areas of Conflict: Shi&#39;is and the modern state"><span class="taxon">3.7. </span><bdi>Areas of Conflict: Shi&#39;is and the modern state</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

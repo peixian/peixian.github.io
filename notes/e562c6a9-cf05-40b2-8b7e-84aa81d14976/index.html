@@ -1,155 +1,353 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>scaling law seminar · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>scaling law seminar · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">scaling law seminar</span> <a class="slug" href="/notes/e562c6a9-cf05-40b2-8b7e-84aa81d14976/" title="E562C6A9-CF05-40B2-8B7E-84AA81D14976" aria-label="Permanent link to scaling law seminar">[e562c6a9]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a>, <a class="link local" href="/notes/51bc9bea-4f6d-4438-87f8-f6322ba475a3/">transformers</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="e562c6a9-cf05-40b2-8b7e-84aa81d14976">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">scaling law seminar</span> <a class="slug" href="/notes/e562c6a9-cf05-40b2-8b7e-84aa81d14976/" title="E562C6A9-CF05-40B2-8B7E-84AA81D14976" aria-label="Permanent link to scaling law seminar">[e562c6a9]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" data-mention="12580bab-8366-47ad-a690-bab8b773fa85" title="fall 2021 classes" id="ref-12580bab-8366-47ad-a690-bab8b773fa85-1">fall 2021 classes</a>, <a class="link local" href="/notes/51bc9bea-4f6d-4438-87f8-f6322ba475a3/" data-mention="51bc9bea-4f6d-4438-87f8-f6322ba475a3" title="transformers" id="ref-51bc9bea-4f6d-4438-87f8-f6322ba475a3-1">transformers</a></p>
+<p dir="auto">
 Seminar on scaling laws</p>
-<section class="block branch"><details open="" id="r15-section-1"><summary aria-label="1. Scaling Laws for Acoustic Models" data-title="Scaling Laws for Acoustic Models" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Scaling Laws for Acoustic Models</span></h2></header></summary><ul>
-<li>
-<p>papers:</p>
+<section class="block branch" id="r15-section-1"><details open=""><summary aria-label="1. Scaling Laws for Acoustic Models" data-title="Scaling Laws for Acoustic Models" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Scaling Laws for Acoustic Models</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">papers:</p>
 <ul>
-<li><a class="link external bare-url" href="https://arxiv.org/pdf/2106.09488.pdf" title="https://arxiv.org/pdf/2106.09488.pdf">arxiv.org/pdf/2106.09488.pdf</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://arxiv.org/pdf/2106.09488.pdf" title="https://arxiv.org/pdf/2106.09488.pdf">arxiv.org/pdf/2106.09488.pdf</a></li>
 </ul>
 </li>
-<li>how do acoustic models scale with model size?</li>
-<li>maybe ask haoran on this?</li>
-<li><a class="link external bare-url" href="https://assets.amazon.science/ef/a6/60f65ed543c9af2a519caba269bd/scaling-laws-for-acoustic-models.pdf" title="https://assets.amazon.science/ef/a6/60f65ed543c9af2a519caba269bd/scaling-laws-for-acoustic-models.pdf">assets.amazon.science/ef/a6/60f65ed543c9af2a519caba269bd/scaling-laws-for-acoustic-models.pdf</a></li>
-<li>what proposals are there? what does the current field look like for scaling laws?</li>
-<li>most models use asr + LM&#39;s now, how does this scale with it overall?zz</li>
-<li>does wav2vec scale? what are the profiles for wer in terms of longer speech datasets?</li>
+<li dir="auto">how do acoustic models scale with model size?</li>
+<li dir="auto">maybe ask haoran on this?</li>
+<li dir="auto"><a class="link external bare-url" href="https://assets.amazon.science/ef/a6/60f65ed543c9af2a519caba269bd/scaling-laws-for-acoustic-models.pdf" title="https://assets.amazon.science/ef/a6/60f65ed543c9af2a519caba269bd/scaling-laws-for-acoustic-models.pdf">assets.amazon.science/ef/a6/60f65ed543c9af2a519caba269bd/scaling-laws-for-acoustic-models.pdf</a></li>
+<li dir="auto">what proposals are there? what does the current field look like for scaling laws?</li>
+<li dir="auto">most models use asr + LM&#39;s now, how does this scale with it overall?zz</li>
+<li dir="auto">does wav2vec scale? what are the profiles for wer in terms of longer speech datasets?</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-2"><summary aria-label="2. Scaling laws for solution compressibility - aka Information Bottleneck" data-title="Scaling laws for solution compressibility - aka Information Bottleneck" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Scaling laws for solution compressibility - aka <a class="link local" href="/notes/6cde88fd-5f1e-4efd-a7de-30a45d1b83a6/">Information Bottleneck</a></span> <a class="slug" href="/notes/37383d1c-cfba-47cd-a44f-8c4932e54e57/" title="37383d1c-cfba-47cd-a44f-8c4932e54e57" aria-label="Open this section on its own">[37383d1c]</a></h2></header></summary><ul>
-<li>
-<p>are solutions in bits smaller as the model size increases?</p>
+</details></section><section class="block branch" id="r15-section-2"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Scaling laws for solution compressibility - aka <a class="link local" href="/notes/6cde88fd-5f1e-4efd-a7de-30a45d1b83a6/" data-mention="6cde88fd-5f1e-4efd-a7de-30a45d1b83a6" title="Information Bottleneck" id="ref-6cde88fd-5f1e-4efd-a7de-30a45d1b83a6-1">Information Bottleneck</a></span> <a class="slug" href="/notes/37383d1c-cfba-47cd-a44f-8c4932e54e57/" title="37383d1c-cfba-47cd-a44f-8c4932e54e57" aria-label="Open this section on its own">[37383d1c]</a></h2></header><details open="" data-context="/notes/37383d1c-cfba-47cd-a44f-8c4932e54e57/"><summary aria-label="2. Scaling laws for solution compressibility - aka Information Bottleneck" data-title="Scaling laws for solution compressibility - aka Information Bottleneck" data-number="2"></summary><ul>
+<li dir="auto">
+<p dir="auto">are solutions in bits smaller as the model size increases?</p>
 <ul>
-<li>how would you measure the solution bit size?</li>
-<li>intuitively the solution size actually should just increase as the transofmer gets bigger</li>
+<li dir="auto">how would you measure the solution bit size?</li>
+<li dir="auto">intuitively the solution size actually should just increase as the transofmer gets bigger</li>
 </ul>
 </li>
-<li>
-<p>read</p>
+<li dir="auto">
+<p dir="auto">read</p>
 <ul>
-<li>information probing on description length of solutions</li>
-<li>do softmaxes become hardmaxes?</li>
+<li dir="auto">information probing on description length of solutions</li>
+<li dir="auto">do softmaxes become hardmaxes?</li>
 </ul>
 </li>
-<li>
-<p>people</p>
+<li dir="auto">
+<p dir="auto">people</p>
 <ul>
-<li><a class="link external bare-url" href="https://www.cs.washington.edu/people/faculty/lsz" title="https://www.cs.washington.edu/people/faculty/lsz">www.cs.washington.edu/people/faculty/lsz</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.cs.washington.edu/people/faculty/lsz" title="https://www.cs.washington.edu/people/faculty/lsz">www.cs.washington.edu/people/faculty/lsz</a></li>
 </ul>
 </li>
-<li>
-<p>three approaches</p>
+<li dir="auto">
+<p dir="auto">three approaches</p>
 <ul>
-<li>circuit complexity - establishing upper bounds on what this thing is</li>
-<li>renormalization groups - is there something there? information bottleneck?</li>
-<li>probing - probing the description length?</li>
+<li dir="auto">circuit complexity - establishing upper bounds on what this thing is</li>
+<li dir="auto">renormalization groups - is there something there? information bottleneck?</li>
+<li dir="auto">probing - probing the description length?</li>
 </ul>
 </li>
-<li>motivate the paper by saying, &#34;we should want to predict what types of capabiltiies can emerge, and it&#39;s important to take lessons from statistical physics&#34;</li>
+<li dir="auto">motivate the paper by saying, &#34;we should want to predict what types of capabiltiies can emerge, and it&#39;s important to take lessons from statistical physics&#34;</li>
 </ul>
-<section class="block branch"><details open="" id="r15-section-3"><summary aria-label="2.1. On the Information Bottleneck Theory of Deep Learning" data-title="On the Information Bottleneck Theory of Deep Learning" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">On the Information Bottleneck Theory of Deep Learning</span></h3></header></summary><ul>
-<li>
-<p>Cites</p>
+<section class="block branch" id="r15-section-3"><details open=""><summary aria-label="2.1. On the Information Bottleneck Theory of Deep Learning" data-title="On the Information Bottleneck Theory of Deep Learning" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">On the Information Bottleneck Theory of Deep Learning</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Cites</p>
 <ul>
-<li>Tishby and Zalavsky 2015,Shwartz-Ziv &amp; Tishby, 2017</li>
-<li>Tishby 1999, information bottleneck</li>
-<li>deep nn complex non-linear learning trajectories (Saxe et al 2014)</li>
-<li>baldi and hornik, optimization problems remain non-convex (1989)</li>
+<li dir="auto">Tishby and Zalavsky 2015,Shwartz-Ziv &amp; Tishby, 2017</li>
+<li dir="auto">Tishby 1999, information bottleneck</li>
+<li dir="auto">deep nn complex non-linear learning trajectories (Saxe et al 2014)</li>
+<li dir="auto">baldi and hornik, optimization problems remain non-convex (1989)</li>
 </ul>
 </li>
-<li>Deep learning as representation learners</li>
-<li>
-<p>information bottleneck deep learning, 3 main claims</p>
+<li dir="auto">Deep learning as representation learners</li>
+<li dir="auto">
+<p dir="auto">information bottleneck deep learning, 3 main claims</p>
 <ul>
-<li>deep nns undergo two distcint phases, an initial fitting phase and a compression one, where fitting is when the mutual information increases, compression is where mutual information decreases</li>
-<li>unclear b/c tanh exhibits a compression, relu does not</li>
-<li>networks that do not do compression exhibit generalization</li>
-<li>SIDEBAR: does this mean that mesa optimizers require compression?</li>
+<li dir="auto">deep nns undergo two distcint phases, an initial fitting phase and a compression one, where fitting is when the mutual information increases, compression is where mutual information decreases</li>
+<li dir="auto">unclear b/c tanh exhibits a compression, relu does not</li>
+<li dir="auto">networks that do not do compression exhibit generalization</li>
+<li dir="auto">SIDEBAR: does this mean that mesa optimizers require compression?</li>
 </ul>
 </li>
-<li>learning trajectories are not easily predictable, mesa optimizers may arise</li>
-<li>SGD - two phases from shwartz-ziv and tishby, 2017, distinguishing between drift phase (mean of gradients over training samples) and diffusion phase (mean becomes smaller than the standard devianation of the gradients)</li>
+<li dir="auto">learning trajectories are not easily predictable, mesa optimizers may arise</li>
+<li dir="auto">SGD - two phases from shwartz-ziv and tishby, 2017, distinguishing between drift phase (mean of gradients over training samples) and diffusion phase (mean becomes smaller than the standard devianation of the gradients)</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-4"><summary aria-label="2.2. Paper questions" data-title="Paper questions" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Paper questions</span></h3></header></summary><ul>
-<li>does information probing, circuit complexity, or information theory help us get anywhere?</li>
+</details></section><section class="block branch" id="r15-section-4"><details open=""><summary aria-label="2.2. Paper questions" data-title="Paper questions" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Paper questions</span></h3></header></summary><ul>
+<li dir="auto">does information probing, circuit complexity, or information theory help us get anywhere?</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-5"><summary aria-label="2.3. Effects of Parameter Norm Growth During Transformer Training" data-title="Effects of Parameter Norm Growth During Transformer Training" data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">Effects of Parameter Norm Growth During Transformer Training</span></h3></header></summary><ul>
-<li>suggests that transformers learn due to inductive bias (aka projecting out the set of assumptions)</li>
-<li>studies the growth in the l2 norm during training</li>
-<li>
-<p>norm growth occurs, then reaches a discretized network with saturated network activations</p>
+</details></section><section class="block branch" id="r15-section-5"><details open=""><summary aria-label="2.3. Effects of Parameter Norm Growth During Transformer Training" data-title="Effects of Parameter Norm Growth During Transformer Training" data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">Effects of Parameter Norm Growth During Transformer Training</span></h3></header></summary><ul>
+<li dir="auto">suggests that transformers learn due to inductive bias (aka projecting out the set of assumptions)</li>
+<li dir="auto">studies the growth in the l2 norm during training</li>
+<li dir="auto">
+<p dir="auto">norm growth occurs, then reaches a discretized network with saturated network activations</p>
 <ul>
-<li>
-<p>saturation - neuron predominantly outputs values close to the asymptotic ends of the bounded activation function</p>
+<li dir="auto">
+<p dir="auto">saturation - neuron predominantly outputs values close to the asymptotic ends of the bounded activation function</p>
 <ul>
-<li>softmaxes become hardmaxes - <a class="link external bare-url" href="https://ieeexplore.ieee.org/document/7376778" title="https://ieeexplore.ieee.org/document/7376778">ieeexplore.ieee.org/document/7376778</a></li>
-<li>measuring saturation in neural networks - <a class="link external bare-url" href="https://ieeexplore.ieee.org/document/7376778" title="https://ieeexplore.ieee.org/document/7376778">ieeexplore.ieee.org/document/7376778</a></li>
+<li dir="auto">softmaxes become hardmaxes - <a class="link external bare-url" href="https://ieeexplore.ieee.org/document/7376778" title="https://ieeexplore.ieee.org/document/7376778">ieeexplore.ieee.org/document/7376778</a></li>
+<li dir="auto">measuring saturation in neural networks - <a class="link external bare-url" href="https://ieeexplore.ieee.org/document/7376778" title="https://ieeexplore.ieee.org/document/7376778">ieeexplore.ieee.org/document/7376778</a></li>
 </ul>
 </li>
-<li>the l2 norm grows, aka norm growth</li>
-<li>
-<p>previous work on feedforward networks</p>
+<li dir="auto">the l2 norm grows, aka norm growth</li>
+<li dir="auto">
+<p dir="auto">previous work on feedforward networks</p>
 <ul>
-<li>li and auorara 2019, ji and telgarsky 2020</li>
+<li dir="auto">li and auorara 2019, ji and telgarsky 2020</li>
 </ul>
 </li>
-<li>anywhere the norm diverges during the training approaches a saturated network</li>
+<li dir="auto">anywhere the norm diverges during the training approaches a saturated network</li>
 </ul>
 </li>
-<li>saturation allows for approximation via circuit complexity</li>
-<li>
-<p>transformers can implement a countering mechanism (Bhattmishra et al 2020)</p>
+<li dir="auto">saturation allows for approximation via circuit complexity</li>
+<li dir="auto">
+<p dir="auto">transformers can implement a countering mechanism (Bhattmishra et al 2020)</p>
 <ul>
-<li>Bhattmishra also finds that trained networks learn to recongize counter languages that rely on computing means</li>
+<li dir="auto">Bhattmishra also finds that trained networks learn to recongize counter languages that rely on computing means</li>
 </ul>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r15-section-6"><summary aria-label="3. Discussions" data-title="Discussions" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Discussions</span></h2></header></summary><section class="block branch"><details open="" id="r15-section-7"><summary aria-label="3.1. reddit" data-title="reddit" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">reddit</span></h3></header></summary><ul>
-<li><a class="link external bare-url" href="https://old.reddit.com/r/MachineLearning/comments/em3ynp/d_trying_to_wrap_my_head_around_the_information/" title="https://old.reddit.com/r/MachineLearning/comments/em3ynp/d_trying_to_wrap_my_head_around_the_information/">old.reddit.com/r/MachineLearning/comments/em3ynp/d_trying_to_wrap_my_head_around_the_information/</a></li>
-<li><a class="link external bare-url" href="https://old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/" title="https://old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/">old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/</a></li>
+</details></section></details></section><section class="block branch" id="r15-section-6"><details open=""><summary aria-label="3. Discussions" data-title="Discussions" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Discussions</span></h2></header></summary><section class="block branch" id="r15-section-7"><details open=""><summary aria-label="3.1. reddit" data-title="reddit" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">reddit</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://old.reddit.com/r/MachineLearning/comments/em3ynp/d_trying_to_wrap_my_head_around_the_information/" title="https://old.reddit.com/r/MachineLearning/comments/em3ynp/d_trying_to_wrap_my_head_around_the_information/">old.reddit.com/r/MachineLearning/comments/em3ynp/d_trying_to_wrap_my_head_around_the_information/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/" title="https://old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/">old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-8"><summary aria-label="3.2. Other papers" data-title="Other papers" data-number="3.2"><header><h3 class="tree-heading"><span class="taxon">3.2. </span><span class="section-title">Other papers</span></h3></header></summary><ul>
-<li>survey - <a class="link external bare-url" href="https://arxiv.org/pdf/1904.03743.pdf" title="https://arxiv.org/pdf/1904.03743.pdf">arxiv.org/pdf/1904.03743.pdf</a></li>
-<li>similar paper that tries to measure model complexity with curve activation functions <a class="link external bare-url" href="https://arxiv.org/abs/2006.08962" title="https://arxiv.org/abs/2006.08962">arxiv.org/abs/2006.08962</a></li>
-<li><a class="link external bare-url" href="https://arxiv.org/pdf/1909.11396.pdf" title="https://arxiv.org/pdf/1909.11396.pdf">arxiv.org/pdf/1909.11396.pdf</a></li>
-<li>investigating dropout regularization and model complexity in NN: <a class="link external bare-url" href="https://arxiv.org/abs/2108.06628" title="https://arxiv.org/abs/2108.06628">arxiv.org/abs/2108.06628</a></li>
-<li><a class="link external bare-url" href="https://arxiv.org/pdf/1909.11396.pdf" title="https://arxiv.org/pdf/1909.11396.pdf">arxiv.org/pdf/1909.11396.pdf</a></li>
+</details></section><section class="block branch" id="r15-section-8"><details open=""><summary aria-label="3.2. Other papers" data-title="Other papers" data-number="3.2"><header><h3 class="tree-heading"><span class="taxon">3.2. </span><span class="section-title">Other papers</span></h3></header></summary><ul>
+<li dir="auto">survey - <a class="link external bare-url" href="https://arxiv.org/pdf/1904.03743.pdf" title="https://arxiv.org/pdf/1904.03743.pdf">arxiv.org/pdf/1904.03743.pdf</a></li>
+<li dir="auto">similar paper that tries to measure model complexity with curve activation functions <a class="link external bare-url" href="https://arxiv.org/abs/2006.08962" title="https://arxiv.org/abs/2006.08962">arxiv.org/abs/2006.08962</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://arxiv.org/pdf/1909.11396.pdf" title="https://arxiv.org/pdf/1909.11396.pdf">arxiv.org/pdf/1909.11396.pdf</a></li>
+<li dir="auto">investigating dropout regularization and model complexity in NN: <a class="link external bare-url" href="https://arxiv.org/abs/2108.06628" title="https://arxiv.org/abs/2108.06628">arxiv.org/abs/2108.06628</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://arxiv.org/pdf/1909.11396.pdf" title="https://arxiv.org/pdf/1909.11396.pdf">arxiv.org/pdf/1909.11396.pdf</a></li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r15-section-9"><summary aria-label="4. Videos" data-title="Videos" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Videos</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://www.youtube.com/watch?v=bLqJHjXihK8&amp;t=960s" title="https://www.youtube.com/watch?v=bLqJHjXihK8&amp;t=960s">www.youtube.com/watch?v=bLqJHjXihK8&amp;t=960s</a></li>
+</details></section></details></section><section class="block branch" id="r15-section-9"><details open=""><summary aria-label="4. Videos" data-title="Videos" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Videos</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=bLqJHjXihK8&amp;t=960s" title="https://www.youtube.com/watch?v=bLqJHjXihK8&amp;t=960s">www.youtube.com/watch?v=bLqJHjXihK8&amp;t=960s</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-10"><summary aria-label="5. The Information Bottleneck Problem and Its Applications in Machine Learning" data-title="The Information Bottleneck Problem and Its Applications in Machine Learning" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">The Information Bottleneck Problem and Its Applications in Machine Learning</span></h2></header></summary><ul>
-<li>survey - <a class="link external bare-url" href="https://arxiv.org/pdf/2004.14941.pdf" title="https://arxiv.org/pdf/2004.14941.pdf">arxiv.org/pdf/2004.14941.pdf</a></li>
+</details></section><section class="block branch" id="r15-section-10"><details open=""><summary aria-label="5. The Information Bottleneck Problem and Its Applications in Machine Learning" data-title="The Information Bottleneck Problem and Its Applications in Machine Learning" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">The Information Bottleneck Problem and Its Applications in Machine Learning</span></h2></header></summary><ul>
+<li dir="auto">survey - <a class="link external bare-url" href="https://arxiv.org/pdf/2004.14941.pdf" title="https://arxiv.org/pdf/2004.14941.pdf">arxiv.org/pdf/2004.14941.pdf</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-11"><summary aria-label="6. Deep variational information bottleneck" data-title="Deep variational information bottleneck" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Deep variational information bottleneck</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://arxiv.org/pdf/1612.00410.pdf" title="https://arxiv.org/pdf/1612.00410.pdf">arxiv.org/pdf/1612.00410.pdf</a></li>
+</details></section><section class="block branch" id="r15-section-11"><details open=""><summary aria-label="6. Deep variational information bottleneck" data-title="Deep variational information bottleneck" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Deep variational information bottleneck</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://arxiv.org/pdf/1612.00410.pdf" title="https://arxiv.org/pdf/1612.00410.pdf">arxiv.org/pdf/1612.00410.pdf</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-12"><summary aria-label="7. Saxe et al Paper" data-title="Saxe et al Paper" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Saxe et al Paper</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://openreview.net/forum?id=ry_WPG-A" title="https://openreview.net/forum?id=ry_WPG-A">openreview.net/forum?id=ry_WPG-A</a></li>
-<li><a class="link external bare-url" href="https://old.reddit.com/r/MachineLearning/comments/79efus/r_on_the_information_bottleneck_theory_of_deep/" title="https://old.reddit.com/r/MachineLearning/comments/79efus/r_on_the_information_bottleneck_theory_of_deep/">old.reddit.com/r/MachineLearning/comments/79efus/r_on_the_information_bottleneck_theory_of_deep/</a></li>
-<li><a class="link external bare-url" href="https://old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/" title="https://old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/">old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/</a></li>
+</details></section><section class="block branch" id="r15-section-12"><details open=""><summary aria-label="7. Saxe et al Paper" data-title="Saxe et al Paper" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Saxe et al Paper</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://openreview.net/forum?id=ry_WPG-A" title="https://openreview.net/forum?id=ry_WPG-A">openreview.net/forum?id=ry_WPG-A</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://old.reddit.com/r/MachineLearning/comments/79efus/r_on_the_information_bottleneck_theory_of_deep/" title="https://old.reddit.com/r/MachineLearning/comments/79efus/r_on_the_information_bottleneck_theory_of_deep/">old.reddit.com/r/MachineLearning/comments/79efus/r_on_the_information_bottleneck_theory_of_deep/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/" title="https://old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/">old.reddit.com/r/MachineLearning/comments/elmgsz/r_on_the_information_bottleneck_theory_of_deep/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-13"><summary aria-label="8. Code" data-title="Code" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Code</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/ravidziv/IDNNs" title="https://github.com/ravidziv/IDNNs">github.com/ravidziv/IDNNs</a> - code for 2015 paper</li>
+</details></section><section class="block branch" id="r15-section-13"><details open=""><summary aria-label="8. Code" data-title="Code" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Code</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/ravidziv/IDNNs" title="https://github.com/ravidziv/IDNNs">github.com/ravidziv/IDNNs</a> - code for 2015 paper</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r15-section-14"><summary aria-label="9. Scalable Mutual Information Using Dependence Graphs" data-title="Scalable Mutual Information Using Dependence Graphs" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Scalable Mutual Information Using Dependence Graphs</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://arxiv.org/abs/1801.09125" title="https://arxiv.org/abs/1801.09125">arxiv.org/abs/1801.09125</a></li>
-<li>Claims to go against the saxe paper</li>
-<li><a class="link external bare-url" href="https://github.com/mrtnoshad/EDGE/blob/master/information_plane/main.py" title="https://github.com/mrtnoshad/EDGE/blob/master/information_plane/main.py">github.com/mrtnoshad/EDGE/blob/master/information_plane/main.py</a> - code for 2018 paper on EDGE, the scalable linear measure of <a class="link local" href="/notes/a79368f7-b248-4177-bb7a-b715c9707790/">Mutual Information</a></li>
+</details></section><section class="block branch" id="r15-section-14"><details open=""><summary aria-label="9. Scalable Mutual Information Using Dependence Graphs" data-title="Scalable Mutual Information Using Dependence Graphs" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Scalable Mutual Information Using Dependence Graphs</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://arxiv.org/abs/1801.09125" title="https://arxiv.org/abs/1801.09125">arxiv.org/abs/1801.09125</a></li>
+<li dir="auto">Claims to go against the saxe paper</li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/mrtnoshad/EDGE/blob/master/information_plane/main.py" title="https://github.com/mrtnoshad/EDGE/blob/master/information_plane/main.py">github.com/mrtnoshad/EDGE/blob/master/information_plane/main.py</a> - code for 2018 paper on EDGE, the scalable linear measure of <a class="link local" href="/notes/a79368f7-b248-4177-bb7a-b715c9707790/" data-mention="a79368f7-b248-4177-bb7a-b715c9707790" title="Mutual Information" id="ref-a79368f7-b248-4177-bb7a-b715c9707790-1">Mutual Information</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">4</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a></li><li><a class="link local" href="/notes/36012164-c155-4814-9175-145dd031f907/">scaling laws survey paper (information bottleneck, minimum description length, etc)</a></li><li><a class="link local" href="/notes/caf233b3-dff0-43bc-b691-a349b594f78d/">truthfulqa</a></li><li><a class="link local" href="/notes/c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3/">Weng: Are Deep Neural Networks Dramatically Overfitted?</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a></li><li><a class="link local" href="/notes/6cde88fd-5f1e-4efd-a7de-30a45d1b83a6/">Information Bottleneck</a> <span class="index-context">in information theory</span></li><li><a class="link local" href="/notes/a79368f7-b248-4177-bb7a-b715c9707790/">Mutual Information</a> <span class="index-context">in information theory</span></li><li><a class="link local" href="/notes/51bc9bea-4f6d-4438-87f8-f6322ba475a3/">transformers</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">4</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-12580bab-8366-47ad-a690-bab8b773fa85">
+        
+        <div class="fold-label"><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" dir="auto">fall 2021 classes</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in fall 2021 classes"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-36012164-c155-4814-9175-145dd031f907">
+        
+        <div class="fold-label"><a class="link local" href="/notes/36012164-c155-4814-9175-145dd031f907/" dir="auto">scaling laws survey paper (information bottleneck, minimum description length, etc)</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in scaling laws survey paper (information bottleneck, minimum description length, etc)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/36012164-c155-4814-9175-145dd031f907/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-caf233b3-dff0-43bc-b691-a349b594f78d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/caf233b3-dff0-43bc-b691-a349b594f78d/" dir="auto">truthfulqa</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in truthfulqa"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/caf233b3-dff0-43bc-b691-a349b594f78d/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">
+              <span class="excerpt" dir="auto">datasets, <mark>scaling law seminar</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3/" dir="auto">Weng: Are Deep Neural Networks Dramatically Overfitted?</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Weng: Are Deep Neural Networks Dramatically Overfitted?"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c80ce798-3ba7-4cf6-8ba6-12665cb6e2e3/#ref-e562c6a9-cf05-40b2-8b7e-84aa81d14976-1">
+              <span class="excerpt" dir="auto">somewhat related to the <mark>scaling law seminar</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" dir="auto">fall 2021 classes</a></li><li><a class="link local" href="/notes/6cde88fd-5f1e-4efd-a7de-30a45d1b83a6/" dir="auto">Information Bottleneck</a> <span class="index-context">in <bdi>information theory</bdi></span></li><li><a class="link local" href="/notes/a79368f7-b248-4177-bb7a-b715c9707790/" dir="auto">Mutual Information</a> <span class="index-context">in <bdi>information theory</bdi></span></li><li><a class="link local" href="/notes/51bc9bea-4f6d-4438-87f8-f6322ba475a3/" dir="auto">transformers</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r15-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-1" title="Scaling Laws for Acoustic Models"><span class="taxon">1. </span>Scaling Laws for Acoustic Models</a></li><li class="toc-depth-0" data-target="r15-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-2" title="Scaling laws for solution compressibility - aka Information Bottleneck"><span class="taxon">2. </span>Scaling laws for solution compressibility - aka Information Bottleneck</a></li><li class="toc-depth-1" data-target="r15-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-3" title="On the Information Bottleneck Theory of Deep Learning"><span class="taxon">2.1. </span>On the Information Bottleneck Theory of Deep Learning</a></li><li class="toc-depth-1" data-target="r15-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-4" title="Paper questions"><span class="taxon">2.2. </span>Paper questions</a></li><li class="toc-depth-1" data-target="r15-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-5" title="Effects of Parameter Norm Growth During Transformer Training"><span class="taxon">2.3. </span>Effects of Parameter Norm Growth During Transformer Training</a></li><li class="toc-depth-0" data-target="r15-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-6" title="Discussions"><span class="taxon">3. </span>Discussions</a></li><li class="toc-depth-1" data-target="r15-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-7" title="reddit"><span class="taxon">3.1. </span>reddit</a></li><li class="toc-depth-1" data-target="r15-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-8" title="Other papers"><span class="taxon">3.2. </span>Other papers</a></li><li class="toc-depth-0" data-target="r15-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-9" title="Videos"><span class="taxon">4. </span>Videos</a></li><li class="toc-depth-0" data-target="r15-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-10" title="The Information Bottleneck Problem and Its Applications in Machine Learning"><span class="taxon">5. </span>The Information Bottleneck Problem and Its Applications in Machine Learning</a></li><li class="toc-depth-0" data-target="r15-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-11" title="Deep variational information bottleneck"><span class="taxon">6. </span>Deep variational information bottleneck</a></li><li class="toc-depth-0" data-target="r15-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-12" title="Saxe et al Paper"><span class="taxon">7. </span>Saxe et al Paper</a></li><li class="toc-depth-0" data-target="r15-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-13" title="Code"><span class="taxon">8. </span>Code</a></li><li class="toc-depth-0" data-target="r15-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-14" title="Scalable Mutual Information Using Dependence Graphs"><span class="taxon">9. </span>Scalable Mutual Information Using Dependence Graphs</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r15-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-1" title="Scaling Laws for Acoustic Models"><span class="taxon">1. </span><bdi>Scaling Laws for Acoustic Models</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-2" title="Scaling laws for solution compressibility - aka Information Bottleneck"><span class="taxon">2. </span><bdi>Scaling laws for solution compressibility - aka Information Bottleneck</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-3" title="On the Information Bottleneck Theory of Deep Learning"><span class="taxon">2.1. </span><bdi>On the Information Bottleneck Theory of Deep Learning</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-4" title="Paper questions"><span class="taxon">2.2. </span><bdi>Paper questions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-5" title="Effects of Parameter Norm Growth During Transformer Training"><span class="taxon">2.3. </span><bdi>Effects of Parameter Norm Growth During Transformer Training</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-6" title="Discussions"><span class="taxon">3. </span><bdi>Discussions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-7" title="reddit"><span class="taxon">3.1. </span><bdi>reddit</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r15-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-8" title="Other papers"><span class="taxon">3.2. </span><bdi>Other papers</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-9" title="Videos"><span class="taxon">4. </span><bdi>Videos</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-10" title="The Information Bottleneck Problem and Its Applications in Machine Learning"><span class="taxon">5. </span><bdi>The Information Bottleneck Problem and Its Applications in Machine Learning</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-11" title="Deep variational information bottleneck"><span class="taxon">6. </span><bdi>Deep variational information bottleneck</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-12" title="Saxe et al Paper"><span class="taxon">7. </span><bdi>Saxe et al Paper</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-13" title="Code"><span class="taxon">8. </span><bdi>Code</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r15-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r15-section-14" title="Scalable Mutual Information Using Dependence Graphs"><span class="taxon">9. </span><bdi>Scalable Mutual Information Using Dependence Graphs</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 4</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

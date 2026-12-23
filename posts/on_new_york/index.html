@@ -1,67 +1,165 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>on new york · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>on new york · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">on new york</span> <a class="slug" href="/notes/1120c8b4-43dd-44d0-ba6c-17a8fa022cdd/" title="1120C8B4-43DD-44D0-BA6C-17A8FA022CDD" aria-label="Permanent link to on new york">[1120c8b4]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="1120c8b4-43dd-44d0-ba6c-17a8fa022cdd">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">on new york</span> <a class="slug" href="/notes/1120c8b4-43dd-44d0-ba6c-17a8fa022cdd/" title="1120C8B4-43DD-44D0-BA6C-17A8FA022CDD" aria-label="Permanent link to on new york">[1120c8b4]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" data-mention="bf94e285-63e1-47ac-b228-2359842f79c7" title="drafts" dir="auto">drafts</a></p>
 <ul>
-<li>why nyc?</li>
-<li>bad amenities, expensive, quarantine makes all cities the same</li>
-<li>nyc offers the rare coin of possability</li>
-<li>proust - see the same thing with a thousand eyes, not a thousand things with one eye</li>
-<li>find voices that are not similar to yours, but resound and cancel with yours</li>
-<li>think about the friends i&#39;ve made: journalists, fruit vendors, tech workers, musicians, artists, activsts, grad students, researchers, video people, actors, refugees, etc</li>
-<li>friend&#39;s stories about drinking rose at 9am, attending orthodox christmas while car repairs, hopping on motor bikes while coming back from city island, it&#39;s not that new york&#39;s stories are more diverse, but rather new york&#39;s stories are more <em>accessible</em></li>
-<li>nyc&#39;s &#34;cultural&#34; experiences are not super unique, one could probably find facsination with any museum or art location, any place&#39;s history can be plumbed infinitely for facsination</li>
-<li>(also the food)</li>
-<li>nyc both offers what you can do right now, but always offers the ability to</li>
-<li>one thing for me to tell the story of muhammad, another to tell the story of your telling of the story of muhammad</li>
-<li>
-<p>nyc is not just a catalogue of what you have done, but also what other people have done</p>
+<li dir="auto">why nyc?</li>
+<li dir="auto">bad amenities, expensive, quarantine makes all cities the same</li>
+<li dir="auto">nyc offers the rare coin of possability</li>
+<li dir="auto">proust - see the same thing with a thousand eyes, not a thousand things with one eye</li>
+<li dir="auto">find voices that are not similar to yours, but resound and cancel with yours</li>
+<li dir="auto">think about the friends i&#39;ve made: journalists, fruit vendors, tech workers, musicians, artists, activsts, grad students, researchers, video people, actors, refugees, etc</li>
+<li dir="auto">friend&#39;s stories about drinking rose at 9am, attending orthodox christmas while car repairs, hopping on motor bikes while coming back from city island, it&#39;s not that new york&#39;s stories are more diverse, but rather new york&#39;s stories are more <em>accessible</em></li>
+<li dir="auto">nyc&#39;s &#34;cultural&#34; experiences are not super unique, one could probably find facsination with any museum or art location, any place&#39;s history can be plumbed infinitely for facsination</li>
+<li dir="auto">(also the food)</li>
+<li dir="auto">nyc both offers what you can do right now, but always offers the ability to</li>
+<li dir="auto">one thing for me to tell the story of muhammad, another to tell the story of your telling of the story of muhammad</li>
+<li dir="auto">
+<p dir="auto">nyc is not just a catalogue of what you have done, but also what other people have done</p>
 <ul>
-<li>finding flavored arak on the street</li>
-<li>nyc is not great because of these experiences, but it is great because it so readily offers up the choice to see these resources</li>
-<li>
-<p>nyc invites you to its drama that contains an entire history of voices</p>
+<li dir="auto">finding flavored arak on the street</li>
+<li dir="auto">nyc is not great because of these experiences, but it is great because it so readily offers up the choice to see these resources</li>
+<li dir="auto">
+<p dir="auto">nyc invites you to its drama that contains an entire history of voices</p>
 <ul>
-<li>look beyond what it sells (pizza, bec, andrew yang, etc etc)</li>
+<li dir="auto">look beyond what it sells (pizza, bec, andrew yang, etc etc)</li>
 </ul>
 </li>
-<li>not the raw number of people, but the density + variety of people</li>
-<li>not just the product of things produced, but also the the people producing it</li>
-<li>incompleteness, hard for you to take yourself out of it</li>
-<li>
-<p>more than notions of chutzpah and &#34;making it&#34; and &#34;hustling&#34;</p>
+<li dir="auto">not the raw number of people, but the density + variety of people</li>
+<li dir="auto">not just the product of things produced, but also the the people producing it</li>
+<li dir="auto">incompleteness, hard for you to take yourself out of it</li>
+<li dir="auto">
+<p dir="auto">more than notions of chutzpah and &#34;making it&#34; and &#34;hustling&#34;</p>
 <ul>
-<li>people orginate what they cannot finish, and the uniqueness of this city is that it builds upon it</li>
+<li dir="auto">people orginate what they cannot finish, and the uniqueness of this city is that it builds upon it</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Draft" data-title="Draft" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Draft</span></h2></header></summary><p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Draft" data-title="Draft" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Draft</span></h2></header></summary><p dir="auto">
 Quarantine has a weird way of making you apprechiate New York City. As friends and coworkers have moved away, either temporarily or permanently, I&#39;ve been thinking about what makes this city special for me, having lived in a bunch of other cities across the world. So this is my entry into the &#34;What makes NYC special&#34; Discourse, only eight months after everyone else has posted their own quarantine-induced &#34;What makes NYC special&#34; posts.</p>
-<p>
+<p dir="auto">
 I think what many people get wrong about this city is what it offers. Whether that&#39;s the museums, Central Park, the food, and so on, I think people tend to think of these things as what <em>makes</em> New York. And so when they look at all of NYC&#39;s problems, such as egregious rent, terrible traffic, mediocre public transit, corrupt politics, and run the cost-benefit analysis, they arrive at the &#34;why would anyone want to live here&#34; conclusion.</p>
-<p>
+<p dir="auto">
 In my view, looking at the products NY produces vs the cost is a level-zero Bad Take. This is not to say NY is a better city than others, since that&#39;s most a subjective call. Rather, this is to say that if you analyze NYC as a consumer, you&#39;re missing out on a lot of what the city has to offer. Proust has this line about how the true voyage is to see the same place with a hundred different eyes, rather than seeing a hundred places with the same eyes. Uniquely pretencious in the &#34;motivational poster&#34; type of way, it still rings true for NY, more so than any other city I&#39;ve lived in.</p>
-<p>
+<p dir="auto">
 In thinking about the friends I&#39;ve made since I first moved here in 2016: tech workers, fruit vendors, deli guys, journalists, creative types, refugees, activists, etc, etc, the one thing is that NY makes it easy to find voices that resonate with yours. NY offers not just tribes for you to join and fit in, but also offers you the rare coin of possibility, the chance to join different tribes with little effort. The voices you find in NY aren&#39;t the same as your voice, but rather they <em>complement</em> it. These voices are met with shared serendipity, you meet them at a party, at a back of a bar, on the streets smoking shisha, anything. These voices are not the same as yours, nor will they ever be the same, but they harmonize. The shared struggles of NY gives a platform to resonate, the guy running the fruit stand during my commute is a fellow brother. It&#39;s the ultimate fellow strangers story, except it happens with a hundred people every hour of the day, and, here&#39;s the key, <em>you can pierce the veil of strangeness</em>. The walls people put up in this city are largely performative, I rarely encounter someone who doesn&#39;t want to make a new friend.</p>
-<p>
+<p dir="auto">
 New York&#39;s myths take hold as well. Poll a hundred people about NY, most of them will have some opinions, even if they&#39;ve never lived here. Poll a hundred people about other American cities, I guarantee you the opinions will not be as intense or as varied. The noterity of NY itself gives life to a particular drama about living here, a drama that contains an entire history of voices from a thousand different cultures. I would argue that NY&#39;s cultural experiences are actually not that interesting, anyone can find facsination with the experiences of their own city. NY&#39;s history is not objectively more interesting than the history of Urbana-Champaign. NY&#39;s arts and music experiences are not objectively better than the ones of Chicago. Any place&#39;s history can be plumbed for infinite facsination.</p>
-<p>
+<p dir="auto">
 But what NY offers you is the chance to <em>partipate</em>, not just consume. People in this city constantly orginate what they cannot finish, and the density of people combined with the accessbility of neighborhoods puts you in close contact. People in this city who resonate with you enhance the experience, similar to how it is one thing to listen to music alone, and a whole other to listen to music in a car with a friend. NY presents you with options in the present, but also offers you the possbilty creating your own options in the future.</p>
-<p>
+<p dir="auto">
 Oh and the food certainly helps.</p>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Footnotes" data-title="Footnotes" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Footnotes" data-title="Footnotes" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Footnotes</span></h2></header></summary></details></section></div></section>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" dir="auto">drafts</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Draft"><span class="taxon">1. </span>Draft</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Footnotes"><span class="taxon">2. </span>Footnotes</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Draft"><span class="taxon">1. </span><bdi>Draft</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Footnotes"><span class="taxon">2. </span><bdi>Footnotes</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

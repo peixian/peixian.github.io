@@ -1,332 +1,390 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>iraqi arabic · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>iraqi arabic · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">iraqi arabic</span> <a class="slug" href="/notes/5bdb57e0-f17c-4248-a9a0-4d787f7d67dc/" title="5BDB57E0-F17C-4248-A9A0-4D787F7D67DC" aria-label="Permanent link to iraqi arabic">[5bdb57e0]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/eb44cc9b-3027-4bd9-a635-78da4f61cccb/">arabic</a>, <a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></p>
-<section class="block branch"><details open="" id="r40-section-1"><summary aria-label="1. Grammar" data-title="Grammar" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Grammar</span></h2></header></summary><section class="block branch"><details open="" id="r40-section-2"><summary aria-label="1.1. خل + فعل" data-title="خل + فعل" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">خل + فعل</span></h3></header></summary><ul>
-<li>Let (imperative) + فعل</li>
-<li>
-<p>Example:</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="5bdb57e0-f17c-4248-a9a0-4d787f7d67dc">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">iraqi arabic</span> <a class="slug" href="/notes/5bdb57e0-f17c-4248-a9a0-4d787f7d67dc/" title="5BDB57E0-F17C-4248-A9A0-4D787F7D67DC" aria-label="Permanent link to iraqi arabic">[5bdb57e0]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/eb44cc9b-3027-4bd9-a635-78da4f61cccb/" data-mention="eb44cc9b-3027-4bd9-a635-78da4f61cccb" title="arabic" dir="auto">arabic</a> · <a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" data-mention="3d669c14-9c67-43a0-9580-04e5eeb10849" title="iraq" dir="auto">iraq</a></p>
+<section class="block branch" id="r40-section-1"><details open=""><summary aria-label="1. Grammar" data-title="Grammar" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Grammar</span></h2></header></summary><section class="block branch" id="r40-section-2"><details open=""><summary aria-label="1.1. خل + فعل" data-title="خل + فعل" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">خل + فعل</span></h3></header></summary><ul>
+<li dir="auto">Let (imperative) + فعل</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>Let us go: خل نروح</li>
-<li>Let them (f) play: خل يلعبن</li>
-<li>Let them (m) sleep: خل ينامون</li>
-<li>Let me sit: خل أگعد</li>
+<li dir="auto">Let us go: خل نروح</li>
+<li dir="auto">Let them (f) play: خل يلعبن</li>
+<li dir="auto">Let them (m) sleep: خل ينامون</li>
+<li dir="auto">Let me sit: خل أگعد</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-3"><summary aria-label="1.2. هذا &amp; هدي/هاي" data-title="هذا &amp; هدي/هاي" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">هذا &amp; هدي/هاي</span></h3></header></summary><ul>
-<li>Demonstrative pronouns, used the same way as فصحى</li>
+</details></section><section class="block branch" id="r40-section-3"><details open=""><summary aria-label="1.2. هذا &amp; هدي/هاي" data-title="هذا &amp; هدي/هاي" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">هذا &amp; هدي/هاي</span></h3></header></summary><ul>
+<li dir="auto">Demonstrative pronouns, used the same way as فصحى</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-4"><summary aria-label="1.3. محتاج/محتاجة/محتاجين" data-title="محتاج/محتاجة/محتاجين" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">محتاج/محتاجة/محتاجين</span></h3></header></summary><ul>
-<li>To need/should</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-4"><details open=""><summary aria-label="1.3. محتاج/محتاجة/محتاجين" data-title="محتاج/محتاجة/محتاجين" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">محتاج/محتاجة/محتاجين</span></h3></header></summary><ul>
+<li dir="auto">To need/should</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>I should rest: آني محتاج اراح</li>
-<li>They need food: هم محتاجين الاكل</li>
-<li>She needs information: هي محتاجة معلومات</li>
+<li dir="auto">I should rest: آني محتاج اراح</li>
+<li dir="auto">They need food: هم محتاجين الاكل</li>
+<li dir="auto">She needs information: هي محتاجة معلومات</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-5"><summary aria-label="1.4. Emphasis with personal الصمائر" data-title="Emphasis with personal الصمائر" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title">Emphasis with personal الصمائر</span></h3></header></summary><ul>
-<li>Attach the personal pronoun for emphasis</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-5"><details open=""><summary aria-label="1.4. Emphasis with personal الصمائر" data-title="Emphasis with personal الصمائر" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title">Emphasis with personal الصمائر</span></h3></header></summary><ul>
+<li dir="auto">Attach the personal pronoun for emphasis</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>Where is the book? - وينه الكيتاب</li>
-<li>Where is the professor (f)? - وينها الاستاذة</li>
+<li dir="auto">Where is the book? - وينه الكيتاب</li>
+<li dir="auto">Where is the professor (f)? - وينها الاستاذة</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-6"><summary aria-label="1.5. چان + فعل مضارع (past modal construction)" data-title="چان + فعل مضارع (past modal construction)" data-number="1.5"><header><h3 class="tree-heading"><span class="taxon">1.5. </span><span class="section-title">چان + فعل مضارع (past modal construction)</span></h3></header></summary><ul>
-<li>
-<p>States &#34;would have &lt;verb&gt;&#34;</p>
+</details></section><section class="block branch" id="r40-section-6"><details open=""><summary aria-label="1.5. چان + فعل مضارع (past modal construction)" data-title="چان + فعل مضارع (past modal construction)" data-number="1.5"><header><h3 class="tree-heading"><span class="taxon">1.5. </span><span class="section-title">چان + فعل مضارع (past modal construction)</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">States &#34;would have &lt;verb&gt;&#34;</p>
 <ul>
-<li>Sometimes will also take a past tense verb</li>
+<li dir="auto">Sometimes will also take a past tense verb</li>
 </ul>
 </li>
-<li>
-<p>Example:</p>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>
-<p>I would have heard you.</p>
+<li dir="auto">
+<p dir="auto">I would have heard you.</p>
 <ul>
-<li>جان أسمعك</li>
+<li dir="auto">جان أسمعك</li>
 </ul>
 </li>
-<li>
-<p>You (m.s.) would have heard her.</p>
+<li dir="auto">
+<p dir="auto">You (m.s.) would have heard her.</p>
 <ul>
-<li>جان تسمعها</li>
+<li dir="auto">جان تسمعها</li>
 </ul>
 </li>
-<li>
-<p>I would have eaten.</p>
+<li dir="auto">
+<p dir="auto">I would have eaten.</p>
 <ul>
-<li>جان اكلت</li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r40-section-7"><summary aria-label="1.6. اللي" data-title="اللي" data-number="1.6"><header><h3 class="tree-heading"><span class="taxon">1.6. </span><span class="section-title">اللي</span></h3></header></summary><ul>
-<li>Means who/whoever/whomever/that/which depending on the context</li>
-<li>
-<p>Example:</p>
-<ul>
-<li>
-<p>He who tries will succeed.</p>
-<ul>
-<li>اللي هو يحاول راح ينجح</li>
-</ul>
-</li>
-<li>
-<p>He who sleeps well will work well.</p>
-<ul>
-<li>اللي ينام زين راح يشغل رين</li>
-</ul>
-</li>
-<li>
-<p>The problem he has is that he doesn&#39;t do anything.</p>
-<ul>
-<li>المشكلة عنده اللي هو ما يسوي اي شي</li>
+<li dir="auto">جان اكلت</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-8"><summary aria-label="1.7. إذا &amp; لو" data-title="إذا &amp; لو" data-number="1.7"><header><h3 class="tree-heading"><span class="taxon">1.7. </span><span class="section-title">إذا &amp; لو</span></h3></header></summary><ul>
-<li>
-<p>اذا means &#34;if&#34;</p>
+</details></section><section class="block branch" id="r40-section-7"><details open=""><summary aria-label="1.6. اللي" data-title="اللي" data-number="1.6"><header><h3 class="tree-heading"><span class="taxon">1.6. </span><span class="section-title">اللي</span></h3></header></summary><ul>
+<li dir="auto">Means who/whoever/whomever/that/which depending on the context</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>Combines with ما to mean &#34;if not&#34;</li>
+<li dir="auto">
+<p dir="auto">He who tries will succeed.</p>
+<ul>
+<li dir="auto">اللي هو يحاول راح ينجح</li>
 </ul>
 </li>
-<li>لو is a negative &#34;if&#34;</li>
-<li>
-<p>Example:</p>
+<li dir="auto">
+<p dir="auto">He who sleeps well will work well.</p>
 <ul>
-<li>
-<p>If you go to the store, I&#39;ll go too.</p>
-<ul>
-<li>اذا تروح المحل، اني هم راح اروح</li>
+<li dir="auto">اللي ينام زين راح يشغل رين</li>
 </ul>
 </li>
-<li>
-<p>If he writes to me, I&#39;ll read his letter.</p>
+<li dir="auto">
+<p dir="auto">The problem he has is that he doesn&#39;t do anything.</p>
 <ul>
-<li>اذا هو يكتب الي، اني راح رسالته</li>
-</ul>
-</li>
-<li>
-<p>If you send me the homework, I will do it.</p>
-<ul>
-<li>اذا تدز واجب بيتي، اني راح اسويه</li>
+<li dir="auto">المشكلة عنده اللي هو ما يسوي اي شي</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-9"><summary aria-label="1.8. يخبل" data-title="يخبل" data-number="1.8"><header><h3 class="tree-heading"><span class="taxon">1.8. </span><span class="section-title">يخبل</span></h3></header></summary><ul>
-<li>Frequently used with راح, means to drive someone crazy</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-8"><details open=""><summary aria-label="1.7. إذا &amp; لو" data-title="إذا &amp; لو" data-number="1.7"><header><h3 class="tree-heading"><span class="taxon">1.7. </span><span class="section-title">إذا &amp; لو</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">اذا means &#34;if&#34;</p>
 <ul>
-<li>
-<p>Haddad is going to drive his father crazy</p>
+<li dir="auto">Combines with ما to mean &#34;if not&#34;</li>
+</ul>
+</li>
+<li dir="auto">لو is a negative &#34;if&#34;</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>حداد راح يخبل ابوه</li>
+<li dir="auto">
+<p dir="auto">If you go to the store, I&#39;ll go too.</p>
+<ul>
+<li dir="auto">اذا تروح المحل، اني هم راح اروح</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">If he writes to me, I&#39;ll read his letter.</p>
+<ul>
+<li dir="auto">اذا هو يكتب الي، اني راح رسالته</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">If you send me the homework, I will do it.</p>
+<ul>
+<li dir="auto">اذا تدز واجب بيتي، اني راح اسويه</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-10"><summary aria-label="1.9. معجب ب" data-title="معجب ب" data-number="1.9"><header><h3 class="tree-heading"><span class="taxon">1.9. </span><span class="section-title">معجب ب</span></h3></header></summary><ul>
-<li>Used to express admiration for something or someone, using ب</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-9"><details open=""><summary aria-label="1.8. يخبل" data-title="يخبل" data-number="1.8"><header><h3 class="tree-heading"><span class="taxon">1.8. </span><span class="section-title">يخبل</span></h3></header></summary><ul>
+<li dir="auto">Frequently used with راح, means to drive someone crazy</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>
-<p>I don&#39;t admire him.</p>
+<li dir="auto">
+<p dir="auto">Haddad is going to drive his father crazy</p>
 <ul>
-<li>اني مو معجب به</li>
-</ul>
-</li>
-<li>
-<p>I&#39;m not very interested in him.</p>
-<ul>
-<li>اني مو كلش معتم بيه</li>
+<li dir="auto">حداد راح يخبل ابوه</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-11"><summary aria-label="1.10. ما/م/مو" data-title="ما/م/مو" data-number="1.10"><header><h3 class="tree-heading"><span class="taxon">1.10. </span><span class="section-title">ما/م/مو</span></h3></header></summary><ul>
-<li>
-<p>ما - Used with verb or verb like word</p>
+</details></section><section class="block branch" id="r40-section-10"><details open=""><summary aria-label="1.9. معجب ب" data-title="معجب ب" data-number="1.9"><header><h3 class="tree-heading"><span class="taxon">1.9. </span><span class="section-title">معجب ب</span></h3></header></summary><ul>
+<li dir="auto">Used to express admiration for something or someone, using ب</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>
-<p>ّI didn&#39;t eat.</p>
+<li dir="auto">
+<p dir="auto">I don&#39;t admire him.</p>
 <ul>
-<li>اني ما اكلت</li>
+<li dir="auto">اني مو معجب به</li>
 </ul>
 </li>
-</ul>
-</li>
-<li>
-<p>م - Used with verb-like word</p>
+<li dir="auto">
+<p dir="auto">I&#39;m not very interested in him.</p>
 <ul>
-<li>
-<p>It is not necessary.</p>
-<ul>
-<li>ملازم</li>
-</ul>
-</li>
-<li>
-<p>We have no other.</p>
-<ul>
-<li>ما عدنا عيره</li>
-</ul>
-</li>
-</ul>
-</li>
-<li>
-<p>مو - Used with nouns/pronouns/adj</p>
-<ul>
-<li>
-<p>Not us</p>
-<ul>
-<li>مو احنا</li>
+<li dir="auto">اني مو كلش معتم بيه</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-12"><summary aria-label="1.11. Special construction of ناس" data-title="Special construction of ناس" data-number="1.11"><header><h3 class="tree-heading"><span class="taxon">1.11. </span><span class="section-title">Special construction of ناس</span></h3></header></summary><ul>
-<li>In colloquial, ناس is almost always treated as a feminine singular word.</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-11"><details open=""><summary aria-label="1.10. ما/م/مو" data-title="ما/م/مو" data-number="1.10"><header><h3 class="tree-heading"><span class="taxon">1.10. </span><span class="section-title">ما/م/مو</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">ما - Used with verb or verb like word</p>
 <ul>
-<li>
-<p>The people rest.</p>
+<li dir="auto">
+<p dir="auto">ّI didn&#39;t eat.</p>
 <ul>
-<li>الناس ترتاح</li>
-</ul>
-</li>
-<li>
-<p>There are people coming from the club.</p>
-<ul>
-<li>اكو الناس تجي الملهى</li>
-</ul>
-</li>
-<li>
-<p>There are people who don&#39;t eat meat.</p>
-<ul>
-<li>اكو الناش اللي ما تكل الحم</li>
+<li dir="auto">اني ما اكلت</li>
 </ul>
 </li>
 </ul>
 </li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r40-section-13"><summary aria-label="1.12. حتى" data-title="حتى" data-number="1.12"><header><h3 class="tree-heading"><span class="taxon">1.12. </span><span class="section-title">حتى</span></h3></header></summary><p>Two uses:</p>
-<section class="block branch"><details open="" id="r40-section-14"><summary aria-label="1.12.1. حتى" data-title="حتى" data-number="1.12.1"><header><h4 class="tree-heading"><span class="taxon">1.12.1. </span><span class="section-title">حتى</span></h4></header></summary><ul>
-<li>Means so/in order to</li>
-<li>
-<p>Example:</p>
+<li dir="auto">
+<p dir="auto">م - Used with verb-like word</p>
 <ul>
-<li>
-<p>So she doesn&#39;t learn</p>
+<li dir="auto">
+<p dir="auto">It is not necessary.</p>
 <ul>
-<li>حتى لا تتعلم</li>
+<li dir="auto">ملازم</li>
 </ul>
 </li>
-<li>
-<p>So I can sleep</p>
+<li dir="auto">
+<p dir="auto">We have no other.</p>
 <ul>
-<li>حتى انام</li>
+<li dir="auto">ما عدنا عيره</li>
 </ul>
 </li>
-<li>
-<p>So he can understand</p>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">مو - Used with nouns/pronouns/adj</p>
 <ul>
-<li>حتى يفتهم</li>
+<li dir="auto">
+<p dir="auto">Not us</p>
+<ul>
+<li dir="auto">مو احنا</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-15"><summary aria-label="1.12.2. حتى او...ما" data-title="حتى او...ما" data-number="1.12.2"><header><h4 class="tree-heading"><span class="taxon">1.12.2. </span><span class="section-title">حتى او…ما</span></h4></header></summary><ul>
-<li>Conditional sentence expressing the negative result.</li>
-<li>Means &#34;even if…not/no&#34;.</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-12"><details open=""><summary aria-label="1.11. Special construction of ناس" data-title="Special construction of ناس" data-number="1.11"><header><h3 class="tree-heading"><span class="taxon">1.11. </span><span class="section-title">Special construction of ناس</span></h3></header></summary><ul>
+<li dir="auto">In colloquial, ناس is almost always treated as a feminine singular word.</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>
-<p>Even if she is still young I do not let her go with you.</p>
+<li dir="auto">
+<p dir="auto">The people rest.</p>
 <ul>
-<li>حتى لو بعدها زغيرة ما أخليها تجي وياك</li>
+<li dir="auto">الناس ترتاح</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">There are people coming from the club.</p>
+<ul>
+<li dir="auto">اكو الناس تجي الملهى</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">There are people who don&#39;t eat meat.</p>
+<ul>
+<li dir="auto">اكو الناش اللي ما تكل الحم</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r40-section-16"><summary aria-label="1.13. بعدني" data-title="بعدني" data-number="1.13"><header><h3 class="tree-heading"><span class="taxon">1.13. </span><span class="section-title">بعدني</span></h3></header></summary><ul>
-<li>Expression of &#34;still&#34;/until now</li>
-<li>
-<p>Constructed with بعد + personal pronoun</p>
+</details></section><section class="block branch" id="r40-section-13"><details open=""><summary aria-label="1.12. حتى" data-title="حتى" data-number="1.12"><header><h3 class="tree-heading"><span class="taxon">1.12. </span><span class="section-title">حتى</span></h3></header></summary><p dir="auto">Two uses:</p>
+<section class="block branch" id="r40-section-14"><details open=""><summary aria-label="1.12.1. حتى" data-title="حتى" data-number="1.12.1"><header><h4 class="tree-heading"><span class="taxon">1.12.1. </span><span class="section-title">حتى</span></h4></header></summary><ul>
+<li dir="auto">Means so/in order to</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>Note that this takes the <strong>verbal</strong> form of the personal pronoun, so &#34;still I&#34; is بعدني</li>
+<li dir="auto">
+<p dir="auto">So she doesn&#39;t learn</p>
+<ul>
+<li dir="auto">حتى لا تتعلم</li>
 </ul>
 </li>
-<li>
-<p>Example:</p>
+<li dir="auto">
+<p dir="auto">So I can sleep</p>
 <ul>
-<li>
-<p>Fadi? He is still at work.</p>
-<ul>
-<li>فعدي؟ هو بعده بالشتعل</li>
+<li dir="auto">حتى انام</li>
 </ul>
 </li>
-<li>
-<p>My mother is still sleeping.</p>
+<li dir="auto">
+<p dir="auto">So he can understand</p>
 <ul>
-<li>امي بعدها تنام</li>
-</ul>
-</li>
-<li>
-<p>I am still hungry (f).</p>
-<ul>
-<li>اني بعدني جوعنة</li>
+<li dir="auto">حتى يفتهم</li>
 </ul>
 </li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-17"><summary aria-label="1.14. Verb Conjugation Tables" data-title="Verb Conjugation Tables" data-number="1.14"><header><h3 class="tree-heading"><span class="taxon">1.14. </span><span class="section-title">Verb Conjugation Tables</span></h3></header></summary><section class="block branch"><details open="" id="r40-section-18"><summary aria-label="1.14.1. Double &amp; Weak" data-title="Double &amp; Weak" data-number="1.14.1"><header><h4 class="tree-heading"><span class="taxon">1.14.1. </span><span class="section-title">Double &amp; Weak</span></h4></header></summary><ul>
-<li>
-<p>Double verbs</p>
+</details></section><section class="block branch" id="r40-section-15"><details open=""><summary aria-label="1.12.2. حتى او...ما" data-title="حتى او...ما" data-number="1.12.2"><header><h4 class="tree-heading"><span class="taxon">1.12.2. </span><span class="section-title">حتى او…ما</span></h4></header></summary><ul>
+<li dir="auto">Conditional sentence expressing the negative result.</li>
+<li dir="auto">Means &#34;even if…not/no&#34;.</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>جذر عنده two letters</li>
+<li dir="auto">
+<p dir="auto">Even if she is still young I do not let her go with you.</p>
+<ul>
+<li dir="auto">حتى لو بعدها زغيرة ما أخليها تجي وياك</li>
 </ul>
 </li>
-<li>
-<p>Weak</p>
-<ul>
-<li>جذر عنده vowel</li>
 </ul>
 </li>
-<li>
-<p>Table:</p>
+</ul>
+</details></section></details></section><section class="block branch" id="r40-section-16"><details open=""><summary aria-label="1.13. بعدني" data-title="بعدني" data-number="1.13"><header><h3 class="tree-heading"><span class="taxon">1.13. </span><span class="section-title">بعدني</span></h3></header></summary><ul>
+<li dir="auto">Expression of &#34;still&#34;/until now</li>
+<li dir="auto">
+<p dir="auto">Constructed with بعد + personal pronoun</p>
+<ul>
+<li dir="auto">Note that this takes the <strong>verbal</strong> form of the personal pronoun, so &#34;still I&#34; is بعدني</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Fadi? He is still at work.</p>
+<ul>
+<li dir="auto">فعدي؟ هو بعده بالشتعل</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">My mother is still sleeping.</p>
+<ul>
+<li dir="auto">امي بعدها تنام</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">I am still hungry (f).</p>
+<ul>
+<li dir="auto">اني بعدني جوعنة</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r40-section-17"><details open=""><summary aria-label="1.14. Verb Conjugation Tables" data-title="Verb Conjugation Tables" data-number="1.14"><header><h3 class="tree-heading"><span class="taxon">1.14. </span><span class="section-title">Verb Conjugation Tables</span></h3></header></summary><section class="block branch" id="r40-section-18"><details open=""><summary aria-label="1.14.1. Double &amp; Weak" data-title="Double &amp; Weak" data-number="1.14.1"><header><h4 class="tree-heading"><span class="taxon">1.14.1. </span><span class="section-title">Double &amp; Weak</span></h4></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Double verbs</p>
+<ul>
+<li dir="auto">جذر عنده two letters</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Weak</p>
+<ul>
+<li dir="auto">جذر عنده vowel</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Table:</p>
 <table>
 <thead>
 <tr>
@@ -390,170 +448,342 @@ Tags: <a class="link local" href="/notes/eb44cc9b-3027-4bd9-a635-78da4f61cccb/">
 </table>
 </li>
 </ul>
-</details></section></details></section></details></section><section class="block branch"><details open="" id="r40-section-19"><summary aria-label="2. Phrases" data-title="Phrases" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Phrases</span></h2></header></summary><section class="block branch"><details open="" id="r40-section-20"><summary aria-label="2.1. الله بالخير" data-title="الله بالخير" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">الله بالخير</span></h3></header></summary><ul>
-<li>God bless</li>
+</details></section></details></section></details></section><section class="block branch" id="r40-section-19"><details open=""><summary aria-label="2. Phrases" data-title="Phrases" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Phrases</span></h2></header></summary><section class="block branch" id="r40-section-20"><details open=""><summary aria-label="2.1. الله بالخير" data-title="الله بالخير" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">الله بالخير</span></h3></header></summary><ul>
+<li dir="auto">God bless</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-21"><summary aria-label="2.2. شكو ماكو" data-title="شكو ماكو" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">شكو ماكو</span></h3></header></summary><ul>
-<li>What&#39;s up?</li>
+</details></section><section class="block branch" id="r40-section-21"><details open=""><summary aria-label="2.2. شكو ماكو" data-title="شكو ماكو" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">شكو ماكو</span></h3></header></summary><ul>
+<li dir="auto">What&#39;s up?</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-22"><summary aria-label="2.3. علع كيف + الصمائر" data-title="علع كيف + الصمائر" data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">علع كيف + الصمائر</span></h3></header></summary><ul>
-<li>As someone likes; take it easy with</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-22"><details open=""><summary aria-label="2.3. علع كيف + الصمائر" data-title="علع كيف + الصمائر" data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">علع كيف + الصمائر</span></h3></header></summary><ul>
+<li dir="auto">As someone likes; take it easy with</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>علع كيفي - As I like</li>
-<li>علع كيفك بالسيارة - Take it (you, M) easy with the driving</li>
+<li dir="auto">علع كيفي - As I like</li>
+<li dir="auto">علع كيفك بالسيارة - Take it (you, M) easy with the driving</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-23"><summary aria-label="2.4. هاي وين + الصمائر" data-title="هاي وين + الصمائر" data-number="2.4"><header><h3 class="tree-heading"><span class="taxon">2.4. </span><span class="section-title">هاي وين + الصمائر</span></h3></header></summary><ul>
-<li>Where have (you) been?</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-23"><details open=""><summary aria-label="2.4. هاي وين + الصمائر" data-title="هاي وين + الصمائر" data-number="2.4"><header><h3 class="tree-heading"><span class="taxon">2.4. </span><span class="section-title">هاي وين + الصمائر</span></h3></header></summary><ul>
+<li dir="auto">Where have (you) been?</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>اي وين همه/ هاي وينهم - Where have they been?</li>
+<li dir="auto">اي وين همه/ هاي وينهم - Where have they been?</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-24"><summary aria-label="2.5. لا غالي ولا رحيص" data-title="لا غالي ولا رحيص" data-number="2.5"><header><h3 class="tree-heading"><span class="taxon">2.5. </span><span class="section-title">لا غالي ولا رحيص</span></h3></header></summary><ul>
-<li>Neither expensive nor cheap</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-24"><details open=""><summary aria-label="2.5. لا غالي ولا رحيص" data-title="لا غالي ولا رحيص" data-number="2.5"><header><h3 class="tree-heading"><span class="taxon">2.5. </span><span class="section-title">لا غالي ولا رحيص</span></h3></header></summary><ul>
+<li dir="auto">Neither expensive nor cheap</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>السيارة لا غالي ولا رحيص - The car is neither expensive nor cheap</li>
+<li dir="auto">السيارة لا غالي ولا رحيص - The car is neither expensive nor cheap</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-25"><summary aria-label="2.6. لا شيش ولا كباب" data-title="لا شيش ولا كباب" data-number="2.6"><header><h3 class="tree-heading"><span class="taxon">2.6. </span><span class="section-title">لا شيش ولا كباب</span></h3></header></summary><ul>
-<li>Not bad/okay/so-so (lit <em>neither the skewer nor the meat</em>)</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-25"><details open=""><summary aria-label="2.6. لا شيش ولا كباب" data-title="لا شيش ولا كباب" data-number="2.6"><header><h3 class="tree-heading"><span class="taxon">2.6. </span><span class="section-title">لا شيش ولا كباب</span></h3></header></summary><ul>
+<li dir="auto">Not bad/okay/so-so (lit <em>neither the skewer nor the meat</em>)</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>الاكل لا شيش ولا كباب - The food is okay</li>
+<li dir="auto">الاكل لا شيش ولا كباب - The food is okay</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-26"><summary aria-label="2.7. شمدري + الصمائر" data-title="شمدري + الصمائر" data-number="2.7"><header><h3 class="tree-heading"><span class="taxon">2.7. </span><span class="section-title">شمدري + الصمائر</span></h3></header></summary><ul>
-<li>How does (pronoun) know?</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-26"><details open=""><summary aria-label="2.7. شمدري + الصمائر" data-title="شمدري + الصمائر" data-number="2.7"><header><h3 class="tree-heading"><span class="taxon">2.7. </span><span class="section-title">شمدري + الصمائر</span></h3></header></summary><ul>
+<li dir="auto">How does (pronoun) know?</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>شمدريه آني جوعان - How does he know I am hungry?</li>
+<li dir="auto">شمدريه آني جوعان - How does he know I am hungry?</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-27"><summary aria-label="2.8. الله يخلي + الصمائر" data-title="الله يخلي + الصمائر" data-number="2.8"><header><h3 class="tree-heading"><span class="taxon">2.8. </span><span class="section-title">الله يخلي + الصمائر</span></h3></header></summary><ul>
-<li>May god preserve/keep</li>
-<li>Sometimes used as <em>please</em></li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-27"><details open=""><summary aria-label="2.8. الله يخلي + الصمائر" data-title="الله يخلي + الصمائر" data-number="2.8"><header><h3 class="tree-heading"><span class="taxon">2.8. </span><span class="section-title">الله يخلي + الصمائر</span></h3></header></summary><ul>
+<li dir="auto">May god preserve/keep</li>
+<li dir="auto">Sometimes used as <em>please</em></li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>الله يخليك، وين التكسي؟ - Please, where is the taxi?</li>
+<li dir="auto">الله يخليك، وين التكسي؟ - Please, where is the taxi?</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-28"><summary aria-label="2.9. يا الله" data-title="يا الله" data-number="2.9"><header><h3 class="tree-heading"><span class="taxon">2.9. </span><span class="section-title">يا الله</span></h3></header></summary><ul>
-<li>Said when someone is about to begin something</li>
+</details></section><section class="block branch" id="r40-section-28"><details open=""><summary aria-label="2.9. يا الله" data-title="يا الله" data-number="2.9"><header><h3 class="tree-heading"><span class="taxon">2.9. </span><span class="section-title">يا الله</span></h3></header></summary><ul>
+<li dir="auto">Said when someone is about to begin something</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-29"><summary aria-label="2.10. بلله" data-title="بلله" data-number="2.10"><header><h3 class="tree-heading"><span class="taxon">2.10. </span><span class="section-title">بلله</span></h3></header></summary><ul>
-<li>Is it so? Is it true? Please</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-29"><details open=""><summary aria-label="2.10. بلله" data-title="بلله" data-number="2.10"><header><h3 class="tree-heading"><span class="taxon">2.10. </span><span class="section-title">بلله</span></h3></header></summary><ul>
+<li dir="auto">Is it so? Is it true? Please</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>الفندق درجة اولة - The hotel is first class</li>
-<li>بلله؟ - Really?</li>
-<li>بلله فد جكارة - Would you give me a cig?</li>
+<li dir="auto">الفندق درجة اولة - The hotel is first class</li>
+<li dir="auto">بلله؟ - Really?</li>
+<li dir="auto">بلله فد جكارة - Would you give me a cig?</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-30"><summary aria-label="2.11. مو بلله؟" data-title="مو بلله؟" data-number="2.11"><header><h3 class="tree-heading"><span class="taxon">2.11. </span><span class="section-title">مو بلله؟</span></h3></header></summary><ul>
-<li>Isn&#39;t it so? Isn&#39;t it?</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-30"><details open=""><summary aria-label="2.11. مو بلله؟" data-title="مو بلله؟" data-number="2.11"><header><h3 class="tree-heading"><span class="taxon">2.11. </span><span class="section-title">مو بلله؟</span></h3></header></summary><ul>
+<li dir="auto">Isn&#39;t it so? Isn&#39;t it?</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>الغرق بلد قديم، مو بلله؟ - Iraq is an ancient country, isn&#39;t it?</li>
+<li dir="auto">الغرق بلد قديم، مو بلله؟ - Iraq is an ancient country, isn&#39;t it?</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-31"><summary aria-label="2.12. علع عيني، علع راسي" data-title="علع عيني، علع راسي" data-number="2.12"><header><h3 class="tree-heading"><span class="taxon">2.12. </span><span class="section-title">علع عيني، علع راسي</span></h3></header></summary><ul>
-<li>With pleasure (lit <em>on my head</em> or <em>on my eye</em>)</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-31"><details open=""><summary aria-label="2.12. علع عيني، علع راسي" data-title="علع عيني، علع راسي" data-number="2.12"><header><h3 class="tree-heading"><span class="taxon">2.12. </span><span class="section-title">علع عيني، علع راسي</span></h3></header></summary><ul>
+<li dir="auto">With pleasure (lit <em>on my head</em> or <em>on my eye</em>)</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>علع عيني، اصعد بالسيارة - With pleasure, get in the car</li>
+<li dir="auto">علع عيني، اصعد بالسيارة - With pleasure, get in the car</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-32"><summary aria-label="2.13. علع فكرة" data-title="علع فكرة" data-number="2.13"><header><h3 class="tree-heading"><span class="taxon">2.13. </span><span class="section-title">علع فكرة</span></h3></header></summary><ul>
-<li>By the way</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-32"><details open=""><summary aria-label="2.13. علع فكرة" data-title="علع فكرة" data-number="2.13"><header><h3 class="tree-heading"><span class="taxon">2.13. </span><span class="section-title">علع فكرة</span></h3></header></summary><ul>
+<li dir="auto">By the way</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>علع فكرة شلونه المطعم؟ - By the way, how was the resturant?</li>
+<li dir="auto">علع فكرة شلونه المطعم؟ - By the way, how was the resturant?</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-33"><summary aria-label="2.14. علع كل حال" data-title="علع كل حال" data-number="2.14"><header><h3 class="tree-heading"><span class="taxon">2.14. </span><span class="section-title">علع كل حال</span></h3></header></summary><ul>
-<li>In any case, anyway</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-33"><details open=""><summary aria-label="2.14. علع كل حال" data-title="علع كل حال" data-number="2.14"><header><h3 class="tree-heading"><span class="taxon">2.14. </span><span class="section-title">علع كل حال</span></h3></header></summary><ul>
+<li dir="auto">In any case, anyway</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>علع كل حل هو راح يزوح للعرق - Anyways, he will go to Iraq</li>
+<li dir="auto">علع كل حل هو راح يزوح للعرق - Anyways, he will go to Iraq</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-34"><summary aria-label="2.15. شعبل + الصمائر" data-title="شعبل + الصمائر" data-number="2.15"><header><h3 class="tree-heading"><span class="taxon">2.15. </span><span class="section-title">شعبل + الصمائر</span></h3></header></summary><ul>
-<li>What did you think?</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-34"><details open=""><summary aria-label="2.15. شعبل + الصمائر" data-title="شعبل + الصمائر" data-number="2.15"><header><h3 class="tree-heading"><span class="taxon">2.15. </span><span class="section-title">شعبل + الصمائر</span></h3></header></summary><ul>
+<li dir="auto">What did you think?</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>شعبلك، الاكل مو زين؟ - What did you think, the food was not good?</li>
+<li dir="auto">شعبلك، الاكل مو زين؟ - What did you think, the food was not good?</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-35"><summary aria-label="2.16. ماشي الحال" data-title="ماشي الحال" data-number="2.16"><header><h3 class="tree-heading"><span class="taxon">2.16. </span><span class="section-title">ماشي الحال</span></h3></header></summary><ul>
-<li>Okay, not bad (lit <em>the condition is walking</em>)</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-35"><details open=""><summary aria-label="2.16. ماشي الحال" data-title="ماشي الحال" data-number="2.16"><header><h3 class="tree-heading"><span class="taxon">2.16. </span><span class="section-title">ماشي الحال</span></h3></header></summary><ul>
+<li dir="auto">Okay, not bad (lit <em>the condition is walking</em>)</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>شلوم الشغل؟ - How is the work?</li>
-<li>ماشي الحال - Okay</li>
+<li dir="auto">شلوم الشغل؟ - How is the work?</li>
+<li dir="auto">ماشي الحال - Okay</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-36"><summary aria-label="2.17. دير بال + الصمائر" data-title="دير بال + الصمائر" data-number="2.17"><header><h3 class="tree-heading"><span class="taxon">2.17. </span><span class="section-title">دير بال + الصمائر</span></h3></header></summary><ul>
-<li>Take care, watch out, give attention to</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-36"><details open=""><summary aria-label="2.17. دير بال + الصمائر" data-title="دير بال + الصمائر" data-number="2.17"><header><h3 class="tree-heading"><span class="taxon">2.17. </span><span class="section-title">دير بال + الصمائر</span></h3></header></summary><ul>
+<li dir="auto">Take care, watch out, give attention to</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>دير بالك درستك - Give attention to your study!</li>
-<li>ديري بالچ من لسيارة - Watch out for the car!</li>
+<li dir="auto">دير بالك درستك - Give attention to your study!</li>
+<li dir="auto">ديري بالچ من لسيارة - Watch out for the car!</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-37"><summary aria-label="2.18. عاش من شاف + الصمائر" data-title="عاش من شاف + الصمائر" data-number="2.18"><header><h3 class="tree-heading"><span class="taxon">2.18. </span><span class="section-title">عاش من شاف + الصمائر</span></h3></header></summary><ul>
-<li>It has been a long time (lit <em>lived he who saw you</em>)</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-37"><details open=""><summary aria-label="2.18. عاش من شاف + الصمائر" data-title="عاش من شاف + الصمائر" data-number="2.18"><header><h3 class="tree-heading"><span class="taxon">2.18. </span><span class="section-title">عاش من شاف + الصمائر</span></h3></header></summary><ul>
+<li dir="auto">It has been a long time (lit <em>lived he who saw you</em>)</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>هاي وين؟ عاش من شافك - Where have you been? It has been a long time since I saw you.</li>
+<li dir="auto">هاي وين؟ عاش من شافك - Where have you been? It has been a long time since I saw you.</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r40-section-38"><summary aria-label="2.19. الخاطر" data-title="الخاطر" data-number="2.19"><header><h3 class="tree-heading"><span class="taxon">2.19. </span><span class="section-title">الخاطر</span></h3></header></summary><ul>
-<li>For someone&#39;s sake</li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r40-section-38"><details open=""><summary aria-label="2.19. الخاطر" data-title="الخاطر" data-number="2.19"><header><h3 class="tree-heading"><span class="taxon">2.19. </span><span class="section-title">الخاطر</span></h3></header></summary><ul>
+<li dir="auto">For someone&#39;s sake</li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <ul>
-<li>الخاطري، روح للعرق - For my sake, go to Iraq</li>
-<li>الخاطر بسمة، اكل - For Basma&#39;s sake, eat.</li>
+<li dir="auto">الخاطري، روح للعرق - For my sake, go to Iraq</li>
+<li dir="auto">الخاطر بسمة، اكل - For Basma&#39;s sake, eat.</li>
 </ul>
 </li>
 </ul>
-</details></section></details></section><section class="block branch"><details open="" id="r40-section-39"><summary aria-label="3. Tools" data-title="Tools" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Tools</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://lingualism.com/product-tag/iraqi-arabic/" title="https://lingualism.com/product-tag/iraqi-arabic/">lingualism.com/product-tag/iraqi-arabic/</a></li>
+</details></section></details></section><section class="block branch" id="r40-section-39"><details open=""><summary aria-label="3. Tools" data-title="Tools" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Tools</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://lingualism.com/product-tag/iraqi-arabic/" title="https://lingualism.com/product-tag/iraqi-arabic/">lingualism.com/product-tag/iraqi-arabic/</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">3</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/">2021 goals</a></li><li><a class="link local" href="/notes/17b6669f-2167-4ae6-aed4-c185ba0aa71a/">iraqi arabic accent project</a></li><li><a class="link local" href="/notes/90aa7fa2-ae08-436c-9c6f-96bbe21d01f5/">Khoshaba - Iraqi Dialect vs Standard Arabic</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/eb44cc9b-3027-4bd9-a635-78da4f61cccb/">arabic</a></li><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/">iraq</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">3</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-81e6ef47-b252-4240-95e2-7817174cf4e2">
+        
+        <div class="fold-label"><a class="link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/" dir="auto">2021 goals</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in 2021 goals"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/#ref-5bdb57e0-f17c-4248-a9a0-4d787f7d67dc-1">
+              
+              <span class="locator">§ 2  In Progress <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-17b6669f-2167-4ae6-aed4-c185ba0aa71a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/17b6669f-2167-4ae6-aed4-c185ba0aa71a/" dir="auto">iraqi arabic accent project</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in iraqi arabic accent project"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/17b6669f-2167-4ae6-aed4-c185ba0aa71a/#ref-5bdb57e0-f17c-4248-a9a0-4d787f7d67dc-1">
+              <span class="excerpt" dir="auto">nlp, <mark>iraqi arabic</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-90aa7fa2-ae08-436c-9c6f-96bbe21d01f5">
+        
+        <div class="fold-label"><a class="link local" href="/notes/90aa7fa2-ae08-436c-9c6f-96bbe21d01f5/" dir="auto">Khoshaba - Iraqi Dialect vs Standard Arabic</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Khoshaba - Iraqi Dialect vs Standard Arabic"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/90aa7fa2-ae08-436c-9c6f-96bbe21d01f5/#ref-5bdb57e0-f17c-4248-a9a0-4d787f7d67dc-1">
+              <span class="excerpt" dir="auto"><mark>iraqi arabic</mark>, books</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/eb44cc9b-3027-4bd9-a635-78da4f61cccb/" dir="auto">arabic</a></li><li><a class="link local" href="/notes/3d669c14-9c67-43a0-9580-04e5eeb10849/" dir="auto">iraq</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r40-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-1" title="Grammar"><span class="taxon">1. </span>Grammar</a></li><li class="toc-depth-1" data-target="r40-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-2" title="خل &#43; فعل"><span class="taxon">1.1. </span>خل &#43; فعل</a></li><li class="toc-depth-1" data-target="r40-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-3" title="هذا &amp; هدي/هاي"><span class="taxon">1.2. </span>هذا &amp; هدي/هاي</a></li><li class="toc-depth-1" data-target="r40-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-4" title="محتاج/محتاجة/محتاجين"><span class="taxon">1.3. </span>محتاج/محتاجة/محتاجين</a></li><li class="toc-depth-1" data-target="r40-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-5" title="Emphasis with personal الصمائر"><span class="taxon">1.4. </span>Emphasis with personal الصمائر</a></li><li class="toc-depth-1" data-target="r40-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-6" title="چان &#43; فعل مضارع (past modal construction)"><span class="taxon">1.5. </span>چان &#43; فعل مضارع (past modal construction)</a></li><li class="toc-depth-1" data-target="r40-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-7" title="اللي"><span class="taxon">1.6. </span>اللي</a></li><li class="toc-depth-1" data-target="r40-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-8" title="إذا &amp; لو"><span class="taxon">1.7. </span>إذا &amp; لو</a></li><li class="toc-depth-1" data-target="r40-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-9" title="يخبل"><span class="taxon">1.8. </span>يخبل</a></li><li class="toc-depth-1" data-target="r40-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-10" title="معجب ب"><span class="taxon">1.9. </span>معجب ب</a></li><li class="toc-depth-1" data-target="r40-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-11" title="ما/م/مو"><span class="taxon">1.10. </span>ما/م/مو</a></li><li class="toc-depth-1" data-target="r40-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-12" title="Special construction of ناس"><span class="taxon">1.11. </span>Special construction of ناس</a></li><li class="toc-depth-1" data-target="r40-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-13" title="حتى"><span class="taxon">1.12. </span>حتى</a></li><li class="toc-depth-2" data-target="r40-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-14" title="حتى"><span class="taxon">1.12.1. </span>حتى</a></li><li class="toc-depth-2" data-target="r40-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-15" title="حتى او...ما"><span class="taxon">1.12.2. </span>حتى او...ما</a></li><li class="toc-depth-1" data-target="r40-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-16" title="بعدني"><span class="taxon">1.13. </span>بعدني</a></li><li class="toc-depth-1" data-target="r40-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-17" title="Verb Conjugation Tables"><span class="taxon">1.14. </span>Verb Conjugation Tables</a></li><li class="toc-depth-2" data-target="r40-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-18" title="Double &amp; Weak"><span class="taxon">1.14.1. </span>Double &amp; Weak</a></li><li class="toc-depth-0" data-target="r40-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-19" title="Phrases"><span class="taxon">2. </span>Phrases</a></li><li class="toc-depth-1" data-target="r40-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-20" title="الله بالخير"><span class="taxon">2.1. </span>الله بالخير</a></li><li class="toc-depth-1" data-target="r40-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-21" title="شكو ماكو"><span class="taxon">2.2. </span>شكو ماكو</a></li><li class="toc-depth-1" data-target="r40-section-22"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-22" title="علع كيف &#43; الصمائر"><span class="taxon">2.3. </span>علع كيف &#43; الصمائر</a></li><li class="toc-depth-1" data-target="r40-section-23"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-23" title="هاي وين &#43; الصمائر"><span class="taxon">2.4. </span>هاي وين &#43; الصمائر</a></li><li class="toc-depth-1" data-target="r40-section-24"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-24" title="لا غالي ولا رحيص"><span class="taxon">2.5. </span>لا غالي ولا رحيص</a></li><li class="toc-depth-1" data-target="r40-section-25"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-25" title="لا شيش ولا كباب"><span class="taxon">2.6. </span>لا شيش ولا كباب</a></li><li class="toc-depth-1" data-target="r40-section-26"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-26" title="شمدري &#43; الصمائر"><span class="taxon">2.7. </span>شمدري &#43; الصمائر</a></li><li class="toc-depth-1" data-target="r40-section-27"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-27" title="الله يخلي &#43; الصمائر"><span class="taxon">2.8. </span>الله يخلي &#43; الصمائر</a></li><li class="toc-depth-1" data-target="r40-section-28"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-28" title="يا الله"><span class="taxon">2.9. </span>يا الله</a></li><li class="toc-depth-1" data-target="r40-section-29"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-29" title="بلله"><span class="taxon">2.10. </span>بلله</a></li><li class="toc-depth-1" data-target="r40-section-30"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-30" title="مو بلله؟"><span class="taxon">2.11. </span>مو بلله؟</a></li><li class="toc-depth-1" data-target="r40-section-31"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-31" title="علع عيني، علع راسي"><span class="taxon">2.12. </span>علع عيني، علع راسي</a></li><li class="toc-depth-1" data-target="r40-section-32"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-32" title="علع فكرة"><span class="taxon">2.13. </span>علع فكرة</a></li><li class="toc-depth-1" data-target="r40-section-33"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-33" title="علع كل حال"><span class="taxon">2.14. </span>علع كل حال</a></li><li class="toc-depth-1" data-target="r40-section-34"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-34" title="شعبل &#43; الصمائر"><span class="taxon">2.15. </span>شعبل &#43; الصمائر</a></li><li class="toc-depth-1" data-target="r40-section-35"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-35" title="ماشي الحال"><span class="taxon">2.16. </span>ماشي الحال</a></li><li class="toc-depth-1" data-target="r40-section-36"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-36" title="دير بال &#43; الصمائر"><span class="taxon">2.17. </span>دير بال &#43; الصمائر</a></li><li class="toc-depth-1" data-target="r40-section-37"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-37" title="عاش من شاف &#43; الصمائر"><span class="taxon">2.18. </span>عاش من شاف &#43; الصمائر</a></li><li class="toc-depth-1" data-target="r40-section-38"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-38" title="الخاطر"><span class="taxon">2.19. </span>الخاطر</a></li><li class="toc-depth-0" data-target="r40-section-39"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-39" title="Tools"><span class="taxon">3. </span>Tools</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r40-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-1" title="Grammar"><span class="taxon">1. </span><bdi>Grammar</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-2" title="خل &#43; فعل"><span class="taxon">1.1. </span><bdi>خل &#43; فعل</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-3" title="هذا &amp; هدي/هاي"><span class="taxon">1.2. </span><bdi>هذا &amp; هدي/هاي</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-4" title="محتاج/محتاجة/محتاجين"><span class="taxon">1.3. </span><bdi>محتاج/محتاجة/محتاجين</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-5" title="Emphasis with personal الصمائر"><span class="taxon">1.4. </span><bdi>Emphasis with personal الصمائر</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-6" title="چان &#43; فعل مضارع (past modal construction)"><span class="taxon">1.5. </span><bdi>چان &#43; فعل مضارع (past modal construction)</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-7"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-7" title="اللي"><span class="taxon">1.6. </span><bdi>اللي</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-8"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-8" title="إذا &amp; لو"><span class="taxon">1.7. </span><bdi>إذا &amp; لو</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-9"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-9" title="يخبل"><span class="taxon">1.8. </span><bdi>يخبل</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-10"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-10" title="معجب ب"><span class="taxon">1.9. </span><bdi>معجب ب</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-11"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-11" title="ما/م/مو"><span class="taxon">1.10. </span><bdi>ما/م/مو</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-12"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-12" title="Special construction of ناس"><span class="taxon">1.11. </span><bdi>Special construction of ناس</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-13"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-13" title="حتى"><span class="taxon">1.12. </span><bdi>حتى</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r40-section-14"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-14" title="حتى"><span class="taxon">1.12.1. </span><bdi>حتى</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r40-section-15"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-15" title="حتى او...ما"><span class="taxon">1.12.2. </span><bdi>حتى او...ما</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-16"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-16" title="بعدني"><span class="taxon">1.13. </span><bdi>بعدني</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-17"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-17" title="Verb Conjugation Tables"><span class="taxon">1.14. </span><bdi>Verb Conjugation Tables</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r40-section-18"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-18" title="Double &amp; Weak"><span class="taxon">1.14.1. </span><bdi>Double &amp; Weak</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r40-section-19"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-19" title="Phrases"><span class="taxon">2. </span><bdi>Phrases</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-20"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-20" title="الله بالخير"><span class="taxon">2.1. </span><bdi>الله بالخير</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-21"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-21" title="شكو ماكو"><span class="taxon">2.2. </span><bdi>شكو ماكو</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-22"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-22" title="علع كيف &#43; الصمائر"><span class="taxon">2.3. </span><bdi>علع كيف &#43; الصمائر</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-23"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-23" title="هاي وين &#43; الصمائر"><span class="taxon">2.4. </span><bdi>هاي وين &#43; الصمائر</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-24"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-24" title="لا غالي ولا رحيص"><span class="taxon">2.5. </span><bdi>لا غالي ولا رحيص</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-25"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-25" title="لا شيش ولا كباب"><span class="taxon">2.6. </span><bdi>لا شيش ولا كباب</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-26"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-26" title="شمدري &#43; الصمائر"><span class="taxon">2.7. </span><bdi>شمدري &#43; الصمائر</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-27"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-27" title="الله يخلي &#43; الصمائر"><span class="taxon">2.8. </span><bdi>الله يخلي &#43; الصمائر</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-28"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-28" title="يا الله"><span class="taxon">2.9. </span><bdi>يا الله</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-29"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-29" title="بلله"><span class="taxon">2.10. </span><bdi>بلله</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-30"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-30" title="مو بلله؟"><span class="taxon">2.11. </span><bdi>مو بلله؟</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-31"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-31" title="علع عيني، علع راسي"><span class="taxon">2.12. </span><bdi>علع عيني، علع راسي</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-32"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-32" title="علع فكرة"><span class="taxon">2.13. </span><bdi>علع فكرة</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-33"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-33" title="علع كل حال"><span class="taxon">2.14. </span><bdi>علع كل حال</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-34"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-34" title="شعبل &#43; الصمائر"><span class="taxon">2.15. </span><bdi>شعبل &#43; الصمائر</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-35"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-35" title="ماشي الحال"><span class="taxon">2.16. </span><bdi>ماشي الحال</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-36"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-36" title="دير بال &#43; الصمائر"><span class="taxon">2.17. </span><bdi>دير بال &#43; الصمائر</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-37"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-37" title="عاش من شاف &#43; الصمائر"><span class="taxon">2.18. </span><bdi>عاش من شاف &#43; الصمائر</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r40-section-38"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-38" title="الخاطر"><span class="taxon">2.19. </span><bdi>الخاطر</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r40-section-39"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r40-section-39" title="Tools"><span class="taxon">3. </span><bdi>Tools</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 3</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

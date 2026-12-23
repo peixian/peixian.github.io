@@ -1,46 +1,144 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Cliffe: UN Peace and Security Reform · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Cliffe: UN Peace and Security Reform · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Cliffe: UN Peace and Security Reform</span> <a class="slug" href="/notes/8432f27d-0bb5-484e-b3f6-360b0d04b91d/" title="8432F27D-0BB5-484E-B3F6-360B0D04B91D" aria-label="Permanent link to Cliffe: UN Peace and Security Reform">[8432f27d]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">articles</a>, <a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/">un and global governance lecture 12</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="8432f27d-0bb5-484e-b3f6-360b0d04b91d">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Cliffe: UN Peace and Security Reform</span> <a class="slug" href="/notes/8432f27d-0bb5-484e-b3f6-360b0d04b91d/" title="8432F27D-0BB5-484E-B3F6-360B0D04B91D" aria-label="Permanent link to Cliffe: UN Peace and Security Reform">[8432f27d]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" data-mention="5d4fd56c-329e-4881-aebc-efe6ddf0f29d" title="articles" dir="auto">articles</a> · <a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/" data-mention="779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd" title="un and global governance lecture 12" dir="auto">un and global governance lecture 12</a></p>
 <ul>
-<li>“UN Peace and Security Reform: Cautious Steps in the Right Direction | Center on International Cooperation.”</li>
-<li><a class="link external bare-url" href="https://cic.nyu.edu/publications/un-peace-and-security-reform-cautious-steps-right-direction" title="https://cic.nyu.edu/publications/un-peace-and-security-reform-cautious-steps-right-direction">cic.nyu.edu/publications/un-peace-and-security-reform-cautious-steps-right-direction</a></li>
-<li>article analyzes <a class="link local" href="/notes/4f209e99-f507-4b95-8b6a-19241e0368c7/">antonio guterres</a> adoped <a class="link local" href="/notes/042dc2ea-61a5-4bbf-aa8b-d1e233a8023a/">High-Level Independent Panel on UN Peace Operations (HIPPO)</a>, <a class="link local" href="/notes/7a16c8dc-7451-4184-969d-5b1ea6a5a438/">advisory group of experts (AGE)</a>, and <a class="link local" href="/notes/ea3d0fa6-d3e6-4497-8c42-c082f27653fc/">UNSCR 1325</a></li>
-<li>sec-gen proposes changing the department of political affairs to include peacebuilding, and changing the DPO to manage large field missions</li>
-<li>
-<p>resolves:</p>
+<li dir="auto">“UN Peace and Security Reform: Cautious Steps in the Right Direction | Center on International Cooperation.”</li>
+<li dir="auto"><a class="link external bare-url" href="https://cic.nyu.edu/publications/un-peace-and-security-reform-cautious-steps-right-direction" title="https://cic.nyu.edu/publications/un-peace-and-security-reform-cautious-steps-right-direction">cic.nyu.edu/publications/un-peace-and-security-reform-cautious-steps-right-direction</a></li>
+<li dir="auto">article analyzes <a class="link local" href="/notes/4f209e99-f507-4b95-8b6a-19241e0368c7/" data-mention="4f209e99-f507-4b95-8b6a-19241e0368c7" title="antonio guterres" id="ref-4f209e99-f507-4b95-8b6a-19241e0368c7-1">antonio guterres</a> adoped <a class="link local" href="/notes/042dc2ea-61a5-4bbf-aa8b-d1e233a8023a/" data-mention="042dc2ea-61a5-4bbf-aa8b-d1e233a8023a" title="High-Level Independent Panel on UN Peace Operations (HIPPO)" id="ref-042dc2ea-61a5-4bbf-aa8b-d1e233a8023a-1">High-Level Independent Panel on UN Peace Operations (HIPPO)</a>, <a class="link local" href="/notes/7a16c8dc-7451-4184-969d-5b1ea6a5a438/" data-mention="7a16c8dc-7451-4184-969d-5b1ea6a5a438" title="advisory group of experts (AGE)" id="ref-7a16c8dc-7451-4184-969d-5b1ea6a5a438-1">advisory group of experts (AGE)</a>, and <a class="link local" href="/notes/ea3d0fa6-d3e6-4497-8c42-c082f27653fc/" data-mention="ea3d0fa6-d3e6-4497-8c42-c082f27653fc" title="UNSCR 1325" id="ref-ea3d0fa6-d3e6-4497-8c42-c082f27653fc-1">UNSCR 1325</a></li>
+<li dir="auto">sec-gen proposes changing the department of political affairs to include peacebuilding, and changing the DPO to manage large field missions</li>
+<li dir="auto">
+<p dir="auto">resolves:</p>
 <ul>
-<li>no more overlap between DPA and DPKO (both missions had become political and operational)</li>
-<li>allows UN to deploy a &#34;spectrum of operations&#34;</li>
-<li>mission transitions should be made smoother</li>
+<li dir="auto">no more overlap between DPA and DPKO (both missions had become political and operational)</li>
+<li dir="auto">allows UN to deploy a &#34;spectrum of operations&#34;</li>
+<li dir="auto">mission transitions should be made smoother</li>
 </ul>
 </li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/1aa84dea6b3ee36147b97935da2ba38c.png" alt="file:2021-04-20_08-21-20_screenshot.png" width="669" height="678"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/1aa84dea6b3ee36147b97935da2ba38c.png" alt="file:2021-04-20_08-21-20_screenshot.png" width="669" height="678"/></p>
 <ul>
-<li>
-<p>potential issues:</p>
+<li dir="auto">
+<p dir="auto">potential issues:</p>
 <ul>
-<li>institutional support functions are still separated from the peacebuilding groups</li>
-<li>peacebuilding support no longer has a direct line to SG, must be through the DPPA, and becoming tied to a single pillar</li>
-<li>no discussions of what gender looks like</li>
-<li>maangement reforms are not addressed</li>
-<li>authority is delegated, but fiscal responsibilities are not</li>
-<li>politics remain the same: USGs for Political Affairs and PO are the same, held by the <a class="link local" href="/notes/97bd1e12-9693-4cf4-8a7e-61dfac324300/">united states</a> and <a class="link local" href="/notes/2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22/">france</a></li>
+<li dir="auto">institutional support functions are still separated from the peacebuilding groups</li>
+<li dir="auto">peacebuilding support no longer has a direct line to SG, must be through the DPPA, and becoming tied to a single pillar</li>
+<li dir="auto">no discussions of what gender looks like</li>
+<li dir="auto">maangement reforms are not addressed</li>
+<li dir="auto">authority is delegated, but fiscal responsibilities are not</li>
+<li dir="auto">politics remain the same: USGs for Political Affairs and PO are the same, held by the <a class="link local" href="/notes/97bd1e12-9693-4cf4-8a7e-61dfac324300/" data-mention="97bd1e12-9693-4cf4-8a7e-61dfac324300" title="united states" id="ref-97bd1e12-9693-4cf4-8a7e-61dfac324300-1">united states</a> and <a class="link local" href="/notes/2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22/" data-mention="2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22" title="france" id="ref-2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22-1">france</a></li>
 </ul>
 </li>
 </ul>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">1</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/">un and global governance lecture 12</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">8</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/7a16c8dc-7451-4184-969d-5b1ea6a5a438/">advisory group of experts (AGE)</a></li><li><a class="link local" href="/notes/4f209e99-f507-4b95-8b6a-19241e0368c7/">antonio guterres</a></li><li><a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">articles</a></li><li><a class="link local" href="/notes/2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22/">france</a></li><li><a class="link local" href="/notes/042dc2ea-61a5-4bbf-aa8b-d1e233a8023a/">High-Level Independent Panel on UN Peace Operations (HIPPO)</a></li><li><a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/">un and global governance lecture 12</a></li><li><a class="link local" href="/notes/97bd1e12-9693-4cf4-8a7e-61dfac324300/">united states</a></li><li><a class="link local" href="/notes/ea3d0fa6-d3e6-4497-8c42-c082f27653fc/">UNSCR 1325</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd">
+        
+        <div class="fold-label"><a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/" dir="auto">un and global governance lecture 12</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in un and global governance lecture 12"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/#ref-8432f27d-0bb5-484e-b3f6-360b0d04b91d-1">
+              <span class="excerpt" dir="auto"><mark>Cliffe: UN Peace and Security Reform</mark> praises the reorganization</span>
+              <span class="locator">§ 4  readings <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">8</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/7a16c8dc-7451-4184-969d-5b1ea6a5a438/" dir="auto">advisory group of experts (AGE)</a></li><li><a class="link local" href="/notes/4f209e99-f507-4b95-8b6a-19241e0368c7/" dir="auto">antonio guterres</a></li><li><a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" dir="auto">articles</a></li><li><a class="link local" href="/notes/2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22/" dir="auto">france</a></li><li><a class="link local" href="/notes/042dc2ea-61a5-4bbf-aa8b-d1e233a8023a/" dir="auto">High-Level Independent Panel on UN Peace Operations (HIPPO)</a></li><li><a class="link local" href="/notes/779e6ef7-2a90-4d3e-a0ae-78b25f1c3fcd/" dir="auto">un and global governance lecture 12</a></li><li><a class="link local" href="/notes/97bd1e12-9693-4cf4-8a7e-61dfac324300/" dir="auto">united states</a></li><li><a class="link local" href="/notes/ea3d0fa6-d3e6-4497-8c42-c082f27653fc/" dir="auto">UNSCR 1325</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

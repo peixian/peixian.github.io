@@ -1,105 +1,209 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis</span> <a class="slug" href="/notes/2bafac15-0659-4c75-9eb0-41d308c0dd92/" title="2BAFAC15-0659-4C75-9EB0-41D308C0DD92" aria-label="Permanent link to Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis">[2bafac15]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/">talks</a>, <a class="link local" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/">lebanon</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="2bafac15-0659-4c75-9eb0-41d308c0dd92">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis</span> <a class="slug" href="/notes/2bafac15-0659-4c75-9eb0-41d308c0dd92/" title="2BAFAC15-0659-4C75-9EB0-41D308C0DD92" aria-label="Permanent link to Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis">[2bafac15]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" data-mention="f6bb188d-ba42-48aa-958e-21ce91dc147c" title="talks" dir="auto">talks</a> · <a class="link local" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/" data-mention="d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac" title="lebanon" dir="auto">lebanon</a></p>
+<p dir="auto">
 Talk given by Ziad Abu-Rish on May 27th, 2020.</p>
-<p>
+<p dir="auto">
 3 parts to talk:</p>
 <ul>
-<li>Multiple crises</li>
-<li>Taking stock</li>
-<li><a class="link local" href="/notes/a06959ef-a349-4f8e-b58a-4c8b11a83daa/">covid</a>-19 issues</li>
+<li dir="auto">Multiple crises</li>
+<li dir="auto">Taking stock</li>
+<li dir="auto"><a class="link local" href="/notes/a06959ef-a349-4f8e-b58a-4c8b11a83daa/" data-mention="a06959ef-a349-4f8e-b58a-4c8b11a83daa" title="covid" id="ref-a06959ef-a349-4f8e-b58a-4c8b11a83daa-1">covid</a>-19 issues</li>
 </ul>
-<section class="block branch"><details open="" id="r6-section-1"><summary aria-label="1. Multiple Crises" data-title="Multiple Crises" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Multiple Crises</span></h2></header></summary><p>Many crises at play here:</p>
+<section class="block branch" id="r6-section-1"><details open=""><summary aria-label="1. Multiple Crises" data-title="Multiple Crises" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Multiple Crises</span></h2></header></summary><p dir="auto">Many crises at play here:</p>
 <ol>
-<li>
-<p>Financial Crisis</p>
+<li dir="auto">
+<p dir="auto">Financial Crisis</p>
 <ul>
-<li>Literal shortage of dollars</li>
+<li dir="auto">Literal shortage of dollars</li>
 </ul>
 </li>
-<li>
-<p>Fiscal Crisis</p>
+<li dir="auto">
+<p dir="auto">Fiscal Crisis</p>
 <ul>
-<li>
-<p>Chronic deficit</p>
+<li dir="auto">
+<p dir="auto">Chronic deficit</p>
 <ul>
-<li>Large chunk of spending (1/3rd) is used for just servicing debt</li>
+<li dir="auto">Large chunk of spending (1/3rd) is used for just servicing debt</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>Employment Crisis</li>
-<li>
-<p>Infrastructure Crisis</p>
+<li dir="auto">Employment Crisis</li>
+<li dir="auto">
+<p dir="auto">Infrastructure Crisis</p>
 <ul>
-<li>Most people pay 2 electricity bills &amp; water bills</li>
+<li dir="auto">Most people pay 2 electricity bills &amp; water bills</li>
 </ul>
 </li>
-<li>
-<p>Political Crisis</p>
+<li dir="auto">
+<p dir="auto">Political Crisis</p>
 <ul>
-<li>Electoral politics has failed to provide a solution</li>
+<li dir="auto">Electoral politics has failed to provide a solution</li>
 </ul>
 </li>
 </ol>
-</details></section><section class="block branch"><details open="" id="r6-section-2"><summary aria-label="2. Taking Stock of the Protest Movement" data-title="Taking Stock of the Protest Movement" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Taking Stock of the Protest Movement</span></h2></header></summary><ul>
-<li>
-<p>Greviances go beyond the whatsapp tax</p>
+</details></section><section class="block branch" id="r6-section-2"><details open=""><summary aria-label="2. Taking Stock of the Protest Movement" data-title="Taking Stock of the Protest Movement" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Taking Stock of the Protest Movement</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Greviances go beyond the whatsapp tax</p>
 <ul>
-<li>whatsapp tax is very minor overall</li>
+<li dir="auto">whatsapp tax is very minor overall</li>
 </ul>
 </li>
-<li>Protests were largely big tent</li>
-<li>
-<p>State deployed a variety of violent tactics</p>
+<li dir="auto">Protests were largely big tent</li>
+<li dir="auto">
+<p dir="auto">State deployed a variety of violent tactics</p>
 <ul>
-<li>Army to contain movement</li>
-<li>Military tribunals for protestors</li>
-<li>Thugs</li>
+<li dir="auto">Army to contain movement</li>
+<li dir="auto">Military tribunals for protestors</li>
+<li dir="auto">Thugs</li>
 </ul>
 </li>
-<li>
-<p>Politicians ended up disappearing from the public view</p>
+<li dir="auto">
+<p dir="auto">Politicians ended up disappearing from the public view</p>
 <ul>
-<li>Now trying to rewrite the history of the protests</li>
+<li dir="auto">Now trying to rewrite the history of the protests</li>
 </ul>
 </li>
-<li>Attempt in early march to coalse the movement</li>
+<li dir="auto">Attempt in early march to coalse the movement</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-3"><summary aria-label="3. Covid-19" data-title="Covid-19" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Covid-19</span></h2></header></summary><ul>
-<li>Government was so willing to shut down the country because it would also disperse the protests</li>
+</details></section><section class="block branch" id="r6-section-3"><details open=""><summary aria-label="3. Covid-19" data-title="Covid-19" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Covid-19</span></h2></header></summary><ul>
+<li dir="auto">Government was so willing to shut down the country because it would also disperse the protests</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-4"><summary aria-label="4. Additional sources" data-title="Additional sources" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Additional sources</span></h2></header></summary><ul>
-<li>Lebanese Center for Policy Studies</li>
-<li>Lebanese Politics Podcast</li>
-<li>Habib Mastah</li>
-<li>&#34;The Public Source&#34; - lebanon</li>
-<li>&#34;Megaphone&#34; - lebanon</li>
+</details></section><section class="block branch" id="r6-section-4"><details open=""><summary aria-label="4. Additional sources" data-title="Additional sources" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Additional sources</span></h2></header></summary><ul>
+<li dir="auto">Lebanese Center for Policy Studies</li>
+<li dir="auto">Lebanese Politics Podcast</li>
+<li dir="auto">Habib Mastah</li>
+<li dir="auto">&#34;The Public Source&#34; - lebanon</li>
+<li dir="auto">&#34;Megaphone&#34; - lebanon</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r6-section-5"><summary aria-label="5. Questions" data-title="Questions" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Questions</span></h2></header></summary><ul>
-<li>Comparison of Lebanon and HK?</li>
-<li>&#34;political entrepenur&#34; - neoglism coined by makdisi</li>
-<li>the lira peg was largely to make investing in lebanon a safe habor for disapora</li>
-<li>
-<p>health care in <a class="link local" href="/notes/5cdd3405-bbea-4de9-8861-7e5fa99fe1b8/">Lebanon</a> is largely privatized</p>
+</details></section><section class="block branch" id="r6-section-5"><details open=""><summary aria-label="5. Questions" data-title="Questions" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Questions</span></h2></header></summary><ul>
+<li dir="auto">Comparison of Lebanon and HK?</li>
+<li dir="auto">&#34;political entrepenur&#34; - neoglism coined by makdisi</li>
+<li dir="auto">the lira peg was largely to make investing in lebanon a safe habor for disapora</li>
+<li dir="auto">
+<p dir="auto">health care in <a class="link local" href="/notes/5cdd3405-bbea-4de9-8861-7e5fa99fe1b8/" data-mention="5cdd3405-bbea-4de9-8861-7e5fa99fe1b8" title="Lebanon" id="ref-5cdd3405-bbea-4de9-8861-7e5fa99fe1b8-1">Lebanon</a> is largely privatized</p>
 <ul>
-<li>although health care in iraq is also privatized</li>
+<li dir="auto">although health care in iraq is also privatized</li>
 </ul>
 </li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/a06959ef-a349-4f8e-b58a-4c8b11a83daa/">covid</a></li><li><a class="link local" href="/notes/5cdd3405-bbea-4de9-8861-7e5fa99fe1b8/">Lebanon</a> <span class="index-context">in Where does responsibility for violence suffered by migrants lie?</span></li><li><a class="link local" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/">lebanon</a></li><li><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/">talks</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a06959ef-a349-4f8e-b58a-4c8b11a83daa/" dir="auto">covid</a></li><li><a class="link local" href="/notes/5cdd3405-bbea-4de9-8861-7e5fa99fe1b8/" dir="auto">Lebanon</a> <span class="index-context">in <bdi>Where does responsibility for violence suffered by migrants lie?</bdi></span></li><li><a class="link local" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/" dir="auto">lebanon</a></li><li><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" dir="auto">talks</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="Multiple Crises"><span class="taxon">1. </span>Multiple Crises</a></li><li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="Taking Stock of the Protest Movement"><span class="taxon">2. </span>Taking Stock of the Protest Movement</a></li><li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="Covid-19"><span class="taxon">3. </span>Covid-19</a></li><li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="Additional sources"><span class="taxon">4. </span>Additional sources</a></li><li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Questions"><span class="taxon">5. </span>Questions</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r6-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-1" title="Multiple Crises"><span class="taxon">1. </span><bdi>Multiple Crises</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-2" title="Taking Stock of the Protest Movement"><span class="taxon">2. </span><bdi>Taking Stock of the Protest Movement</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-3" title="Covid-19"><span class="taxon">3. </span><bdi>Covid-19</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-4" title="Additional sources"><span class="taxon">4. </span><bdi>Additional sources</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r6-section-5" title="Questions"><span class="taxon">5. </span><bdi>Questions</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

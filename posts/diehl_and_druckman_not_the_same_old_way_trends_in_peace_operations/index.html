@@ -1,55 +1,160 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Diehl and Druckman: Not the Same Old Way: Trends in Peace Operations · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Diehl and Druckman: Not the Same Old Way: Trends in Peace Operations · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Diehl and Druckman: Not the Same Old Way: Trends in Peace Operations</span> <a class="slug" href="/notes/ab0c4d8d-eae4-47eb-8220-fd3112cc9eb6/" title="AB0C4D8D-EAE4-47EB-8220-FD3112CC9EB6" aria-label="Permanent link to Diehl and Druckman: Not the Same Old Way: Trends in Peace Operations">[ab0c4d8d]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a>, <a class="link local" href="/notes/b5718c5f-c397-4669-a100-06f66c9a480b/">un and global governance lecture 2</a></p>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Questions" data-title="Questions" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Questions</span></h2></header></summary></details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Summary" data-title="Summary" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Summary</span></h2></header></summary><ul>
-<li>
-<p>Identifies 4 &#34;ages&#34; of peacebuilding</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="ab0c4d8d-eae4-47eb-8220-fd3112cc9eb6">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Diehl and Druckman: Not the Same Old Way: Trends in Peace Operations</span> <a class="slug" href="/notes/ab0c4d8d-eae4-47eb-8220-fd3112cc9eb6/" title="AB0C4D8D-EAE4-47EB-8220-FD3112CC9EB6" aria-label="Permanent link to Diehl and Druckman: Not the Same Old Way: Trends in Peace Operations">[ab0c4d8d]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" dir="auto">papers</a> · <a class="link local" href="/notes/b5718c5f-c397-4669-a100-06f66c9a480b/" data-mention="b5718c5f-c397-4669-a100-06f66c9a480b" title="un and global governance lecture 2" dir="auto">un and global governance lecture 2</a></p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Questions" data-title="Questions" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Questions</span></h2></header></summary></details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Summary" data-title="Summary" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Summary</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Identifies 4 &#34;ages&#34; of peacebuilding</p>
 <ul>
-<li>56-78 - golden age</li>
-<li>79-88 - lost decade</li>
-<li>89 - 90&#39;s - revival</li>
-<li>post-2000&#39;s - restructuring</li>
+<li dir="auto">56-78 - golden age</li>
+<li dir="auto">79-88 - lost decade</li>
+<li dir="auto">89 - 90&#39;s - revival</li>
+<li dir="auto">post-2000&#39;s - restructuring</li>
 </ul>
 </li>
-<li>peacekeeping was initially founded in the arab-israeli and <a class="link local" href="/notes/8167f3dc-a169-4452-b5dc-f6f669c0c038/">india</a>-<a class="link local" href="/notes/e414e54e-f7c1-4837-a904-7947522c8025/">pakistan</a> conflicts</li>
-<li>
-<p>during cold war, harder to carry out peace ops independent of the UN because of the lack of regional organizations</p>
+<li dir="auto">peacekeeping was initially founded in the arab-israeli and <a class="link local" href="/notes/8167f3dc-a169-4452-b5dc-f6f669c0c038/" data-mention="8167f3dc-a169-4452-b5dc-f6f669c0c038" title="india" id="ref-8167f3dc-a169-4452-b5dc-f6f669c0c038-1">india</a>-<a class="link local" href="/notes/e414e54e-f7c1-4837-a904-7947522c8025/" data-mention="e414e54e-f7c1-4837-a904-7947522c8025" title="pakistan" id="ref-e414e54e-f7c1-4837-a904-7947522c8025-1">pakistan</a> conflicts</li>
+<li dir="auto">
+<p dir="auto">during cold war, harder to carry out peace ops independent of the UN because of the lack of regional organizations</p>
 <ul>
-<li>now <a class="link local" href="/notes/7c05085a-564d-4186-b4e7-ad9dc612310a/">un</a>, <a class="link local" href="/notes/90216c63-336b-4fdd-b6cf-9acd1ec0044d/">eu</a>, <a class="link local" href="/notes/51f35847-cdeb-4e08-a5c5-056ec05c4ac1/">african union (au)</a>, and <a class="link local" href="/notes/fe053a71-9a78-4b8a-8263-e60d8fcd2baa/">commonwealth of independent states (cis)</a> have all carried out peace operations</li>
+<li dir="auto">now <a class="link local" href="/notes/7c05085a-564d-4186-b4e7-ad9dc612310a/" data-mention="7c05085a-564d-4186-b4e7-ad9dc612310a" title="un" id="ref-7c05085a-564d-4186-b4e7-ad9dc612310a-1">un</a>, <a class="link local" href="/notes/90216c63-336b-4fdd-b6cf-9acd1ec0044d/" data-mention="90216c63-336b-4fdd-b6cf-9acd1ec0044d" title="eu" id="ref-90216c63-336b-4fdd-b6cf-9acd1ec0044d-1">eu</a>, <a class="link local" href="/notes/51f35847-cdeb-4e08-a5c5-056ec05c4ac1/" data-mention="51f35847-cdeb-4e08-a5c5-056ec05c4ac1" title="african union (au)" id="ref-51f35847-cdeb-4e08-a5c5-056ec05c4ac1-1">african union (au)</a>, and <a class="link local" href="/notes/fe053a71-9a78-4b8a-8263-e60d8fcd2baa/" data-mention="fe053a71-9a78-4b8a-8263-e60d8fcd2baa" title="commonwealth of independent states (cis)" id="ref-fe053a71-9a78-4b8a-8263-e60d8fcd2baa-1">commonwealth of independent states (cis)</a> have all carried out peace operations</li>
 </ul>
 </li>
-<li>80% of un operations revolve around ceasefires</li>
-<li>rise of civial and intra-state wars have lead to shifting of how UN tackles problems</li>
-<li>pre-cold war, state government was absolutely and sovereignty was respected wrt the deployment</li>
-<li>
-<p>changes</p>
+<li dir="auto">80% of un operations revolve around ceasefires</li>
+<li dir="auto">rise of civial and intra-state wars have lead to shifting of how UN tackles problems</li>
+<li dir="auto">pre-cold war, state government was absolutely and sovereignty was respected wrt the deployment</li>
+<li dir="auto">
+<p dir="auto">changes</p>
 <ul>
-<li>disputants have asked for help in newly democratic states</li>
-<li>
-<p>humanitarian intervention</p>
+<li dir="auto">disputants have asked for help in newly democratic states</li>
+<li dir="auto">
+<p dir="auto">humanitarian intervention</p>
 <ul>
-<li><a class="link local" href="/notes/fb1404e0-ade5-411f-a85d-098f39799a63/">kosovo force (KFOR)</a></li>
-<li><a class="link local" href="/notes/431d8e2a-1933-4955-b7d5-80864aa5c531/">united nations operation in somalia (UNOSOM)</a></li>
+<li dir="auto"><a class="link local" href="/notes/fb1404e0-ade5-411f-a85d-098f39799a63/" data-mention="fb1404e0-ade5-411f-a85d-098f39799a63" title="kosovo force (KFOR)" id="ref-fb1404e0-ade5-411f-a85d-098f39799a63-1">kosovo force (KFOR)</a></li>
+<li dir="auto"><a class="link local" href="/notes/431d8e2a-1933-4955-b7d5-80864aa5c531/" data-mention="431d8e2a-1933-4955-b7d5-80864aa5c531" title="united nations operation in somalia (UNOSOM)" id="ref-431d8e2a-1933-4955-b7d5-80864aa5c531-1">united nations operation in somalia (UNOSOM)</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li>training standards among states have varied greatly</li>
-<li>civil conflict peacekeeping operations have taken longer, and much harder to resolve in the post-cold war era</li>
-<li>rise of <a class="link local" href="/notes/7b38a055-047e-45eb-8494-6aa91f420d2d/">conflict prevention</a></li>
+<li dir="auto">training standards among states have varied greatly</li>
+<li dir="auto">civil conflict peacekeeping operations have taken longer, and much harder to resolve in the post-cold war era</li>
+<li dir="auto">rise of <a class="link local" href="/notes/7b38a055-047e-45eb-8494-6aa91f420d2d/" data-mention="7b38a055-047e-45eb-8494-6aa91f420d2d" title="conflict prevention" id="ref-7b38a055-047e-45eb-8494-6aa91f420d2d-1">conflict prevention</a></li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">11</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/51f35847-cdeb-4e08-a5c5-056ec05c4ac1/">african union (au)</a></li><li><a class="link local" href="/notes/fe053a71-9a78-4b8a-8263-e60d8fcd2baa/">commonwealth of independent states (cis)</a></li><li><a class="link local" href="/notes/7b38a055-047e-45eb-8494-6aa91f420d2d/">conflict prevention</a></li><li><a class="link local" href="/notes/90216c63-336b-4fdd-b6cf-9acd1ec0044d/">eu</a></li><li><a class="link local" href="/notes/8167f3dc-a169-4452-b5dc-f6f669c0c038/">india</a></li><li><a class="link local" href="/notes/fb1404e0-ade5-411f-a85d-098f39799a63/">kosovo force (KFOR)</a></li><li><a class="link local" href="/notes/e414e54e-f7c1-4837-a904-7947522c8025/">pakistan</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li><li><a class="link local" href="/notes/7c05085a-564d-4186-b4e7-ad9dc612310a/">un</a></li><li><a class="link local" href="/notes/b5718c5f-c397-4669-a100-06f66c9a480b/">un and global governance lecture 2</a></li><li><a class="link local" href="/notes/431d8e2a-1933-4955-b7d5-80864aa5c531/">united nations operation in somalia (UNOSOM)</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">1</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/5268d190-fcd8-47fb-979a-f37caa98f7f2/" dir="auto">Goulding: The Evolution of United Nations Peacekeeping</a> <span class="index-context" dir="auto">papers · un and global governance lecture 2</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">11</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/51f35847-cdeb-4e08-a5c5-056ec05c4ac1/" dir="auto">african union (au)</a></li><li><a class="link local" href="/notes/fe053a71-9a78-4b8a-8263-e60d8fcd2baa/" dir="auto">commonwealth of independent states (cis)</a></li><li><a class="link local" href="/notes/7b38a055-047e-45eb-8494-6aa91f420d2d/" dir="auto">conflict prevention</a></li><li><a class="link local" href="/notes/90216c63-336b-4fdd-b6cf-9acd1ec0044d/" dir="auto">eu</a></li><li><a class="link local" href="/notes/8167f3dc-a169-4452-b5dc-f6f669c0c038/" dir="auto">india</a></li><li><a class="link local" href="/notes/fb1404e0-ade5-411f-a85d-098f39799a63/" dir="auto">kosovo force (KFOR)</a></li><li><a class="link local" href="/notes/e414e54e-f7c1-4837-a904-7947522c8025/" dir="auto">pakistan</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li><li><a class="link local" href="/notes/7c05085a-564d-4186-b4e7-ad9dc612310a/" dir="auto">un</a></li><li><a class="link local" href="/notes/b5718c5f-c397-4669-a100-06f66c9a480b/" dir="auto">un and global governance lecture 2</a></li><li><a class="link local" href="/notes/431d8e2a-1933-4955-b7d5-80864aa5c531/" dir="auto">united nations operation in somalia (UNOSOM)</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Questions"><span class="taxon">1. </span>Questions</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Summary"><span class="taxon">2. </span>Summary</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Questions"><span class="taxon">1. </span><bdi>Questions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Summary"><span class="taxon">2. </span><bdi>Summary</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

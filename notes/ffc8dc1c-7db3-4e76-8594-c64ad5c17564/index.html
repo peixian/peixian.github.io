@@ -1,66 +1,228 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Danforth: A Ottoman Empire from 1923 to Today · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Danforth: A Ottoman Empire from 1923 to Today · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Danforth: A Ottoman Empire from 1923 to Today</span> <a class="slug" href="/notes/ffc8dc1c-7db3-4e76-8594-c64ad5c17564/" title="FFC8DC1C-7DB3-4E76-8594-C64AD5C17564" aria-label="Permanent link to Danforth: A Ottoman Empire from 1923 to Today">[ffc8dc1c]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a>, <a class="link local" href="/notes/a438acd2-2c1e-40eb-9502-74e5b69ea9ff/">Post-Ottoman Near East</a>, <a class="link local" href="/notes/fac6d0f0-7797-4330-b988-37260a98cbc1/">turkey</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="ffc8dc1c-7db3-4e76-8594-c64ad5c17564">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Danforth: A Ottoman Empire from 1923 to Today</span> <a class="slug" href="/notes/ffc8dc1c-7db3-4e76-8594-c64ad5c17564/" title="FFC8DC1C-7DB3-4E76-8594-C64AD5C17564" aria-label="Permanent link to Danforth: A Ottoman Empire from 1923 to Today">[ffc8dc1c]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" dir="auto">papers</a> · <a class="link local" href="/notes/a438acd2-2c1e-40eb-9502-74e5b69ea9ff/" data-mention="a438acd2-2c1e-40eb-9502-74e5b69ea9ff" title="Post-Ottoman Near East" dir="auto">Post-Ottoman Near East</a> · <a class="link local" href="/notes/fac6d0f0-7797-4330-b988-37260a98cbc1/" data-mention="fac6d0f0-7797-4330-b988-37260a98cbc1" title="turkey" dir="auto">turkey</a></p>
+<p dir="auto">
 Turkish politics hold contradictory viewpoints of Ottomanism, esepcially with the AKP. Before 2010 even Western pundits cited Erdogan&#39;s rapprochement with Syria as neo-Ottomanism, but then after said it was neo-Ottomanism to support the Sunni anti-Assad opposition.</p>
 <ul>
-<li>The empire&#39;s rise and fall were used to justify the founding principals of the republic</li>
-<li>Turkey &#34;reconnected&#34; with the Ottoman &#34;roots&#34; in the 1990&#39;s</li>
-<li>
-<p>Ataturk&#39;s uncomprising views arose during 1922-1923, where the Sultan still presented a political threat</p>
+<li dir="auto">The empire&#39;s rise and fall were used to justify the founding principals of the republic</li>
+<li dir="auto">Turkey &#34;reconnected&#34; with the Ottoman &#34;roots&#34; in the 1990&#39;s</li>
+<li dir="auto">
+<p dir="auto">Ataturk&#39;s uncomprising views arose during 1922-1923, where the Sultan still presented a political threat</p>
 <ul>
-<li>By 1927 Ottomanism could be put in service of nation construction</li>
+<li dir="auto">By 1927 Ottomanism could be put in service of nation construction</li>
 </ul>
 </li>
-<li>
-<p>1940 Aziz Sevket Kansu published some bizarre pieces with size of skulls and Ottoman intellectuals as a % of population</p>
+<li dir="auto">
+<p dir="auto">1940 Aziz Sevket Kansu published some bizarre pieces with size of skulls and Ottoman intellectuals as a % of population</p>
 <ul>
-<li>Similar to race science present in <a class="link local" href="/notes/2ebaa08c-fb3a-43f4-9411-eec9eff8861f/">Humanism in Ruins - Discussion Questions</a></li>
+<li dir="auto">Similar to race science present in <a class="link local" href="/notes/2ebaa08c-fb3a-43f4-9411-eec9eff8861f/" data-mention="2ebaa08c-fb3a-43f4-9411-eec9eff8861f" title="humanism in ruins discussion questions" id="ref-2ebaa08c-fb3a-43f4-9411-eec9eff8861f-1">Humanism in Ruins - Discussion Questions</a></li>
 </ul>
 </li>
-<li>Historical narratives around the 1930&#39;s see golden era and a fatal decline, but the existance of the Golden era allows the Turks to ascribe a specific &#34;turkishness&#34;</li>
+<li dir="auto">Historical narratives around the 1930&#39;s see golden era and a fatal decline, but the existance of the Golden era allows the Turks to ascribe a specific &#34;turkishness&#34;</li>
 </ul>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Fatih (conquest) day 1953" data-title="Fatih (conquest) day 1953" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Fatih (conquest) day 1953</span></h2></header></summary><ul>
-<li>500 anniversary of the Ottoman conquest of Constantiople</li>
-<li>Greatly emphasized the fatih&#39;s (mehmet the conquerer&#39;s) <em>turkish national identity, his revolutionary, pro-Western outlook, and his secularism</em> - pg 16</li>
-<li>
-<p>Later merging of the republican values with the religious and historical roots of the Fatih</p>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Fatih (conquest) day 1953" data-title="Fatih (conquest) day 1953" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Fatih (conquest) day 1953</span></h2></header></summary><ul>
+<li dir="auto">500 anniversary of the Ottoman conquest of Constantiople</li>
+<li dir="auto">Greatly emphasized the fatih&#39;s (mehmet the conquerer&#39;s) <em>turkish national identity, his revolutionary, pro-Western outlook, and his secularism</em> - pg 16</li>
+<li dir="auto">
+<p dir="auto">Later merging of the republican values with the religious and historical roots of the Fatih</p>
 <ul>
-<li>Converting of the Hagia Sophia from church to mosque compared to the converting of the Hagia Sophia from mosque to museum</li>
-</ul>
-</li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Modern day ottomanism" data-title="Modern day ottomanism" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Modern day ottomanism</span></h2></header></summary><ul>
-<li>
-<p>Ottomanism made jingoistic nationalism an obstacle to joining the EU</p>
-<ul>
-<li>
-<p>Ottomanism then reformed into multi-pluralistic ideas</p>
-<ul>
-<li>European Capital of Culture contest</li>
+<li dir="auto">Converting of the Hagia Sophia from church to mosque compared to the converting of the Hagia Sophia from mosque to museum</li>
 </ul>
 </li>
 </ul>
-</li>
-<li>
-<p>Usefulness of ottomanism as a capitalist tool to sell things</p>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Modern day ottomanism" data-title="Modern day ottomanism" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Modern day ottomanism</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Ottomanism made jingoistic nationalism an obstacle to joining the EU</p>
 <ul>
-<li>AKP&#39;s mercantile class</li>
+<li dir="auto">
+<p dir="auto">Ottomanism then reformed into multi-pluralistic ideas</p>
+<ul>
+<li dir="auto">European Capital of Culture contest</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Usefulness of ottomanism as a capitalist tool to sell things</p>
+<ul>
+<li dir="auto">AKP&#39;s mercantile class</li>
 </ul>
 </li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a></li><li><a class="link local" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/">Zadrozna: Reconstructing the past in a post-Ottoman Village</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/2ebaa08c-fb3a-43f4-9411-eec9eff8861f/">humanism in ruins discussion questions</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li><li><a class="link local" href="/notes/a438acd2-2c1e-40eb-9502-74e5b69ea9ff/">Post-Ottoman Near East</a></li><li><a class="link local" href="/notes/fac6d0f0-7797-4330-b988-37260a98cbc1/">turkey</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-3983537f-b6b9-4dd4-b5b5-09f17c1d4c46">
+        
+        <div class="fold-label"><a class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/" dir="auto">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/#ref-ffc8dc1c-7db3-4e76-8594-c64ad5c17564-1">
+              <span class="excerpt" dir="auto">Does the Turkish gov&#39;s usage of Ottomanism help spur this idea? Like described in <mark>Danforth: The Ottoman Empire from 1923 to Today</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2">
+        
+        <div class="fold-label"><a class="link local" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/" dir="auto">Zadrozna: Reconstructing the past in a post-Ottoman Village</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Zadrozna: Reconstructing the past in a post-Ottoman Village"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/#ref-ffc8dc1c-7db3-4e76-8594-c64ad5c17564-1">
+              <span class="excerpt" dir="auto">possibly helped by the Turkish nation&#39;s embracing of Ottoman identities - <mark>Danforth: The Ottoman Empire from 1923 to Today</mark></span>
+              <span class="locator">§ 1  Who own Ataturk? <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">9</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/947f77e6-46d7-46e1-833f-f70ba996203c/" dir="auto">Acehan - Turkish Leatherworkers in Peabody, Massachusetts</a> <span class="index-context" dir="auto">Post-Ottoman Near East · papers</span></li>
+  
+    <li><a class="link local" href="/notes/97f2c822-f4ac-4a54-bc33-e4d20f8455bd/" dir="auto">Aciksoz - Sacrificial Limbs of Soverignty</a> <span class="index-context" dir="auto">papers · turkey</span></li>
+  
+    <li><a class="link local" href="/notes/c478e6d3-9bba-450c-a2ae-2d750f69de7c/" dir="auto">Adar - Emotions and Nationalism: Armenian Genocide as a Case Study</a> <span class="index-context" dir="auto">papers · turkey</span></li>
+  
+    <li><a class="link local" href="/notes/69aa32ce-9029-498c-99b8-182666e12ff0/" dir="auto">Ahmed - Afghanistan Rising</a> <span class="index-context" dir="auto">Post-Ottoman Near East · turkey</span></li>
+  
+    <li><a class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/" dir="auto">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a> <span class="index-context" dir="auto">Post-Ottoman Near East · papers</span></li>
+  
+    <li><a class="link local" href="/notes/2ebaa08c-fb3a-43f4-9411-eec9eff8861f/" dir="auto">humanism in ruins discussion questions</a> <span class="index-context" dir="auto">Post-Ottoman Near East · turkey</span></li>
+  
+    <li><a class="link local" href="/notes/99981776-ee2f-405b-8346-433bf45688b6/" dir="auto">Meeker - A Nation of Empire</a> <span class="index-context" dir="auto">Post-Ottoman Near East · turkey</span></li>
+  
+    <li><a class="link local" href="/notes/a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60/" dir="auto">Philliou: Interpreting the Ottoman Past through the National Present</a> <span class="index-context" dir="auto">Post-Ottoman Near East · turkey</span></li>
+  
+    <li><a class="link local" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/" dir="auto">Zadrozna: Reconstructing the past in a post-Ottoman Village</a> <span class="index-context" dir="auto">Post-Ottoman Near East · papers · turkey</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/2ebaa08c-fb3a-43f4-9411-eec9eff8861f/" dir="auto">humanism in ruins discussion questions</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li><li><a class="link local" href="/notes/a438acd2-2c1e-40eb-9502-74e5b69ea9ff/" dir="auto">Post-Ottoman Near East</a></li><li><a class="link local" href="/notes/fac6d0f0-7797-4330-b988-37260a98cbc1/" dir="auto">turkey</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Fatih (conquest) day 1953"><span class="taxon">1. </span>Fatih (conquest) day 1953</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Modern day ottomanism"><span class="taxon">2. </span>Modern day ottomanism</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Fatih (conquest) day 1953"><span class="taxon">1. </span><bdi>Fatih (conquest) day 1953</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Modern day ottomanism"><span class="taxon">2. </span><bdi>Modern day ottomanism</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

@@ -1,90 +1,188 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Gambetta et al - Streetwise · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Gambetta et al - Streetwise · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Gambetta et al - Streetwise</span> <a class="slug" href="/notes/df8b9f0d-b4b8-42ea-8379-1ba4e1443ac5/" title="DF8B9F0D-B4B8-42EA-8379-1BA4E1443AC5" aria-label="Permanent link to Gambetta et al - Streetwise">[df8b9f0d]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="df8b9f0d-b4b8-42ea-8379-1ba4e1443ac5">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Gambetta et al - Streetwise</span> <a class="slug" href="/notes/df8b9f0d-b4b8-42ea-8379-1ba4e1443ac5/" title="DF8B9F0D-B4B8-42EA-8379-1BA4E1443AC5" aria-label="Permanent link to Gambetta et al - Streetwise">[df8b9f0d]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" data-mention="b296a87c-d41f-4992-9f1e-abf6896b69db" title="books" dir="auto">books</a></p>
 <ul>
-<li>Gambetta, Diego, and Heather Hamill. Streetwise: How Taxi Drivers Establish Customer’s Trustworthiness, 2005. <a class="link external bare-url" href="http://www.vlebooks.com/vleweb/product/openreader?id=none&amp;isbn=9781610442350" title="http://www.vlebooks.com/vleweb/product/openreader?id=none&amp;isbn=9781610442350">www.vlebooks.com/vleweb/product/openreader?id=none&amp;isbn=9781610442350</a>.</li>
-<li>
-<p>Talks about how taxi drivers must adopt a very quick rate of understanding their clients</p>
+<li dir="auto">Gambetta, Diego, and Heather Hamill. Streetwise: How Taxi Drivers Establish Customer’s Trustworthiness, 2005. <a class="link external bare-url" href="http://www.vlebooks.com/vleweb/product/openreader?id=none&amp;isbn=9781610442350" title="http://www.vlebooks.com/vleweb/product/openreader?id=none&amp;isbn=9781610442350">www.vlebooks.com/vleweb/product/openreader?id=none&amp;isbn=9781610442350</a>.</li>
+<li dir="auto">
+<p dir="auto">Talks about how taxi drivers must adopt a very quick rate of understanding their clients</p>
 <ul>
-<li>
-<p>Signaling theory</p>
+<li dir="auto">
+<p dir="auto">Signaling theory</p>
 <ul>
-<li>how does a hailer signal they are trustworthy? How does a mimic attempting to rob a taxi driver signal they are trustworthy?</li>
-<li>Age, race, gender, dress, etc</li>
+<li dir="auto">how does a hailer signal they are trustworthy? How does a mimic attempting to rob a taxi driver signal they are trustworthy?</li>
+<li dir="auto">Age, race, gender, dress, etc</li>
 </ul>
 </li>
-<li>
-<p>&#34;Gut feeling&#34;</p>
+<li dir="auto">
+<p dir="auto">&#34;Gut feeling&#34;</p>
 <ul>
-<li>Taxi drivers develop some amount of gut feelings</li>
+<li dir="auto">Taxi drivers develop some amount of gut feelings</li>
 </ul>
 </li>
-<li>
-<p>Most taxi drivers acknowledge that they are not in a position of power</p>
+<li dir="auto">
+<p dir="auto">Most taxi drivers acknowledge that they are not in a position of power</p>
 <ul>
-<li>If mimics really want to decieve, they can</li>
-<li>Average take in a livery cab robbery is 75 dollars</li>
+<li dir="auto">If mimics really want to decieve, they can</li>
+<li dir="auto">Average take in a livery cab robbery is 75 dollars</li>
 </ul>
 </li>
-<li>
-<p>Signs:</p>
+<li dir="auto">
+<p dir="auto">Signs:</p>
 <ul>
-<li>older over younger</li>
-<li>women over men</li>
-<li>&#34;white&#34; over &#34;black:</li>
-<li>Spanish over other ethnic groups (iff driver is Spanish)</li>
-<li>
-<p>Individuals over multiple passengers</p>
+<li dir="auto">older over younger</li>
+<li dir="auto">women over men</li>
+<li dir="auto">&#34;white&#34; over &#34;black:</li>
+<li dir="auto">Spanish over other ethnic groups (iff driver is Spanish)</li>
+<li dir="auto">
+<p dir="auto">Individuals over multiple passengers</p>
 <ul>
-<li>Groups with one female is safer</li>
+<li dir="auto">Groups with one female is safer</li>
 </ul>
 </li>
-<li>Wealthier over poorer</li>
-<li>
-<p>Known passengers over strangers</p>
+<li dir="auto">Wealthier over poorer</li>
+<li dir="auto">
+<p dir="auto">Known passengers over strangers</p>
 <ul>
-<li>Most important!!</li>
+<li dir="auto">Most important!!</li>
 </ul>
 </li>
-<li>Callers over hailers</li>
-<li>Catholic over Protestant if the driver is Catholic (and vice versa)</li>
-<li>Self-absorbed over inquisitive</li>
-<li>Candid over shifty</li>
-<li>Friendly and calm over aggressive/agitated</li>
-</ul>
-</li>
+<li dir="auto">Callers over hailers</li>
+<li dir="auto">Catholic over Protestant if the driver is Catholic (and vice versa)</li>
+<li dir="auto">Self-absorbed over inquisitive</li>
+<li dir="auto">Candid over shifty</li>
+<li dir="auto">Friendly and calm over aggressive/agitated</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Belfast" data-title="Belfast" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Belfast</span></h2></header></summary><ul>
-<li>
-<p>Belfast drivers are split between protestant and sectarian</p>
+</li>
+</ul>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Belfast" data-title="Belfast" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Belfast</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Belfast drivers are split between protestant and sectarian</p>
 <ul>
-<li>Have strong community ties, often ex or related to armed groups in some way</li>
+<li dir="auto">Have strong community ties, often ex or related to armed groups in some way</li>
 </ul>
 </li>
-<li>Often take a hawkish approach to being robbed</li>
-<li>Protestant taxi drivers won&#39;t go to Catholic areas, and etc</li>
+<li dir="auto">Often take a hawkish approach to being robbed</li>
+<li dir="auto">Protestant taxi drivers won&#39;t go to Catholic areas, and etc</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. New York" data-title="New York" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">New York</span></h2></header></summary><ul>
-<li>Taxi drivers are fish out of water</li>
-<li>Few community ties</li>
-<li>Signaling from dispatcher is highly used</li>
-<li>Certain neighborhoods avoided</li>
-<li>Will often try to calm someone down rather than fight against them</li>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. New York" data-title="New York" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">New York</span></h2></header></summary><ul>
+<li dir="auto">Taxi drivers are fish out of water</li>
+<li dir="auto">Few community ties</li>
+<li dir="auto">Signaling from dispatcher is highly used</li>
+<li dir="auto">Certain neighborhoods avoided</li>
+<li dir="auto">Will often try to calm someone down rather than fight against them</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/">books</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b296a87c-d41f-4992-9f1e-abf6896b69db/" dir="auto">books</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Belfast"><span class="taxon">1. </span>Belfast</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="New York"><span class="taxon">2. </span>New York</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Belfast"><span class="taxon">1. </span><bdi>Belfast</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="New York"><span class="taxon">2. </span><bdi>New York</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

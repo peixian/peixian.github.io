@@ -1,18 +1,228 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>burundi · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>burundi · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">burundi</span> <a class="slug" href="/notes/75596edc-4243-41a7-a85a-8bc334c2048c/" title="75596EDC-4243-41A7-A85A-8BC334C2048C" aria-label="Permanent link to burundi">[75596edc]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/4716ef6a-b378-4010-b090-41d487eb8b72/">africa</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="75596edc-4243-41a7-a85a-8bc334c2048c">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">burundi</span> <a class="slug" href="/notes/75596edc-4243-41a7-a85a-8bc334c2048c/" title="75596EDC-4243-41A7-A85A-8BC334C2048C" aria-label="Permanent link to burundi">[75596edc]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/4716ef6a-b378-4010-b090-41d487eb8b72/" data-mention="4716ef6a-b378-4010-b090-41d487eb8b72" title="africa" dir="auto">africa</a></p>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">7</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/882ff7a3-2584-4e0d-9cfc-7d82a9460eed/">Ellerby: A Seat at the Table is not Enough: Understanding Women&#39;s Substantive Representation in Peace Processes</a></li><li><a class="link local" href="/notes/de06e988-c805-48a4-973a-7128c7971835/">integrated ddr standards</a></li><li><a class="link local" href="/notes/04a759ee-25b3-4939-9a3b-d06d2516b54e/">McQuinn: DDR and the Internal Organization of Non-State Armed Groups</a></li><li><a class="link local" href="/notes/116909c1-7c11-4685-84dc-5f73a187b49e/">multi-country demobilisation and reintegration programme (MDRP)</a></li><li><a class="link local" href="/notes/34e6a6d9-abe4-4a67-8105-c92f994c7f66/">sterio and levy: social cohesion and inclusivity</a></li><li><a class="link local" href="/notes/5b9ab18e-825b-4cab-b26e-73ff8782aa30/">un and global governance lecture 10</a></li><li><a class="link local" href="/notes/12f00ea9-429e-459d-bf21-6931507c2823/">un and global governance lecture 8</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/4716ef6a-b378-4010-b090-41d487eb8b72/">africa</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">7</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-882ff7a3-2584-4e0d-9cfc-7d82a9460eed">
+        
+        <div class="fold-label"><a class="link local" href="/notes/882ff7a3-2584-4e0d-9cfc-7d82a9460eed/" dir="auto">Ellerby: A Seat at the Table is not Enough: Understanding Women&#39;s Substantive Representation in Peace Processes</a> <span class="relation-count">2 mentions</span></div>
+        <details class="mention">
+          <summary aria-label="Passages in Ellerby: A Seat at the Table is not Enough: Understanding Women&#39;s Substantive Representation in Peace Processes"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/882ff7a3-2584-4e0d-9cfc-7d82a9460eed/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-1">
+              <span class="excerpt" dir="auto"><mark>burundi</mark> - special women&#39;s conference within the Arusha Peace and Reconcilation agreement</span>
+              <span class="locator">§ 1  Agenda <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/882ff7a3-2584-4e0d-9cfc-7d82a9460eed/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-2">
+              <span class="excerpt" dir="auto"><mark>burundi</mark>, uganda - women were granted &#34;observer&#34; status, women constantly lobbying for access…</span>
+              <span class="locator">§ 2  Access <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-de06e988-c805-48a4-973a-7128c7971835">
+        
+        <div class="fold-label"><a class="link local" href="/notes/de06e988-c805-48a4-973a-7128c7971835/" dir="auto">integrated ddr standards</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in integrated ddr standards"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/de06e988-c805-48a4-973a-7128c7971835/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-1">
+              <span class="excerpt" dir="auto">democratic republic of the congo and <mark>burundi</mark> failed to account for women</span>
+              <span class="locator">§ 2  Lessons Learned <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-04a759ee-25b3-4939-9a3b-d06d2516b54e">
+        
+        <div class="fold-label"><a class="link local" href="/notes/04a759ee-25b3-4939-9a3b-d06d2516b54e/" dir="auto">McQuinn: DDR and the Internal Organization of Non-State Armed Groups</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in McQuinn: DDR and the Internal Organization of Non-State Armed Groups"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/04a759ee-25b3-4939-9a3b-d06d2516b54e/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-1">
+              
+              <span class="locator">§ 1  Summary <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-116909c1-7c11-4685-84dc-5f73a187b49e">
+        
+        <div class="fold-label"><a class="link local" href="/notes/116909c1-7c11-4685-84dc-5f73a187b49e/" dir="auto">multi-country demobilisation and reintegration programme (MDRP)</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in multi-country demobilisation and reintegration programme (MDRP)"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/116909c1-7c11-4685-84dc-5f73a187b49e/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-1">
+              <span class="excerpt" dir="auto">Included angola, <mark>burundi</mark>, central african republic, republic of the congo (RoC), democratic republic of the congo…</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-34e6a6d9-abe4-4a67-8105-c92f994c7f66">
+        
+        <div class="fold-label"><a class="link local" href="/notes/34e6a6d9-abe4-4a67-8105-c92f994c7f66/" dir="auto">sterio and levy: social cohesion and inclusivity</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in sterio and levy: social cohesion and inclusivity"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/34e6a6d9-abe4-4a67-8105-c92f994c7f66/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-1">
+              <span class="excerpt" dir="auto">Ethnic divisions such as those in rwanda or <mark>burundi</mark></span>
+              <span class="locator">§ 1.1.3  Education <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-5b9ab18e-825b-4cab-b26e-73ff8782aa30">
+        
+        <div class="fold-label"><a class="link local" href="/notes/5b9ab18e-825b-4cab-b26e-73ff8782aa30/" dir="auto">un and global governance lecture 10</a></div>
+        <details class="mention">
+          <summary aria-label="Passages in un and global governance lecture 10"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/5b9ab18e-825b-4cab-b26e-73ff8782aa30/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-1">
+              <span class="excerpt" dir="auto">elections in 2010 was fairly workable, and everyone expected <mark>burundi</mark> to have worked</span>
+              <span class="locator">§ 1  gustavo <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-12f00ea9-429e-459d-bf21-6931507c2823">
+        
+        <div class="fold-label"><a class="link local" href="/notes/12f00ea9-429e-459d-bf21-6931507c2823/" dir="auto">un and global governance lecture 8</a> <span class="relation-count">2 mentions</span></div>
+        <details class="mention">
+          <summary aria-label="Passages in un and global governance lecture 8"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/12f00ea9-429e-459d-bf21-6931507c2823/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-1">
+              <span class="excerpt" dir="auto">…of the SC, taking a look at conflicts that were slow burning, or short of war (<mark>burundi</mark>)</span>
+              <span class="locator">§ 1  Peacekeeping and Peacebuilding <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/12f00ea9-429e-459d-bf21-6931507c2823/#ref-75596edc-4243-41a7-a85a-8bc334c2048c-2">
+              <span class="excerpt" dir="auto">accompaniement (<mark>burundi</mark>)</span>
+              <span class="locator">§ 2  conflict &amp; peace <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/4716ef6a-b378-4010-b090-41d487eb8b72/" dir="auto">africa</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

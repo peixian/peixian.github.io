@@ -1,44 +1,192 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>fasttext · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>fasttext · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">fasttext</span> <a class="slug" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" title="A9CA6DE4-CF43-4B36-8AC5-2C804AFF55DA" aria-label="Permanent link to fasttext">[a9ca6de4]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/">ml</a>, <a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/">nlp</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="a9ca6de4-cf43-4b36-8ac5-2c804aff55da">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">fasttext</span> <a class="slug" href="/notes/a9ca6de4-cf43-4b36-8ac5-2c804aff55da/" title="A9CA6DE4-CF43-4B36-8AC5-2C804AFF55DA" aria-label="Permanent link to fasttext">[a9ca6de4]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" data-mention="ac49be54-789a-45ae-8838-70611529b1ef" title="ml" dir="auto">ml</a> · <a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" data-mention="48350662-53e9-4a91-9adb-2bc9dfea6098" title="nlp" dir="auto">nlp</a></p>
 <ul>
-<li><a class="link external bare-url" href="https://fasttext.cc/docs/en/supervised-tutorial.html" title="https://fasttext.cc/docs/en/supervised-tutorial.html">fasttext.cc/docs/en/supervised-tutorial.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://fasttext.cc/docs/en/supervised-tutorial.html" title="https://fasttext.cc/docs/en/supervised-tutorial.html">fasttext.cc/docs/en/supervised-tutorial.html</a></li>
 </ul>
-<section class="block branch"><details open="" id="r3-section-1"><summary aria-label="1. Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606." data-title="Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606." data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. <a class="link external bare-url" href="https://doi.org/10.48550/arXiv.1607.04606" title="https://doi.org/10.48550/arXiv.1607.04606">doi.org/10.48550/arXiv.1607.04606</a>.</span></h2></header></summary><ul>
-<li>
-<p>Based off of ngrams</p>
+<section class="block branch" id="r3-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. <a class="link external bare-url" href="https://doi.org/10.48550/arXiv.1607.04606" title="https://doi.org/10.48550/arXiv.1607.04606">doi.org/10.48550/arXiv.1607.04606</a>.</span></h2></header><details open=""><summary aria-label="1. Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606." data-title="Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606." data-number="1"></summary><ul>
+<li dir="auto">
+<p dir="auto">Based off of ngrams</p>
 <ul>
-<li>uses numerically stable transformations, logs to avoid underflow</li>
-<li>very simple, 1 layer neural network basically</li>
+<li dir="auto">uses numerically stable transformations, logs to avoid underflow</li>
+<li dir="auto">very simple, 1 layer neural network basically</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r3-section-2"><summary aria-label="2. Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651." data-title="Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651." data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. <a class="link external bare-url" href="https://doi.org/10.48550/arXiv.1612.03651" title="https://doi.org/10.48550/arXiv.1612.03651">doi.org/10.48550/arXiv.1612.03651</a>.</span></h2></header></summary><ul>
-<li>Very simple as well, vector compression by using a codebook: <a class="link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/">product quantization</a></li>
-<li>notes that &#34;the norms of the vectors are widely spread, typically with a ratio of 1000 between the max and the min&#34;</li>
-<li>
-<p>turns out you can prune the most common words (those with lowest entropy)</p>
+</details></section><section class="block branch" id="r3-section-2"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. <a class="link external bare-url" href="https://doi.org/10.48550/arXiv.1612.03651" title="https://doi.org/10.48550/arXiv.1612.03651">doi.org/10.48550/arXiv.1612.03651</a>.</span></h2></header><details open=""><summary aria-label="2. Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651." data-title="Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651." data-number="2"></summary><ul>
+<li dir="auto">Very simple as well, vector compression by using a codebook: <a class="link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/" data-mention="0c7a6e44-5d73-4d73-a6ba-42b6652ed59c" title="product quantization" id="ref-0c7a6e44-5d73-4d73-a6ba-42b6652ed59c-1">product quantization</a></li>
+<li dir="auto">notes that &#34;the norms of the vectors are widely spread, typically with a ratio of 1000 between the max and the min&#34;</li>
+<li dir="auto">
+<p dir="auto">turns out you can prune the most common words (those with lowest entropy)</p>
 <ul>
-<li>you can also prune out the vectors that don&#39;t add very much (i.e. low norms)</li>
+<li dir="auto">you can also prune out the vectors that don&#39;t add very much (i.e. low norms)</li>
 </ul>
-<p><img loading="lazy" decoding="async" src="/assets/1491cb00bc53b2cc5f881b177b513afd.png" alt="2025-03-24_20-57-26_screenshot.png" width="1512" height="734"/></p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/1491cb00bc53b2cc5f881b177b513afd.png" alt="2025-03-24_20-57-26_screenshot.png" width="1512" height="734"/></p>
 </li>
 </ul>
 <ul>
-<li>the prunables: periods and commas don&#39;t add anything so low entropy, mediocre/disappointing/so-so etc don&#39;t add much value, so low norm</li>
+<li dir="auto">the prunables: periods and commas don&#39;t add anything so low entropy, mediocre/disappointing/so-so etc don&#39;t add much value, so low norm</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/">embedding text into vector spaces</a></li><li><a class="link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/">product quantization</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/">ml</a></li><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/">nlp</a></li><li><a class="link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/">product quantization</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-00e21b40-64c5-4fee-b54b-4962fadc29c7">
+        
+        <div class="fold-label"><a class="link local" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/" dir="auto">embedding text into vector spaces</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in embedding text into vector spaces"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/00e21b40-64c5-4fee-b54b-4962fadc29c7/#ref-a9ca6de4-cf43-4b36-8ac5-2c804aff55da-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-0c7a6e44-5d73-4d73-a6ba-42b6652ed59c">
+        
+        <div class="fold-label"><a class="link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/" dir="auto">product quantization</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in product quantization"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/#ref-a9ca6de4-cf43-4b36-8ac5-2c804aff55da-1">
+              <span class="excerpt" dir="auto">Successfully applied in Computer Vision before it got applied to <mark>fasttext</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">2</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/16f392e7-63a2-419e-9afc-9bf823027b3b/" dir="auto">gpt2</a> <span class="index-context" dir="auto">ml · nlp</span></li>
+  
+    <li><a class="link local" href="/notes/61808419-d9f7-451f-8b87-f4c675f320af/" dir="auto">sacred</a> <span class="index-context" dir="auto">ml · nlp</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/ac49be54-789a-45ae-8838-70611529b1ef/" dir="auto">ml</a></li><li><a class="link local" href="/notes/48350662-53e9-4a91-9adb-2bc9dfea6098/" dir="auto">nlp</a></li><li><a class="link local" href="/notes/0c7a6e44-5d73-4d73-a6ba-42b6652ed59c/" dir="auto">product quantization</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606."><span class="taxon">1. </span>Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606.</a></li><li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651."><span class="taxon">2. </span>Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651.</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r3-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-1" title="Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606."><span class="taxon">1. </span><bdi>Bojanowski, Piotr, Edouard Grave, Armand Joulin, and Tomas Mikolov. “Enriching Word Vectors with Subword Information.” arXiv, June 19, 2017. https://doi.org/10.48550/arXiv.1607.04606.</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r3-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r3-section-2" title="Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651."><span class="taxon">2. </span><bdi>Joulin, Armand, Edouard Grave, Piotr Bojanowski, Matthijs Douze, Hérve Jégou, and Tomas Mikolov. “FastText.Zip: Compressing Text Classification Models.” arXiv, December 12, 2016. https://doi.org/10.48550/arXiv.1612.03651.</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

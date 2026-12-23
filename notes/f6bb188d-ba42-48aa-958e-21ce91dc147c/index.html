@@ -1,95 +1,319 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>talks · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>talks · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">talks</span> <a class="slug" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" title="F6BB188D-BA42-48AA-958E-21CE91DC147C" aria-label="Permanent link to talks">[f6bb188d]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">grad school</a></p>
-<section class="block branch"><details open="" id="r7-section-1"><summary aria-label="1. Academic Talks:" data-title="Academic Talks:" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Academic Talks:</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="http://matt.might.net/articles/academic-presentation-tips/" title="http://matt.might.net/articles/academic-presentation-tips/">matt.might.net/articles/academic-presentation-tips/</a></li>
-<li>Described in <a class="link local" href="/notes/9d017daa-eb8b-4e93-adf6-00fd2dfad44a/">Fiebelman - A PhD is Not Enough</a></li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="f6bb188d-ba42-48aa-958e-21ce91dc147c">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">talks</span> <a class="slug" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" title="F6BB188D-BA42-48AA-958E-21CE91DC147C" aria-label="Permanent link to talks">[f6bb188d]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/" data-mention="08700b30-6476-438a-a1cb-8452db3dea4f" title="grad school" dir="auto">grad school</a></p>
+<section class="block branch" id="r7-section-1"><details open=""><summary aria-label="1. Academic Talks:" data-title="Academic Talks:" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Academic Talks:</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="http://matt.might.net/articles/academic-presentation-tips/" title="http://matt.might.net/articles/academic-presentation-tips/">matt.might.net/articles/academic-presentation-tips/</a></li>
+<li dir="auto">Described in <a class="link local" href="/notes/9d017daa-eb8b-4e93-adf6-00fd2dfad44a/" data-mention="9d017daa-eb8b-4e93-adf6-00fd2dfad44a" title="Fiebelman - A PhD is Not Enough" id="ref-9d017daa-eb8b-4e93-adf6-00fd2dfad44a-1">Fiebelman - A PhD is Not Enough</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-2"><summary aria-label="2. Collectors" data-title="Collectors" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Collectors</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://techyaks.com/all-year-tytop.html" title="https://techyaks.com/all-year-tytop.html">techyaks.com/all-year-tytop.html</a></li>
+</details></section><section class="block branch" id="r7-section-2"><details open=""><summary aria-label="2. Collectors" data-title="Collectors" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Collectors</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://techyaks.com/all-year-tytop.html" title="https://techyaks.com/all-year-tytop.html">techyaks.com/all-year-tytop.html</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-3"><summary aria-label="3. Dan Na: Pushing Through Friction" data-title="Dan Na: Pushing Through Friction" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Dan Na: Pushing Through Friction</span> <a class="slug" href="/notes/6f44e44a-4d97-424c-8e05-056b19abe495/" title="6f44e44a-4d97-424c-8e05-056b19abe495" aria-label="Open this section on its own">[6f44e44a]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://blog.danielna.com/talks/pushing-through-friction/" title="https://blog.danielna.com/talks/pushing-through-friction/">blog.danielna.com/talks/pushing-through-friction/</a></li>
-<li>willingness to accept and power through friction is an important part of pushing through impact</li>
-<li>
-<p>what causes friction?</p>
+</details></section><section class="block branch" id="r7-section-3"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Dan Na: Pushing Through Friction</span> <a class="slug" href="/notes/6f44e44a-4d97-424c-8e05-056b19abe495/" title="6f44e44a-4d97-424c-8e05-056b19abe495" aria-label="Open this section on its own">[6f44e44a]</a></h2></header><details open="" data-context="/notes/6f44e44a-4d97-424c-8e05-056b19abe495/"><summary aria-label="3. Dan Na: Pushing Through Friction" data-title="Dan Na: Pushing Through Friction" data-number="3"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://blog.danielna.com/talks/pushing-through-friction/" title="https://blog.danielna.com/talks/pushing-through-friction/">blog.danielna.com/talks/pushing-through-friction/</a></li>
+<li dir="auto">willingness to accept and power through friction is an important part of pushing through impact</li>
+<li dir="auto">
+<p dir="auto">what causes friction?</p>
 <ul>
-<li>
-<p>you have to decide for yourself if the steps are worth it, if you have to fix the 10 things you&#39;re not responsible for to fix the thing you are responsible</p>
+<li dir="auto">
+<p dir="auto">you have to decide for yourself if the steps are worth it, if you have to fix the 10 things you&#39;re not responsible for to fix the thing you are responsible</p>
 <ul>
-<li>eg git blame where someone doesn&#39;t work there anymore, asking a question and nobody response, etc</li>
+<li dir="auto">eg git blame where someone doesn&#39;t work there anymore, asking a question and nobody response, etc</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>mid-sized companies face the most amount of friction</p>
+<li dir="auto">
+<p dir="auto">mid-sized companies face the most amount of friction</p>
 <ul>
-<li>when success criteria moves from shipping code asap to teams excelling in concert</li>
+<li dir="auto">when success criteria moves from shipping code asap to teams excelling in concert</li>
 </ul>
 </li>
-<li>
-<p>talks about aviations</p>
+<li dir="auto">
+<p dir="auto">talks about aviations</p>
 <ul>
-<li>everyone loves aviations analogies, or nuclear reactor one</li>
-<li>
-<p>normalization of deviance - 2014</p>
+<li dir="auto">everyone loves aviations analogies, or nuclear reactor one</li>
+<li dir="auto">
+<p dir="auto">normalization of deviance - 2014</p>
 <ul>
-<li>NTSB released a report</li>
+<li dir="auto">NTSB released a report</li>
 </ul>
 </li>
-<li>
-<p>danluu.com/wat</p>
+<li dir="auto">
+<p dir="auto">danluu.com/wat</p>
 <ul>
-<li>end result is an accumulated result of things that are hard to change</li>
-<li>normalization of deviance in healthcare delivery</li>
+<li dir="auto">end result is an accumulated result of things that are hard to change</li>
+<li dir="auto">normalization of deviance in healthcare delivery</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>how do we fix friction?</p>
+<li dir="auto">
+<p dir="auto">how do we fix friction?</p>
 <ul>
-<li>short term and long term solutions</li>
-<li>doucment single sources of truth and keep them updated</li>
-<li>updating docs is part of the acceptance criteria for shipping new work</li>
-<li>creating RFC&#39;s, create technical due diligence, and a great way of forcing people to adopt this</li>
-<li>solicit the WTF of new hires!</li>
+<li dir="auto">short term and long term solutions</li>
+<li dir="auto">doucment single sources of truth and keep them updated</li>
+<li dir="auto">updating docs is part of the acceptance criteria for shipping new work</li>
+<li dir="auto">creating RFC&#39;s, create technical due diligence, and a great way of forcing people to adopt this</li>
+<li dir="auto">solicit the WTF of new hires!</li>
 </ul>
 </li>
-<li>advocate for psychological safety!</li>
-<li>should we rename stuff? rename small things for clarity</li>
+<li dir="auto">advocate for psychological safety!</li>
+<li dir="auto">should we rename stuff? rename small things for clarity</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-4"><summary aria-label="4. James Mickens: It was Never Going to Work" data-title="James Mickens: It was Never Going to Work" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">James Mickens: It was Never Going to Work</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://vimeo.com/146524997" title="https://vimeo.com/146524997">vimeo.com/146524997</a></li>
+</details></section><section class="block branch" id="r7-section-4"><details open=""><summary aria-label="4. James Mickens: It was Never Going to Work" data-title="James Mickens: It was Never Going to Work" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">James Mickens: It was Never Going to Work</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://vimeo.com/146524997" title="https://vimeo.com/146524997">vimeo.com/146524997</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-5"><summary aria-label="5. Cantrill: Principles of Technology Leadership" data-title="Cantrill: Principles of Technology Leadership" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Cantrill: Principles of Technology Leadership</span></h2></header></summary><ul>
-<li>post Google/FB companies see themselves as disruptors and viewing lack of principles as a strength</li>
+</details></section><section class="block branch" id="r7-section-5"><details open=""><summary aria-label="5. Cantrill: Principles of Technology Leadership" data-title="Cantrill: Principles of Technology Leadership" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Cantrill: Principles of Technology Leadership</span></h2></header></summary><ul>
+<li dir="auto">post Google/FB companies see themselves as disruptors and viewing lack of principles as a strength</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-6"><summary aria-label="6. Cantrill: Visualizing Distributed Systems with Statemaps" data-title="Cantrill: Visualizing Distributed Systems with Statemaps" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Cantrill: Visualizing Distributed Systems with Statemaps</span> <a class="slug" href="/notes/d115a670-fe6c-479b-9655-4fee3cfe9042/" title="D115A670-FE6C-479B-9655-4FEE3CFE9042" aria-label="Open this section on its own">[d115a670]</a></h2></header></summary><ul>
-<li>don&#39;t be guessing!</li>
-<li>don&#39;t do control theory observability -&gt; very different</li>
-<li>
-<p>use aggregation for performance debugging</p>
+</details></section><section class="block branch" id="r7-section-6"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Cantrill: Visualizing Distributed Systems with Statemaps</span> <a class="slug" href="/notes/d115a670-fe6c-479b-9655-4fee3cfe9042/" title="D115A670-FE6C-479B-9655-4FEE3CFE9042" aria-label="Open this section on its own">[d115a670]</a></h2></header><details open="" data-context="/notes/d115a670-fe6c-479b-9655-4fee3cfe9042/"><summary aria-label="6. Cantrill: Visualizing Distributed Systems with Statemaps" data-title="Cantrill: Visualizing Distributed Systems with Statemaps" data-number="6"></summary><ul>
+<li dir="auto">don&#39;t be guessing!</li>
+<li dir="auto">don&#39;t do control theory observability -&gt; very different</li>
+<li dir="auto">
+<p dir="auto">use aggregation for performance debugging</p>
 <ul>
-<li>instrumentation systems go fluidly between aggregation and disaggregation</li>
+<li dir="auto">instrumentation systems go fluidly between aggregation and disaggregation</li>
 </ul>
 </li>
-<li>software is unobservable, visualization is effectively an abstraction</li>
-<li>flamegraphs help understand what the system is doing, but how do you visualize what the state changes are?</li>
+<li dir="auto">software is unobservable, visualization is effectively an abstraction</li>
+<li dir="auto">flamegraphs help understand what the system is doing, but how do you visualize what the state changes are?</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">9</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/2bafac15-0659-4c75-9eb0-41d308c0dd92/">Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis</a></li><li><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">computers</a></li><li><a class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/">Dayon et al: Career Foreign Fighters</a></li><li><a class="link local" href="/notes/a68c5f9e-b55d-4583-b686-e00c8ef17026/">future of digital research in the middle east</a></li><li><a class="link local" href="/notes/7c9c02d7-129d-4d6d-863e-7b454814bea0/">Future of the Middle East Talk</a></li><li><a class="link local" href="/notes/ec9e5ff6-f5bb-4e6c-b1b6-07d56f81aa42/">Jonassen and Hung: Learning to Troubleshoot: A New Theory-Based Design Architecture</a></li><li><a class="link local" href="/notes/ac977e2b-174d-4591-be29-6ec2e63a47f8/">Navigating Islamic Interpretation During the Pandemic</a></li><li><a class="link local" href="/notes/3db6ebce-df65-4219-b773-e77e7868ae4a/">parallel computing and the os</a></li><li><a class="link local" href="/notes/b6f70c19-663b-4c24-bf66-ea54bc44f562/">uprisings against the left</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/9d017daa-eb8b-4e93-adf6-00fd2dfad44a/">Fiebelman - A PhD is Not Enough</a></li><li><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/">grad school</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">3</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-0c832bad-e9a5-4b04-8a2a-851647119a10">
+        
+        <div class="fold-label"><a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" dir="auto">computers</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in computers"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/#ref-f6bb188d-ba42-48aa-958e-21ce91dc147c-1">
+              
+              <span class="locator">§ 7  talks <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-ec9e5ff6-f5bb-4e6c-b1b6-07d56f81aa42">
+        
+        <div class="fold-label"><a class="link local" href="/notes/ec9e5ff6-f5bb-4e6c-b1b6-07d56f81aa42/" dir="auto">Jonassen and Hung: Learning to Troubleshoot: A New Theory-Based Design Architecture</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Jonassen and Hung: Learning to Troubleshoot: A New Theory-Based Design Architecture"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/ec9e5ff6-f5bb-4e6c-b1b6-07d56f81aa42/#ref-f6bb188d-ba42-48aa-958e-21ce91dc147c-1">
+              
+              <span class="locator">§ 1  Coginitive Model of Troubleshooting <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-3db6ebce-df65-4219-b773-e77e7868ae4a">
+        
+        <div class="fold-label"><a class="link local" href="/notes/3db6ebce-df65-4219-b773-e77e7868ae4a/" dir="auto">parallel computing and the os</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in parallel computing and the os"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/3db6ebce-df65-4219-b773-e77e7868ae4a/#ref-f6bb188d-ba42-48aa-958e-21ce91dc147c-1">
+              <span class="excerpt" dir="auto"><mark>talks</mark>, operating systems</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">6</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/2bafac15-0659-4c75-9eb0-41d308c0dd92/" dir="auto">Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis</a></li><li><a class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" dir="auto">Dayon et al: Career Foreign Fighters</a></li><li><a class="link local" href="/notes/a68c5f9e-b55d-4583-b686-e00c8ef17026/" dir="auto">future of digital research in the middle east</a></li><li><a class="link local" href="/notes/7c9c02d7-129d-4d6d-863e-7b454814bea0/" dir="auto">Future of the Middle East Talk</a></li><li><a class="link local" href="/notes/ac977e2b-174d-4591-be29-6ec2e63a47f8/" dir="auto">Navigating Islamic Interpretation During the Pandemic</a></li><li><a class="link local" href="/notes/b6f70c19-663b-4c24-bf66-ea54bc44f562/" dir="auto">uprisings against the left</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/9d017daa-eb8b-4e93-adf6-00fd2dfad44a/" dir="auto">Fiebelman - A PhD is Not Enough</a></li><li><a class="link local" href="/notes/08700b30-6476-438a-a1cb-8452db3dea4f/" dir="auto">grad school</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Academic Talks:"><span class="taxon">1. </span>Academic Talks:</a></li><li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Collectors"><span class="taxon">2. </span>Collectors</a></li><li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Dan Na: Pushing Through Friction"><span class="taxon">3. </span>Dan Na: Pushing Through Friction</a></li><li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="James Mickens: It was Never Going to Work"><span class="taxon">4. </span>James Mickens: It was Never Going to Work</a></li><li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Cantrill: Principles of Technology Leadership"><span class="taxon">5. </span>Cantrill: Principles of Technology Leadership</a></li><li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Cantrill: Visualizing Distributed Systems with Statemaps"><span class="taxon">6. </span>Cantrill: Visualizing Distributed Systems with Statemaps</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Academic Talks:"><span class="taxon">1. </span><bdi>Academic Talks:</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Collectors"><span class="taxon">2. </span><bdi>Collectors</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Dan Na: Pushing Through Friction"><span class="taxon">3. </span><bdi>Dan Na: Pushing Through Friction</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="James Mickens: It was Never Going to Work"><span class="taxon">4. </span><bdi>James Mickens: It was Never Going to Work</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Cantrill: Principles of Technology Leadership"><span class="taxon">5. </span><bdi>Cantrill: Principles of Technology Leadership</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Cantrill: Visualizing Distributed Systems with Statemaps"><span class="taxon">6. </span><bdi>Cantrill: Visualizing Distributed Systems with Statemaps</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 3</a>
+      <a href="#filed">Filed here 6</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-4a892609-eef5-441d-92cd-0330210d954f">
+        <summary><bdi>bosnia</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-4a892609-eef5-441d-92cd-0330210d954f.c10c31d1-de90-4e00-a08a-1010be32b042" class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" dir="auto">Dayon et al: Career Foreign Fighters</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">All of <bdi>bosnia</bdi> →</a>
+      </details>
+      
+      <details id="with-a06959ef-a349-4f8e-b58a-4c8b11a83daa">
+        <summary><bdi>covid</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-a06959ef-a349-4f8e-b58a-4c8b11a83daa.ac977e2b-174d-4591-be29-6ec2e63a47f8" class="link local" href="/notes/ac977e2b-174d-4591-be29-6ec2e63a47f8/" dir="auto">Navigating Islamic Interpretation During the Pandemic</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/a06959ef-a349-4f8e-b58a-4c8b11a83daa/">All of <bdi>covid</bdi> →</a>
+      </details>
+      
+      <details id="with-5e5e8287-6677-468a-8b62-7aa634a3e5cc">
+        <summary><bdi>islam</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-5e5e8287-6677-468a-8b62-7aa634a3e5cc.ac977e2b-174d-4591-be29-6ec2e63a47f8" class="link local" href="/notes/ac977e2b-174d-4591-be29-6ec2e63a47f8/" dir="auto">Navigating Islamic Interpretation During the Pandemic</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/5e5e8287-6677-468a-8b62-7aa634a3e5cc/">All of <bdi>islam</bdi> →</a>
+      </details>
+      
+      <details id="with-d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac">
+        <summary><bdi>lebanon</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac.2bafac15-0659-4c75-9eb0-41d308c0dd92" class="link local" href="/notes/2bafac15-0659-4c75-9eb0-41d308c0dd92/" dir="auto">Abu-Rish: Lebanon&#39;s Uprising in a Time of Crisis</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/d4b35c6d-544a-481c-b5c0-7c2a2abcf9ac/">All of <bdi>lebanon</bdi> →</a>
+      </details>
+      
+      <details id="with-44848562-7f27-4906-95f4-6a9bfec7a473">
+        <summary><bdi>militias</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-44848562-7f27-4906-95f4-6a9bfec7a473.c10c31d1-de90-4e00-a08a-1010be32b042" class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" dir="auto">Dayon et al: Career Foreign Fighters</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/">All of <bdi>militias</bdi> →</a>
+      </details>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.c10c31d1-de90-4e00-a08a-1010be32b042" class="link local" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" dir="auto">Dayon et al: Career Foreign Fighters</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

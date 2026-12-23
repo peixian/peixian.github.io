@@ -1,30 +1,189 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>religion and modernity · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>religion and modernity · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">religion and modernity</span> <a class="slug" href="/notes/26e7cac1-a095-488f-a538-7a39baa0a4a0/" title="26E7CAC1-A095-488F-A538-7A39BAA0A4A0" aria-label="Permanent link to religion and modernity">[26e7cac1]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a></p>
-<section class="block branch"><details open="" id="r4-section-1"><summary aria-label="1. Week 2 reading response" data-title="Week 2 reading response" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Week 2 reading response</span> <a class="slug" href="/notes/9a3455f7-8919-463b-ab10-9566b8a53e4a/" title="9A3455F7-8919-463B-AB10-9566B8A53E4A" aria-label="Open this section on its own">[9a3455f7]</a></h2></header></summary><p>The competing narratives of secularization this week seem to be akin to blind men reaching for the elephant: each individual feels a different part, and tends project their understanding off of such. Taylor, for example, begins with by introducing the concept of &#34;closed world system&#34;, which is a relatively beign rehashing of the concept of a &#34;closed form solution&#34;. Taylor tells us that there exists internally consistent models whose abstractions may not map distinctly to the real world, yet these imperfect models are still widely adopted and lived in different ways. Gregory views one of these models as the economic model: that there exists a sufficient level of abstraction such that people can begin to see all things as something to be consumed, which in turn begins as a contagion into other spheres, leading to the secularization we see today. Berger and Casanova offer explanations aligned with the state, Berger talks about the interactions of religious insititutions and their attempts to differentiate one another upon the state managed laizze fair religious market, and Casanova ties religion to the soverignty and the decline of monarchic systems.</p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="26e7cac1-a095-488f-a538-7a39baa0a4a0">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">religion and modernity</span> <a class="slug" href="/notes/26e7cac1-a095-488f-a538-7a39baa0a4a0/" title="26E7CAC1-A095-488F-A538-7A39BAA0A4A0" aria-label="Permanent link to religion and modernity">[26e7cac1]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" data-mention="12580bab-8366-47ad-a690-bab8b773fa85" title="fall 2021 classes" id="ref-12580bab-8366-47ad-a690-bab8b773fa85-1">fall 2021 classes</a></p>
+<section class="block branch" id="r4-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Week 2 reading response</span> <a class="slug" href="/notes/9a3455f7-8919-463b-ab10-9566b8a53e4a/" title="9A3455F7-8919-463B-AB10-9566B8A53E4A" aria-label="Open this section on its own">[9a3455f7]</a></h2></header><details open="" data-context="/notes/9a3455f7-8919-463b-ab10-9566b8a53e4a/"><summary aria-label="1. Week 2 reading response" data-title="Week 2 reading response" data-number="1"></summary><p dir="auto">The competing narratives of secularization this week seem to be akin to blind men reaching for the elephant: each individual feels a different part, and tends project their understanding off of such. Taylor, for example, begins with by introducing the concept of &#34;closed world system&#34;, which is a relatively beign rehashing of the concept of a &#34;closed form solution&#34;. Taylor tells us that there exists internally consistent models whose abstractions may not map distinctly to the real world, yet these imperfect models are still widely adopted and lived in different ways. Gregory views one of these models as the economic model: that there exists a sufficient level of abstraction such that people can begin to see all things as something to be consumed, which in turn begins as a contagion into other spheres, leading to the secularization we see today. Berger and Casanova offer explanations aligned with the state, Berger talks about the interactions of religious insititutions and their attempts to differentiate one another upon the state managed laizze fair religious market, and Casanova ties religion to the soverignty and the decline of monarchic systems.</p>
+<p dir="auto">
   Yet we have still not arrived at the entire elephant. Theories about the &#34;curious fact&#34; of the Westphalian system are well discussed. Arguments about how secular nationalism replaced ethnic and religious identity for a national identity based on civic and secular norms are common, yet they are somehow orthongal to the discussion of modernity. If we limit the concept of modernization to when the state began to exert control (either directly or by creating a free market for religion), the contemporary world then offers a variety of examples on how this process is handled, from India to Uruguay to Malaysia, which would then appear to refute this freefloating idea of &#34;religion&#34; offered up by readings this week. Berger and Taylor assumed that there is a substance to religion that can be traced and compared across time and space in order to measure its shape. As Azba pointed out, there is a discontinuity between how academics theorize religion and how people make use of religion. If we think about the fact that states and people do not arbitrarily use religion, I wonder if the models proffered this week are workable.</p>
-</details></section><section class="block branch"><details open="" id="r4-section-2"><summary aria-label="2. Week 4 Reading Response" data-title="Week 4 Reading Response" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Week 4 Reading Response</span></h2></header></summary><p>This week, we&#39;re presented with Asad&#39;s seminal work on demarcating the secular and the religion, alongside the Lowith-Blumenberg debate of whether secularity is merely a transmutation of previous Christian ideas, with the encounter of modernity replacing the power inside the vacuum. Casanova blurs the lines together, repeating the metaphor of the smashing of the monestary walls, noting that both sides have seeped into one another. Duara approaches this idea from the process of identity formation, noting how religion was used a tool to reinforce or advocate for change for specific groups.</p>
-<p>
+</details></section><section class="block branch" id="r4-section-2"><details open=""><summary aria-label="2. Week 4 Reading Response" data-title="Week 4 Reading Response" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Week 4 Reading Response</span></h2></header></summary><p dir="auto">This week, we&#39;re presented with Asad&#39;s seminal work on demarcating the secular and the religion, alongside the Lowith-Blumenberg debate of whether secularity is merely a transmutation of previous Christian ideas, with the encounter of modernity replacing the power inside the vacuum. Casanova blurs the lines together, repeating the metaphor of the smashing of the monestary walls, noting that both sides have seeped into one another. Duara approaches this idea from the process of identity formation, noting how religion was used a tool to reinforce or advocate for change for specific groups.</p>
+<p dir="auto">
   These are all good points worth considering, and we should all consider them carefully. While trying to avoid the stereotype of the grad student that tears everything down, I think we must consider the deep structures available. Duara notes that the lack of definition for what religion <strong>is</strong> allows the state to constantly breach the secular and religious spheres (204). I think the readings this week also largely fail to make proper distinctions for what they consider to be religion, reinterpreting religion to be what is absent after the arrival of secularity, as if religion can be interpretated in the wake of modernity. To me, these ideas are too fluid, and lack both proper morphologic and semantic distinctions. In tracing the geneology, Lowith, Blumenberg, and Asad all fall into the same trap, and end up tracing the genology of religious artifacts and religious people, not religion itself. Casanova has largely given up this view, accepting that the venn diagram of religion and secularity is muddy and should be tested through his three theories.</p>
-<p>
+<p dir="auto">
   So what <strong>is</strong> religion then, if we believe that the Lowith/Blumenberg/Asad geneology is actually a historiography? Duara gives us a hint, through Reisebrodt&#39;s idea of &#39;referential legitimiation&#39; (199): a religion is a religion <strong>because other religions consider it to be a peer</strong>. This is an old Ferdinand de Saussure idea, who theorized that a word is a word not because of the association between the letters/sounds and meaning, but rather because a word stands in contrast to other words. The word &#39;cat&#39; is useful not because it means the literal animal, but because it is different than the word &#39;dog&#39;, or the word &#39;snake&#39;. Later linguists have refined this idea to the concepts of &#34;paradigmatic&#34; (relations among units that that occupy the same position in the stream of speech) and &#34;syntagmatic&#34; (relations among units that occur in successive speech). Applying the paradigmatic and syntagmatic concepts back to religion, Duara has already started the paradigmatic approach, looking <strong>across</strong> different religions in East and South Asia, and comparing the various similar structures. However, I think we can move towards the syntagmatic approach with a closer examination of the smaller religions. Duara leaves out how other religions felt about Sam Kauw Hwee, or the Chondogyo, or the Caodai. However, just as smaller, artificial languages allow the linguist to test their hypotheses, I think smaller religions provide a better lens to understand the encounter with modernity, because they are not subject to the same internal gravity that larger religions are bound by.</p>
-</details></section><section class="block branch"><details open="" id="r4-section-3"><summary aria-label="3. Religion and Modernity" data-title="Religion and Modernity" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Religion and Modernity</span></h2></header></summary><ul>
-<li>religion is not that different from modernity, it is an effective &#34;political settlement&#34;, a process where state authority is invited in to settle religious disputes, but in so doing, the state achieves greater religious control.</li>
-<li>Religion and secularism isn&#39;t all that different, and the state cannot effectively segregate religious freedom in sullivan</li>
+</details></section><section class="block branch" id="r4-section-3"><details open=""><summary aria-label="3. Religion and Modernity" data-title="Religion and Modernity" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Religion and Modernity</span></h2></header></summary><ul>
+<li dir="auto">religion is not that different from modernity, it is an effective &#34;political settlement&#34;, a process where state authority is invited in to settle religious disputes, but in so doing, the state achieves greater religious control.</li>
+<li dir="auto">Religion and secularism isn&#39;t all that different, and the state cannot effectively segregate religious freedom in sullivan</li>
 </ul>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">3</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a></li><li><a class="link local" href="/notes/8e84aeb4-8eac-4bc5-8162-db77592f75c8/">Hansen - The Saffron Wave</a></li><li><a class="link local" href="/notes/60533444-d6eb-4807-bd2c-15d700dea561/">Locke: A Letter Containing Toleration</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/">fall 2021 classes</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">3</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-12580bab-8366-47ad-a690-bab8b773fa85">
+        
+        <div class="fold-label"><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" dir="auto">fall 2021 classes</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in fall 2021 classes"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/#ref-26e7cac1-a095-488f-a538-7a39baa0a4a0-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-8e84aeb4-8eac-4bc5-8162-db77592f75c8">
+        
+        <div class="fold-label"><a class="link local" href="/notes/8e84aeb4-8eac-4bc5-8162-db77592f75c8/" dir="auto">Hansen - The Saffron Wave</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Hansen - The Saffron Wave"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/8e84aeb4-8eac-4bc5-8162-db77592f75c8/#ref-26e7cac1-a095-488f-a538-7a39baa0a4a0-1">
+              <span class="excerpt" dir="auto">books, <mark>religion and modernity</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-60533444-d6eb-4807-bd2c-15d700dea561">
+        
+        <div class="fold-label"><a class="link local" href="/notes/60533444-d6eb-4807-bd2c-15d700dea561/" dir="auto">Locke: A Letter Containing Toleration</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Locke: A Letter Containing Toleration"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/60533444-d6eb-4807-bd2c-15d700dea561/#ref-26e7cac1-a095-488f-a538-7a39baa0a4a0-1">
+              <span class="excerpt" dir="auto"><mark>religion and modernity</mark>, religion</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/12580bab-8366-47ad-a690-bab8b773fa85/" dir="auto">fall 2021 classes</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Week 2 reading response"><span class="taxon">1. </span>Week 2 reading response</a></li><li class="toc-depth-0" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Week 4 Reading Response"><span class="taxon">2. </span>Week 4 Reading Response</a></li><li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="Religion and Modernity"><span class="taxon">3. </span>Religion and Modernity</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Week 2 reading response"><span class="taxon">1. </span><bdi>Week 2 reading response</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Week 4 Reading Response"><span class="taxon">2. </span><bdi>Week 4 Reading Response</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="Religion and Modernity"><span class="taxon">3. </span><bdi>Religion and Modernity</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 3</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

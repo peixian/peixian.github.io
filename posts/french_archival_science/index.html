@@ -1,38 +1,193 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>french archival science · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>french archival science · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">french archival science</span> <a class="slug" href="/notes/239639d6-39a4-42e3-b27a-61357a8e9b2a/" title="239639D6-39A4-42E3-B27A-61357A8E9B2A" aria-label="Permanent link to french archival science">[239639d6]</a></h1></header>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="239639d6-39a4-42e3-b27a-61357a8e9b2a">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">french archival science</span> <a class="slug" href="/notes/239639d6-39a4-42e3-b27a-61357a8e9b2a/" title="239639D6-39A4-42E3-B27A-61357A8E9B2A" aria-label="Permanent link to french archival science">[239639d6]</a></h1>
+  
+</header>
 <div id="note"><ul>
-<li>Spearheaded in the wake of the <a class="link local" href="/notes/1a38d3d4-3caf-4848-b357-1732dc310cb7/">french revolution</a></li>
-<li><span>Including conceptualization of public status of documents and the state&#39;s responsbilities to guard both the nation&#39;s heritage, and most important, to make that heritage widely accessible</span> - <a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a> pg 100</li>
+<li dir="auto">Spearheaded in the wake of the <a class="link local" href="/notes/1a38d3d4-3caf-4848-b357-1732dc310cb7/" data-mention="1a38d3d4-3caf-4848-b357-1732dc310cb7" title="french revolution" id="ref-1a38d3d4-3caf-4848-b357-1732dc310cb7-1">french revolution</a></li>
+<li dir="auto"><span>Including conceptualization of public status of documents and the state&#39;s responsbilities to guard both the nation&#39;s heritage, and most important, to make that heritage widely accessible</span> - <a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" data-mention="b1e26b6e-6a74-4e81-8a49-b18ef81bfdae" title="DiCapua - Gatekeepers of the Arab Past" id="ref-b1e26b6e-6a74-4e81-8a49-b18ef81bfdae-1">DiCapua - Gatekeepers of the Arab Past</a> pg 100</li>
 </ul>
-<section class="block branch"><details open="" id="r2-section-1"><summary aria-label="1. Principals" data-title="Principals" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Principals</span></h2></header></summary><ol>
-<li>
-<p><em>respect des fonds</em> - Reliance on Provenance</p>
+<section class="block branch" id="r2-section-1"><details open=""><summary aria-label="1. Principals" data-title="Principals" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Principals</span></h2></header></summary><ol>
+<li dir="auto">
+<p dir="auto"><em>respect des fonds</em> - Reliance on Provenance</p>
 <ul>
-<li>Assumes that records have orginalized from purposeful organized activity and have relationship to one another</li>
-<li>Records should be kept within the same order they arrived, allowing sets to be reviewed in totality</li>
-<li>Unique quality of documents arise from the relation to their source</li>
+<li dir="auto">Assumes that records have orginalized from purposeful organized activity and have relationship to one another</li>
+<li dir="auto">Records should be kept within the same order they arrived, allowing sets to be reviewed in totality</li>
+<li dir="auto">Unique quality of documents arise from the relation to their source</li>
 </ul>
 </li>
-<li>
-<p><em>respect pour l&#39;ordre primitif</em> - Respect for the Primitive Order</p>
+<li dir="auto">
+<p dir="auto"><em>respect pour l&#39;ordre primitif</em> - Respect for the Primitive Order</p>
 <ul>
-<li>Documents should not be reordered</li>
-<li>A series was constructed with reason, and the series order itself is a document</li>
-<li>Each record is a part of an organic whole</li>
+<li dir="auto">Documents should not be reordered</li>
+<li dir="auto">A series was constructed with reason, and the series order itself is a document</li>
+<li dir="auto">Each record is a part of an organic whole</li>
 </ul>
 </li>
 </ol>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">3</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/393ab2ae-511f-4fed-a260-4f46b985b26e/">Azoulay: Archive</a></li><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/f06283e7-0726-455b-b928-183584b073c9/">how to make a complete map of every thought you think</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">2</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/1a38d3d4-3caf-4848-b357-1732dc310cb7/">french revolution</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">3</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-393ab2ae-511f-4fed-a260-4f46b985b26e">
+        
+        <div class="fold-label"><a class="link local" href="/notes/393ab2ae-511f-4fed-a260-4f46b985b26e/" dir="auto">Azoulay: Archive</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Azoulay: Archive"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/393ab2ae-511f-4fed-a260-4f46b985b26e/#ref-239639d6-39a4-42e3-b27a-61357a8e9b2a-1">
+              <span class="excerpt" dir="auto">…and lose the context in which the documents were prepared, violating the laws of <mark>french archival science</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-b1e26b6e-6a74-4e81-8a49-b18ef81bfdae">
+        
+        <div class="fold-label"><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" dir="auto">DiCapua - Gatekeepers of the Arab Past</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in DiCapua - Gatekeepers of the Arab Past"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/#ref-239639d6-39a4-42e3-b27a-61357a8e9b2a-1">
+              <span class="excerpt" dir="auto">Cleanly based by King Fuad on <mark>french archival science</mark></span>
+              <span class="locator">§ 4  Chapter 3: The Abdin House of Records <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-f06283e7-0726-455b-b928-183584b073c9">
+        
+        <div class="fold-label"><a class="link local" href="/notes/f06283e7-0726-455b-b928-183584b073c9/" dir="auto">how to make a complete map of every thought you think</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in how to make a complete map of every thought you think"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/f06283e7-0726-455b-b928-183584b073c9/#ref-239639d6-39a4-42e3-b27a-61357a8e9b2a-1">
+              <span class="excerpt" dir="auto">Similar idea to the <mark>french archival science</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">2</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" dir="auto">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/1a38d3d4-3caf-4848-b357-1732dc310cb7/" dir="auto">french revolution</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Principals"><span class="taxon">1. </span>Principals</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Principals"><span class="taxon">1. </span><bdi>Principals</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 3</a>
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

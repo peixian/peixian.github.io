@@ -1,70 +1,144 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>taxi driver sectarianism · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>taxi driver sectarianism · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">taxi driver sectarianism</span> <a class="slug" href="/notes/9c62224c-97b4-4554-b443-72114b78c9ea/" title="9C62224C-97B4-4554-B443-72114B78C9EA" aria-label="Permanent link to taxi driver sectarianism">[9c62224c]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="9c62224c-97b4-4554-b443-72114b78c9ea">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">taxi driver sectarianism</span> <a class="slug" href="/notes/9c62224c-97b4-4554-b443-72114b78c9ea/" title="9C62224C-97B4-4554-B443-72114B78C9EA" aria-label="Permanent link to taxi driver sectarianism">[9c62224c]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" data-mention="bf94e285-63e1-47ac-b228-2359842f79c7" title="drafts" dir="auto">drafts</a></p>
+<p dir="auto">
 Book: Gambetta, Diego, and Heather Hamill. Streetwise: How Taxi Drivers Establish Customer’s Trustworthiness, 2005</p>
-<p>
+<p dir="auto">
 Taxi drivers pre-ridesharing days had a pretty wild list of signs to watch. Among these, a driver looked at:</p>
 <ul>
-<li>Age (older vs younger)</li>
-<li>Gender (women vs men)</li>
-<li>Race (&#34;white&#34; vs &#34;black&#34;)</li>
-<li>Spanish over other ethnic groups (if the driver was Spanish)</li>
-<li>Group size (individual vs multiple groups)</li>
-<li>Wealth (wealthier vs poorer)</li>
-<li>Known passengers over strangers</li>
-<li>Callers over hailers</li>
-<li>Catholic over Protestant if the driver is Catholic</li>
-<li>Self-absorbed over inquisitive</li>
-<li>Candid over shifty</li>
-<li>Friendly and calm over aggressive/agitated</li>
+<li dir="auto">Age (older vs younger)</li>
+<li dir="auto">Gender (women vs men)</li>
+<li dir="auto">Race (&#34;white&#34; vs &#34;black&#34;)</li>
+<li dir="auto">Spanish over other ethnic groups (if the driver was Spanish)</li>
+<li dir="auto">Group size (individual vs multiple groups)</li>
+<li dir="auto">Wealth (wealthier vs poorer)</li>
+<li dir="auto">Known passengers over strangers</li>
+<li dir="auto">Callers over hailers</li>
+<li dir="auto">Catholic over Protestant if the driver is Catholic</li>
+<li dir="auto">Self-absorbed over inquisitive</li>
+<li dir="auto">Candid over shifty</li>
+<li dir="auto">Friendly and calm over aggressive/agitated</li>
 </ul>
-<p>All of these are captured in Diego Gambetta and Heather Hamill&#39;s book <em>Streetwise: How Taxi Drivers Establish Customer Trustworthniess</em>. The book highlights differences between taxi drivers in Belfast and New York. Belfast, being a battleground during the troubles, is largely split into a &#34;Protestant&#34; and &#34;Catholic&#34; zones. As a result, Protestant taxi drivers are less willing to travel to Catholic zones, and visa versa. More interestingly is that Protestant drivers will often not even pick up customers that look like they&#39;re Catholic, to avoid confrontation.</p>
-<p>
+<p dir="auto">All of these are captured in Diego Gambetta and Heather Hamill&#39;s book <em>Streetwise: How Taxi Drivers Establish Customer Trustworthniess</em>. The book highlights differences between taxi drivers in Belfast and New York. Belfast, being a battleground during the troubles, is largely split into a &#34;Protestant&#34; and &#34;Catholic&#34; zones. As a result, Protestant taxi drivers are less willing to travel to Catholic zones, and visa versa. More interestingly is that Protestant drivers will often not even pick up customers that look like they&#39;re Catholic, to avoid confrontation.</p>
+<p dir="auto">
 Belfast taxi drivers also demonstrate a hawkish view towards potential assailants. As a solid minority of the current taxi drivers were involved in armed groups at some point in the past and continue to hold strong ties to their communities, attempting to assult or rob a taxi driver in Belfast has the potential to lead to retribution down the line.</p>
-<p>
+<p dir="auto">
 New York taxi drivers, on the other hand, are largely &#34;fish out of the water&#34;. New York taxi drivers do not have strong ties to the communities they drive in, sometimes don&#39;t even speak English, which causes them to adopt a far more dovish tone of deescalation when confronted. Often times the taxi driver is far more willing to simply hand the money over.</p>
-<p>
+<p dir="auto">
 The book also details various techniques that taxi drivers use once a passenger is <strong>in</strong> the car. Specifically, New York taxi drivers preferred not to have the customer sitting right behind them, as that obscures their view. Customers that take an active interest in how much the taxi driver is making, alongside being simply shifty, are also immediately considered to be suspicious by the taxi driver. New York taxi drivers have multiple ways of bailing out of trouble, from panic buttons to hidden lights, to even ramming a police car in the street to attract attention.</p>
-<p>
+<p dir="auto">
 Overall, streetwise is an interesting book that attempts to model human trust via game theory of maximizing revenue potential while minimizing customer risk. I&#39;d like to see more on this topic, especially ones that cover different taxi cultures. In the Middle East, for example, male customers have an expectation of sitting in the front (since taxi drivers are overwhelmingly male). Does that provide different cues? I&#39;d also like to see how this has adopted in the ridesharing world, all of these criteria have effectively been reduced into a single &#34;rating&#34;. Taxi drivers in this book often talked about developing a &#34;gut feeling&#34;, which I wonder if having that proxied by a rating bypasses the development. Do rideshare drivers have &#34;gut Book: Gambetta, Diego, and Heather Hamill. Streetwise: How Taxi Drivers Establish Customers Trustworthiness, 2005</p>
-<p>
+<p dir="auto">
 Taxi drivers pre-ridesharing days had a pretty wild list of signs to watch. Among these, a driver looked at:</p>
 <ul>
-<li>Age (older vs younger)</li>
-<li>Gender (women vs men)</li>
-<li>Race (&#34;white&#34; vs &#34;black&#34;)</li>
-<li>Spanish over other ethnic groups (if the driver was Spanish)</li>
-<li>Group size (individual vs multiple groups)</li>
-<li>Wealth (wealthier vs poorer)</li>
-<li>Known passengers over strangers</li>
-<li>Callers over hailers</li>
-<li>Catholic over Protestant if the driver is Catholic</li>
-<li>Self-absorbed over inquisitive</li>
-<li>Candid over shifty</li>
-<li>Friendly and calm over aggressive/agitated</li>
+<li dir="auto">Age (older vs younger)</li>
+<li dir="auto">Gender (women vs men)</li>
+<li dir="auto">Race (&#34;white&#34; vs &#34;black&#34;)</li>
+<li dir="auto">Spanish over other ethnic groups (if the driver was Spanish)</li>
+<li dir="auto">Group size (individual vs multiple groups)</li>
+<li dir="auto">Wealth (wealthier vs poorer)</li>
+<li dir="auto">Known passengers over strangers</li>
+<li dir="auto">Callers over hailers</li>
+<li dir="auto">Catholic over Protestant if the driver is Catholic</li>
+<li dir="auto">Self-absorbed over inquisitive</li>
+<li dir="auto">Candid over shifty</li>
+<li dir="auto">Friendly and calm over aggressive/agitated</li>
 </ul>
-<p>All of these are captured in Diego Gambetta and Heather Hamill&#39;s book <em>Streetwise: How Taxi Drivers Establish Customer Trustworthiness</em>. The book highlights differences between taxi drivers in Belfast and New York. Belfast, being a battleground during the troubles, is largely split into a &#34;Protestant&#34; and &#34;Catholic&#34; zones. As a result, Protestant taxi drivers are less willing to travel to Catholic zones, and visa versa. More interestingly is that Protestant drivers will often not even pick up customers that look like they&#39;re Catholic, to avoid confrontation.</p>
-<p>
+<p dir="auto">All of these are captured in Diego Gambetta and Heather Hamill&#39;s book <em>Streetwise: How Taxi Drivers Establish Customer Trustworthiness</em>. The book highlights differences between taxi drivers in Belfast and New York. Belfast, being a battleground during the troubles, is largely split into a &#34;Protestant&#34; and &#34;Catholic&#34; zones. As a result, Protestant taxi drivers are less willing to travel to Catholic zones, and visa versa. More interestingly is that Protestant drivers will often not even pick up customers that look like they&#39;re Catholic, to avoid confrontation.</p>
+<p dir="auto">
 Belfast taxi drivers also demonstrate a hawkish view towards potential assailants. As a solid minority of the current taxi drivers were involved in armed groups at some point in the past and continue to hold strong ties to their communities, attempting to assault or rob a taxi driver in Belfast has the potential to lead to retribution down the line.</p>
-<p>
+<p dir="auto">
 New York taxi drivers, on the other hand, are largely &#34;fish out of the water&#34;. New York taxi drivers do not have strong ties to the communities they drive in, sometimes don&#39;t even speak English, which causes them to adopt a far more dovish tone of de-escalation when confronted. Often times the taxi driver is far more willing to simply hand the money over.</p>
-<p>
+<p dir="auto">
 The book also details various techniques that taxi drivers use once a passenger is <strong>in</strong> the car. Specifically, New York taxi drivers preferred not to have the customer sitting right behind them, as that obscures their view. Customers that take an active interest in how much the taxi driver is making, alongside being simply shifty, are also immediately considered to be suspicious by the taxi driver. New York taxi drivers have multiple ways of bailing out of trouble, from panic buttons to hidden lights, to even ramming a police car in the street to attract attention.</p>
-<p>
+<p dir="auto">
 Overall, streetwise is an interesting book that attempts to model human trust via game theory of maximizing revenue potential while minimizing customer risk. I&#39;d like to see more on this topic, especially ones that cover different taxi cultures. In the Middle East, for example, male customers have an expectation of sitting in the front (since taxi drivers are overwhelmingly male). Does that provide different cues? I&#39;d also like to see how this has been adopted in the ridesharing world, all of these criteria have effectively been reduced into a single &#34;rating&#34;. Taxi drivers in this book often talked about developing a &#34;gut feeling&#34;, which I wonder if having that proxied by a rating bypasses the development. Do rideshare drivers have &#34;gut feelings&#34;?</p>
 </div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">drafts</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" dir="auto">drafts</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

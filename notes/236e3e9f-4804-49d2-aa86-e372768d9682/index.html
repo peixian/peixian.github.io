@@ -1,27 +1,164 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Muhammad Abduh · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Muhammad Abduh · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Muhammad Abduh</span> <a class="slug" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/" title="236E3E9F-4804-49D2-AA86-E372768D9682" aria-label="Permanent link to Muhammad Abduh">[236e3e9f]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/42f0a616-7195-4034-8a0c-53bba045a294/">islamic political thought</a>, <a class="link local" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/">people</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="236e3e9f-4804-49d2-aa86-e372768d9682">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Muhammad Abduh</span> <a class="slug" href="/notes/236e3e9f-4804-49d2-aa86-e372768d9682/" title="236E3E9F-4804-49D2-AA86-E372768D9682" aria-label="Permanent link to Muhammad Abduh">[236e3e9f]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/42f0a616-7195-4034-8a0c-53bba045a294/" data-mention="42f0a616-7195-4034-8a0c-53bba045a294" title="islamic political thought" dir="auto">islamic political thought</a> · <a class="link local" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/" data-mention="c3617cc1-1f83-40ee-b69c-c28c4c54f2eb" title="people" dir="auto">people</a></p>
 <ul>
-<li>Egyptian, acknowledged the loss of reilgious authorities</li>
-<li>Wrote Risalat al-Tawhid, emphasizing the role of free will and reason</li>
-<li>His version of <em>tawhid</em> rejected the possibility with Allah</li>
-<li>Relegitimized the expansive usage of rational tools and strengthened the prevalent forms of <em>ijtihad</em></li>
-<li>Refuted the &#34;inherent&#34; incompatbility of Islamic revelation and reason</li>
-<li>Made a case for the plurality of religious interpretation</li>
-<li>Had a millieu described in <a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a> pg 25</li>
+<li dir="auto">Egyptian, acknowledged the loss of reilgious authorities</li>
+<li dir="auto">Wrote Risalat al-Tawhid, emphasizing the role of free will and reason</li>
+<li dir="auto">His version of <em>tawhid</em> rejected the possibility with Allah</li>
+<li dir="auto">Relegitimized the expansive usage of rational tools and strengthened the prevalent forms of <em>ijtihad</em></li>
+<li dir="auto">Refuted the &#34;inherent&#34; incompatbility of Islamic revelation and reason</li>
+<li dir="auto">Made a case for the plurality of religious interpretation</li>
+<li dir="auto">Had a millieu described in <a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" data-mention="b1e26b6e-6a74-4e81-8a49-b18ef81bfdae" title="DiCapua - Gatekeepers of the Arab Past" id="ref-b1e26b6e-6a74-4e81-8a49-b18ef81bfdae-1">DiCapua - Gatekeepers of the Arab Past</a> pg 25</li>
 </ul>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">3</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/66657944-605b-4c6f-af02-6e8d11790f92/">al-Jabbar - The Shiite Movement in Iraq</a></li><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/8bd3967a-b666-48e6-a3cf-80e5d660be1d/">islamic modernism</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">3</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/42f0a616-7195-4034-8a0c-53bba045a294/">islamic political thought</a></li><li><a class="link local" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/">people</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">3</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-66657944-605b-4c6f-af02-6e8d11790f92">
+        
+        <div class="fold-label"><a class="link local" href="/notes/66657944-605b-4c6f-af02-6e8d11790f92/" dir="auto">al-Jabbar - The Shiite Movement in Iraq</a> <span class="relation-count">2 mentions</span></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in al-Jabbar - The Shiite Movement in Iraq"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/66657944-605b-4c6f-af02-6e8d11790f92/#ref-236e3e9f-4804-49d2-aa86-e372768d9682-1">
+              <span class="excerpt" dir="auto">An all embracing Islam has been held by Jamal al-Din Afghani, <mark>Muhammad Abduh</mark>, Wahhabi, hassan al-banna, ruhollah khomeini</span>
+              <span class="locator">§ 3  Islamism, Fundalmentalism, Communalism, and the Nation-State <span aria-hidden="true">→</span></span>
+            </a>
+            
+            <a class="passage" href="/notes/66657944-605b-4c6f-af02-6e8d11790f92/#ref-236e3e9f-4804-49d2-aa86-e372768d9682-2">
+              <span class="excerpt" dir="auto">Jamal al-Din Afghani, <mark>Muhammad Abduh</mark> reformists</span>
+              <span class="locator">§ 3.1  19th century Sunnis <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-b1e26b6e-6a74-4e81-8a49-b18ef81bfdae">
+        
+        <div class="fold-label"><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" dir="auto">DiCapua - Gatekeepers of the Arab Past</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in DiCapua - Gatekeepers of the Arab Past"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/#ref-236e3e9f-4804-49d2-aa86-e372768d9682-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-8bd3967a-b666-48e6-a3cf-80e5d660be1d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/8bd3967a-b666-48e6-a3cf-80e5d660be1d/" dir="auto">islamic modernism</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in islamic modernism"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/8bd3967a-b666-48e6-a3cf-80e5d660be1d/#ref-236e3e9f-4804-49d2-aa86-e372768d9682-1">
+              <span class="excerpt" dir="auto"><mark>Muhammad Abduh</mark>, Rashid Rida, Jamal al-Din Afghani, etc</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/" dir="auto">DiCapua - Gatekeepers of the Arab Past</a></li><li><a class="link local" href="/notes/42f0a616-7195-4034-8a0c-53bba045a294/" dir="auto">islamic political thought</a></li><li><a class="link local" href="/notes/c3617cc1-1f83-40ee-b69c-c28c4c54f2eb/" dir="auto">people</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+</main></body></html>

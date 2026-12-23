@@ -1,26 +1,84 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>org-roam · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>org-roam · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">org-roam</span> <a class="slug" href="/notes/07b6b671-af53-4af5-bcdf-468f5fe7489a/" title="07B6B671-AF53-4AF5-BCDF-468F5FE7489A" aria-label="Permanent link to org-roam">[07b6b671]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/">org-mode</a></p>
-<section class="block branch"><details open="" id="r7-section-1"><summary aria-label="1. Org-Download" data-title="Org-Download" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Org-Download</span></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://github.com/syl20bnr/spacemacs/issues/8479" title="https://github.com/syl20bnr/spacemacs/issues/8479">github.com/syl20bnr/spacemacs/issues/8479</a></li>
-<li><a class="link external bare-url" href="https://github.com/abo-abo/org-download" title="https://github.com/abo-abo/org-download">github.com/abo-abo/org-download</a></li>
-<li><a class="link external bare-url" href="https://github.com/org-roam/org-roam-server/blob/master/org-roam-server.el" title="https://github.com/org-roam/org-roam-server/blob/master/org-roam-server.el">github.com/org-roam/org-roam-server/blob/master/org-roam-server.el</a></li>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="07b6b671-af53-4af5-bcdf-468f5fe7489a">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">org-roam</span> <a class="slug" href="/notes/07b6b671-af53-4af5-bcdf-468f5fe7489a/" title="07B6B671-AF53-4AF5-BCDF-468F5FE7489A" aria-label="Permanent link to org-roam">[07b6b671]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" data-mention="a5b60132-60e3-41c5-bcc7-622f05aa203a" title="org-mode" dir="auto">org-mode</a></p>
+<section class="block branch" id="r7-section-1"><details open=""><summary aria-label="1. Org-Download" data-title="Org-Download" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Org-Download</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/syl20bnr/spacemacs/issues/8479" title="https://github.com/syl20bnr/spacemacs/issues/8479">github.com/syl20bnr/spacemacs/issues/8479</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/abo-abo/org-download" title="https://github.com/abo-abo/org-download">github.com/abo-abo/org-download</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/org-roam/org-roam-server/blob/master/org-roam-server.el" title="https://github.com/org-roam/org-roam-server/blob/master/org-roam-server.el">github.com/org-roam/org-roam-server/blob/master/org-roam-server.el</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-2"><summary aria-label="2. Graphs" data-title="Graphs" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Graphs</span></h2></header></summary><ul>
-<li>Groups - <a class="link external bare-url" href="https://org-roam.discourse.group/t/analysing-the-semantic-network/56" title="https://org-roam.discourse.group/t/analysing-the-semantic-network/56">org-roam.discourse.group/t/analysing-the-semantic-network/56</a></li>
-<li>
-<p>Example:</p>
+</details></section><section class="block branch" id="r7-section-2"><details open=""><summary aria-label="2. Graphs" data-title="Graphs" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Graphs</span></h2></header></summary><ul>
+<li dir="auto">Groups - <a class="link external bare-url" href="https://org-roam.discourse.group/t/analysing-the-semantic-network/56" title="https://org-roam.discourse.group/t/analysing-the-semantic-network/56">org-roam.discourse.group/t/analysing-the-semantic-network/56</a></li>
+<li dir="auto">
+<p dir="auto">Example:</p>
 <div class="src src-r">
 <div class="highlight">
 <pre>  ## Fetch data
@@ -60,19 +118,19 @@ Tags: <a class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/">
 </div>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-3"><summary aria-label="3. Org-roam-bibtex" data-title="Org-roam-bibtex" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Org-roam-bibtex</span></h2></header></summary><p>
+</details></section><section class="block branch" id="r7-section-3"><details open=""><summary aria-label="3. Org-roam-bibtex" data-title="Org-roam-bibtex" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Org-roam-bibtex</span></h2></header></summary><p dir="auto">
 https://github.com/zaeph/org-roam-bibtex</p>
-</details></section><section class="block branch"><details open="" id="r7-section-4"><summary aria-label="4. Org-roam-v2" data-title="Org-roam-v2" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Org-roam-v2</span> <a class="slug" href="/notes/1b13feee-ca29-49cf-85e7-b424e6958fcb/" title="1B13FEEE-CA29-49CF-85E7-B424E6958FCB" aria-label="Open this section on its own">[1b13feee]</a></h2></header></summary><ul>
-<li><a class="link external bare-url" href="https://org-roam.discourse.group/t/org-roam-backlinks-not-recognized-after-migration-to-v2/1726/4" title="https://org-roam.discourse.group/t/org-roam-backlinks-not-recognized-after-migration-to-v2/1726/4">org-roam.discourse.group/t/org-roam-backlinks-not-recognized-after-migration-to-v2/1726/4</a></li>
-<li><a class="link external bare-url" href="https://org-roam.discourse.group/t/the-org-roam-v2-great-migration/1505/62" title="https://org-roam.discourse.group/t/the-org-roam-v2-great-migration/1505/62">org-roam.discourse.group/t/the-org-roam-v2-great-migration/1505/62</a></li>
-<li><a class="link external bare-url" href="https://org-roam.discourse.group/t/v2-a-few-questions/1724" title="https://org-roam.discourse.group/t/v2-a-few-questions/1724">org-roam.discourse.group/t/v2-a-few-questions/1724</a></li>
-<li><a class="link external bare-url" href="https://seds.nl/notes/export_org_roam_backlinks_with_gohugo/" title="https://seds.nl/notes/export_org_roam_backlinks_with_gohugo/">seds.nl/notes/export_org_roam_backlinks_with_gohugo/</a></li>
-<li><a class="link external bare-url" href="https://sidhartharya.me/exporting-org-roam-notes-to-hugo/" title="https://sidhartharya.me/exporting-org-roam-notes-to-hugo/">sidhartharya.me/exporting-org-roam-notes-to-hugo/</a></li>
+</details></section><section class="block branch" id="r7-section-4"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Org-roam-v2</span> <a class="slug" href="/notes/1b13feee-ca29-49cf-85e7-b424e6958fcb/" title="1B13FEEE-CA29-49CF-85E7-B424E6958FCB" aria-label="Open this section on its own">[1b13feee]</a></h2></header><details open="" data-context="/notes/1b13feee-ca29-49cf-85e7-b424e6958fcb/"><summary aria-label="4. Org-roam-v2" data-title="Org-roam-v2" data-number="4"></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://org-roam.discourse.group/t/org-roam-backlinks-not-recognized-after-migration-to-v2/1726/4" title="https://org-roam.discourse.group/t/org-roam-backlinks-not-recognized-after-migration-to-v2/1726/4">org-roam.discourse.group/t/org-roam-backlinks-not-recognized-after-migration-to-v2/1726/4</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://org-roam.discourse.group/t/the-org-roam-v2-great-migration/1505/62" title="https://org-roam.discourse.group/t/the-org-roam-v2-great-migration/1505/62">org-roam.discourse.group/t/the-org-roam-v2-great-migration/1505/62</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://org-roam.discourse.group/t/v2-a-few-questions/1724" title="https://org-roam.discourse.group/t/v2-a-few-questions/1724">org-roam.discourse.group/t/v2-a-few-questions/1724</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://seds.nl/notes/export_org_roam_backlinks_with_gohugo/" title="https://seds.nl/notes/export_org_roam_backlinks_with_gohugo/">seds.nl/notes/export_org_roam_backlinks_with_gohugo/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://sidhartharya.me/exporting-org-roam-notes-to-hugo/" title="https://sidhartharya.me/exporting-org-roam-notes-to-hugo/">sidhartharya.me/exporting-org-roam-notes-to-hugo/</a></li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-5"><summary aria-label="5. Org-roam mobile with Plainorg" data-title="Org-roam mobile with Plainorg" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Org-roam mobile with Plainorg</span></h2></header></summary><p><a class="link external bare-url" href="https://plainorg.com/" title="https://plainorg.com/">plainorg.com/</a></p>
-<p>
+</details></section><section class="block branch" id="r7-section-5"><details open=""><summary aria-label="5. Org-roam mobile with Plainorg" data-title="Org-roam mobile with Plainorg" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Org-roam mobile with Plainorg</span></h2></header></summary><p dir="auto"><a class="link external bare-url" href="https://plainorg.com/" title="https://plainorg.com/">plainorg.com/</a></p>
+<p dir="auto">
 Sync on Dropbox, does it work better with task tracking? </p>
-</details></section><section class="block branch"><details open="" id="r7-section-6"><summary aria-label="6. Org-roam export" data-title="Org-roam export" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Org-roam export</span></h2></header></summary><div class="src src-sh">
+</details></section><section class="block branch" id="r7-section-6"><details open=""><summary aria-label="6. Org-roam export" data-title="Org-roam export" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Org-roam export</span></h2></header></summary><div class="src src-sh">
 <div class="highlight">
 <pre>  --eval &#34;(run-hooks &#39;emacs-startup-hook)&#34; --eval &#34;(configuration-layer//load)&#34;  --eval &#39;(org-roam-db-autosync-mode)&#39; --eval &#39;(org-roam-export-all)&#39; &gt; /home/peixian/emacs-export.log 2&gt;&amp;1
 </pre>
@@ -96,6 +154,114 @@ Sync on Dropbox, does it work better with task tracking? </p>
 </div>
 </div>
 </details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">4</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/16466be0-9783-491e-8e46-92c98d3b7494/">community detection with org-roam library</a></li><li><a class="link local" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/">logseq</a></li><li><a class="link local" href="/notes/830dfeed-14b1-45e2-83e6-b62dc1f66505/">roam themes</a></li><li><a class="link local" href="/notes/8f7b5c35-82dc-43b7-b461-0ebe01e9e3a7/">stats from org roam</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/">org-mode</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">1</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-9f4eeeca-bc29-451f-be03-45285ededead">
+        
+        <div class="fold-label"><a class="link local" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/" dir="auto">logseq</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in logseq"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/9f4eeeca-bc29-451f-be03-45285ededead/#ref-07b6b671-af53-4af5-bcdf-468f5fe7489a-1">
+              <span class="excerpt" dir="auto">notes graph, <mark>org-roam</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/16466be0-9783-491e-8e46-92c98d3b7494/" dir="auto">community detection with org-roam library</a></li><li><a class="link local" href="/notes/830dfeed-14b1-45e2-83e6-b62dc1f66505/" dir="auto">roam themes</a></li><li><a class="link local" href="/notes/8f7b5c35-82dc-43b7-b461-0ebe01e9e3a7/" dir="auto">stats from org roam</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a5b60132-60e3-41c5-bcc7-622f05aa203a/" dir="auto">org-mode</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Org-Download"><span class="taxon">1. </span>Org-Download</a></li><li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Graphs"><span class="taxon">2. </span>Graphs</a></li><li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Org-roam-bibtex"><span class="taxon">3. </span>Org-roam-bibtex</a></li><li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Org-roam-v2"><span class="taxon">4. </span>Org-roam-v2</a></li><li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Org-roam mobile with Plainorg"><span class="taxon">5. </span>Org-roam mobile with Plainorg</a></li><li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Org-roam export"><span class="taxon">6. </span>Org-roam export</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Org-Download"><span class="taxon">1. </span><bdi>Org-Download</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Graphs"><span class="taxon">2. </span><bdi>Graphs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Org-roam-bibtex"><span class="taxon">3. </span><bdi>Org-roam-bibtex</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Org-roam-v2"><span class="taxon">4. </span><bdi>Org-roam-v2</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Org-roam mobile with Plainorg"><span class="taxon">5. </span><bdi>Org-roam mobile with Plainorg</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="Org-roam export"><span class="taxon">6. </span><bdi>Org-roam export</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 1</a>
+      <a href="#filed">Filed here 3</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-6327b337-4ecf-499f-853a-9d94f8650975">
+        <summary><bdi>community detection</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-6327b337-4ecf-499f-853a-9d94f8650975.16466be0-9783-491e-8e46-92c98d3b7494" class="link local" href="/notes/16466be0-9783-491e-8e46-92c98d3b7494/" dir="auto">community detection with org-roam library</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/6327b337-4ecf-499f-853a-9d94f8650975/">All of <bdi>community detection</bdi> →</a>
+      </details>
+      
+      <details id="with-56fe5f20-c0e8-4dfd-98e0-1025598e0ab8">
+        <summary><bdi>d3</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-56fe5f20-c0e8-4dfd-98e0-1025598e0ab8.16466be0-9783-491e-8e46-92c98d3b7494" class="link local" href="/notes/16466be0-9783-491e-8e46-92c98d3b7494/" dir="auto">community detection with org-roam library</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/56fe5f20-c0e8-4dfd-98e0-1025598e0ab8/">All of <bdi>d3</bdi> →</a>
+      </details>
+      
+      <details id="with-9217175f-ec79-4828-9a53-fd9f1fd8c09c">
+        <summary><bdi>python</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-9217175f-ec79-4828-9a53-fd9f1fd8c09c.16466be0-9783-491e-8e46-92c98d3b7494" class="link local" href="/notes/16466be0-9783-491e-8e46-92c98d3b7494/" dir="auto">community detection with org-roam library</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/9217175f-ec79-4828-9a53-fd9f1fd8c09c/">All of <bdi>python</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

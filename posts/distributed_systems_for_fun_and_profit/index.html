@@ -1,177 +1,277 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>distributed systems for fun and profit · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>distributed systems for fun and profit · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">distributed systems for fun and profit</span> <a class="slug" href="/notes/d2a2358c-6f5c-4ceb-b34f-6634151afabe/" title="D2A2358C-6F5C-4CEB-B34F-6634151AFABE" aria-label="Permanent link to distributed systems for fun and profit">[d2a2358c]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">distributed systems</a>, <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">articles</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="d2a2358c-6f5c-4ceb-b34f-6634151afabe">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">distributed systems for fun and profit</span> <a class="slug" href="/notes/d2a2358c-6f5c-4ceb-b34f-6634151afabe/" title="D2A2358C-6F5C-4CEB-B34F-6634151AFABE" aria-label="Permanent link to distributed systems for fun and profit">[d2a2358c]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" data-mention="60e89de2-2826-4c7f-9df6-69a0c00f11a2" title="distributed systems" dir="auto">distributed systems</a> · <a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" data-mention="5d4fd56c-329e-4881-aebc-efe6ddf0f29d" title="articles" dir="auto">articles</a></p>
 <ul>
-<li><a class="link external bare-url" href="http://book.mixu.net/distsys/single-page.html" title="http://book.mixu.net/distsys/single-page.html">book.mixu.net/distsys/single-page.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="http://book.mixu.net/distsys/single-page.html" title="http://book.mixu.net/distsys/single-page.html">book.mixu.net/distsys/single-page.html</a></li>
 </ul>
-<section class="block branch"><details open="" id="r4-section-1"><summary aria-label="1. Chapter 1" data-title="Chapter 1" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Chapter 1</span></h2></header></summary><ul>
-<li>
-<p>Scalability can be divided into 3:</p>
+<section class="block branch" id="r4-section-1"><details open=""><summary aria-label="1. Chapter 1" data-title="Chapter 1" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Chapter 1</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Scalability can be divided into 3:</p>
 <ul>
-<li>Size: can you add more nodes? can you grow the dataset w/o increasing latency?</li>
-<li>Geographic: can you add more DC&#39;s? What about cross dc latency?</li>
-<li>Administrative: as you add more nodes, is it harder to maintain the system?</li>
-</ul>
-</li>
-<li>
-<p>Performance &amp; latency</p>
-<ul>
-<li>Latency is not the difference between you and getting the data, it&#39;s between you and <strong>seeing</strong> the effects of the data</li>
+<li dir="auto">Size: can you add more nodes? can you grow the dataset w/o increasing latency?</li>
+<li dir="auto">Geographic: can you add more DC&#39;s? What about cross dc latency?</li>
+<li dir="auto">Administrative: as you add more nodes, is it harder to maintain the system?</li>
 </ul>
 </li>
-<li>
-<p>Availability &amp; fault tolerance</p>
+<li dir="auto">
+<p dir="auto">Performance &amp; latency</p>
 <ul>
-<li>n nines?</li>
+<li dir="auto">Latency is not the difference between you and getting the data, it&#39;s between you and <strong>seeing</strong> the effects of the data</li>
 </ul>
 </li>
-<li>Distributed systems are constrained by # of nodes and distance between nodes</li>
-<li>
-<p>Typically means:</p>
+<li dir="auto">
+<p dir="auto">Availability &amp; fault tolerance</p>
 <ul>
-<li>Increasing the # of independent nodes increases the probability of failure</li>
-<li>Increasing # of independent nodes increases the need for communication</li>
-<li>Increasing the geographic distance increases the lower latency bound</li>
+<li dir="auto">n nines?</li>
 </ul>
 </li>
-<li>
-<p>Often simple abstractions don&#39;t work for distributed systems</p>
+<li dir="auto">Distributed systems are constrained by # of nodes and distance between nodes</li>
+<li dir="auto">
+<p dir="auto">Typically means:</p>
 <ul>
-<li>
-<p>Performance is often gained by exposing more details about the internals of the system</p>
-<ul>
-<li>Columnar storage gives data locality information in exchange for performance</li>
+<li dir="auto">Increasing the # of independent nodes increases the probability of failure</li>
+<li dir="auto">Increasing # of independent nodes increases the need for communication</li>
+<li dir="auto">Increasing the geographic distance increases the lower latency bound</li>
 </ul>
 </li>
-</ul>
-</li>
-<li>
-<p>Design techniques: partition and replicate</p>
+<li dir="auto">
+<p dir="auto">Often simple abstractions don&#39;t work for distributed systems</p>
 <ul>
-<li>
-<p>partition divides the dataset into smaller distinct independent sets</p>
+<li dir="auto">
+<p dir="auto">Performance is often gained by exposing more details about the internals of the system</p>
 <ul>
-<li>limits the impact of dataset growth</li>
-<li>increases availability by allowing partitions to fail independently</li>
-</ul>
-</li>
-<li>
-<p>replication:</p>
-<ul>
-<li>replication improves performance by making additional computing power available over new copy of data</li>
-<li>increases availability by creating additional copies of data</li>
-<li>sync issues</li>
+<li dir="auto">Columnar storage gives data locality information in exchange for performance</li>
 </ul>
 </li>
 </ul>
 </li>
-</ul>
-</details></section><section class="block branch"><details open="" id="r4-section-2"><summary aria-label="2. Chapter 2: CAP and FLP" data-title="Chapter 2: CAP and FLP" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Chapter 2: CAP and FLP</span></h2></header></summary><ul>
-<li>
-<p>All abstractions are ultimately fake</p>
+<li dir="auto">
+<p dir="auto">Design techniques: partition and replicate</p>
 <ul>
-<li>abstractions make the world more managable</li>
-</ul>
-</li>
-<li>
-<p>basic model</p>
+<li dir="auto">
+<p dir="auto">partition divides the dataset into smaller distinct independent sets</p>
 <ul>
-<li>
-<p>programs run:</p>
-<ul>
-<li>concurrently on independent nodes</li>
-<li>connected by a network that can introduce nondeterimism and message loss</li>
-<li>have no shared memory or shared lock</li>
+<li dir="auto">limits the impact of dataset growth</li>
+<li dir="auto">increases availability by allowing partitions to fail independently</li>
 </ul>
 </li>
-<li>
-<p>implies:</p>
+<li dir="auto">
+<p dir="auto">replication:</p>
 <ul>
-<li>each node runs programs concurrently</li>
-<li>knowledge is local, fast access to local state, global state is slow and potentially out of date</li>
-<li>nodes can fail and recover independenly</li>
-<li>messages can be delayed or lost</li>
-<li>clocks are not synchronized across nodes</li>
-</ul>
-</li>
-<li>
-<p>nodes are:</p>
-<ul>
-<li>can execute a program</li>
-<li>have access to volatile memory (will be lost upon failure) and stable state (can be read after failure)</li>
-<li>a clock - may or may not be accurate</li>
-</ul>
-</li>
-<li>
-<p>communication links</p>
-<ul>
-<li>considered to be FIFO</li>
-<li>generally considered to be unreliable</li>
-<li>
-<p>network partition is when the network fails but the nodes are up</p>
-<ul>
-<li>nodes may be accessed by different clients</li>
+<li dir="auto">replication improves performance by making additional computing power available over new copy of data</li>
+<li dir="auto">increases availability by creating additional copies of data</li>
+<li dir="auto">sync issues</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>time ordering assumptions</p>
+</ul>
+</details></section><section class="block branch" id="r4-section-2"><details open=""><summary aria-label="2. Chapter 2: CAP and FLP" data-title="Chapter 2: CAP and FLP" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Chapter 2: CAP and FLP</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">All abstractions are ultimately fake</p>
 <ul>
-<li>
-<p>sync and async</p>
+<li dir="auto">abstractions make the world more managable</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">basic model</p>
 <ul>
-<li>sync timing model imposes that each node experiences things in lockstep</li>
-</ul>
-</li>
-<li>
-<p>async</p>
+<li dir="auto">
+<p dir="auto">programs run:</p>
 <ul>
-<li>timing cannot be relied on and time sensors are unreliable</li>
+<li dir="auto">concurrently on independent nodes</li>
+<li dir="auto">connected by a network that can introduce nondeterimism and message loss</li>
+<li dir="auto">have no shared memory or shared lock</li>
 </ul>
 </li>
-</ul>
-</li>
-<li>
-<p>consensus problems</p>
+<li dir="auto">
+<p dir="auto">implies:</p>
 <ul>
-<li>agreement</li>
-<li>integrity</li>
-<li>termination</li>
-<li>validity</li>
+<li dir="auto">each node runs programs concurrently</li>
+<li dir="auto">knowledge is local, fast access to local state, global state is slow and potentially out of date</li>
+<li dir="auto">nodes can fail and recover independenly</li>
+<li dir="auto">messages can be delayed or lost</li>
+<li dir="auto">clocks are not synchronized across nodes</li>
 </ul>
 </li>
-</ul>
-</li>
-<li>
-<p>impossbility results</p>
+<li dir="auto">
+<p dir="auto">nodes are:</p>
 <ul>
-<li>
-<p>FLP impossbility result aka <a class="link local" href="/notes/c7a4c32d-7710-4e0a-8bae-f27b577f7c05/">impossibility of consensus with one faulty process</a></p>
+<li dir="auto">can execute a program</li>
+<li dir="auto">have access to volatile memory (will be lost upon failure) and stable state (can be read after failure)</li>
+<li dir="auto">a clock - may or may not be accurate</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">communication links</p>
 <ul>
-<li>algorithms must give up safety or liveniess</li>
+<li dir="auto">considered to be FIFO</li>
+<li dir="auto">generally considered to be unreliable</li>
+<li dir="auto">
+<p dir="auto">network partition is when the network fails but the nodes are up</p>
+<ul>
+<li dir="auto">nodes may be accessed by different clients</li>
 </ul>
 </li>
-<li><a class="link local" href="/notes/e5637e25-81a3-4ba2-85e8-0f1949e4b7f8/">cap theorm</a></li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">time ordering assumptions</p>
+<ul>
+<li dir="auto">
+<p dir="auto">sync and async</p>
+<ul>
+<li dir="auto">sync timing model imposes that each node experiences things in lockstep</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">async</p>
+<ul>
+<li dir="auto">timing cannot be relied on and time sensors are unreliable</li>
 </ul>
 </li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r4-section-3"><summary aria-label="3. Chapter 3: Time and Order" data-title="Chapter 3: Time and Order" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Chapter 3: Time and Order</span></h2></header></summary><ul>
-<li>any system that can only do one thing at a time will create an order</li>
-<li>Partial and total order</li>
+</li>
+<li dir="auto">
+<p dir="auto">consensus problems</p>
+<ul>
+<li dir="auto">agreement</li>
+<li dir="auto">integrity</li>
+<li dir="auto">termination</li>
+<li dir="auto">validity</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">impossbility results</p>
+<ul>
+<li dir="auto">
+<p dir="auto">FLP impossbility result aka <a class="link local" href="/notes/c7a4c32d-7710-4e0a-8bae-f27b577f7c05/" data-mention="c7a4c32d-7710-4e0a-8bae-f27b577f7c05" title="impossibility of consensus with one faulty process" id="ref-c7a4c32d-7710-4e0a-8bae-f27b577f7c05-1">impossibility of consensus with one faulty process</a></p>
+<ul>
+<li dir="auto">algorithms must give up safety or liveniess</li>
+</ul>
+</li>
+<li dir="auto"><a class="link local" href="/notes/e5637e25-81a3-4ba2-85e8-0f1949e4b7f8/" data-mention="e5637e25-81a3-4ba2-85e8-0f1949e4b7f8" title="cap theorm (brewer&#39;s conjecture and the feasibility of consistent, available, partition-tolerant web services" id="ref-e5637e25-81a3-4ba2-85e8-0f1949e4b7f8-1">cap theorm</a></li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r4-section-3"><details open=""><summary aria-label="3. Chapter 3: Time and Order" data-title="Chapter 3: Time and Order" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Chapter 3: Time and Order</span></h2></header></summary><ul>
+<li dir="auto">any system that can only do one thing at a time will create an order</li>
+<li dir="auto">Partial and total order</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">4</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">articles</a></li><li><a class="link local" href="/notes/e5637e25-81a3-4ba2-85e8-0f1949e4b7f8/">cap theorm (brewer&#39;s conjecture and the feasibility of consistent, available, partition-tolerant web services</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/">distributed systems</a></li><li><a class="link local" href="/notes/c7a4c32d-7710-4e0a-8bae-f27b577f7c05/">impossibility of consensus with one faulty process</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">4</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/" dir="auto">articles</a></li><li><a class="link local" href="/notes/e5637e25-81a3-4ba2-85e8-0f1949e4b7f8/" dir="auto">cap theorm (brewer&#39;s conjecture and the feasibility of consistent, available, partition-tolerant web services</a></li><li><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" dir="auto">distributed systems</a></li><li><a class="link local" href="/notes/c7a4c32d-7710-4e0a-8bae-f27b577f7c05/" dir="auto">impossibility of consensus with one faulty process</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Chapter 1"><span class="taxon">1. </span>Chapter 1</a></li><li class="toc-depth-0" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Chapter 2: CAP and FLP"><span class="taxon">2. </span>Chapter 2: CAP and FLP</a></li><li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="Chapter 3: Time and Order"><span class="taxon">3. </span>Chapter 3: Time and Order</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r4-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-1" title="Chapter 1"><span class="taxon">1. </span><bdi>Chapter 1</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-2" title="Chapter 2: CAP and FLP"><span class="taxon">2. </span><bdi>Chapter 2: CAP and FLP</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r4-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r4-section-3" title="Chapter 3: Time and Order"><span class="taxon">3. </span><bdi>Chapter 3: Time and Order</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

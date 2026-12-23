@@ -1,62 +1,216 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Dayon et al: Career Foreign Fighters · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Dayon et al: Career Foreign Fighters · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Dayon et al: Career Foreign Fighters</span> <a class="slug" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" title="C10C31D1-DE90-4E00-A08A-1010BE32B042" aria-label="Permanent link to Dayon et al: Career Foreign Fighters">[c10c31d1]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a>, <a class="link local" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/">militias</a>,<a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">bosnia</a>, <a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/">talks</a></p>
-<section class="block branch"><details open="" id="r7-section-1"><summary aria-label="1. Talk" data-title="Talk" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Talk</span></h2></header></summary><ul>
-<li>Career FF&#39;s have an outside impact on the conflicts they go to</li>
-<li>Typically bring in transnational links</li>
-<li>Conflicts that lack a credible threat of genocide typically have harder time drumming up FF&#39;s</li>
-<li>Career FF&#39;s are greater security threat than non-career ones</li>
-<li>
-<p>Limited window of opportunity for inhibiting FF&#39;s</p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="c10c31d1-de90-4e00-a08a-1010be32b042">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Dayon et al: Career Foreign Fighters</span> <a class="slug" href="/notes/c10c31d1-de90-4e00-a08a-1010be32b042/" title="C10C31D1-DE90-4E00-A08A-1010BE32B042" aria-label="Permanent link to Dayon et al: Career Foreign Fighters">[c10c31d1]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" dir="auto">papers</a> · <a class="link local" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/" data-mention="44848562-7f27-4906-95f4-6a9bfec7a473" title="militias" dir="auto">militias</a> · <a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/" data-mention="4a892609-eef5-441d-92cd-0330210d954f" title="bosnia" dir="auto">bosnia</a> · <a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" data-mention="f6bb188d-ba42-48aa-958e-21ce91dc147c" title="talks" dir="auto">talks</a></p>
+<section class="block branch" id="r7-section-1"><details open=""><summary aria-label="1. Talk" data-title="Talk" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Talk</span></h2></header></summary><ul>
+<li dir="auto">Career FF&#39;s have an outside impact on the conflicts they go to</li>
+<li dir="auto">Typically bring in transnational links</li>
+<li dir="auto">Conflicts that lack a credible threat of genocide typically have harder time drumming up FF&#39;s</li>
+<li dir="auto">Career FF&#39;s are greater security threat than non-career ones</li>
+<li dir="auto">
+<p dir="auto">Limited window of opportunity for inhibiting FF&#39;s</p>
 <ul>
-<li>
-<p>Some conflicts produce more</p>
+<li dir="auto">
+<p dir="auto">Some conflicts produce more</p>
 <ul>
-<li>This effect is hard to disentagle from the time since the war, however</li>
+<li dir="auto">This effect is hard to disentagle from the time since the war, however</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>Some FF&#39;s have come with a letter of recommendation</li>
-<li>No single individual profile of FF&#39;s</li>
+<li dir="auto">Some FF&#39;s have come with a letter of recommendation</li>
+<li dir="auto">No single individual profile of FF&#39;s</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-2"><summary aria-label="2. Overview" data-title="Overview" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Overview</span></h2></header></summary><ul>
-<li>Daymon, Chelsea, Jeanine de Roy van Zuijdewijn, and David Malet. “Career Foreign Fighters: Expertise Transmission Across Insurgencies.” RESOLVE Network, April 13, 2020. <a class="link external bare-url" href="https://doi.org/10.37805/ogrr2020.1.cff" title="https://doi.org/10.37805/ogrr2020.1.cff">doi.org/10.37805/ogrr2020.1.cff</a>.</li>
-<li>Foreign fighters (FF&#39;s) are debated whether they are more dangerous returning to their country or left unaccounted for</li>
-<li>Many FF&#39;s enjoy career progression from one conflict to another</li>
-<li>Discusses the crime/terror nexus in europe</li>
-<li>
-<p>FF&#39;s interactions with local communities sometimes makes them liabilities</p>
+</details></section><section class="block branch" id="r7-section-2"><details open=""><summary aria-label="2. Overview" data-title="Overview" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Overview</span></h2></header></summary><ul>
+<li dir="auto">Daymon, Chelsea, Jeanine de Roy van Zuijdewijn, and David Malet. “Career Foreign Fighters: Expertise Transmission Across Insurgencies.” RESOLVE Network, April 13, 2020. <a class="link external bare-url" href="https://doi.org/10.37805/ogrr2020.1.cff" title="https://doi.org/10.37805/ogrr2020.1.cff">doi.org/10.37805/ogrr2020.1.cff</a>.</li>
+<li dir="auto">Foreign fighters (FF&#39;s) are debated whether they are more dangerous returning to their country or left unaccounted for</li>
+<li dir="auto">Many FF&#39;s enjoy career progression from one conflict to another</li>
+<li dir="auto">Discusses the crime/terror nexus in europe</li>
+<li dir="auto">
+<p dir="auto">FF&#39;s interactions with local communities sometimes makes them liabilities</p>
 <ul>
-<li><a class="link local" href="/notes/086b0579-8c85-4ce5-9e65-eb8980fb2c2e/">afghanistan</a> was the case for many of the ansars</li>
+<li dir="auto"><a class="link local" href="/notes/086b0579-8c85-4ce5-9e65-eb8980fb2c2e/" data-mention="086b0579-8c85-4ce5-9e65-eb8980fb2c2e" title="afghanistan" id="ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-1">afghanistan</a> was the case for many of the ansars</li>
 </ul>
 </li>
 </ul>
-<section class="block branch"><details open="" id="r7-section-3"><summary aria-label="2.1. Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017." data-title="Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017." data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017.</span></h3></header></summary><blockquote>
-<p>FF&#39;s go to defend a transnational community percieved to be under existential threat</p>
+<section class="block branch" id="r7-section-3"><details open=""><summary aria-label="2.1. Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017." data-title="Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017." data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017.</span></h3></header></summary><blockquote>
+<p dir="auto">FF&#39;s go to defend a transnational community percieved to be under existential threat</p>
 </blockquote>
 <ul>
-<li>FF&#39;s also see higher casualty rates</li>
+<li dir="auto">FF&#39;s also see higher casualty rates</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-4"><summary aria-label="2.2. Bosnia jihad" data-title="Bosnia jihad" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Bosnia jihad</span></h3></header></summary><ul>
-<li>First wave of FF&#39;s were largely useless</li>
-<li>Second wave had combat experience from <a class="link local" href="/notes/086b0579-8c85-4ce5-9e65-eb8980fb2c2e/">afghanistan</a>, which made them far more useful</li>
+</details></section><section class="block branch" id="r7-section-4"><details open=""><summary aria-label="2.2. Bosnia jihad" data-title="Bosnia jihad" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Bosnia jihad</span></h3></header></summary><ul>
+<li dir="auto">First wave of FF&#39;s were largely useless</li>
+<li dir="auto">Second wave had combat experience from <a class="link local" href="/notes/086b0579-8c85-4ce5-9e65-eb8980fb2c2e/" data-mention="086b0579-8c85-4ce5-9e65-eb8980fb2c2e" title="afghanistan" id="ref-086b0579-8c85-4ce5-9e65-eb8980fb2c2e-2">afghanistan</a>, which made them far more useful</li>
 </ul>
-</details></section><section class="block branch"><details open="" id="r7-section-5"><summary aria-label="2.3. Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014." data-title="Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014." data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014.</span></h3></header></summary><blockquote>
-<p>Rebel leaders either build deeply integration &#34;vertical&#34; ties or rely on more dispered &#34;idealogical&#34; ties</p>
+</details></section><section class="block branch" id="r7-section-5"><details open=""><summary aria-label="2.3. Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014." data-title="Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014." data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014.</span></h3></header></summary><blockquote>
+<p dir="auto">Rebel leaders either build deeply integration &#34;vertical&#34; ties or rely on more dispered &#34;idealogical&#34; ties</p>
 </blockquote>
-</details></section><section class="block branch"><details open="" id="r7-section-6"><summary aria-label="2.4. III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/." data-title="III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/." data-number="2.4"><header><h3 class="tree-heading"><span class="taxon">2.4. </span><span class="section-title">III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. <a class="link external bare-url" href="https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/" title="https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/">www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/</a>.</span></h3></header></summary></details></section></details></section></div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">2</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/776071a4-b1ee-425d-9d0f-69d437cd4ca5/">foreign fighter returnees in iraq</a></li><li><a class="link local" href="/notes/a7c4f176-2b9f-4a42-b409-73f06a837701/">problems and methods - final</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">5</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/086b0579-8c85-4ce5-9e65-eb8980fb2c2e/">afghanistan</a></li><li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">bosnia</a></li><li><a class="link local" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/">militias</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">papers</a></li><li><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/">talks</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+</details></section><section class="block branch" id="r7-section-6"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.4. </span><span class="section-title">III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. <a class="link external bare-url" href="https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/" title="https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/">www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/</a>.</span></h3></header><details open=""><summary aria-label="2.4. III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/." data-title="III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/." data-number="2.4"></summary></details></section></details></section></div></section>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-776071a4-b1ee-425d-9d0f-69d437cd4ca5">
+        
+        <div class="fold-label"><a class="link local" href="/notes/776071a4-b1ee-425d-9d0f-69d437cd4ca5/" dir="auto">foreign fighter returnees in iraq</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in foreign fighter returnees in iraq"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/776071a4-b1ee-425d-9d0f-69d437cd4ca5/#ref-c10c31d1-de90-4e00-a08a-1010be32b042-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-a7c4f176-2b9f-4a42-b409-73f06a837701">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a7c4f176-2b9f-4a42-b409-73f06a837701/" dir="auto">problems and methods - final</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in problems and methods - final"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a7c4f176-2b9f-4a42-b409-73f06a837701/#ref-c10c31d1-de90-4e00-a08a-1010be32b042-1">
+              
+              <span class="locator">§ 1.3  Baselines <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>Shared topics <span class="relation-count">1</span></h2>
+  <ul class="backlinks">
+    <li><a class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/" dir="auto">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a> <span class="index-context" dir="auto">bosnia · papers</span></li>
+  </ul>
+</section>
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">5</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/086b0579-8c85-4ce5-9e65-eb8980fb2c2e/" dir="auto">afghanistan</a></li><li><a class="link local" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/" dir="auto">bosnia</a></li><li><a class="link local" href="/notes/44848562-7f27-4906-95f4-6a9bfec7a473/" dir="auto">militias</a></li><li><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" dir="auto">papers</a></li><li><a class="link local" href="/notes/f6bb188d-ba42-48aa-958e-21ce91dc147c/" dir="auto">talks</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Talk"><span class="taxon">1. </span>Talk</a></li><li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Overview"><span class="taxon">2. </span>Overview</a></li><li class="toc-depth-1" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017."><span class="taxon">2.1. </span>Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017.</a></li><li class="toc-depth-1" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Bosnia jihad"><span class="taxon">2.2. </span>Bosnia jihad</a></li><li class="toc-depth-1" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014."><span class="taxon">2.3. </span>Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014.</a></li><li class="toc-depth-1" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/."><span class="taxon">2.4. </span>III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/.</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r7-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-1" title="Talk"><span class="taxon">1. </span><bdi>Talk</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r7-section-2"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-2" title="Overview"><span class="taxon">2. </span><bdi>Overview</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r7-section-3"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-3" title="Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017."><span class="taxon">2.1. </span><bdi>Malet, David, and Miriam J. Anderson, eds. Transnational Actors in War and Peace: Militants, Activists, and Corporations in World Politics. Washington, DC: Georgetown University Press, 2017.</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r7-section-4"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-4" title="Bosnia jihad"><span class="taxon">2.2. </span><bdi>Bosnia jihad</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r7-section-5"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-5" title="Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014."><span class="taxon">2.3. </span><bdi>Staniland, Paul. Networks of Rebellion: Explaining Insurgent Cohesion and Collapse. Cornell Studies in Security Affairs. Ithaca: Cornell University Press, 2014.</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r7-section-6"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r7-section-6" title="III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/."><span class="taxon">2.4. </span><bdi>III, Thomas F. Lynch. “Sunni and Shi ’a Terrorism: Differences That Matter.” Brookings (blog), November 30, 1AD. https://www.brookings.edu/research/sunni-and-shi-a-terrorism-differences-that-matter/.</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      
+      <a href="#related">Shared topics</a>
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

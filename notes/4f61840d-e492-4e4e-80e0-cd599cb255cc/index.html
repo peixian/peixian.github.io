@@ -1,85 +1,182 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku</span> <a class="slug" href="/notes/4f61840d-e492-4e4e-80e0-cd599cb255cc/" title="4F61840D-E492-4E4E-80E0-CD599CB255CC" aria-label="Permanent link to Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku">[4f61840d]</a></h1></header>
-<div id="note"><p>
-<a class="link local" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/">rituals</a>, <a class="link local" href="/notes/62e85ebd-21e3-42db-88a6-691f6271331c/">japan</a></p>
-<p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="4f61840d-e492-4e4e-80e0-cd599cb255cc">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku</span> <a class="slug" href="/notes/4f61840d-e492-4e4e-80e0-cd599cb255cc/" title="4F61840D-E492-4E4E-80E0-CD599CB255CC" aria-label="Permanent link to Reader and Shultz - Pilgrims Until We Die: Unending Pilgrimage in Shikoku">[4f61840d]</a></h1>
+  
+</header>
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/" data-mention="5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4" title="rituals" id="ref-5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4-1">rituals</a>, <a class="link local" href="/notes/62e85ebd-21e3-42db-88a6-691f6271331c/" data-mention="62e85ebd-21e3-42db-88a6-691f6271331c" title="japan" id="ref-62e85ebd-21e3-42db-88a6-691f6271331c-1">japan</a></p>
+<p dir="auto">
 [1] I. Reader and J. Shultz, Pilgrims Until We Die: Unending Pilgrimage in Shikoku, 1st ed. Oxford University Press, 2021. doi: 10.1093/oso/9780197573587.001.0001.</p>
-<section class="block branch"><details open="" id="r2-section-1"><summary aria-label="1. Notes" data-title="Notes" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Notes</span></h2></header></summary><ul>
-<li>
-<p>Focuses on how eternal pilgrimage is understudied</p>
+<section class="block branch" id="r2-section-1"><details open=""><summary aria-label="1. Notes" data-title="Notes" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Notes</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Focuses on how eternal pilgrimage is understudied</p>
 <ul>
-<li>Linkages to <a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/">karbala</a> and people there, performing mowkebs as a ritual</li>
-<li>
-<p>Uses the idea of &#34;permanent pilgrims&#34;</p>
+<li dir="auto">Linkages to <a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/" data-mention="23fad3ac-19a3-404c-89d5-5a123043a582" title="karbala" id="ref-23fad3ac-19a3-404c-89d5-5a123043a582-1">karbala</a> and people there, performing mowkebs as a ritual</li>
+<li dir="auto">
+<p dir="auto">Uses the idea of &#34;permanent pilgrims&#34;</p>
 <blockquote>
-<p>“We argue that Shikoku should be seen not as a unique outlier but as a manifestation of a potentially recurrent phenomenon, but one that has been rather overlooked in pilgrimage studies—namely repetition, long-term, temporally unbound, and unending pilgrimage engagement.” ([Reader and Shultz, 2021, p. 231](zotero://select/library/items/U5C5ZCMZ)) ([pdf](zotero://open-pdf/library/items/676ER65G?page=231&amp;annotation=NVKSRCB2))</p>
+<p dir="auto">“We argue that Shikoku should be seen not as a unique outlier but as a manifestation of a potentially recurrent phenomenon, but one that has been rather overlooked in pilgrimage studies—namely repetition, long-term, temporally unbound, and unending pilgrimage engagement.” ([Reader and Shultz, 2021, p. 231](zotero://select/library/items/U5C5ZCMZ)) ([pdf](zotero://open-pdf/library/items/676ER65G?page=231&amp;annotation=NVKSRCB2))</p>
 </blockquote>
 </li>
 </ul>
 </li>
-<li>
-<p>Saint making is a central part of the way, the myth of Kobo Daishi and <a class="link local" href="/notes/4ba6fc83-eae6-4826-9068-f2f9452bfd86/">hagiography</a></p>
+<li dir="auto">
+<p dir="auto">Saint making is a central part of the way, the myth of Kobo Daishi and <a class="link local" href="/notes/4ba6fc83-eae6-4826-9068-f2f9452bfd86/" data-mention="4ba6fc83-eae6-4826-9068-f2f9452bfd86" title="hagiography" id="ref-4ba6fc83-eae6-4826-9068-f2f9452bfd86-1">hagiography</a></p>
 <ul>
-<li>reinteration, recurrence, unending engagement, and permanance</li>
-<li>
-<p>rather than treating rituals as a &#34;ritualized break&#34; from routine (Victor and Edith Turner and Alan Morinis)</p>
+<li dir="auto">reinteration, recurrence, unending engagement, and permanance</li>
+<li dir="auto">
+<p dir="auto">rather than treating rituals as a &#34;ritualized break&#34; from routine (Victor and Edith Turner and Alan Morinis)</p>
 <ul>
-<li>
-<p>Look at and write against <a class="link local" href="/notes/1df8dc0e-4df9-41bb-87dc-7fddf930e484/">Victor Turner</a></p>
+<li dir="auto">
+<p dir="auto">Look at and write against <a class="link local" href="/notes/1df8dc0e-4df9-41bb-87dc-7fddf930e484/" data-mention="1df8dc0e-4df9-41bb-87dc-7fddf930e484" title="Victor Turner" id="ref-1df8dc0e-4df9-41bb-87dc-7fddf930e484-1">Victor Turner</a></p>
 <blockquote>
-<p>“Often as a result pilgrimage is seen as a journey away from home, something set apart from ordinary life, and an escape from or alternative to ideas of the everyday and of routines. Such emphases also project an image of pilgrimage as extraordinary and singular, a one-off rather than a repeated or repetitive activity.” ([Reader and Shultz, 2021, p. 14](zotero://select/library/items/U5C5ZCMZ)) ([pdf](zotero://open-pdf/library/items/676ER65G?page=14&amp;annotation=W7B5TEGA))</p>
+<p dir="auto">“Often as a result pilgrimage is seen as a journey away from home, something set apart from ordinary life, and an escape from or alternative to ideas of the everyday and of routines. Such emphases also project an image of pilgrimage as extraordinary and singular, a one-off rather than a repeated or repetitive activity.” ([Reader and Shultz, 2021, p. 14](zotero://select/library/items/U5C5ZCMZ)) ([pdf](zotero://open-pdf/library/items/676ER65G?page=14&amp;annotation=W7B5TEGA))</p>
 </blockquote>
 </li>
 </ul>
 </li>
 </ul>
 </li>
-<li>
-<p>&#34;addictive&#34; nature of pilgrimage, and how it ties into idea of trance</p>
+<li dir="auto">
+<p dir="auto">&#34;addictive&#34; nature of pilgrimage, and how it ties into idea of trance</p>
 <ul>
-<li>should we seriously consider addiction? Does it relate to the idea of posession?</li>
-<li>what about the idea of salafists who do &#34;neurotic&#34; things at first glance but don&#39;t actually upon deeper dive in <a class="link local" href="/notes/ffcfd06b-a9ed-4168-afaa-55275621f6d1/">Gauvain - Salafi Ritual Purity: In the Presence of God</a></li>
+<li dir="auto">should we seriously consider addiction? Does it relate to the idea of posession?</li>
+<li dir="auto">what about the idea of salafists who do &#34;neurotic&#34; things at first glance but don&#39;t actually upon deeper dive in <a class="link local" href="/notes/ffcfd06b-a9ed-4168-afaa-55275621f6d1/" data-mention="ffcfd06b-a9ed-4168-afaa-55275621f6d1" title="Gauvain - Salafi Ritual Purity: In the Presence of God" id="ref-ffcfd06b-a9ed-4168-afaa-55275621f6d1-1">Gauvain - Salafi Ritual Purity: In the Presence of God</a></li>
 </ul>
 </li>
-<li>
-<p>Static pilgrims, pilgrims who end up staying in holy cities</p>
+<li dir="auto">
+<p dir="auto">Static pilgrims, pilgrims who end up staying in holy cities</p>
 <blockquote>
-<p>Examples of pilgrims who become so involved in specific sites that they take up residence there—static pilgrims, as it were, continually on pilgrimage to the places of their new residence—can be found in the academic literature, such as the Hindu pilgrims cited by Diane Eck, who travel to the sacred pilgrimage city of Varanasi and then stay there until they die, and devotees of the Catholic priest Padre Pio, who journey to San Giovanni Rotondo, stay in the town, attend the shrine all the time, and become resident devotees.” (Reader and Shultz, 2021, p. 18)</p>
+<p dir="auto">Examples of pilgrims who become so involved in specific sites that they take up residence there—static pilgrims, as it were, continually on pilgrimage to the places of their new residence—can be found in the academic literature, such as the Hindu pilgrims cited by Diane Eck, who travel to the sacred pilgrimage city of Varanasi and then stay there until they die, and devotees of the Catholic priest Padre Pio, who journey to San Giovanni Rotondo, stay in the town, attend the shrine all the time, and become resident devotees.” (Reader and Shultz, 2021, p. 18)</p>
 </blockquote>
 <ul>
-<li>
-<p>Also think about <a class="link local" href="/notes/64151a69-c7d3-435a-9d04-9db692d01a1d/">Can - Spiritual Subjects</a>, and how the ottomans attempted to craft policies which prevented people from staying in mecca and medina</p>
+<li dir="auto">
+<p dir="auto">Also think about <a class="link local" href="/notes/64151a69-c7d3-435a-9d04-9db692d01a1d/" data-mention="64151a69-c7d3-435a-9d04-9db692d01a1d" title="Can - Spiritual Subjects" id="ref-64151a69-c7d3-435a-9d04-9db692d01a1d-1">Can - Spiritual Subjects</a>, and how the ottomans attempted to craft policies which prevented people from staying in mecca and medina</p>
 <ul>
-<li>do people try to stay in <a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/">najaf</a> and <a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/">karbala</a>?</li>
+<li dir="auto">do people try to stay in <a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/" data-mention="bc73c623-ecaf-40f8-aa75-20140966def6" title="najaf" id="ref-bc73c623-ecaf-40f8-aa75-20140966def6-1">najaf</a> and <a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/" data-mention="23fad3ac-19a3-404c-89d5-5a123043a582" title="karbala" id="ref-23fad3ac-19a3-404c-89d5-5a123043a582-2">karbala</a>?</li>
 </ul>
 </li>
 </ul>
 </li>
-<li>crafting of local images, such as in the case of anastasia in <a class="link local" href="/notes/721b619b-d316-4f4d-8a07-02a96c2c47a2/">Johnson - Automatic Religion</a></li>
-<li>colors of robes: white used to symbolize dead for the world, while black in <a class="link local" href="/notes/a4f51005-86ac-493f-aa33-e7b78cf1752c/">arbaeen</a></li>
-<li>faith is questionable, some older japanese men paid little attention to it</li>
-<li>
-<p>issue of settai (begging)</p>
+<li dir="auto">crafting of local images, such as in the case of anastasia in <a class="link local" href="/notes/721b619b-d316-4f4d-8a07-02a96c2c47a2/" data-mention="721b619b-d316-4f4d-8a07-02a96c2c47a2" title="Johnson - Automatic Religion" id="ref-721b619b-d316-4f4d-8a07-02a96c2c47a2-1">Johnson - Automatic Religion</a></li>
+<li dir="auto">colors of robes: white used to symbolize dead for the world, while black in <a class="link local" href="/notes/a4f51005-86ac-493f-aa33-e7b78cf1752c/" data-mention="a4f51005-86ac-493f-aa33-e7b78cf1752c" title="arbaeen" id="ref-a4f51005-86ac-493f-aa33-e7b78cf1752c-1">arbaeen</a></li>
+<li dir="auto">faith is questionable, some older japanese men paid little attention to it</li>
+<li dir="auto">
+<p dir="auto">issue of settai (begging)</p>
 <ul>
-<li>some pilgrims are seen as overusing of services</li>
-<li>notably this is largely situated as part of a singular country</li>
+<li dir="auto">some pilgrims are seen as overusing of services</li>
+<li dir="auto">notably this is largely situated as part of a singular country</li>
 </ul>
 </li>
-<li>pilgrimage temple&#39;s assocation as the establishment of a sendatsu system</li>
-<li>tour groups as a social foundation, similar to walking for arbaeen</li>
-<li>culture of &#34;encouragement&#34; - same as the mowkebs</li>
+<li dir="auto">pilgrimage temple&#39;s assocation as the establishment of a sendatsu system</li>
+<li dir="auto">tour groups as a social foundation, similar to walking for arbaeen</li>
+<li dir="auto">culture of &#34;encouragement&#34; - same as the mowkebs</li>
 </ul>
 </details></section></div></section>
-<footer><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">10</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/a4f51005-86ac-493f-aa33-e7b78cf1752c/">arbaeen</a></li><li><a class="link local" href="/notes/64151a69-c7d3-435a-9d04-9db692d01a1d/">Can - Spiritual Subjects</a></li><li><a class="link local" href="/notes/ffcfd06b-a9ed-4168-afaa-55275621f6d1/">Gauvain - Salafi Ritual Purity: In the Presence of God</a></li><li><a class="link local" href="/notes/4ba6fc83-eae6-4826-9068-f2f9452bfd86/">hagiography</a></li><li><a class="link local" href="/notes/62e85ebd-21e3-42db-88a6-691f6271331c/">japan</a></li><li><a class="link local" href="/notes/721b619b-d316-4f4d-8a07-02a96c2c47a2/">Johnson - Automatic Religion</a></li><li><a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/">karbala</a></li><li><a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/">najaf</a></li><li><a class="link local" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/">rituals</a></li><li><a class="link local" href="/notes/1df8dc0e-4df9-41bb-87dc-7fddf930e484/">Victor Turner</a> <span class="index-context">in anthropology</span></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">10</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/a4f51005-86ac-493f-aa33-e7b78cf1752c/" dir="auto">arbaeen</a></li><li><a class="link local" href="/notes/64151a69-c7d3-435a-9d04-9db692d01a1d/" dir="auto">Can - Spiritual Subjects</a></li><li><a class="link local" href="/notes/ffcfd06b-a9ed-4168-afaa-55275621f6d1/" dir="auto">Gauvain - Salafi Ritual Purity: In the Presence of God</a></li><li><a class="link local" href="/notes/4ba6fc83-eae6-4826-9068-f2f9452bfd86/" dir="auto">hagiography</a></li><li><a class="link local" href="/notes/62e85ebd-21e3-42db-88a6-691f6271331c/" dir="auto">japan</a></li><li><a class="link local" href="/notes/721b619b-d316-4f4d-8a07-02a96c2c47a2/" dir="auto">Johnson - Automatic Religion</a></li><li><a class="link local" href="/notes/23fad3ac-19a3-404c-89d5-5a123043a582/" dir="auto">karbala</a></li><li><a class="link local" href="/notes/bc73c623-ecaf-40f8-aa75-20140966def6/" dir="auto">najaf</a></li><li><a class="link local" href="/notes/5ee8c2f7-9dc7-4e39-b0b4-8638f1755eb4/" dir="auto">rituals</a></li><li><a class="link local" href="/notes/1df8dc0e-4df9-41bb-87dc-7fddf930e484/" dir="auto">Victor Turner</a> <span class="index-context">in <bdi>anthropology</bdi></span></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-<nav id="toc" aria-label="Table of contents"><details open class="toc-disclosure"><summary><h2>Table of contents</h2></summary><ul class="block"><li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Notes"><span class="taxon">1. </span>Notes</a></li></ul><p class="tree-tools"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p></details></nav></div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <ul class="block">
+      <li class="toc-depth-0" data-target="r2-section-1"><span class="bullet" aria-hidden="true">▪</span><a class="link local" href="#r2-section-1" title="Notes"><span class="taxon">1. </span><bdi>Notes</bdi></a></li>
+    </ul>
+    
+    <div class="end-links">
+      
+      
+      
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    <p class="tree-tools js-only"><button type="button" data-action="expand">Expand all</button> · <button type="button" data-action="collapse">Collapse all</button></p>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

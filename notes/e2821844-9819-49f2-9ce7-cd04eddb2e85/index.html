@@ -1,18 +1,204 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>europe · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>europe · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">europe</span> <a class="slug" href="/notes/e2821844-9819-49f2-9ce7-cd04eddb2e85/" title="E2821844-9819-49F2-9CE7-CD04EDDB2E85" aria-label="Permanent link to europe">[e2821844]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/173c5c8b-9d57-432d-9896-41db95a56ea7/">root</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="e2821844-9819-49f2-9ce7-cd04eddb2e85">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">europe</span> <a class="slug" href="/notes/e2821844-9819-49f2-9ce7-cd04eddb2e85/" title="E2821844-9819-49F2-9CE7-CD04EDDB2E85" aria-label="Permanent link to europe">[e2821844]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto"><a href="/#backlink-e2821844-9819-49f2-9ce7-cd04eddb2e85" class="link local start-return">‹ Starting points</a></p>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">15</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/67096193-0ba9-4ce6-81a8-6ee477ddc692/">balkans</a></li><li><a class="link local" href="/notes/f76f42d6-dcaf-4f18-b7f3-dc44ee10f2c1/">baltic states</a></li><li><a class="link local" href="/notes/90216c63-336b-4fdd-b6cf-9acd1ec0044d/">eu</a></li><li><a class="link local" href="/notes/2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22/">france</a></li><li><a class="link local" href="/notes/d8e7997d-829d-4433-929d-1d7ad4270904/">greece</a></li><li><a class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a></li><li><a class="link local" href="/notes/91adfc4c-455c-4fce-9e7b-04ef14c449ab/">ireland</a></li><li><a class="link local" href="/notes/63840957-74a4-47e9-9880-c309e83f5477/">macedonia</a></li><li><a class="link local" href="/notes/a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60/">Philliou: Interpreting the Ottoman Past through the National Present</a></li><li><a class="link local" href="/notes/7fd8b17b-8df5-422e-96d9-2204dd012406/">portugal</a></li><li><a class="link local" href="/notes/a0252d1a-ca17-46ae-be82-cbf645223fb1/">spain</a></li><li><a class="link local" href="/notes/564a88cf-cbdf-47ba-9d75-3481d70b4398/">ukraine</a></li><li><a class="link local" href="/notes/998bf318-0b23-48a3-a3ff-5e86be7fadcb/">united kingdom</a></li><li><a class="link local" href="/notes/16e45252-6292-4f14-bc5c-7dd9781c28b0/">yugoslavia</a></li><li><a class="link local" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/">Zadrozna: Reconstructing the past in a post-Ottoman Village</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/173c5c8b-9d57-432d-9896-41db95a56ea7/">root</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">2</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-7fd8b17b-8df5-422e-96d9-2204dd012406">
+        
+        <div class="fold-label"><a class="link local" href="/notes/7fd8b17b-8df5-422e-96d9-2204dd012406/" dir="auto">portugal</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in portugal"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/7fd8b17b-8df5-422e-96d9-2204dd012406/#ref-e2821844-9819-49f2-9ce7-cd04eddb2e85-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-a0252d1a-ca17-46ae-be82-cbf645223fb1">
+        
+        <div class="fold-label"><a class="link local" href="/notes/a0252d1a-ca17-46ae-be82-cbf645223fb1/" dir="auto">spain</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in spain"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/a0252d1a-ca17-46ae-be82-cbf645223fb1/#ref-e2821844-9819-49f2-9ce7-cd04eddb2e85-1">
+              
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Filed here <span class="relation-count">13</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/67096193-0ba9-4ce6-81a8-6ee477ddc692/" dir="auto">balkans</a></li><li><a class="link local" href="/notes/f76f42d6-dcaf-4f18-b7f3-dc44ee10f2c1/" dir="auto">baltic states</a></li><li><a class="link local" href="/notes/90216c63-336b-4fdd-b6cf-9acd1ec0044d/" dir="auto">eu</a></li><li><a class="link local" href="/notes/2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22/" dir="auto">france</a></li><li><a class="link local" href="/notes/d8e7997d-829d-4433-929d-1d7ad4270904/" dir="auto">greece</a></li><li><a class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/" dir="auto">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a></li><li><a class="link local" href="/notes/91adfc4c-455c-4fce-9e7b-04ef14c449ab/" dir="auto">ireland</a></li><li><a class="link local" href="/notes/63840957-74a4-47e9-9880-c309e83f5477/" dir="auto">macedonia</a></li><li><a class="link local" href="/notes/a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60/" dir="auto">Philliou: Interpreting the Ottoman Past through the National Present</a></li><li><a class="link local" href="/notes/564a88cf-cbdf-47ba-9d75-3481d70b4398/" dir="auto">ukraine</a></li><li><a class="link local" href="/notes/998bf318-0b23-48a3-a3ff-5e86be7fadcb/" dir="auto">united kingdom</a></li><li><a class="link local" href="/notes/16e45252-6292-4f14-bc5c-7dd9781c28b0/" dir="auto">yugoslavia</a></li><li><a class="link local" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/" dir="auto">Zadrozna: Reconstructing the past in a post-Ottoman Village</a></li></ul>
+  </details>
+</section>
+
+
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Topic index</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 2</a>
+      <a href="#filed">Filed here 13</a>
+      
+      
+    </div>
+    
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-a438acd2-2c1e-40eb-9502-74e5b69ea9ff">
+        <summary><bdi>Post-Ottoman Near East</bdi><span class="relation-count">3</span></summary>
+        <ol>
+          <li><a id="with-a438acd2-2c1e-40eb-9502-74e5b69ea9ff.3983537f-b6b9-4dd4-b5b5-09f17c1d4c46" class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/" dir="auto">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a></li>
+        
+          <li><a id="with-a438acd2-2c1e-40eb-9502-74e5b69ea9ff.a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60" class="link local" href="/notes/a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60/" dir="auto">Philliou: Interpreting the Ottoman Past through the National Present</a></li>
+        
+          <li><a id="with-a438acd2-2c1e-40eb-9502-74e5b69ea9ff.45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2" class="link local" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/" dir="auto">Zadrozna: Reconstructing the past in a post-Ottoman Village</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/a438acd2-2c1e-40eb-9502-74e5b69ea9ff/">All of <bdi>Post-Ottoman Near East</bdi> →</a>
+      </details>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.3983537f-b6b9-4dd4-b5b5-09f17c1d4c46" class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/" dir="auto">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2" class="link local" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/" dir="auto">Zadrozna: Reconstructing the past in a post-Ottoman Village</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+      <details id="with-fac6d0f0-7797-4330-b988-37260a98cbc1">
+        <summary><bdi>turkey</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-fac6d0f0-7797-4330-b988-37260a98cbc1.a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60" class="link local" href="/notes/a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60/" dir="auto">Philliou: Interpreting the Ottoman Past through the National Present</a></li>
+        
+          <li><a id="with-fac6d0f0-7797-4330-b988-37260a98cbc1.45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2" class="link local" href="/notes/45013a8e-1417-4a6d-8f7c-5c7e5bd4dac2/" dir="auto">Zadrozna: Reconstructing the past in a post-Ottoman Village</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/fac6d0f0-7797-4330-b988-37260a98cbc1/">All of <bdi>turkey</bdi> →</a>
+      </details>
+      
+      <details id="with-4a892609-eef5-441d-92cd-0330210d954f">
+        <summary><bdi>bosnia</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-4a892609-eef5-441d-92cd-0330210d954f.3983537f-b6b9-4dd4-b5b5-09f17c1d4c46" class="link local" href="/notes/3983537f-b6b9-4dd4-b5b5-09f17c1d4c46/" dir="auto">Hajdarpasic: Reflections on the Ottoman Legacy in South-eastern Europe</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/4a892609-eef5-441d-92cd-0330210d954f/">All of <bdi>bosnia</bdi> →</a>
+      </details>
+      
+      <details id="with-e0568496-6835-438c-a394-b387291a7bda">
+        <summary><bdi>ottoman</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-e0568496-6835-438c-a394-b387291a7bda.a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60" class="link local" href="/notes/a9e01cbd-fc46-42e8-b5d8-41cc27dc6e60/" dir="auto">Philliou: Interpreting the Ottoman Past through the National Present</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/e0568496-6835-438c-a394-b387291a7bda/">All of <bdi>ottoman</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>

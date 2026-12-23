@@ -1,18 +1,255 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><script src="/static/theme.js"></script><title>france · عجفت الغور</title><link rel="stylesheet" href="/static/forester.css"><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/katex/katex.min.css"><script defer src="/static/katex/katex.min.js"></script><script defer src="/static/reader.js"></script></head>
-<body><a class="skip" href="#main">Skip to notes</a>
-<header class="header"><nav class="nav" aria-label="Main"><div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div><div class="site-actions"><a class="link local" href="/all/" title="All notes (g a)">All notes</a><a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search <kbd>/</kbd></a><button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button><a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a></div></nav></header>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>france · عجفت الغور</title>
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  <nav class="nav" aria-label="Main">
+    
+      <div class="logo"><a href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a></div>
+    
+    <div class="site-actions">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
+    </div>
+  </nav>
+</header>
 <section class="search utility" id="search" aria-label="Search notes">
-<div class="search-line"><label class="sr-only" for="query">Find a note</label><input id="query" type="search" placeholder="Find a note…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status"><button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button></div>
-<div class="search-caption"><p id="search-status" role="status">Search titles and text</p><span aria-hidden="true">↑ ↓ select · ↵ open</span></div><ul id="results" role="listbox" aria-label="Matching notes"></ul><noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript></section>
-<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1"><div class="utility-heading"><h2>Keyboard shortcuts</h2><button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button></div>
-<dl class="shortcut-list"><div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div><div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div><div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div><div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div><div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div><div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div><div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div><div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div><div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div><div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div></dl><label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label><p class="utility-note">Search: ↑/↓ or Ctrl N/P, Enter to open. Shortcuts pause while typing.</p></section>
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
 <div class="sr-only" id="reader-status" role="status"></div>
-<div id="grid-wrapper"><article id="main" tabindex="-1">
-<section class="block root-tree" data-taxon=""><header class="document-header" tabindex="-1"><h1><span dir="auto">france</span> <a class="slug" href="/notes/2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22/" title="2F7E55D6-A8D8-41B6-B7D0-09A9D1A09B22" aria-label="Permanent link to france">[2f7e55d6]</a></h1></header>
-<div id="note"><p>
-Tags: <a class="link local" href="/notes/e2821844-9819-49f2-9ce7-cd04eddb2e85/">europe</a></p>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22">
+<section class="block root-tree" data-taxon="">
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">france</span> <a class="slug" href="/notes/2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22/" title="2F7E55D6-A8D8-41B6-B7D0-09A9D1A09B22" aria-label="Permanent link to france">[2f7e55d6]</a></h1>
+  
+</header>
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/e2821844-9819-49f2-9ce7-cd04eddb2e85/" data-mention="e2821844-9819-49f2-9ce7-cd04eddb2e85" title="europe" dir="auto">europe</a></p>
 </div></section>
-<footer><section id="backlinks" tabindex="-1"><h2>Backlinks <span class="relation-count">9</span></h2><p class="relation-description">Notes that link to this note.<span class="js-only"> Expand an arrow to read here.</span></p><ul class="backlinks"><li><a class="link local" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/">Alaaldin et al: The Rise and the Future of Militias in the MENA Region</a></li><li><a class="link local" href="/notes/07a4fafc-a241-41f8-9180-4abfcbf85eb7/">bourdieu</a></li><li><a class="link local" href="/notes/ed10b407-8689-471e-b72d-1affd27b16d1/">Bovcon: France&#39;s Conflict Resolution Strategy in Côte d&#39;Ivoire and its Ethical Implications</a></li><li><a class="link local" href="/notes/8432f27d-0bb5-484e-b3f6-360b0d04b91d/">Cliffe: UN Peace and Security Reform</a></li><li><a class="link local" href="/notes/29f8522c-a1e7-4adf-820d-f1cd7257846c/">french mandate</a></li><li><a class="link local" href="/notes/1a38d3d4-3caf-4848-b357-1732dc310cb7/">french revolution</a></li><li><a class="link local" href="/notes/6a9a7657-8c57-48b4-a4bf-8eb5505ba590/">islamic jurisprudence lecture 12</a></li><li><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></li><li><a class="link local" href="/notes/679a0a74-daa6-400b-b4bb-0a6e444a0af6/">towards a theory of a young girl</a></li></ul></section><section id="outgoing"><details class="outgoing"><summary><h2>Links from this note <span class="relation-count">1</span></h2></summary><ul class="backlinks"><li><a class="link local" href="/notes/e2821844-9819-49f2-9ce7-cd04eddb2e85/">europe</a></li></ul></details></section><p class="generated-at">Last generated <time datetime="2026-12-17T05:00:05Z">17 Dec 2026, 05:00 UTC</time></p></footer>
+
+<footer>
+
+
+<section id="backlinks" tabindex="-1">
+  <h2>Backlinks <span class="relation-count">6</span></h2>
+  
+    <ul class="references">
+      <li id="backlink-c45d52e5-30ca-44dc-8b1a-b1e3cd77e247">
+        
+        <div class="fold-label"><a class="link local" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/" dir="auto">Alaaldin et al: The Rise and the Future of Militias in the MENA Region</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Alaaldin et al: The Rise and the Future of Militias in the MENA Region"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/c45d52e5-30ca-44dc-8b1a-b1e3cd77e247/#ref-2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22-1">
+              <span class="excerpt" dir="auto"><mark>france</mark>, egypt, uae all have their hands in this</span>
+              <span class="locator">§ 6  Conflict Resolution in Libya: How to Deal with Militias? Federica Saini Fasanotti, Arturo Varvelli <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-07a4fafc-a241-41f8-9180-4abfcbf85eb7">
+        
+        <div class="fold-label"><a class="link local" href="/notes/07a4fafc-a241-41f8-9180-4abfcbf85eb7/" dir="auto">bourdieu</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in bourdieu"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/07a4fafc-a241-41f8-9180-4abfcbf85eb7/#ref-2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22-1">
+              <span class="excerpt" dir="auto"><mark>france</mark>, sociology</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-8432f27d-0bb5-484e-b3f6-360b0d04b91d">
+        
+        <div class="fold-label"><a class="link local" href="/notes/8432f27d-0bb5-484e-b3f6-360b0d04b91d/" dir="auto">Cliffe: UN Peace and Security Reform</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Cliffe: UN Peace and Security Reform"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/8432f27d-0bb5-484e-b3f6-360b0d04b91d/#ref-2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22-1">
+              <span class="excerpt" dir="auto">…USGs for Political Affairs and PO are the same, held by the united states and <mark>france</mark></span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-6a9a7657-8c57-48b4-a4bf-8eb5505ba590">
+        
+        <div class="fold-label"><a class="link local" href="/notes/6a9a7657-8c57-48b4-a4bf-8eb5505ba590/" dir="auto">islamic jurisprudence lecture 12</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in islamic jurisprudence lecture 12"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/6a9a7657-8c57-48b4-a4bf-8eb5505ba590/#ref-2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22-1">
+              <span class="excerpt" dir="auto">abolished completely (usually <mark>france</mark>)</span>
+              <span class="locator">§ 1  Peters - Crime in Islamic Law <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-08718e6f-cb03-47e2-91cd-a45e3f04a4bd">
+        
+        <div class="fold-label"><a class="link local" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/" dir="auto">Soper, Fetzer - Religion and Nationalism in Global Perspective</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in Soper, Fetzer - Religion and Nationalism in Global Perspective"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/08718e6f-cb03-47e2-91cd-a45e3f04a4bd/#ref-2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22-1">
+              <span class="excerpt" dir="auto">No anticlerical revolution like in <mark>france</mark></span>
+              <span class="locator">§ 4  united states: Stable Civil-Religious Nationalism <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    
+      <li id="backlink-679a0a74-daa6-400b-b4bb-0a6e444a0af6">
+        
+        <div class="fold-label"><a class="link local" href="/notes/679a0a74-daa6-400b-b4bb-0a6e444a0af6/" dir="auto">towards a theory of a young girl</a></div>
+        <details class="mention" open>
+          <summary aria-label="Passages in towards a theory of a young girl"></summary>
+          <div class="passages">
+            
+            <a class="passage" href="/notes/679a0a74-daa6-400b-b4bb-0a6e444a0af6/#ref-2f7e55d6-a8d8-41b6-b7d0-09a9d1a09b22-1">
+              <span class="excerpt" dir="auto">from <mark>france</mark> tiqqun</span>
+              <span class="locator">Read passage <span aria-hidden="true">→</span></span>
+            </a>
+            
+          </div>
+        </details>
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <details class="outgoing" open>
+    <summary><h2>Filed here <span class="relation-count">3</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/ed10b407-8689-471e-b72d-1affd27b16d1/" dir="auto">Bovcon: France&#39;s Conflict Resolution Strategy in Côte d&#39;Ivoire and its Ethical Implications</a></li><li><a class="link local" href="/notes/29f8522c-a1e7-4adf-820d-f1cd7257846c/" dir="auto">french mandate</a></li><li><a class="link local" href="/notes/1a38d3d4-3caf-4848-b357-1732dc310cb7/" dir="auto">french revolution</a></li></ul>
+  </details>
+</section>
+
+
+
+<section id="outgoing" tabindex="-1">
+  <details class="outgoing">
+    <summary><h2>Links from this note <span class="relation-count">1</span></h2></summary>
+    <ul class="backlinks"><li><a class="link local" href="/notes/e2821844-9819-49f2-9ce7-cd04eddb2e85/" dir="auto">europe</a></li></ul>
+  </details>
+</section>
+
+<p class="generated-at">Last generated <time datetime="2026-12-23T17:43:14Z">23 Dec 2026, 17:43 UTC</time></p>
+</footer>
 </article>
-</div></body></html>
+
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Topic index</h2><span id="current-section" aria-hidden="true"></span></summary>
+    <div class="toc-body">
+    
+    <div class="end-links">
+      
+      <a href="#backlinks">Backlinks 6</a>
+      <a href="#filed">Filed here 3</a>
+      
+      <a href="#outgoing">Links from this note</a>
+    </div>
+    
+    
+    <section class="pairs" aria-label="Across topics">
+      <h3>Also filed under</h3>
+      
+      <details id="with-cda4df10-6a09-4a00-8666-9a6b5dfc49ec">
+        <summary><bdi>cote d&#39;ivore</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-cda4df10-6a09-4a00-8666-9a6b5dfc49ec.ed10b407-8689-471e-b72d-1affd27b16d1" class="link local" href="/notes/ed10b407-8689-471e-b72d-1affd27b16d1/" dir="auto">Bovcon: France&#39;s Conflict Resolution Strategy in Côte d&#39;Ivoire and its Ethical Implications</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/cda4df10-6a09-4a00-8666-9a6b5dfc49ec/">All of <bdi>cote d&#39;ivore</bdi> →</a>
+      </details>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.ed10b407-8689-471e-b72d-1affd27b16d1" class="link local" href="/notes/ed10b407-8689-471e-b72d-1affd27b16d1/" dir="auto">Bovcon: France&#39;s Conflict Resolution Strategy in Côte d&#39;Ivoire and its Ethical Implications</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+      <details id="with-fd50208d-fc0d-4fed-a164-1cca8e3e0adb">
+        <summary><bdi>un and global governance lecture 5</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-fd50208d-fc0d-4fed-a164-1cca8e3e0adb.ed10b407-8689-471e-b72d-1affd27b16d1" class="link local" href="/notes/ed10b407-8689-471e-b72d-1affd27b16d1/" dir="auto">Bovcon: France&#39;s Conflict Resolution Strategy in Côte d&#39;Ivoire and its Ethical Implications</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/fd50208d-fc0d-4fed-a164-1cca8e3e0adb/">All of <bdi>un and global governance lecture 5</bdi> →</a>
+      </details>
+      
+    </section>
+    
+    </div>
+  </details>
+</nav>
+
+</main></body></html>
