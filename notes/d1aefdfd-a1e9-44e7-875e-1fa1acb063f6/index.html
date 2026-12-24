@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>grpc · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>grpc</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="d1aefdfd-a1e9-44e7-875e-1fa1acb063f6">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">grpc</span> <a class="slug" href="/notes/d1aefdfd-a1e9-44e7-875e-1fa1acb063f6/" title="D1AEFDFD-A1E9-44E7-875E-1FA1ACB063F6" aria-label="Permanent link to grpc">[d1aefdfd]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" data-mention="a0a37a5e-a266-46b3-8148-d7a40a5f1f78" title="kubernetes (k8s)" dir="auto">kubernetes (k8s)</a></p>
+<section class="block branch" id="r12-section-1"><details open=""><summary aria-label="1. gRPC communication patterns" data-title="gRPC communication patterns" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">gRPC communication patterns</span></h2></header></summary><ul>
+<li dir="auto">contract first, protobuf IDL, binary messaging on the wire w/ HTTP2, duplex</li>
+</ul>
+<section class="block branch" id="r12-section-2"><details open=""><summary aria-label="1.1. rpc flow" data-title="rpc flow" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">rpc flow</span></h3></header></summary><ol>
+<li dir="auto">take message</li>
+<li dir="auto">encode message</li>
+<li dir="auto">add message headers</li>
+<li dir="auto">send message across network</li>
+</ol>
+</details></section><section class="block branch" id="r12-section-3"><details open=""><summary aria-label="1.2. http2 level" data-title="http2 level" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">http2 level</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">once the HTTP 2 connection has been created, this is a grpc channel</p>
+<ul>
+<li dir="auto">each rpc call is a single stream</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">message frames</p>
+<ul>
+<li dir="auto">headers and data frames</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">request messages</p>
+<ul>
+<li dir="auto">
+<p dir="auto">contains</p>
+<ul>
+<li dir="auto">header frame</li>
+<li dir="auto">framed message that spans one or more data frames</li>
+<li dir="auto">eos flag in the last data frame</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">response emssages</p>
+<ul>
+<li dir="auto">same structure, except with trailers</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-4"><details open=""><summary aria-label="1.3. rpc types" data-title="rpc types" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">rpc types</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">simple rpc</p>
+<ul>
+<li dir="auto">single request/single response</li>
+<li dir="auto">the stub sends to the server, one block of headers, message, and eos (end of stream) for request</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">server streaming</p>
+<ul>
+<li dir="auto">one request, multiple response</li>
+<li dir="auto">multiple data frames being sent back</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">client streaming</p>
+<ul>
+<li dir="auto">multiple request, single response</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">bidirectional streaming</p>
+<ul>
+<li dir="auto">each request is length prefixed! there is one header in the request, and one eos, but each mmessage in between is a length-prefixed value</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-5"><details open=""><summary aria-label="1.4. request/response headers" data-title="request/response headers" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title">request/response headers</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">two types of headers</p>
+<ul>
+<li dir="auto">
+<p dir="auto">call definition headers</p>
+<ul>
+<li dir="auto">predefined headers supported by http/2</li>
+<li dir="auto">headers starting with `:` are reserved headers</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">custom metadata</p>
+<ul>
+<li dir="auto">any other header, arbitrary set of kv pairs</li>
+<li dir="auto">use metadata to share info about RPC calls that are not related to business context</li>
+<li dir="auto">`grpc-` is a reserved metadata header</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-6"><details open=""><summary aria-label="1.5. length prefixed message" data-title="length prefixed message" data-number="1.5"><header><h3 class="tree-heading"><span class="taxon">1.5. </span><span class="section-title">length prefixed message</span></h3></header></summary><ul>
+<li dir="auto">4 bytes are allocated to send the size of the image -&gt; uses big endian integer</li>
+<li dir="auto">1 byte is used to talk about the compressed flag</li>
+<li dir="auto">compression algo is defined in the request headers</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-7"><details open=""><summary aria-label="1.6. encoding of binary messages" data-title="encoding of binary messages" data-number="1.6"><header><h3 class="tree-heading"><span class="taxon">1.6. </span><span class="section-title">encoding of binary messages</span></h3></header></summary><ul>
+<li dir="auto">default is protobuf</li>
+<li dir="auto">encoded binary message consists of tag-value pairs and message ends with 0</li>
+<li dir="auto">each message field value is represented by tag-value in binary format</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-8"><details open=""><summary aria-label="1.7. error handling" data-title="error handling" data-number="1.7"><header><h3 class="tree-heading"><span class="taxon">1.7. </span><span class="section-title">error handling</span></h3></header></summary><ul>
+<li dir="auto">first class concept</li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/grpc/grpc/blob/master/doc/statuscodes.md" title="https://github.com/grpc/grpc/blob/master/doc/statuscodes.md">github.com/grpc/grpc/blob/master/doc/statuscodes.md</a></li>
+<li dir="auto">status code and status message</li>
+<li dir="auto">uses the headers `grpc-status` and `grpc-message`, sent in the trailing headers in the response</li>
+<li dir="auto">do not include error details in response payloads</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-9"><details open=""><summary aria-label="1.8. deadlines" data-title="deadlines" data-number="1.8"><header><h3 class="tree-heading"><span class="taxon">1.8. </span><span class="section-title">deadlines</span></h3></header></summary><ul>
+<li dir="auto">allows both client and services when to abort</li>
+<li dir="auto">clients are responsible for setting deadlines</li>
+<li dir="auto">normally set as an absolute time</li>
+<li dir="auto">deadlines are propagated to other services</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-10"><details open=""><summary aria-label="1.9. inteceptors" data-title="inteceptors" data-number="1.9"><header><h3 class="tree-heading"><span class="taxon">1.9. </span><span class="section-title">inteceptors</span></h3></header></summary><ul>
+<li dir="auto">mechanism to execute common logic before/after the execution of remote function</li>
+<li dir="auto">unary inteceptors or streaming inteceptors</li>
+<li dir="auto">useful for logging, authetnication, metrics</li>
+</ul>
+</details></section><section class="block branch" id="r12-section-11"><details open=""><summary aria-label="1.10. extending service definition" data-title="extending service definition" data-number="1.10"><header><h3 class="tree-heading"><span class="taxon">1.10. </span><span class="section-title">extending service definition</span></h3></header></summary><ul>
+<li dir="auto">service level, method level, and field level options in the service definition, allows you to access those options at runtimemoder</li>
+</ul>
+</details></section></details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r12-section-1"><a class="link local" href="#r12-section-1" title="gRPC communication patterns"><span class="taxon">1. </span><bdi>gRPC communication patterns</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-2"><a class="link local" href="#r12-section-2" title="rpc flow"><span class="taxon">1.1. </span><bdi>rpc flow</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-3"><a class="link local" href="#r12-section-3" title="http2 level"><span class="taxon">1.2. </span><bdi>http2 level</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-4"><a class="link local" href="#r12-section-4" title="rpc types"><span class="taxon">1.3. </span><bdi>rpc types</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-5"><a class="link local" href="#r12-section-5" title="request/response headers"><span class="taxon">1.4. </span><bdi>request/response headers</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-6"><a class="link local" href="#r12-section-6" title="length prefixed message"><span class="taxon">1.5. </span><bdi>length prefixed message</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-7"><a class="link local" href="#r12-section-7" title="encoding of binary messages"><span class="taxon">1.6. </span><bdi>encoding of binary messages</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-8"><a class="link local" href="#r12-section-8" title="error handling"><span class="taxon">1.7. </span><bdi>error handling</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-9"><a class="link local" href="#r12-section-9" title="deadlines"><span class="taxon">1.8. </span><bdi>deadlines</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-10"><a class="link local" href="#r12-section-10" title="inteceptors"><span class="taxon">1.9. </span><bdi>inteceptors</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r12-section-11"><a class="link local" href="#r12-section-11" title="extending service definition"><span class="taxon">1.10. </span><bdi>extending service definition</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+
+
+
+
+<section id="next-filing" class="next-filing">
+  <h2>Next in <bdi>kubernetes (k8s)</bdi></h2>
+  <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" dir="auto">hausenblas - programming kubernetes</a>
+</section>
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

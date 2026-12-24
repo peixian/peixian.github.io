@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Zookeeper · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    <a class="index-link parent-link" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/#r31-section-22" title="paxos">« <bdi>paxos</bdi></a>
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>Zookeeper</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="c159b3c2-f80e-4621-8187-3d7ffb2b06c3">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="section">
+
+<header class="document-header" tabindex="-1">
+  <h1><span class="taxon">section</span><span dir="auto">Zookeeper</span> <a class="slug" href="/notes/c159b3c2-f80e-4621-8187-3d7ffb2b06c3/" title="C159B3C2-F80E-4621-8187-3D7FFB2B06C3" aria-label="Permanent link to Zookeeper">[c159b3c2]</a></h1>
+  <div class="metadata">Part of <a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/#r31-section-22">paxos</a></div>
+</header>
+
+<div id="note"><section class="block branch" id="r9-section-1"><details open=""><summary aria-label="1. API" data-title="API" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">API</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto"><code>create(path, data[], mode, flag)</code></p>
+<ul>
+<li dir="auto">Creates a znode, like an inode, but a unit of abstraction to lock on it</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>setData(path, data[], version)</code></p>
+<ul>
+<li dir="auto">sets the data[] in the znode at the specified flag</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>getData(path, watch)</code></p>
+<ul>
+<li dir="auto">returns <code>data[]</code>, also allows clients to watch</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>getChildren(path, watch)</code></p>
+<ul>
+<li dir="auto">Returns all the children names of the znode at the specified path</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>exists(path, watch)</code></p>
+<ul>
+<li dir="auto">Checks whether a znode exists</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>delete(path, version)</code></p>
+<ul>
+<li dir="auto">Deletes a znode. Must match the monotonically increasing versions</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r9-section-2"><details open=""><summary aria-label="2. Server" data-title="Server" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Server</span></h2></header></summary><ul>
+<li dir="auto">Fully replicated, like <a class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" data-mention="0227c046-09bb-4c99-9b36-47e447fc7489" title="etcd" id="ref-0227c046-09bb-4c99-9b36-47e447fc7489-1">etcd</a>, into a set called a <code>ZooKeeper ensemble</code></li>
+<li dir="auto">Elected leaders and others become followers</li>
+<li dir="auto">
+<p dir="auto">Unlike chubby, clients can connect to any</p>
+<ul>
+<li dir="auto">Higher availablity, not as strong consistency</li>
+<li dir="auto">Use <code>sync()</code> to assure that you have the highest consistency</li>
+</ul>
+</li>
+<li dir="auto">Leader broadcasts operations to the followers, and performs write operation on the coordination data placed in its memory</li>
+<li dir="auto">
+<p dir="auto">Follower can also recieve and respond to write requests. Multiple writes can be batched, but only the request needs to forwarded to the leader, the leader broadcasts all the requests to other followers</p>
+<ul>
+<li dir="auto">Basically a follower gets a write, sends a request to the leader, the leader broadcasts the state to everyone after it&#39;s done</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r9-section-3"><details open=""><summary aria-label="3. Replicated Database" data-title="Replicated Database" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Replicated Database</span></h2></header></summary><ul>
+<li dir="auto">In memory copy of the database so that reads and writes can be done locally</li>
+<li dir="auto">
+<p dir="auto">ZK takes periodic snapshots of all the delivered messages as a WAL</p>
+<ul>
+<li dir="auto">Snapshots are fuzzy</li>
+<li dir="auto">Enables at-most-once execution</li>
+<li dir="auto">
+<p dir="auto">If a server dies before the next snapshot is taken, it does a depth first scan of the tree to read every znode&#39;s metadata and data atomically then write that metadata and data from disk, extracted from the WAL</p>
+<ul>
+<li dir="auto">This is why ZK recovery is <strong>slow</strong></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r9-section-4"><details open=""><summary aria-label="4. Atomic Broadcast" data-title="Atomic Broadcast" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Atomic Broadcast</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Used by ZK to broadcast the write request to the replicated database on all servers</p>
+<ul>
+<li dir="auto">Followers forward writes to leaders</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Uses the ZAB protocol</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Two modes</p>
+<ol>
+<li dir="auto">Broadcast is used to send messages</li>
+<li dir="auto">Recovery is used to syncronize</li>
+</ol>
+</li>
+<li dir="auto">Default is <span class="org-math" data-display="false" data-tex="2f + 1">$2f + 1$</span> for quorum where f is the number of faults</li>
+</ul>
+</li>
+<li dir="auto">When a leader dies, the new leader is elected and ensures all the updates from the previous leader are incorporated into its replicated db before it broadcasts its own requests</li>
+<li dir="auto">At every transaction, the leader is broadcasting what it is working on into a replicated queue</li>
+</ul>
+</details></section><section class="block branch" id="r9-section-5"><details open=""><summary aria-label="5. Request Processor" data-title="Request Processor" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Request Processor</span></h2></header></summary><ul>
+<li dir="auto">Manager that keeps the transactions atomic, only the leader uses this</li>
+<li dir="auto">Transactions within ZK are idempotent</li>
+<li dir="auto">All requests are linearized on the leader, so the leader converts everything into a <code>setDataTXN</code></li>
+</ul>
+</details></section><section class="block branch" id="r9-section-6"><details open=""><summary aria-label="6. Client-server interactino" data-title="Client-server interactino" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Client-server interactino</span></h2></header></summary><ul>
+<li dir="auto"><code>getData()</code> and <code>getChildren()</code> can both be performed locally without notifying others</li>
+<li dir="auto">Servers generate <code>zxid</code> for every read request and retrieves the most recently updated state of the server&#39;s data</li>
+<li dir="auto">
+<p dir="auto">Writes have multistep</p>
+<ol>
+<li dir="auto">Write the data</li>
+<li dir="auto">Notify the client(s) who have set watches on that data</li>
+<li dir="auto">Sent the write request to the leader so it can be updated in the replicated database</li>
+<li dir="auto">Data is replicated among all connected servers in the ensemble</li>
+</ol>
+</li>
+<li dir="auto">Everything is FIFO, including read requests when there&#39;s a write</li>
+<li dir="auto">However if a read is in progress, multiple readers can read in parallel</li>
+<li dir="auto">Like a giant R/W lock</li>
+<li dir="auto">Default is async transmission of data, which comes at the cost of insconsistent or stale reads</li>
+<li dir="auto">the <code>zxid</code> allows the client to maintain a consistent view across different servers</li>
+<li dir="auto">Session timeouts and heartbeats are used to maintain connections from servers to clients for watches, which is decided by the leader</li>
+</ul>
+</details></section><section class="block branch" id="r9-section-7"><details open=""><summary aria-label="7. Primitives" data-title="Primitives" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Primitives</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://zookeeper.apache.org/doc/r3.4.2/recipes.pdf" title="https://zookeeper.apache.org/doc/r3.4.2/recipes.pdf">zookeeper.apache.org/doc/r3.4.2/recipes.pdf</a></li>
+<li dir="auto">
+<p dir="auto">Config management and service discovery</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(&#34;/config/port&#34;, 8090, EMPHEMERAL) # set a port
+  getData(&#34;/config/port&#34;, true) # get a watch
+  setData(&#34;/config/port&#34;, value, version) # new version
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">
+<p dir="auto">Rendezvous</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(&#34;/rendezvous/candidateOne&#34;, &#34;&#34;, EMPHEMERAL) # create a znode to write
+  getData(&#34;/rendezvous/candidateOne&#34;, true) # get a watch
+  setData(&#34;/rendevous/candidateOne&#34;, {&#34;10.0.0.1&#34;, 8080})
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">
+<p dir="auto">Group Membership</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(&#34;/groups/member0001&#34;, EMPHEMERAL)
+  newZnode = create(&#34;/groups/member0001/processOne&#34;, EMPHERAL,SEQUENTIAL) # set a sequential flag to generate a unique name
+  childrenList = getChildren(/groups/member0001&#34;, true)
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">
+<p dir="auto">Locks</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newLock = create(&#34;/locks/lock-1&#34;, EMPHEMERAL)
+  exists(&#34;/locks&#34;, true) # watch the lock tree
+  delete(newLock) # to release the lock
+</pre>
+</div>
+</div>
+<ul>
+<li dir="auto">
+<p dir="auto">issues</p>
+<ul>
+<li dir="auto">
+<p dir="auto">herding: when a lock is released, many clients stampede to get the lock</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Solved with using <code>SEQUENTIAL</code>, at which point the lowest sequence number will hold the lock</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(path + &#34;/lock-&#34;, EPHEMERAL, SEQUENTIAL)
+  do
+      childrenList = getChildren(path, false)
+      if newZnode is lowest znode in children
+          exit
+      newPath = znode in childrenList ordered just before newZnode
+      if exists(newPath, true)
+          wait for event
+  while true
+</pre>
+</div>
+</div>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">exclusive lock only</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Can implement R/W locks with</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(path + &#34;/write-&#34;, EPHEMERAL, SEQUENTIAL)
+  do
+      childrenList = getChildren(path, false)
+      if newZnode is lowest znode in children
+          exit
+      newPath = znode in childrenList ordered just before newZnode
+      if exists(newPath, true)
+          wait for event
+  while true
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">create a read lock and then reads can happen with other reads, but blocks on writes, and writes block on reads</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Barriers</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(path + &#34;/&#34; + processName)
+  exists(path + &#34;/ready&#34;, true)
+  newZnodeChild = create(newZnode, EPHEMERAL)
+  childrenList = getChildren(path, false)
+  if fewer children in childrenList than barrierThreshold
+    wait for watch event
+  else
+    create(path + &#34;/ready&#34;, REGULAR)
+</pre>
+</div>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r9-section-8"><details open=""><summary aria-label="8. Performance" data-title="Performance" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">Performance</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Better load distribution than chubby</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/b4a49ce717640d8d4c2a4a4ce346082e.png" alt="2024-03-04_20-09-16_screenshot.png" width="982" height="640"/></p>
+</li>
+<li dir="auto">Atomic broadcast decreases performance, has a CPU cost</li>
+<li dir="auto">Failures of leaders will grind application to zero while it recovers</li>
+<li dir="auto">Solves chubby like problems with different tradeoffs, gives up consistency for a bit of throughput</li>
+</ul>
+</details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r9-section-1"><a class="link local" href="#r9-section-1" title="API"><span class="taxon">1. </span><bdi>API</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r9-section-2"><a class="link local" href="#r9-section-2" title="Server"><span class="taxon">2. </span><bdi>Server</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r9-section-3"><a class="link local" href="#r9-section-3" title="Replicated Database"><span class="taxon">3. </span><bdi>Replicated Database</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r9-section-4"><a class="link local" href="#r9-section-4" title="Atomic Broadcast"><span class="taxon">4. </span><bdi>Atomic Broadcast</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r9-section-5"><a class="link local" href="#r9-section-5" title="Request Processor"><span class="taxon">5. </span><bdi>Request Processor</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r9-section-6"><a class="link local" href="#r9-section-6" title="Client-server interactino"><span class="taxon">6. </span><bdi>Client-server interactino</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r9-section-7"><a class="link local" href="#r9-section-7" title="Primitives"><span class="taxon">7. </span><bdi>Primitives</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r9-section-8"><a class="link local" href="#r9-section-8" title="Performance"><span class="taxon">8. </span><bdi>Performance</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2 notes</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="true">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="false">By phrase</button>
+    </div>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-777f756c-ef76-4cee-b592-fb2de8f54ff6">
+        
+        <a class="source-link link local" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/" title="Chubby" aria-label="Open Chubby"><bdi>Chubby</bdi></a> <span class="index-context">in <bdi>paxos</bdi></span>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Google locking system that predates </span><span class="hit"><mark>Zookeeper</mark></span></span>
+            <span class="locator"><bdi>Chubby</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/#ref-c159b3c2-f80e-4621-8187-3d7ffb2b06c3-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-b99d51cf-2aed-4239-831f-66a4f026b8d5">
+        
+        <a class="source-link link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/" title="kafka" aria-label="Open kafka"><bdi>kafka</bdi></a>
+        
+        <details class="mention" data-section="r14-section-5">
+          <summary>
+            <span class="excerpt" dir="auto"><span>There&#39;s a cluster controller, elected via Paxos from </span><span class="hit"><mark>Zookeeper</mark>, now raft, which is responsbile for assigning partitions to brokers, elects partition…</span></span>
+            <span class="locator"><bdi>kafka</bdi> <span class="section-name">§ 3.2  Broker</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/#ref-c159b3c2-f80e-4621-8187-3d7ffb2b06c3-1">Read full note</a>
+          </div>
+        </details>
+        
+        <details class="mention" id="cite-1-b99d51cf-2aed-4239-831f-66a4f026b8d5" data-section="r14-section-11">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>Zookeeper</mark> is responsible for keeping track of</span></span>
+            <span class="locator"><bdi>kafka</bdi> <span class="section-name">§ 3.5  Distributed coordination</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/#ref-c159b3c2-f80e-4621-8187-3d7ffb2b06c3-2">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

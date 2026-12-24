@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>paxos · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>paxos</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="b61cd1ff-6157-4754-a625-a1ae4fcc5770">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">paxos</span> <a class="slug" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/" title="B61CD1FF-6157-4754-A625-A1AE4FCC5770" aria-label="Permanent link to paxos">[b61cd1ff]</a></h1>
+  
+</header>
+
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/2c626284-f74c-4110-83a7-ae07b6d0a451/" data-mention="2c626284-f74c-4110-83a7-ae07b6d0a451" title="algorithms" id="ref-2c626284-f74c-4110-83a7-ae07b6d0a451-1">algorithms</a>, <a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" data-mention="60e89de2-2826-4c7f-9df6-69a0c00f11a2" title="distributed systems" id="ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">distributed systems</a></p>
+<ul>
+<li dir="auto">FLP impossiblity result means that even if one crash is tolerated in an async system, consensus cannot be reached</li>
+</ul>
+<section class="block branch" id="r31-section-1"><details open=""><summary aria-label="1. Tradeoffs Table" data-title="Tradeoffs Table" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Tradeoffs Table</span></h2></header></summary><table>
+<thead>
+<tr>
+<th dir="auto">Algorithm</th>
+<th dir="auto">Leader Election RTTs</th>
+<th class="align-right" dir="auto">Voting RTTs (General Case)</th>
+<th dir="auto">Voting RTTs (Optimistic Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto">Fast Paxos</td>
+<td dir="auto">n/a (leaderless)</td>
+<td class="align-right" dir="auto">2</td>
+<td dir="auto">1</td>
+</tr>
+<tr>
+<td dir="auto"><a class="link local" href="/notes/7d1a0be4-7b9f-47c7-ad76-ae8d17a3e3bb/" data-mention="7d1a0be4-7b9f-47c7-ad76-ae8d17a3e3bb" title="multi-paxos" id="ref-7d1a0be4-7b9f-47c7-ad76-ae8d17a3e3bb-1">multi-paxos</a></td>
+<td dir="auto">1</td>
+<td class="align-right" dir="auto">2</td>
+<td dir="auto">n/a</td>
+</tr>
+<tr>
+<td dir="auto"><a class="link local" href="/notes/605258dd-10c6-4840-ae8f-28f636db8c24/" data-mention="605258dd-10c6-4840-ae8f-28f636db8c24" title="epaxos" id="ref-605258dd-10c6-4840-ae8f-28f636db8c24-1">epaxos</a></td>
+<td dir="auto">n/a (leaderless)</td>
+<td class="align-right" dir="auto">2</td>
+<td dir="auto">n/a</td>
+</tr>
+<tr>
+<td dir="auto"><a class="link local" href="/notes/f6ab05a3-b84f-42db-8a9f-62470c836025/" data-mention="f6ab05a3-b84f-42db-8a9f-62470c836025" title="raft" id="ref-f6ab05a3-b84f-42db-8a9f-62470c836025-1">raft</a></td>
+<td dir="auto">1</td>
+<td class="align-right" dir="auto">2</td>
+<td dir="auto">n/a</td>
+</tr>
+</tbody>
+</table>
+</details></section><section class="block branch" id="r31-section-2"><details open=""><summary aria-label="2. Implementation of Paxos" data-title="Implementation of Paxos" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Implementation of Paxos</span></h2></header></summary><ul>
+<li dir="auto">Paxos is generally used to keep track of a log, and decide which values are appropriate to commit to a log</li>
+<li dir="auto">
+<p dir="auto">Divded into proposers, acceptors, and learners</p>
+<ul>
+<li dir="auto">Proposers send their proposals to other replica group members, and tries to have a majority of members support their proposal.</li>
+<li dir="auto">Acceptors are the group members who receive proposals or reject them</li>
+<li dir="auto">Learners keep track of accepted values, and mark them as chosen. Learners are basically voters that help consensus</li>
+</ul>
+</li>
+</ul>
+<section class="block branch" id="r31-section-3"><details open=""><summary aria-label="2.1. Steps" data-title="Steps" data-number="2.1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Steps</span></h3></header></summary><ul>
+<li dir="auto">Two steps, first a majority voting step and and commit steps.</li>
+<li dir="auto">
+<p dir="auto">The reason there&#39;s two steps is because of the potential for a split vote, where the acceptor only accepts the first value, and no majority is chosen</p>
+<ul>
+<li dir="auto">Conflicting choices can also happen and result in ABA</li>
+<li dir="auto">However, two phases is not enough to enforce safety, we must have additional members</li>
+</ul>
+</li>
+<li dir="auto">Proposal numbers play a vital role, acting as logical clocks.</li>
+</ul>
+<p dir="auto">Actual steps:</p>
+<ol>
+<li dir="auto">
+<p dir="auto">Handshake phase - prepare-promise message, a prepare request is sent by each proposer to all acceptors. <code>prepare(proposal_number)</code> is called, everyone either accepts or rejects the proposal</p>
+<ol>
+<li dir="auto">If the acceptor hasn&#39;t yet promised to any other prepare request, it records the proposal number and sends a promise to the proposer</li>
+<li dir="auto">If the acceptor also already promised to a pepare request with lower proposal number,  it makes a promise with the newer one and breaks the promise with the already promised request.</li>
+<li dir="auto">If the acceptor has already promised to a prepare request with the higher numbered proposal, it simply requests the current one</li>
+<li dir="auto">If the acceptor has already accepted an accept request with a lower proposal number, it makes a promise to the current rprepare, and sends back the accepted proposal number and the corresponding value</li>
+</ol>
+</li>
+<li dir="auto">
+<p dir="auto">Value acceptance phase - accept-accepted messages</p>
+<ul>
+<li dir="auto">If the proposer receieves a promise from the majority of acceptors, it sends an accept request <code>accept(proposal_number, value)</code></li>
+<li dir="auto">
+<p dir="auto">This includes the value so that</p>
+<ol>
+<li dir="auto">If the proposer didn&#39;t recieve any accepted proposals along with the promise message in response to the prepare requests, then it will propose a value of its choice</li>
+<li dir="auto">If the proposer received already accepted proposals by the acceptors, along with the promise messages in response to the prepare requests, then it has to select the value with the highest proposal number</li>
+</ol>
+</li>
+<li dir="auto">
+<p dir="auto">An acceptor, on recieving an accept request, responds to the proposer</p>
+<ol>
+<li dir="auto">If the latest proposal number promised by the acceptor is the same as in the accept request, it will accept the request and respond to the proposer with an accepted message. If the proposer recieves majority acceptance of the proposed value, the value is chosen and broadcast to everyone</li>
+<li dir="auto">If the acceptor has promised to a new proposal with the higher proposal number, it rejects the accept request, and the protol has to start again</li>
+</ol>
+</li>
+</ul>
+</li>
+</ol>
+</details></section><section class="block branch" id="r31-section-4"><details open=""><summary aria-label="2.2. Liveness Issues" data-title="Liveness Issues" data-number="2.2"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Liveness Issues</span></h3></header></summary><ul>
+<li dir="auto">Since an acceptor always promises on a proposal, it can lead to a situatiion where accept rejects sent by a proposer are always being rejected by the acceptors if there is lag.</li>
+<li dir="auto">If every time the acceptors recieve a prepare request with a higher proposal number before receiving an accept requests against a proposal that the acceptors promised earlier, none of the accept requests will be accepted.</li>
+<li dir="auto">To solve this, only single proposers are allowed to issue proposals (aka leaders)</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-5"><details open=""><summary aria-label="2.3. Other Considerations" data-title="Other Considerations" data-number="2.3"><header><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">Other Considerations</span></h3></header></summary><ul>
+<li dir="auto">Why majority instead of highest number? Could result in ties</li>
+<li dir="auto">Why two steps? Having a majority always choose a value is bad because then you could get overmatching writes</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-6"><details open=""><summary aria-label="2.4. Multipaxos" data-title="Multipaxos" data-number="2.4"><header><h3 class="tree-heading"><span class="taxon">2.4. </span><span class="section-title">Multipaxos</span></h3></header></summary><ul>
+<li dir="auto">Basically between paxos rounds, if you have the same leader, you can just just propose and commit, since you know there&#39;s no competing proposer</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r31-section-7"><details open=""><summary aria-label="3. Boxwood" data-title="Boxwood" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Boxwood</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Old system used to explore the feasibility of various stages in DB locks</p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers/maccormick/maccormick_html/index-1.html" title="https://www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers/maccormick/maccormick_html/index-1.html">www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers/maccormick/maccormick_html/index-1.html</a></li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-8"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Chubby</span> <a class="slug" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/" title="777F756C-EF76-4CEE-B592-FB2DE8F54FF6" aria-label="Open this section on its own">[777f756c]</a></h2></header><details open="" data-context="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/"><summary aria-label="4. Chubby" data-title="Chubby" data-number="4"></summary><ul>
+<li dir="auto">Google locking system that predates <a class="link local" href="/notes/c159b3c2-f80e-4621-8187-3d7ffb2b06c3/">Zookeeper</a></li>
+<li dir="auto">Used by <a class="link local" href="/notes/8725974f-481e-4337-9b60-a06aa14c5e89/">GFS (Google File System)</a> to appoint a manager server and stores small amounts of data</li>
+<li dir="auto">Used by <a class="link local" href="/notes/c792edd0-a9d1-4c6a-ae25-091c41b1f6d4/">BigTable</a> to elect bigtable amanger, discover servers, enable clients to locate Bigtable manager, and low volume storage</li>
+</ul>
+<section class="block branch" id="r31-section-9"><details open=""><summary aria-label="4.1. Requirements" data-title="Requirements" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Requirements</span></h3></header></summary><ul>
+<li dir="auto">Provides 3 APIs: whole file reads and writes, advisory locks, and notification of events</li>
+<li dir="auto">Coarse grained locking service, you can lock with minimal overhead, and is a reliable low volume storage</li>
+<li dir="auto">Also needs to be available and reliable, and have decent throughput</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-10"><details open=""><summary aria-label="4.2. Design" data-title="Design" data-number="4.2"><header><h3 class="tree-heading"><span class="taxon">4.2. </span><span class="section-title">Design</span></h3></header></summary><p dir="auto"><img loading="lazy" decoding="async" src="/assets/7ab013008b0390270dcbf3190ee267e9.png" alt="2024-03-02_20-38-16_screenshot.png" width="1372" height="704"/></p>
+<section class="block branch" id="r31-section-11"><details open=""><summary aria-label="4.2.1. Chubby Cell" data-title="Chubby Cell" data-number="4.2.1"><header><h4 class="tree-heading"><span class="taxon">4.2.1. </span><span class="section-title">Chubby Cell</span></h4></header></summary><ul>
+<li dir="auto">Chubby cell is multiple serbers (usually 5), which replicate with each other</li>
+<li dir="auto">Each server has a namespace composed of directions and files, with ACLs</li>
+<li dir="auto">One replica is always elected as the primary, which initiates read and write operations</li>
+<li dir="auto">Replicas copy the database using a consensus protocol and elect new primaries as needed</li>
+<li dir="auto">Clients discover the primary by asking any server within the cell which is the primary, and caches it on the client side. It uses this as the primary until the server stops being the primary</li>
+<li dir="auto">
+<p dir="auto">Two types of requests</p>
+<ul>
+<li dir="auto">Writes: propagated to all the replica servers, are async and only acked when a quorum responds</li>
+<li dir="auto">Reads: serviced by the primary replica</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Each file or directory within a chubby server is knownas a <code>node</code> (similar to a <a class="link local" href="/notes/bfc38046-7d0b-426f-ad0b-cfd070b1424c/">inodes</a>)</p>
+<ul>
+<li dir="auto">Each node has a unique name, there&#39;s emphemeral and permanent nodes</li>
+<li dir="auto">Ephemeral nodes are similar to temp files, they get deleted when no client has them open</li>
+</ul>
+</li>
+<li dir="auto">Uses ACLs in the directory that keeps track of authorized names</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-12"><details open=""><summary aria-label="4.2.2. Chubby Library" data-title="Chubby Library" data-number="4.2.2"><header><h4 class="tree-heading"><span class="taxon">4.2.2. </span><span class="section-title">Chubby Library</span></h4></header></summary><ul>
+<li dir="auto">Each client communicates with chubby cells via the client</li>
+<li dir="auto">Keeps track of the primary replicas to communicate with</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r31-section-13"><details open=""><summary aria-label="4.3. Locking" data-title="Locking" data-number="4.3"><header><h3 class="tree-heading"><span class="taxon">4.3. </span><span class="section-title">Locking</span></h3></header></summary><ul>
+<li dir="auto">multiple clients can hold a lock in reader mode, only a single client can hold a writer lock</li>
+<li dir="auto">Locks are adivsory, which means you don&#39;t need a lock to read a file. Clients are required to cooperate for conflicts, but advisory locks are more scalable rather than mandatory locks, and clients can emulate strict locking easily (just have them explicitly check for locks)</li>
+<li dir="auto">If clients are holding a read lock, a write lock cannot be acquired</li>
+</ul>
+<section class="block branch" id="r31-section-14"><details open=""><summary aria-label="4.3.1. Sequencers and lock delays" data-title="Sequencers and lock delays" data-number="4.3.1"><header><h4 class="tree-heading"><span class="taxon">4.3.1. </span><span class="section-title">Sequencers and lock delays</span></h4></header></summary><ul>
+<li dir="auto">If you hold a lock and never release it, then we have issues</li>
+<li dir="auto">Sequence numbers are introduced after a lock is acquired</li>
+<li dir="auto">Locks that are not released are expired, and we use sequence numbers to note the current state (similar to a lamport clock)</li>
+<li dir="auto">If a lock becomes free after an expiration, the lock server does not let any other client claim it for a specific time period. This is used to create a backoff from faulty clients claiming a lock, then releasing, then claiming it again.</li>
+<li dir="auto">To allow systems to know what is happening, Chubby sends events: modifying file contents, modifying nodes, replica failover, handles, locks, conflicts, etc</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r31-section-15"><details open=""><summary aria-label="4.4. Caching" data-title="Caching" data-number="4.4"><header><h3 class="tree-heading"><span class="taxon">4.4. </span><span class="section-title">Caching</span></h3></header></summary><ul>
+<li dir="auto">Primaries keeps a list of data that clients are caching and sends invalidations to the clients to keep them consistent</li>
+<li dir="auto">If data or metadata needs to be changed, the primary blocks modifications and sends invalidations to clients with the relevant data cached</li>
+<li dir="auto">
+<p dir="auto">When a client receives an invalidation, it flushes the invalid state and acks it with a keepalive</p>
+<ul>
+<li dir="auto">If there&#39;s no acks for invalidations, then the primary keeps the node uncachable</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-16"><details open=""><summary aria-label="4.5. Sessions" data-title="Sessions" data-number="4.5"><header><h3 class="tree-heading"><span class="taxon">4.5. </span><span class="section-title">Sessions</span></h3></header></summary><ul>
+<li dir="auto">A client and a cell keep track of each other with sessions that are held with keepalives</li>
+<li dir="auto">A session comes with a lease, which is defined as a time period where the primary will tell the client with updates and will not terminate the connection unilaterally</li>
+<li dir="auto">
+<p dir="auto">The lease is used by the local client to know if something has gone wrong, if it&#39;s missing keepalives</p>
+<ul>
+<li dir="auto">
+<p dir="auto">If a local lease times out, then the client</p>
+<ul>
+<li dir="auto">Empties and disables the cache</li>
+<li dir="auto">Waits for a grace period, and tries keepalives</li>
+<li dir="auto">If it connects it, then enable the cache</li>
+<li dir="auto">If nothing, then assume terminated</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-17"><details open=""><summary aria-label="4.6. Failovers" data-title="Failovers" data-number="4.6"><header><h3 class="tree-heading"><span class="taxon">4.6. </span><span class="section-title">Failovers</span></h3></header></summary><ul>
+<li dir="auto">If a node cannot communicate with the primary after the lease ends, it starts and election</li>
+<li dir="auto">Periodically, the primaries keep a keepalive for the leadership</li>
+<li dir="auto">Each cell&#39;s primary takes snapshots and backs it up</li>
+<li dir="auto">Mirroring can also occur across different regions, and a mirror that cannot be accessed remains unaltered until communication is reestablished. Updated files are located by contrasting their checksums</li>
+<li dir="auto">
+<p dir="auto">Failure steps for replicas that do not recover after a few hours</p>
+<ul>
+<li dir="auto">A replacement system is used to provision a new replica</li>
+<li dir="auto">It initaties the lock server binary</li>
+<li dir="auto">DNS tables are updated</li>
+<li dir="auto">Current primary replica also has to have this info, which it polls for</li>
+<li dir="auto">Cell DB is updated</li>
+<li dir="auto">Replica servers update themselves with the new member</li>
+<li dir="auto">New server recieves information</li>
+<li dir="auto">Afterwards, it is permitted to vote in an election after it processes a write</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-18"><details open=""><summary aria-label="4.7. Proxies and Partitioning" data-title="Proxies and Partitioning" data-number="4.7"><header><h3 class="tree-heading"><span class="taxon">4.7. </span><span class="section-title">Proxies and Partitioning</span></h3></header></summary><ul>
+<li dir="auto">Proxies act as LB&#39;s by allowing KeepAlives to be decreased to the main server</li>
+<li dir="auto">Partitioning allows us to shard chubby&#39;s namespace, where different namespaces set different replicas</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-19"><details open=""><summary aria-label="4.8. Design Decisions" data-title="Design Decisions" data-number="4.8"><header><h3 class="tree-heading"><span class="taxon">4.8. </span><span class="section-title">Design Decisions</span></h3></header></summary><ul>
+<li dir="auto">Use a lock service for centrally managed things</li>
+<li dir="auto">Permit a huge number of clients to access a Chubby file without using many servers</li>
+<li dir="auto">Use event notification instead of polling because clients and replicas may want to know when things have changed</li>
+<li dir="auto">Cache the data on the client side</li>
+<li dir="auto">Use consistent caching because developers get confused by non-intuitive caching semantics</li>
+<li dir="auto">Redirecting all reads and writes via a single node was the way to provide strong consistentcy. Caches and proxies make up for the loss in R/W throughput</li>
+</ul>
+<section class="block branch" id="r31-section-20"><details open=""><summary aria-label="4.8.1. Differences from Boxwood" data-title="Differences from Boxwood" data-number="4.8.1"><header><h4 class="tree-heading"><span class="taxon">4.8.1. </span><span class="section-title">Differences from Boxwood</span></h4></header></summary><ul>
+<li dir="auto">Chubby&#39;s aspects (lock system, small file storage, and session/lease management) are one thing, whereas boxwood had three different peices</li>
+<li dir="auto">Chubby has a more advanced interface than boxwood</li>
+<li dir="auto">Boxwood had a 200ms lease period, whereas Chubby&#39;s is 12</li>
+<li dir="auto">Chubby has a grace period to prevent losing locks</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r31-section-21"><details open=""><summary aria-label="4.9. Coarse grained vs fine-grained locking" data-title="Coarse grained vs fine-grained locking" data-number="4.9"><header><h3 class="tree-heading"><span class="taxon">4.9. </span><span class="section-title">Coarse grained vs fine-grained locking</span></h3></header></summary><ul>
+<li dir="auto">Coarse grained locks will need much less load on the lock server, they are rarely acquired</li>
+<li dir="auto">However, transferring locks from one client to another needs expensive recovery procedures</li>
+<li dir="auto">Fine grained locks are frequently accessed, which means availability would become critical</li>
+<li dir="auto">Time penalty for dropping locks would not be severe, since locks are only held for a short period</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r31-section-22"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Zookeeper</span> <a class="slug" href="/notes/c159b3c2-f80e-4621-8187-3d7ffb2b06c3/" title="C159B3C2-F80E-4621-8187-3D7FFB2B06C3" aria-label="Open this section on its own">[c159b3c2]</a></h2></header><details open="" data-context="/notes/c159b3c2-f80e-4621-8187-3d7ffb2b06c3/"><summary aria-label="5. Zookeeper" data-title="Zookeeper" data-number="5"></summary><section class="block branch" id="r31-section-23"><details open=""><summary aria-label="5.1. API" data-title="API" data-number="5.1"><header><h3 class="tree-heading"><span class="taxon">5.1. </span><span class="section-title">API</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto"><code>create(path, data[], mode, flag)</code></p>
+<ul>
+<li dir="auto">Creates a znode, like an inode, but a unit of abstraction to lock on it</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>setData(path, data[], version)</code></p>
+<ul>
+<li dir="auto">sets the data[] in the znode at the specified flag</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>getData(path, watch)</code></p>
+<ul>
+<li dir="auto">returns <code>data[]</code>, also allows clients to watch</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>getChildren(path, watch)</code></p>
+<ul>
+<li dir="auto">Returns all the children names of the znode at the specified path</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>exists(path, watch)</code></p>
+<ul>
+<li dir="auto">Checks whether a znode exists</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto"><code>delete(path, version)</code></p>
+<ul>
+<li dir="auto">Deletes a znode. Must match the monotonically increasing versions</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-24"><details open=""><summary aria-label="5.2. Server" data-title="Server" data-number="5.2"><header><h3 class="tree-heading"><span class="taxon">5.2. </span><span class="section-title">Server</span></h3></header></summary><ul>
+<li dir="auto">Fully replicated, like <a class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/">etcd</a>, into a set called a <code>ZooKeeper ensemble</code></li>
+<li dir="auto">Elected leaders and others become followers</li>
+<li dir="auto">
+<p dir="auto">Unlike chubby, clients can connect to any</p>
+<ul>
+<li dir="auto">Higher availablity, not as strong consistency</li>
+<li dir="auto">Use <code>sync()</code> to assure that you have the highest consistency</li>
+</ul>
+</li>
+<li dir="auto">Leader broadcasts operations to the followers, and performs write operation on the coordination data placed in its memory</li>
+<li dir="auto">
+<p dir="auto">Follower can also recieve and respond to write requests. Multiple writes can be batched, but only the request needs to forwarded to the leader, the leader broadcasts all the requests to other followers</p>
+<ul>
+<li dir="auto">Basically a follower gets a write, sends a request to the leader, the leader broadcasts the state to everyone after it&#39;s done</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-25"><details open=""><summary aria-label="5.3. Replicated Database" data-title="Replicated Database" data-number="5.3"><header><h3 class="tree-heading"><span class="taxon">5.3. </span><span class="section-title">Replicated Database</span></h3></header></summary><ul>
+<li dir="auto">In memory copy of the database so that reads and writes can be done locally</li>
+<li dir="auto">
+<p dir="auto">ZK takes periodic snapshots of all the delivered messages as a WAL</p>
+<ul>
+<li dir="auto">Snapshots are fuzzy</li>
+<li dir="auto">Enables at-most-once execution</li>
+<li dir="auto">
+<p dir="auto">If a server dies before the next snapshot is taken, it does a depth first scan of the tree to read every znode&#39;s metadata and data atomically then write that metadata and data from disk, extracted from the WAL</p>
+<ul>
+<li dir="auto">This is why ZK recovery is <strong>slow</strong></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-26"><details open=""><summary aria-label="5.4. Atomic Broadcast" data-title="Atomic Broadcast" data-number="5.4"><header><h3 class="tree-heading"><span class="taxon">5.4. </span><span class="section-title">Atomic Broadcast</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Used by ZK to broadcast the write request to the replicated database on all servers</p>
+<ul>
+<li dir="auto">Followers forward writes to leaders</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Uses the ZAB protocol</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Two modes</p>
+<ol>
+<li dir="auto">Broadcast is used to send messages</li>
+<li dir="auto">Recovery is used to syncronize</li>
+</ol>
+</li>
+<li dir="auto">Default is <span class="org-math" data-display="false" data-tex="2f + 1">$2f + 1$</span> for quorum where f is the number of faults</li>
+</ul>
+</li>
+<li dir="auto">When a leader dies, the new leader is elected and ensures all the updates from the previous leader are incorporated into its replicated db before it broadcasts its own requests</li>
+<li dir="auto">At every transaction, the leader is broadcasting what it is working on into a replicated queue</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-27"><details open=""><summary aria-label="5.5. Request Processor" data-title="Request Processor" data-number="5.5"><header><h3 class="tree-heading"><span class="taxon">5.5. </span><span class="section-title">Request Processor</span></h3></header></summary><ul>
+<li dir="auto">Manager that keeps the transactions atomic, only the leader uses this</li>
+<li dir="auto">Transactions within ZK are idempotent</li>
+<li dir="auto">All requests are linearized on the leader, so the leader converts everything into a <code>setDataTXN</code></li>
+</ul>
+</details></section><section class="block branch" id="r31-section-28"><details open=""><summary aria-label="5.6. Client-server interactino" data-title="Client-server interactino" data-number="5.6"><header><h3 class="tree-heading"><span class="taxon">5.6. </span><span class="section-title">Client-server interactino</span></h3></header></summary><ul>
+<li dir="auto"><code>getData()</code> and <code>getChildren()</code> can both be performed locally without notifying others</li>
+<li dir="auto">Servers generate <code>zxid</code> for every read request and retrieves the most recently updated state of the server&#39;s data</li>
+<li dir="auto">
+<p dir="auto">Writes have multistep</p>
+<ol>
+<li dir="auto">Write the data</li>
+<li dir="auto">Notify the client(s) who have set watches on that data</li>
+<li dir="auto">Sent the write request to the leader so it can be updated in the replicated database</li>
+<li dir="auto">Data is replicated among all connected servers in the ensemble</li>
+</ol>
+</li>
+<li dir="auto">Everything is FIFO, including read requests when there&#39;s a write</li>
+<li dir="auto">However if a read is in progress, multiple readers can read in parallel</li>
+<li dir="auto">Like a giant R/W lock</li>
+<li dir="auto">Default is async transmission of data, which comes at the cost of insconsistent or stale reads</li>
+<li dir="auto">the <code>zxid</code> allows the client to maintain a consistent view across different servers</li>
+<li dir="auto">Session timeouts and heartbeats are used to maintain connections from servers to clients for watches, which is decided by the leader</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-29"><details open=""><summary aria-label="5.7. Primitives" data-title="Primitives" data-number="5.7"><header><h3 class="tree-heading"><span class="taxon">5.7. </span><span class="section-title">Primitives</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://zookeeper.apache.org/doc/r3.4.2/recipes.pdf" title="https://zookeeper.apache.org/doc/r3.4.2/recipes.pdf">zookeeper.apache.org/doc/r3.4.2/recipes.pdf</a></li>
+<li dir="auto">
+<p dir="auto">Config management and service discovery</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(&#34;/config/port&#34;, 8090, EMPHEMERAL) # set a port
+  getData(&#34;/config/port&#34;, true) # get a watch
+  setData(&#34;/config/port&#34;, value, version) # new version
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">
+<p dir="auto">Rendezvous</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(&#34;/rendezvous/candidateOne&#34;, &#34;&#34;, EMPHEMERAL) # create a znode to write
+  getData(&#34;/rendezvous/candidateOne&#34;, true) # get a watch
+  setData(&#34;/rendevous/candidateOne&#34;, {&#34;10.0.0.1&#34;, 8080})
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">
+<p dir="auto">Group Membership</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(&#34;/groups/member0001&#34;, EMPHEMERAL)
+  newZnode = create(&#34;/groups/member0001/processOne&#34;, EMPHERAL,SEQUENTIAL) # set a sequential flag to generate a unique name
+  childrenList = getChildren(/groups/member0001&#34;, true)
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">
+<p dir="auto">Locks</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newLock = create(&#34;/locks/lock-1&#34;, EMPHEMERAL)
+  exists(&#34;/locks&#34;, true) # watch the lock tree
+  delete(newLock) # to release the lock
+</pre>
+</div>
+</div>
+<ul>
+<li dir="auto">
+<p dir="auto">issues</p>
+<ul>
+<li dir="auto">
+<p dir="auto">herding: when a lock is released, many clients stampede to get the lock</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Solved with using <code>SEQUENTIAL</code>, at which point the lowest sequence number will hold the lock</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(path + &#34;/lock-&#34;, EPHEMERAL, SEQUENTIAL)
+  do
+      childrenList = getChildren(path, false)
+      if newZnode is lowest znode in children
+          exit
+      newPath = znode in childrenList ordered just before newZnode
+      if exists(newPath, true)
+          wait for event
+  while true
+</pre>
+</div>
+</div>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">exclusive lock only</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Can implement R/W locks with</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(path + &#34;/write-&#34;, EPHEMERAL, SEQUENTIAL)
+  do
+      childrenList = getChildren(path, false)
+      if newZnode is lowest znode in children
+          exit
+      newPath = znode in childrenList ordered just before newZnode
+      if exists(newPath, true)
+          wait for event
+  while true
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">create a read lock and then reads can happen with other reads, but blocks on writes, and writes block on reads</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Barriers</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  newZnode = create(path + &#34;/&#34; + processName)
+  exists(path + &#34;/ready&#34;, true)
+  newZnodeChild = create(newZnode, EPHEMERAL)
+  childrenList = getChildren(path, false)
+  if fewer children in childrenList than barrierThreshold
+    wait for watch event
+  else
+    create(path + &#34;/ready&#34;, REGULAR)
+</pre>
+</div>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r31-section-30"><details open=""><summary aria-label="5.8. Performance" data-title="Performance" data-number="5.8"><header><h3 class="tree-heading"><span class="taxon">5.8. </span><span class="section-title">Performance</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Better load distribution than chubby</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/b4a49ce717640d8d4c2a4a4ce346082e.png" alt="2024-03-04_20-09-16_screenshot.png" width="982" height="640"/></p>
+</li>
+<li dir="auto">Atomic broadcast decreases performance, has a CPU cost</li>
+<li dir="auto">Failures of leaders will grind application to zero while it recovers</li>
+<li dir="auto">Solves chubby like problems with different tradeoffs, gives up consistency for a bit of throughput</li>
+</ul>
+</details></section></details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <button type="button" class="text-control js-only" id="toc-scope" aria-expanded="false" aria-controls="section-list">All 30</button>
+    <input id="toc-filter" type="search" placeholder="Find a section or number" aria-label="Find a section or number" autocomplete="off" hidden>
+    <p id="toc-empty" role="status" hidden>No matching sections.</p>
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r31-section-1"><a class="link local" href="#r31-section-1" title="Tradeoffs Table"><span class="taxon">1. </span><bdi>Tradeoffs Table</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r31-section-2"><a class="link local" href="#r31-section-2" title="Implementation of Paxos"><span class="taxon">2. </span><bdi>Implementation of Paxos</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-3"><a class="link local" href="#r31-section-3" title="Steps"><span class="taxon">2.1. </span><bdi>Steps</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-4"><a class="link local" href="#r31-section-4" title="Liveness Issues"><span class="taxon">2.2. </span><bdi>Liveness Issues</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-5"><a class="link local" href="#r31-section-5" title="Other Considerations"><span class="taxon">2.3. </span><bdi>Other Considerations</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-6"><a class="link local" href="#r31-section-6" title="Multipaxos"><span class="taxon">2.4. </span><bdi>Multipaxos</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r31-section-7"><a class="link local" href="#r31-section-7" title="Boxwood"><span class="taxon">3. </span><bdi>Boxwood</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r31-section-8"><a class="link local" href="#r31-section-8" title="Chubby"><span class="taxon">4. </span><bdi>Chubby</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-9"><a class="link local" href="#r31-section-9" title="Requirements"><span class="taxon">4.1. </span><bdi>Requirements</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-10"><a class="link local" href="#r31-section-10" title="Design"><span class="taxon">4.2. </span><bdi>Design</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r31-section-11"><a class="link local" href="#r31-section-11" title="Chubby Cell"><span class="taxon">4.2.1. </span><bdi>Chubby Cell</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r31-section-12"><a class="link local" href="#r31-section-12" title="Chubby Library"><span class="taxon">4.2.2. </span><bdi>Chubby Library</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-13"><a class="link local" href="#r31-section-13" title="Locking"><span class="taxon">4.3. </span><bdi>Locking</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r31-section-14"><a class="link local" href="#r31-section-14" title="Sequencers and lock delays"><span class="taxon">4.3.1. </span><bdi>Sequencers and lock delays</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-15"><a class="link local" href="#r31-section-15" title="Caching"><span class="taxon">4.4. </span><bdi>Caching</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-16"><a class="link local" href="#r31-section-16" title="Sessions"><span class="taxon">4.5. </span><bdi>Sessions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-17"><a class="link local" href="#r31-section-17" title="Failovers"><span class="taxon">4.6. </span><bdi>Failovers</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-18"><a class="link local" href="#r31-section-18" title="Proxies and Partitioning"><span class="taxon">4.7. </span><bdi>Proxies and Partitioning</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-19"><a class="link local" href="#r31-section-19" title="Design Decisions"><span class="taxon">4.8. </span><bdi>Design Decisions</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r31-section-20"><a class="link local" href="#r31-section-20" title="Differences from Boxwood"><span class="taxon">4.8.1. </span><bdi>Differences from Boxwood</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-21"><a class="link local" href="#r31-section-21" title="Coarse grained vs fine-grained locking"><span class="taxon">4.9. </span><bdi>Coarse grained vs fine-grained locking</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r31-section-22"><a class="link local" href="#r31-section-22" title="Zookeeper"><span class="taxon">5. </span><bdi>Zookeeper</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-23"><a class="link local" href="#r31-section-23" title="API"><span class="taxon">5.1. </span><bdi>API</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-24"><a class="link local" href="#r31-section-24" title="Server"><span class="taxon">5.2. </span><bdi>Server</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-25"><a class="link local" href="#r31-section-25" title="Replicated Database"><span class="taxon">5.3. </span><bdi>Replicated Database</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-26"><a class="link local" href="#r31-section-26" title="Atomic Broadcast"><span class="taxon">5.4. </span><bdi>Atomic Broadcast</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-27"><a class="link local" href="#r31-section-27" title="Request Processor"><span class="taxon">5.5. </span><bdi>Request Processor</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-28"><a class="link local" href="#r31-section-28" title="Client-server interactino"><span class="taxon">5.6. </span><bdi>Client-server interactino</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-29"><a class="link local" href="#r31-section-29" title="Primitives"><span class="taxon">5.7. </span><bdi>Primitives</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r31-section-30"><a class="link local" href="#r31-section-30" title="Performance"><span class="taxon">5.8. </span><bdi>Performance</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">9 notes</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="true">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="false">By phrase</button>
+    </div>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-60e89de2-2826-4c7f-9df6-69a0c00f11a2">
+        
+        <a class="source-link link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" title="distributed systems" aria-label="Open distributed systems"><bdi>distributed systems</bdi></a>
+        
+        <details class="mention" data-section="r22-section-11">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Various algorithmic implementations for this: </span><span class="hit"><mark>paxos</mark>, raft</span></span>
+            <span class="locator"><bdi>distributed systems</bdi> <span class="section-name">§ 8  SRE Classroom: Designing a distributed systems in 3 hours</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-605258dd-10c6-4840-ae8f-28f636db8c24">
+        
+        <a class="source-link link local" href="/notes/605258dd-10c6-4840-ae8f-28f636db8c24/" title="epaxos" aria-label="Open epaxos"><bdi>epaxos</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>distributed systems, </span><span class="hit"><mark>paxos</mark></span></span>
+            <span class="locator"><bdi>epaxos</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/605258dd-10c6-4840-ae8f-28f636db8c24/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-ae99cd5b-4870-40e7-9e82-0ea43be24cad">
+        
+        <a class="source-link link local" href="/notes/ae99cd5b-4870-40e7-9e82-0ea43be24cad/" title="Moraru et al: There Is More Consensus in Egalitarian Parliaments" aria-label="Open Moraru et al: There Is More Consensus in Egalitarian Parliaments"><bdi>Moraru et al: There Is More Consensus in Egalitarian Parliaments</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>papers, </span><span class="hit"><mark>paxos</mark></span></span>
+            <span class="locator"><bdi>Moraru et al: There Is More Consensus in Egalitarian Parliaments</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/ae99cd5b-4870-40e7-9e82-0ea43be24cad/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-7d1a0be4-7b9f-47c7-ad76-ae8d17a3e3bb">
+        
+        <a class="source-link link local" href="/notes/7d1a0be4-7b9f-47c7-ad76-ae8d17a3e3bb/" title="multi-paxos" aria-label="Open multi-paxos"><bdi>multi-paxos</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>paxos</mark></span></span>
+            <span class="locator"><bdi>multi-paxos</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/7d1a0be4-7b9f-47c7-ad76-ae8d17a3e3bb/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-2ceba35b-da5b-4795-b4bd-2616bbd9a9ac">
+        
+        <a class="source-link link local" href="/notes/2ceba35b-da5b-4795-b4bd-2616bbd9a9ac/" title="paxos vs raft reading group" aria-label="Open paxos vs raft reading group"><bdi>paxos vs raft reading group</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>using raft terminology to describe </span><span class="hit"><mark>paxos</mark></span></span>
+            <span class="locator"><bdi>paxos vs raft reading group</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/2ceba35b-da5b-4795-b4bd-2616bbd9a9ac/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-f6ab05a3-b84f-42db-8a9f-62470c836025">
+        
+        <a class="source-link link local" href="/notes/f6ab05a3-b84f-42db-8a9f-62470c836025/" title="raft" aria-label="Open raft"><bdi>raft</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Vs </span><span class="hit"><mark>paxos</mark>, raft is always safe, but can halt progress if the majority is unavailable</span></span>
+            <span class="locator"><bdi>raft</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/f6ab05a3-b84f-42db-8a9f-62470c836025/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-14084886-432c-44bb-94a9-931838124767">
+        
+        <a class="source-link link local" href="/notes/14084886-432c-44bb-94a9-931838124767/" title="Spanner" aria-label="Open Spanner"><bdi>Spanner</bdi></a> <span class="index-context">in <bdi>Databases</bdi></span>
+        
+        <details class="mention" data-section="r13-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>paxos</mark> and TrueTime are used to cover time, and Colossus is used to store data</span></span>
+            <span class="locator"><bdi>Spanner</bdi> <span class="section-name">§ 1  Design</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/14084886-432c-44bb-94a9-931838124767/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-401ecb02-63d9-4a4d-9aa8-95853f5232aa">
+        
+        <a class="source-link link local" href="/notes/401ecb02-63d9-4a4d-9aa8-95853f5232aa/" title="Wang et al: On the Parallels between Paxos and Raft, and how to Port Optimizations" aria-label="Open Wang et al: On the Parallels between Paxos and Raft, and how to Port Optimizations"><bdi>Wang et al: On the Parallels between Paxos and Raft, and how to Port Optimizations</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>papers, </span><span class="hit"><mark>paxos</mark>, raft</span></span>
+            <span class="locator"><bdi>Wang et al: On the Parallels between Paxos and Raft, and how to Port Optimizations</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/401ecb02-63d9-4a4d-9aa8-95853f5232aa/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-6acf9ab7-e628-4d41-bd5b-06bc66ada12a">
+        
+        <a class="source-link link local" href="/notes/6acf9ab7-e628-4d41-bd5b-06bc66ada12a/" title="ZippyDB" aria-label="Open ZippyDB"><bdi>ZippyDB</bdi></a> <span class="index-context">in <bdi>k/v stores</bdi></span>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Data can be replicated either with gossip protocols or </span><span class="hit"><mark>paxos</mark>, although usually there&#39;s a master</span></span>
+            <span class="locator"><bdi>ZippyDB</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/6acf9ab7-e628-4d41-bd5b-06bc66ada12a/#ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

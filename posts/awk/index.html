@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>awk · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>awk</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="faeeed28-81ea-4209-b4dd-c56e9bd1673b">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">awk</span> <a class="slug" href="/notes/faeeed28-81ea-4209-b4dd-c56e9bd1673b/" title="FAEEED28-81EA-4209-B4DD-C56E9BD1673B" aria-label="Permanent link to awk">[faeeed28]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="https://ferd.ca/awk-in-20-minutes.html" title="https://ferd.ca/awk-in-20-minutes.html">ferd.ca/awk-in-20-minutes.html</a></li>
+<li dir="auto">example: <a class="link external bare-url" href="https://github.com/ferd/recon/blob/master/script/queue_fun.awk" title="https://github.com/ferd/recon/blob/master/script/queue_fun.awk">github.com/ferd/recon/blob/master/script/queue_fun.awk</a></li>
+<li dir="auto">another: <a class="link external bare-url" href="http://c2.com/doc/expense/" title="http://c2.com/doc/expense/">c2.com/doc/expense/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=43BNFcOdBlY" title="https://www.youtube.com/watch?v=43BNFcOdBlY">www.youtube.com/watch?v=43BNFcOdBlY</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=4UGLsRYDfo8" title="https://www.youtube.com/watch?v=4UGLsRYDfo8">www.youtube.com/watch?v=4UGLsRYDfo8</a></li>
+</ul>
+<section class="block branch" id="r10-section-1"><details open=""><summary aria-label="1. Structure" data-title="Structure" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Structure</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Everything in awk is a pattern -&gt; action</p>
+<div class="src src-awk">
+<div class="highlight">
+<pre tabindex="0">  Pattern1 { ACTIONS; }
+
+  Pattern2 { ACTIONS; }
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">Each line will go through each of the patterns, one at a time</li>
+</ul>
+</details></section><section class="block branch" id="r10-section-2"><details open=""><summary aria-label="2. Data Types" data-title="Data Types" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Data Types</span></h2></header></summary><ul>
+<li dir="auto">awk only has strings and numbers</li>
+<li dir="auto">strings can be cast into numbers</li>
+<li dir="auto">both can be assigned to variables in <code>ACTIONS</code> with the <code>=</code> operator</li>
+<li dir="auto">variables can be declared anywhere, uninitialized variables have <code>&#34;&#34;</code> empty string value</li>
+<li dir="auto">
+<p dir="auto">awk has unidimensional associative arrays</p>
+<ul>
+<li dir="auto"><code>var[key] = value</code></li>
+</ul>
+</li>
+<li dir="auto">can simulate multidimensional arrays, but not very good</li>
+</ul>
+</details></section><section class="block branch" id="r10-section-3"><details open=""><summary aria-label="3. Patterns" data-title="Patterns" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Patterns</span></h2></header></summary><section class="block branch" id="r10-section-4"><details open=""><summary aria-label="3.1. Regular and Boolean Expressions" data-title="Regular and Boolean Expressions" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">Regular and Boolean Expressions</span></h3></header></summary><ul>
+<li dir="auto">supports non-<a class="link local" href="/notes/d4368257-7330-443d-b7e3-2de90a69020d/" data-mention="d4368257-7330-443d-b7e3-2de90a69020d" title="pcre" id="ref-d4368257-7330-443d-b7e3-2de90a69020d-1">pcre</a> regex (<code>gawk</code> might)</li>
+<li dir="auto">patterns can&#39;t capture specific groups, only to match</li>
+<li dir="auto">boolean expressions have <code>&amp;&amp;</code> <code>||</code> and <code>!</code></li>
+<li dir="auto">note that <code>==</code> does fuzzy matching (like js)</li>
+<li dir="auto">booleans can be used alongside regex</li>
+</ul>
+<div class="src src-awk">
+<div class="highlight">
+<pre tabindex="0">  /admin/ || debug == true { ACTION }
+</pre>
+</div>
+</div>
+<ul>
+<li dir="auto">specific string matching against regex can use <code>~</code> or <code>!~</code></li>
+<li dir="auto">can also just use <code>{ACTIONS}</code> to have it run against every line</li>
+</ul>
+</details></section><section class="block branch" id="r10-section-5"><details open=""><summary aria-label="3.2. Special Patterns" data-title="Special Patterns" data-number="3.2"><header><h3 class="tree-heading"><span class="taxon">3.2. </span><span class="section-title">Special Patterns</span></h3></header></summary><ul>
+<li dir="auto"><code>BEGIN</code> matches only <em>before</em> any line has been input to the file, can initiate variables and other state</li>
+<li dir="auto"><code>END</code> lets you do some final cleanup</li>
+<li dir="auto"><em>Fields</em> see below</li>
+</ul>
+<section class="block branch" id="r10-section-6"><details open=""><summary aria-label="3.2.1. Fields" data-title="Fields" data-number="3.2.1"><header><h4 class="tree-heading"><span class="taxon">3.2.1. </span><span class="section-title">Fields</span></h4></header></summary><div class="src src-awk">
+<div class="highlight">
+<pre tabindex="0">  # According to the following line
+  #
+  # $1         $2    $3
+  # 00:34:23   GET   /foo/bar.html
+  # \_____________  _____________/
+  #               $0
+
+  # Hack attempt?
+  /admin.html$/ &amp;&amp; $2 == &#34;DELETE&#34; {
+    print &#34;Hacker Alert!&#34;;
+  }
+</pre>
+</div>
+</div>
+<ul>
+<li dir="auto">Fields are default separated by whitespace</li>
+<li dir="auto">You can modify the line by assigning to the field</li>
+</ul>
+</details></section></details></section></details></section><section class="block branch" id="r10-section-7"><details open=""><summary aria-label="4. Actions" data-title="Actions" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Actions</span></h2></header></summary><p dir="auto">Many possible actions, most useful ones:</p>
+<div class="src src-awk">
+<div class="highlight">
+<pre tabindex="0">  { print $0; }  # prints $0. In this case, equivalent to &#39;print&#39; alone
+  { exit; }      # ends the program
+  { next; }      # skips to the next line of input
+  { a=$1; b=$0 } # variable assignment
+  { c[$1] = $2 } # variable assignment (array)
+
+  { if (BOOLEAN) { ACTION }
+    else if (BOOLEAN) { ACTION }
+    else { ACTION }
+  }
+  { for (i=1; i&lt;x; i++) { ACTION } }
+  { for (item in c) { ACTION } }
+</pre>
+</div>
+</div>
+<p dir="auto">
+  ALL VARIABLES ARE GLOBAL</p>
+<section class="block branch" id="r10-section-8"><details open=""><summary aria-label="4.1. Functions" data-title="Functions" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Functions</span></h3></header></summary><p dir="auto">Functions can be called with typical syntax <code>{ somecall($2) }</code></p>
+<p dir="auto">
+   Built-in functions: <a class="link external bare-url" href="https://www.gnu.org/software/gawk/manual/html_node/Built_002din.html#Built_002din" title="https://www.gnu.org/software/gawk/manual/html_node/Built_002din.html#Built_002din">www.gnu.org/software/gawk/manual/html_node/Built_002din.html#Built_002din</a></p>
+<p dir="auto">
+   User defined functions:</p>
+<div class="src src-awk">
+<div class="highlight">
+<pre tabindex="0">  # function arguments are call-by-value
+  function name(parameter-list) {
+    ACTIONS; # same actions as usual
+  }
+
+  # return is a valid keyword
+  function add1(val) {
+    return val+1;
+  }
+</pre>
+</div>
+</div>
+</details></section></details></section><section class="block branch" id="r10-section-9"><details open=""><summary aria-label="5. Special Variables" data-title="Special Variables" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Special Variables</span></h2></header></summary><div class="src src-awk">
+<div class="highlight">
+<pre tabindex="0">  BEGIN { # Can be modified by the user
+    FS = &#34;,&#34;;   # Field Separator
+    RS = &#34;\n&#34;;  # Record Separator (lines)
+    OFS = &#34; &#34;;  # Output Field Separator
+    ORS = &#34;\n&#34;; # Output Record Separator (lines)
+  }
+  { # Can&#39;t be modified by the user
+    NF          # Number of Fields in the current Record (line)
+    NR          # Number of Records seen so far
+    ARGV / ARGC # Script Arguments
+  }
+</pre>
+</div>
+</div>
+</details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r10-section-1"><a class="link local" href="#r10-section-1" title="Structure"><span class="taxon">1. </span><bdi>Structure</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-2"><a class="link local" href="#r10-section-2" title="Data Types"><span class="taxon">2. </span><bdi>Data Types</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-3"><a class="link local" href="#r10-section-3" title="Patterns"><span class="taxon">3. </span><bdi>Patterns</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-4"><a class="link local" href="#r10-section-4" title="Regular and Boolean Expressions"><span class="taxon">3.1. </span><bdi>Regular and Boolean Expressions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-5"><a class="link local" href="#r10-section-5" title="Special Patterns"><span class="taxon">3.2. </span><bdi>Special Patterns</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r10-section-6"><a class="link local" href="#r10-section-6" title="Fields"><span class="taxon">3.2.1. </span><bdi>Fields</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-7"><a class="link local" href="#r10-section-7" title="Actions"><span class="taxon">4. </span><bdi>Actions</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r10-section-8"><a class="link local" href="#r10-section-8" title="Functions"><span class="taxon">4.1. </span><bdi>Functions</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r10-section-9"><a class="link local" href="#r10-section-9" title="Special Variables"><span class="taxon">5. </span><bdi>Special Variables</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+
+
+
+
+<section id="next-filing" class="next-filing">
+  <h2>Next in <bdi>computers</bdi></h2>
+  <a class="link local" href="/notes/acee024c-7129-4b3c-b1bb-05514aedad22/" dir="auto">bash</a>
+</section>
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

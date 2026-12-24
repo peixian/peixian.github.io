@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>operators (k8s) · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>operators (k8s)</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="c0c3f07b-86b5-4367-b9db-b69044c74afc">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">operators (k8s)</span> <a class="slug" href="/notes/c0c3f07b-86b5-4367-b9db-b69044c74afc/" title="C0C3F07B-86B5-4367-B9DB-B69044C74AFC" aria-label="Permanent link to operators (k8s)">[c0c3f07b]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" data-mention="a0a37a5e-a266-46b3-8148-d7a40a5f1f78" title="kubernetes (k8s)" dir="auto">kubernetes (k8s)</a></p>
+<p dir="auto">
+Builds on top of <a class="link local" href="/notes/f5441954-b74e-4ff3-be85-653d7b55ad50/" data-mention="f5441954-b74e-4ff3-be85-653d7b55ad50" title="controllers (k8s)" id="ref-f5441954-b74e-4ff3-be85-653d7b55ad50-1">controllers (k8s)</a> and adds sets of knowledge or configuration to allow it to manage common application tasks</p>
+<p dir="auto">
+Example: <a class="link local" href="/notes/0227c046-09bb-4c99-9b36-47e447fc7489/" data-mention="0227c046-09bb-4c99-9b36-47e447fc7489" title="etcd" id="ref-0227c046-09bb-4c99-9b36-47e447fc7489-1">etcd</a> backup</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/1c265ffff61803f773ed522de30e4732.png" alt="file:2020-12-28_21-32-20_screenshot.png" width="459" height="402"/></p>
+</div></section>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1 note</span></h2>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-8e06fda6-a305-4833-9e55-97d68ef86d35">
+        
+        <a class="source-link link local" href="/notes/8e06fda6-a305-4833-9e55-97d68ef86d35/" title="philips: introducing operators" aria-label="Open philips: introducing operators"><bdi>philips: introducing operators</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Introduces the concept of </span><span class="hit"><mark>operators (k8s)</mark>.</span></span>
+            <span class="locator"><bdi>philips: introducing operators</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/8e06fda6-a305-4833-9e55-97d68ef86d35/#ref-c0c3f07b-86b5-4367-b9db-b69044c74afc-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

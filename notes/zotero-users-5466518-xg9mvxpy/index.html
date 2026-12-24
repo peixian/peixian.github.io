@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Faasm: Lightweight Isolation for Efficient Stateful Serverless Computing · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>Faasm: Lightweight Isolation for Efficient Stateful Serverless Computing</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="zotero-users-5466518-xg9mvxpy">
+<div class="reading">
+<section class="block root-tree" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Faasm: Lightweight Isolation for Efficient Stateful Serverless Computing</span> <a class="slug" href="/notes/zotero-users-5466518-xg9mvxpy/" title="zotero-users-5466518-XG9MVXPY" aria-label="Permanent link to Faasm: Lightweight Isolation for Efficient Stateful Serverless Computing">[zotero-users-5466518-xg9mvxpy]</a></h1>
+  
+</header>
+
+<div id="note"><p dir="auto">
+Simon Shillaker, Peter Pietzuch</p>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-1" data-outline="" tabindex="-1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Commentary</span></h2></header></section><section class="block branch" id="r43-section-2"><details open=""><summary aria-label="2. Highlights" data-title="Highlights" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Highlights</span></h2></header></summary><section class="block branch" id="r43-section-3"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title">Page 2</span> <a class="slug" href="/notes/zotero-users-5466518-n4l8xjtg/" title="zotero-users-5466518-N4L8XJTG" aria-label="Open this section on its own">[zotero-users-5466518-n4l8xjtg]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-n4l8xjtg/"><summary aria-label="2.1. Page 2" data-title="Page 2" data-number="2.1"></summary><blockquote>
+<p dir="auto">Our run- time for Faaslets, FAASM, isolates other resources, e.g. CPU and network, using standard Linux cgroups, and provides a low-level POSIX host interface for networking, file system access and dynamic loading. To reduce initialisation times, FAASM restores Faaslets from already-initialised snapshots.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-4" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.1.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-5"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title">Page 2</span> <a class="slug" href="/notes/zotero-users-5466518-7vuagt6v/" title="zotero-users-5466518-7VUAGT6V" aria-label="Open this section on its own">[zotero-users-5466518-7vuagt6v]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-7vuagt6v/"><summary aria-label="2.2. Page 2" data-title="Page 2" data-number="2.2"></summary><blockquote>
+<p dir="auto">Containers have start-up latencies in the hundreds of milliseconds to several seconds, leading to the cold-start problem in today’s serverless platforms [36, 83].</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-6" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.2.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-7"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.3. </span><span class="section-title">Page 3</span> <a class="slug" href="/notes/zotero-users-5466518-rszczq9n/" title="zotero-users-5466518-RSZCZQ9N" aria-label="Open this section on its own">[zotero-users-5466518-rszczq9n]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-rszczq9n/"><summary aria-label="2.3. Page 3" data-title="Page 3" data-number="2.3"></summary><blockquote>
+<p dir="auto">Terrarium [28] and Cloudflare Workers [22] employ software-based isolation us- ing WebAssembly and V8 Isolates, respectively; Krustlet [54] replicates containers using WebAssembly for memory safety; and SEUSS [16] demonstrates serverless unikernels</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-8" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.3.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-9"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.4. </span><span class="section-title">Page 3</span> <a class="slug" href="/notes/zotero-users-5466518-lmcb674d/" title="zotero-users-5466518-LMCB674D" aria-label="Open this section on its own">[zotero-users-5466518-lmcb674d]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-lmcb674d/"><summary aria-label="2.4. Page 3" data-title="Page 3" data-number="2.4"></summary><blockquote>
+<p dir="auto">Data should be co-located with functions and ac- cessed directly, minimising data-shipping.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-10" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.4.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-11"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.5. </span><span class="section-title">Page 3</span> <a class="slug" href="/notes/zotero-users-5466518-uixpfh8s/" title="zotero-users-5466518-UIXPFH8S" aria-label="Open this section on its own">[zotero-users-5466518-uixpfh8s]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-uixpfh8s/"><summary aria-label="2.5. Page 3" data-title="Page 3" data-number="2.5"></summary><blockquote>
+<p dir="auto">Faaslets use a two-tier state architecture, a local tier provides in-memory sharing, and a global tier supports distributed access to state across hosts. The FAASM runtime provides a state management API to Faaslets that gives fine-grained control over state in both tiers</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-12" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.5.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-13"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.6. </span><span class="section-title">Page 3</span> <a class="slug" href="/notes/zotero-users-5466518-bsn25362/" title="zotero-users-5466518-BSN25362" aria-label="Open this section on its own">[zotero-users-5466518-bsn25362]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-bsn25362/"><summary aria-label="2.6. Page 3" data-title="Page 3" data-number="2.6"></summary><blockquote>
+<p dir="auto">To reduce cold- start time when a Faaslet executes for the first time, it is launched from a suspended state. The FAASM run- time pre-initialises a Faaslet ahead-of-time and snapshots its memory to obtain a Proto-Faaslet, which can be re- stored in hundreds of microseconds.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-14" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.6.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-15"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.7. </span><span class="section-title">Page 3</span> <a class="slug" href="/notes/zotero-users-5466518-uwt34wrm/" title="zotero-users-5466518-UWT34WRM" aria-label="Open this section on its own">[zotero-users-5466518-uwt34wrm]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-uwt34wrm/"><summary aria-label="2.7. Page 3" data-title="Page 3" data-number="2.7"></summary><blockquote>
+<p dir="auto">The host interface provides just enough virtualisation to ensure isolation while adding a negligible overhead. The FAASM runtime1 uses the LLVM compiler toolchain to translate applications to WebAssembly and supports func- tions written in a range of programming languages, including C/C++, Python, Typescript and Javascrip</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-16" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.7.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-17"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.8. </span><span class="section-title">Page 5</span> <a class="slug" href="/notes/zotero-users-5466518-c5n2mi9p/" title="zotero-users-5466518-C5N2MI9P" aria-label="Open this section on its own">[zotero-users-5466518-c5n2mi9p]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-c5n2mi9p/"><summary aria-label="2.8. Page 5" data-title="Page 5" data-number="2.8"></summary><blockquote>
+<p dir="auto">There is a proposal to add a form of syn- chronised shared memory to WebAssembly [85], but it is not well suited to sharing serverless state dynamically due to the required compile-time knowledge of all shared regions. It also lacks an associated programming model and provides only local memory synchronisation.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-18" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.8.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-19"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.9. </span><span class="section-title">Page 6</span> <a class="slug" href="/notes/zotero-users-5466518-iyt5gnqv/" title="zotero-users-5466518-IYT5GNQV" aria-label="Open this section on its own">[zotero-users-5466518-iyt5gnqv]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-iyt5gnqv/"><summary aria-label="2.9. Page 6" data-title="Page 6" data-number="2.9"></summary><blockquote>
+<p dir="auto">The host interface integrates with the serverless runtime through a message bus (see Fig. 1). The message bus is used by Faaslets to communicate with their parent process and each other, receive function calls, share work, invoke and await other functions, and to be told by their parent process when to spawn and terminate.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-20" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.9.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-21"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.10. </span><span class="section-title">Page 7</span> <a class="slug" href="/notes/zotero-users-5466518-islw8sz5/" title="zotero-users-5466518-ISLW8SZ5" aria-label="Open this section on its own">[zotero-users-5466518-islw8sz5]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-islw8sz5/"><summary aria-label="2.10. Page 7" data-title="Page 7" data-number="2.10"></summary><blockquote>
+<p dir="auto">Dynamic linking. Some legacy applications and libraries re- quire support for dynamic linking, e.g. CPython dynamically links Python extensions. All dynamically loaded code must first be compiled to WebAssembly and undergo the same validation process as other user-defined code (§3.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-22" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.10.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-23"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.11. </span><span class="section-title">Page 7</span> <a class="slug" href="/notes/zotero-users-5466518-7y8reij4/" title="zotero-users-5466518-7Y8REIJ4" aria-label="Open this section on its own">[zotero-users-5466518-7y8reij4]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-7y8reij4/"><summary aria-label="2.11. Page 7" data-title="Page 7" data-number="2.11"></summary><blockquote>
+<p dir="auto">Faaslets do this by adding the new concept of shared regions to the existing WebAssembly memory model [35]. Shared regions give functions concurrent access to disjoint segments of shared process memory, allow- ing them direct, low-latency access to shared data structures.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-24" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.11.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-25"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.12. </span><span class="section-title">Page 7</span> <a class="slug" href="/notes/zotero-users-5466518-g9bkm9aw/" title="zotero-users-5466518-G9BKM9AW" aria-label="Open this section on its own">[zotero-users-5466518-g9bkm9aw]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-g9bkm9aw/"><summary aria-label="2.12. Page 7" data-title="Page 7" data-number="2.12"></summary><blockquote>
+<p dir="auto">Faaslets allocate shared process memory through calls to mmap on the underlying host, passing MAP_SHARED and MAP_ANONYMOUS flags to create shared and private regions, re- spectively, and remap these regions with mremap</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-26" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.12.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-27"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.13. </span><span class="section-title">Page 8</span> <a class="slug" href="/notes/zotero-users-5466518-jcvhm7dz/" title="zotero-users-5466518-JCVHM7DZ" aria-label="Open this section on its own">[zotero-users-5466518-jcvhm7dz]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-jcvhm7dz/"><summary aria-label="2.13. Page 8" data-title="Page 8" data-number="2.13"></summary><blockquote>
+<p dir="auto">When Faaslets are deployed, the compilation phase to gen- erate the WebAssembly binary takes place on a user’s ma- chine. Since that is untrusted, the code generation phase begins by validating the WebAssembly binary, as defined in the WebAssembly specification [35</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-28" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.13.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-29"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.14. </span><span class="section-title">Page 8</span> <a class="slug" href="/notes/zotero-users-5466518-nzgyw5mf/" title="zotero-users-5466518-NZGYW5MF" aria-label="Open this section on its own">[zotero-users-5466518-nzgyw5mf]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-nzgyw5mf/"><summary aria-label="2.14. Page 8" data-title="Page 8" data-number="2.14"></summary><blockquote>
+<p dir="auto">Faaslets write changes from the local to the global tier by performing a push, and read from the global to the local tier by performing a pull. DDOs may employ push and pull op- erations to produce variable consistency, such as delaying updates in an eventually-consistent list or set, and may lazily pull values only when they are accessed, such as in a dis- tributed dictionary. Certain DDOs are immutable, and hence avoid repeated synchronisation.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-30" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.14.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-31"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.15. </span><span class="section-title">Page 9</span> <a class="slug" href="/notes/zotero-users-5466518-lfr3f9wc/" title="zotero-users-5466518-LFR3F9WC" aria-label="Open this section on its own">[zotero-users-5466518-lfr3f9wc]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-lfr3f9wc/"><summary aria-label="2.15. Page 9" data-title="Page 9" data-number="2.15"></summary><blockquote>
+<p dir="auto">The authoritative state value for each key is held in the global tier, which is backed by a distributed key-value store (KVS) and accessible to all Faaslets in the cluster. Faaslets on a given host share a local tier, containing replicas of each state value currently mapped to Faaslets on that host</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-32" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.15.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-33"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.16. </span><span class="section-title">Page 9</span> <a class="slug" href="/notes/zotero-users-5466518-bwflf7yi/" title="zotero-users-5466518-BWFLF7YI" aria-label="Open this section on its own">[zotero-users-5466518-bwflf7yi]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-bwflf7yi/"><summary aria-label="2.16. Page 9" data-title="Page 9" data-number="2.16"></summary><blockquote>
+<p dir="auto">To achieve this without modifications to the underlying platform’s scheduler, FAASM uses a distributed shared state scheduler similar to Omega [71]. Function calls are sent round-robin to local schedulers, which execute the function locally if they are warm and have capacity, or share it with another warm host if one exists.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-34" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.16.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-35"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.17. </span><span class="section-title">Page 10</span> <a class="slug" href="/notes/zotero-users-5466518-25ytgevh/" title="zotero-users-5466518-25YTGEVH" aria-label="Open this section on its own">[zotero-users-5466518-25ytgevh]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-25ytgevh/"><summary aria-label="2.17. Page 10" data-title="Page 10" data-number="2.17"></summary><blockquote>
+<p dir="auto">Proto-Faaslet snapshot includes a function’s stack, heap, function table, stack pointer and data, as defined in the We- bAssembly specification [35]. Since WebAssembly memory is represented by a contiguous byte array, containing the stack,heap and data, FAASM restores a snapshot into a new Faaslet using a copy-on-write memory mapping.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-36" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.17.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-37"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.18. </span><span class="section-title">Page 11</span> <a class="slug" href="/notes/zotero-users-5466518-zkcuntld/" title="zotero-users-5466518-ZKCUNTLD" aria-label="Open this section on its own">[zotero-users-5466518-zkcuntld]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-zkcuntld/"><summary aria-label="2.18. Page 11" data-title="Page 11" data-number="2.18"></summary><blockquote>
+<p dir="auto">The increased network transfer, memory usage and du- ration in Knative is caused primarily by data shipping, e.g. loading data into containers.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-38" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.18.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-39"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.19. </span><span class="section-title">Page 12</span> <a class="slug" href="/notes/zotero-users-5466518-zf7xwq6f/" title="zotero-users-5466518-ZF7XWQ6F" aria-label="Open this section on its own">[zotero-users-5466518-zf7xwq6f]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-zf7xwq6f/"><summary aria-label="2.19. Page 12" data-title="Page 12" data-number="2.19"></summary><blockquote>
+<p dir="auto">To highlight the impact of this sharing, we include the proportional set size (PSS) and resident set size (RSS) memory consumption. Initiali- sation times and CPU cycles are measured across repeated executions of a no-op function.</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-40" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.19.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section><section class="block branch" id="r43-section-41"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">2.20. </span><span class="section-title">Page 13</span> <a class="slug" href="/notes/zotero-users-5466518-ut7z6tlh/" title="zotero-users-5466518-UT7Z6TLH" aria-label="Open this section on its own">[zotero-users-5466518-ut7z6tlh]</a></h3></header><details open="" data-context="/notes/zotero-users-5466518-ut7z6tlh/"><summary aria-label="2.20. Page 13" data-title="Page 13" data-number="2.20"></summary><blockquote>
+<p dir="auto">GraalVM has recently added support for WebAssembly and could be adapted for Faaslets</p>
+</blockquote>
+<p dir="auto">
+</p>
+<section class="block branch" id="r43-section-42" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">2.20.1. </span><span class="section-title">Commentary</span></h4></header></section></details></section></details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <button type="button" class="text-control js-only" id="toc-scope" aria-expanded="false" aria-controls="section-list">All 42</button>
+    <input id="toc-filter" type="search" placeholder="Find a section or number" aria-label="Find a section or number" autocomplete="off" hidden>
+    <p id="toc-empty" role="status" hidden>No matching sections.</p>
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r43-section-1"><a class="link local" href="#r43-section-1" title="Commentary"><span class="taxon">1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r43-section-2"><a class="link local" href="#r43-section-2" title="Highlights"><span class="taxon">2. </span><bdi>Highlights</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-3"><a class="link local" href="#r43-section-3" title="Page 2"><span class="taxon">2.1. </span><bdi>Page 2</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-4"><a class="link local" href="#r43-section-4" title="Commentary"><span class="taxon">2.1.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-5"><a class="link local" href="#r43-section-5" title="Page 2"><span class="taxon">2.2. </span><bdi>Page 2</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-6"><a class="link local" href="#r43-section-6" title="Commentary"><span class="taxon">2.2.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-7"><a class="link local" href="#r43-section-7" title="Page 3"><span class="taxon">2.3. </span><bdi>Page 3</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-8"><a class="link local" href="#r43-section-8" title="Commentary"><span class="taxon">2.3.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-9"><a class="link local" href="#r43-section-9" title="Page 3"><span class="taxon">2.4. </span><bdi>Page 3</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-10"><a class="link local" href="#r43-section-10" title="Commentary"><span class="taxon">2.4.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-11"><a class="link local" href="#r43-section-11" title="Page 3"><span class="taxon">2.5. </span><bdi>Page 3</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-12"><a class="link local" href="#r43-section-12" title="Commentary"><span class="taxon">2.5.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-13"><a class="link local" href="#r43-section-13" title="Page 3"><span class="taxon">2.6. </span><bdi>Page 3</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-14"><a class="link local" href="#r43-section-14" title="Commentary"><span class="taxon">2.6.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-15"><a class="link local" href="#r43-section-15" title="Page 3"><span class="taxon">2.7. </span><bdi>Page 3</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-16"><a class="link local" href="#r43-section-16" title="Commentary"><span class="taxon">2.7.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-17"><a class="link local" href="#r43-section-17" title="Page 5"><span class="taxon">2.8. </span><bdi>Page 5</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-18"><a class="link local" href="#r43-section-18" title="Commentary"><span class="taxon">2.8.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-19"><a class="link local" href="#r43-section-19" title="Page 6"><span class="taxon">2.9. </span><bdi>Page 6</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-20"><a class="link local" href="#r43-section-20" title="Commentary"><span class="taxon">2.9.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-21"><a class="link local" href="#r43-section-21" title="Page 7"><span class="taxon">2.10. </span><bdi>Page 7</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-22"><a class="link local" href="#r43-section-22" title="Commentary"><span class="taxon">2.10.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-23"><a class="link local" href="#r43-section-23" title="Page 7"><span class="taxon">2.11. </span><bdi>Page 7</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-24"><a class="link local" href="#r43-section-24" title="Commentary"><span class="taxon">2.11.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-25"><a class="link local" href="#r43-section-25" title="Page 7"><span class="taxon">2.12. </span><bdi>Page 7</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-26"><a class="link local" href="#r43-section-26" title="Commentary"><span class="taxon">2.12.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-27"><a class="link local" href="#r43-section-27" title="Page 8"><span class="taxon">2.13. </span><bdi>Page 8</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-28"><a class="link local" href="#r43-section-28" title="Commentary"><span class="taxon">2.13.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-29"><a class="link local" href="#r43-section-29" title="Page 8"><span class="taxon">2.14. </span><bdi>Page 8</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-30"><a class="link local" href="#r43-section-30" title="Commentary"><span class="taxon">2.14.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-31"><a class="link local" href="#r43-section-31" title="Page 9"><span class="taxon">2.15. </span><bdi>Page 9</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-32"><a class="link local" href="#r43-section-32" title="Commentary"><span class="taxon">2.15.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-33"><a class="link local" href="#r43-section-33" title="Page 9"><span class="taxon">2.16. </span><bdi>Page 9</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-34"><a class="link local" href="#r43-section-34" title="Commentary"><span class="taxon">2.16.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-35"><a class="link local" href="#r43-section-35" title="Page 10"><span class="taxon">2.17. </span><bdi>Page 10</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-36"><a class="link local" href="#r43-section-36" title="Commentary"><span class="taxon">2.17.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-37"><a class="link local" href="#r43-section-37" title="Page 11"><span class="taxon">2.18. </span><bdi>Page 11</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-38"><a class="link local" href="#r43-section-38" title="Commentary"><span class="taxon">2.18.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-39"><a class="link local" href="#r43-section-39" title="Page 12"><span class="taxon">2.19. </span><bdi>Page 12</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-40"><a class="link local" href="#r43-section-40" title="Commentary"><span class="taxon">2.19.1. </span><bdi>Commentary</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r43-section-41"><a class="link local" href="#r43-section-41" title="Page 13"><span class="taxon">2.20. </span><bdi>Page 13</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r43-section-42"><a class="link local" href="#r43-section-42" title="Commentary"><span class="taxon">2.20.1. </span><bdi>Commentary</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>distributed systems · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>distributed systems</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="60e89de2-2826-4c7f-9df6-69a0c00f11a2">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">distributed systems</span> <a class="slug" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" title="60E89DE2-2826-4C7F-9DF6-69A0C00F11A2" aria-label="Permanent link to distributed systems">[60e89de2]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="http://muratbuffalo.blogspot.com/2021/02/foundational-distributed-systems-papers.html" title="http://muratbuffalo.blogspot.com/2021/02/foundational-distributed-systems-papers.html">muratbuffalo.blogspot.com/2021/02/foundational-distributed-systems-papers.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/stevana/armstrong-distributed-systems/tree/main" title="https://github.com/stevana/armstrong-distributed-systems/tree/main">github.com/stevana/armstrong-distributed-systems/tree/main</a></li>
+</ul>
+<section class="block branch" id="r22-section-1"><details open=""><summary aria-label="1. Distributed Monolith" data-title="Distributed Monolith" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Distributed Monolith</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">visions of a distributed monolith</p>
+<ul>
+<li dir="auto">MPI, spark/map-reduce, service weaver, erlang, etc</li>
+<li dir="auto">machine boundary aware or machine boundary blind</li>
+<li dir="auto">
+<p dir="auto">Considerations</p>
+<ul>
+<li dir="auto">Backwards forward compatibility?</li>
+<li dir="auto">Moving functions around vs data</li>
+<li dir="auto">How does it tie into the memory conversation?</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r22-section-2"><details open=""><summary aria-label="2. Short Introduction" data-title="Short Introduction" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Short Introduction</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="http://book.mixu.net/distsys/single-page.html" title="http://book.mixu.net/distsys/single-page.html">book.mixu.net/distsys/single-page.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.41.7628" title="http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.41.7628">citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.41.7628</a></li>
+</ul>
+</details></section><section class="block branch" id="r22-section-3"><details open=""><summary aria-label="3. System Design" data-title="System Design" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">System Design</span></h2></header></summary><section class="block branch" id="r22-section-4"><details open=""><summary aria-label="3.1. High Level Methodology" data-title="High Level Methodology" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">High Level Methodology</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://static.googleusercontent.com/media/sre.google/en//static/pdf/nalsd-workbook-letter.pdf" title="https://static.googleusercontent.com/media/sre.google/en//static/pdf/nalsd-workbook-letter.pdf">static.googleusercontent.com/media/sre.google/en//static/pdf/nalsd-workbook-letter.pdf</a></li>
+<li dir="auto">
+<p dir="auto">Do one thing and do it well</p>
+<ul>
+<li dir="auto">Services should be split up into ones that do one thing, makes performance analysis easier and easier for the system to evolve over time</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Prefer simple, stateless services where possible</p>
+<ul>
+<li dir="auto">State must be kept, but try to reduce the surface area of the state. Stateless components are easy to manage because they&#39;re trivial to scale horizontally</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Assumptions, constraints, and SLO&#39;s</p>
+<ul>
+<li dir="auto">Before you start designing, make sure to look at the constraints and non-functional requirements for your system. Have they been state? Are they comprehensive?</li>
+<li dir="auto">
+<p dir="auto">At minimum you should understand</p>
+<ul>
+<li dir="auto">What the system is supposed to do (business logic)</li>
+<li dir="auto">What the SLOs are around performance, error rates/availability, data loss? If no SLOs, you made need to define them with business owners</li>
+<li dir="auto">Where should it run? What is the budget or what hardware is available?</li>
+<li dir="auto">Expected workload (this may be difficult to gauge)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Getting to an initial high level design (or analysing an existing one)</p>
+<ul>
+<li dir="auto">
+<p dir="auto">API</p>
+<ul>
+<li dir="auto">You need to figure out the API for the system. What operations are available externally? What data goes in, and what results comes out? Do operations change the system state, or is it read-only?</li>
+<li dir="auto">Each set of closely related operations is likely to be a service in the system. Many systems have a stateless API layer that coordinates with other parts of the system to serve results</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Follow the data</p>
+<ul>
+<li dir="auto">After the API, figure out the data flow. What state does the system need to read and/or write in order to do the work? What do we know about the state?</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Data consistency - critical data</p>
+<ul>
+<li dir="auto">Some applications require very consistent views of critical state</li>
+<li dir="auto">This should be tackled with distributed consensus algorithms to manage state changes, 3/5/+ replicas in different failure domains</li>
+<li dir="auto">Fastpaxos uses a stable leader process to improve performance. Performance for FastPaxos is one rtt between the leader and qurom of closest replicas to commit and update or a consistent read. The client must communicate with the leader, so the percieved latency for the client is the RTT between client/leader + leader/nearest quorum. Stale reads require a roundtrip to the nearest healthy replica, but the data may not be consistent. Other transactions can be batched</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Data consistency - less critical data</p>
+<ul>
+<li dir="auto">Not all data needs to highly consistent, in these cases replication + backups is often enough.</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Data storage considerations</p>
+<ul>
+<li dir="auto">Lots of things to think about when storing data, most fundalmental is where are you going to organize the data in RAM and disk</li>
+<li dir="auto">Think about how data is read and written. Which is the most common use case? Usually it&#39;s reading.</li>
+<li dir="auto">Think about storing data to match the most common use case. If you&#39;re reading in a chronological order by user, consider storing it like that</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Sharding data</p>
+<ul>
+<li dir="auto">Data obviously needs to be sharded, but watch out for hot shards</li>
+<li dir="auto">
+<p dir="auto">Easiest way to shard is m shardes on n servers, where m &gt; 100x n</p>
+<div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  - m shards on n servers, where m &gt; 100x n
+  - shard = hash(key) modulo m
+  - keep a map of shard -&gt; server that looks it up each time (needs STRONG CONSISTENCY)
+  - system can dynamically move shards and updates the map to rebalance based on some QPS count
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">sharded and replicated datastores should have automatic mechanisms that cross-check state with other replicas and load lost state from peers, useful after downtime and when new replicas are added. Note that this should also be rate-limited somehow to avoid thundering herd problems where many replicas are out of sync</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Scaling and Performance</p>
+<ul>
+<li dir="auto">Make sure to do some back of the envelope calculations to estimate the potential performance of the system, any scaling limits created by the bottlenecks in the system, and how many machines are likely to be needed to service the given workload</li>
+<li dir="auto">
+<p dir="auto">Calculations to use</p>
+<ul>
+<li dir="auto">Disk - sanity check the volume of data read/written, disk seeks over time</li>
+<li dir="auto">RAM - how much can we cache? Are we storing an index of some kind?</li>
+<li dir="auto">
+<p dir="auto">Bandwidth - size of requests inwards and outwards, do we have enough bandwidth?</p>
+<ul>
+<li dir="auto">Bandwidth between datacenters and bandwidth between machines in the same DC</li>
+</ul>
+</li>
+<li dir="auto">CPU - is this a computationally intensive service? - this can be hard to gauge</li>
+<li dir="auto">What are the estimated concurrent transactions for a service (compute based on throughput per second and latency, e.g. 500 requests per second, 200ms average latency -&gt; 500/(1000/200) -&gt; 100 transactions in flight) - is this a reasonable number? Each request needs some RAM to manage state and some CPU to process</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Iterating and refining</p>
+<ul>
+<li dir="auto">After a complete design, time to take another look. You might&#39;ve unearthed new constraints</li>
+<li dir="auto">
+<p dir="auto">Consider</p>
+<ul>
+<li dir="auto">Does it work correctly?</li>
+<li dir="auto">Are you meeting your SLOs and constraints?</li>
+<li dir="auto">Is it as simple as it could be?</li>
+<li dir="auto">Is it reliable enough?</li>
+<li dir="auto">Is it making efficient use of hardware?</li>
+<li dir="auto">What assumptions did you make and are there risks?</li>
+</ul>
+</li>
+<li dir="auto">Are there places you can improve caching, indexing, lookup filters like Bloom filters? Can you degrade gracefully when overloaded by doing cheaper operations?</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Monitoring</p>
+<ul>
+<li dir="auto">Montiring should be included in the design phase of any distributed system</li>
+<li dir="auto">
+<p dir="auto">It needs to</p>
+<ul>
+<li dir="auto">Detect outages (and alert)</li>
+<li dir="auto">Provide information on whether you&#39;re meeting your SLOs</li>
+<li dir="auto">Give indications of growth and system capacity</li>
+<li dir="auto">Assist in troubleshooting outages and less critical problems</li>
+</ul>
+</li>
+<li dir="auto">Design metrics for your system and indicate how you will collect data. What are your alert thresholds/conditions?</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">What could go wrong?</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Answer these questions</p>
+<ul>
+<li dir="auto">What is the scariest thing that can happen to your system?</li>
+<li dir="auto">How does your system defend against it?</li>
+<li dir="auto">Will it continue to meet its SLO? How can you recover, if not?</li>
+<li dir="auto">Can improvements be made to the system to prevent the problem, and what would they cost?</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Consider</p>
+<ul>
+<li dir="auto">Loss of a data center</li>
+<li dir="auto">Loss of important state/data</li>
+<li dir="auto">Bugs in critical software component</li>
+<li dir="auto">Load spikes</li>
+<li dir="auto">Queries/requests of death that can crash the process</li>
+<li dir="auto">10x growth in workload - will it scale?</li>
+<li dir="auto">Change in data access patterns changes cache hit rate</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r22-section-5" data-outline="" tabindex="-1"><header><h3 class="tree-heading"><span class="taxon">3.2. </span><span class="section-title">Pub Sub</span></h3></header></section></details></section><section class="block branch" id="r22-section-6"><details open=""><summary aria-label="4. Theory" data-title="Theory" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Theory</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.the-paper-trail.org/post/2014-08-09-distributed-systems-theory-for-the-distributed-systems-engineer/" title="https://www.the-paper-trail.org/post/2014-08-09-distributed-systems-theory-for-the-distributed-systems-engineer/">www.the-paper-trail.org/post/2014-08-09-distributed-systems-theory-for-the-distributed-systems-engineer/</a></li>
+</ul>
+<section class="block branch" id="r22-section-7"><details open=""><summary aria-label="4.1. Verification" data-title="Verification" data-number="4.1"><header><h3 class="tree-heading"><span class="taxon">4.1. </span><span class="section-title">Verification</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://lawrencecpaulson.github.io/2022/10/12/verifying-distributed-systems-isabelle.html" title="https://lawrencecpaulson.github.io/2022/10/12/verifying-distributed-systems-isabelle.html">lawrencecpaulson.github.io/2022/10/12/verifying-distributed-systems-isabelle.html</a></li>
+</ul>
+</details></section></details></section><section class="block branch" id="r22-section-8"><details open=""><summary aria-label="5. Fallacies" data-title="Fallacies" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Fallacies</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing" title="https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing">en.wikipedia.org/wiki/Fallacies_of_distributed_computing</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.usenix.org/system/files/conference/hotos15/hotos15-paper-mcsherry.pdf" title="https://www.usenix.org/system/files/conference/hotos15/hotos15-paper-mcsherry.pdf">www.usenix.org/system/files/conference/hotos15/hotos15-paper-mcsherry.pdf</a></li>
+</ul>
+</details></section><section class="block branch" id="r22-section-9"><details open=""><summary aria-label="6. Errors and Examples" data-title="Errors and Examples" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Errors and Examples</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/dranov/protocol-bugs-list" title="https://github.com/dranov/protocol-bugs-list">github.com/dranov/protocol-bugs-list</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://covemountainsoftware.com/2021/03/01/a-survey-of-concurrency-bugs/" title="https://covemountainsoftware.com/2021/03/01/a-survey-of-concurrency-bugs/">covemountainsoftware.com/2021/03/01/a-survey-of-concurrency-bugs/</a></li>
+</ul>
+</details></section><section class="block branch" id="r22-section-10"><details open=""><summary aria-label="7. Lamport writings" data-title="Lamport writings" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Lamport writings</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="http://lamport.azurewebsites.net/pubs/pubs.html#lamport-paxos" title="http://lamport.azurewebsites.net/pubs/pubs.html#lamport-paxos">lamport.azurewebsites.net/pubs/pubs.html#lamport-paxos</a></li>
+</ul>
+</details></section><section class="block branch" id="r22-section-11"><details open=""><summary aria-label="8. SRE Classroom: Designing a distributed systems in 3 hours" data-title="SRE Classroom: Designing a distributed systems in 3 hours" data-number="8"><header><h2 class="tree-heading"><span class="taxon">8. </span><span class="section-title">SRE Classroom: Designing a distributed systems in 3 hours</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.usenix.org/conference/srecon19americas/presentation/thomas" title="https://www.usenix.org/conference/srecon19americas/presentation/thomas">www.usenix.org/conference/srecon19americas/presentation/thomas</a></li>
+<li dir="auto">
+<p dir="auto">4 key areas</p>
+<ol>
+<li dir="auto">
+<p dir="auto">Requirements and scaling</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Identify service level indicators (SLIs and SLOs)</p>
+<ul>
+<li dir="auto">Data freshness</li>
+<li dir="auto">Availability</li>
+<li dir="auto">Latency</li>
+</ul>
+</li>
+<li dir="auto">Sample SLO: 99% of queries returns valid result within 100ms</li>
+<li dir="auto">SLA is the contract containing all relevant SLOs and the punishment if its violated</li>
+<li dir="auto">Make sure to consider future scale. What about 10x?</li>
+<li dir="auto">
+<p dir="auto">Scaling</p>
+<ul>
+<li dir="auto">Microservices -&gt; decomposing binaries, but they existed long before it</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Dealing with loss</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Possible failure domains</p>
+<ul>
+<li dir="auto">single process</li>
+<li dir="auto">machine</li>
+<li dir="auto">rack</li>
+<li dir="auto">datacenter</li>
+<li dir="auto">servers with the same binary</li>
+<li dir="auto">global config</li>
+</ul>
+</li>
+<li dir="auto">If you&#39;re using cloud, you need to be able to think about how these things decompose?</li>
+<li dir="auto">
+<p dir="auto">How do we guard?</p>
+<ul>
+<li dir="auto">Decouple responsibilities</li>
+<li dir="auto">Avoid global changes: use a multi-tiered canary</li>
+<li dir="auto">Spread risk: don&#39;t depend on one backend</li>
+<li dir="auto">Degrade gradually: keep serving if configs are corrupt or fail to push</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Achieving relaibility</p>
+<ul>
+<li dir="auto">Generally run N+2</li>
+<li dir="auto">N = deployment large enough to deal with standard load</li>
+<li dir="auto">If it takes a single DC, run 3</li>
+<li dir="auto">If it takes a single server, run 3</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Keeping state and data</p>
+<ul>
+<li dir="auto">Regardless of amount of data involved, it all comes down to global consensus</li>
+<li dir="auto">Find authoritative instances of other services</li>
+<li dir="auto">Quick discovery of sharded data</li>
+<li dir="auto">Various algorithmic implementations for this: <a class="link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/" data-mention="b61cd1ff-6157-4754-a625-a1ae4fcc5770" title="paxos" id="ref-b61cd1ff-6157-4754-a625-a1ae4fcc5770-1">paxos</a>, <a class="link local" href="/notes/f6ab05a3-b84f-42db-8a9f-62470c836025/" data-mention="f6ab05a3-b84f-42db-8a9f-62470c836025" title="raft" id="ref-f6ab05a3-b84f-42db-8a9f-62470c836025-1">raft</a></li>
+<li dir="auto">
+<p dir="auto">CAP, but networks are unreliable, but partitions are actually pretty rare</p>
+<ul>
+<li dir="auto">But you do need to converge after a partition</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Caches!</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Reduces load on backend, but capacity vs performance cache. Capacity cache can be dangerous</p>
+<ul>
+<li dir="auto">A performance cache is put in place to improve performance</li>
+<li dir="auto">
+<p dir="auto">A capacity cache is used to handle additional traffic, but this is dangerous</p>
+<ul>
+<li dir="auto">
+<p dir="auto">What happens if push a new release? Cold cache? What happens if new keys?</p>
+<ul>
+<li dir="auto">Generally do not include caches into SLOs</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Non-abstract design</p>
+<ul>
+<li dir="auto">Google likes to come out with a BOM (bill of materials)</li>
+<li dir="auto">
+<p dir="auto">For this, look at what is the bottleneck?</p>
+<ul>
+<li dir="auto">Disk IO/QPS/Network bandwidth</li>
+</ul>
+</li>
+<li dir="auto">1 day has 25 hours</li>
+<li dir="auto">Each day has 30 days</li>
+<li dir="auto">Each year has 300 days or 400</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">For each service you come up with, think about the following questions:</p>
+<ul>
+<li dir="auto">Can it be cached?</li>
+<li dir="auto">Can it scale horizontally?</li>
+<li dir="auto">What&#39;s the latency?</li>
+<li dir="auto">Is it sharded?</li>
+<li dir="auto">Figure out metadata size for files!</li>
+<li dir="auto">
+<p dir="auto">How much NICs can handle?</p>
+<ul>
+<li dir="auto">Assume maybe 1 gb/s per nic</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Usually you&#39;re dominated by 3 things</p>
+<ul>
+<li dir="auto">network</li>
+<li dir="auto">storage</li>
+<li dir="auto">timings (latency)</li>
+</ul>
+</li>
+<li dir="auto">Is there an SLO for consistency?</li>
+<li dir="auto">Something to keep in mind: the overall thing has different bottlenecks on different things</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+</details></section><section class="block branch" id="r22-section-12" data-outline=""><details open=""><summary aria-label="9. Examples" data-title="Examples" data-number="9"><header><h2 class="tree-heading"><span class="taxon">9. </span><span class="section-title">Examples</span></h2></header></summary><section class="block branch" id="r22-section-13" data-outline=""><header class="fold-label"><h3 class="tree-heading"><span class="taxon">9.1. </span><span class="section-title"><a class="link local" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/" data-mention="00df33a8-c997-49fc-97b2-8f7429e55bf6" title="storage" id="ref-00df33a8-c997-49fc-97b2-8f7429e55bf6-1">storage</a></span></h3></header><details open=""><summary aria-label="9.1. storage" data-title="storage" data-number="9.1"></summary><section class="block branch" id="r22-section-14" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">9.1.1. </span><span class="section-title"><a class="link local" href="/notes/8725974f-481e-4337-9b60-a06aa14c5e89/" data-mention="8725974f-481e-4337-9b60-a06aa14c5e89" title="GFS (Google File System)" id="ref-8725974f-481e-4337-9b60-a06aa14c5e89-1">GFS (Google File System)</a></span></h4></header></section><section class="block branch" id="r22-section-15" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">9.1.2. </span><span class="section-title"><a class="link local" href="/notes/24df3d4e-692b-4fca-8043-0d6ee61dd8c0/" data-mention="24df3d4e-692b-4fca-8043-0d6ee61dd8c0" title="Colossus" id="ref-24df3d4e-692b-4fca-8043-0d6ee61dd8c0-1">Colossus</a></span></h4></header></section><section class="block branch" id="r22-section-16" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">9.1.3. </span><span class="section-title"><a class="link local" href="/notes/cf37f28d-4e2b-4226-9d20-ea246b8b6492/" data-mention="cf37f28d-4e2b-4226-9d20-ea246b8b6492" title="Tectonic" id="ref-cf37f28d-4e2b-4226-9d20-ea246b8b6492-1">Tectonic</a></span></h4></header></section></details></section><section class="block branch" id="r22-section-17" data-outline=""><header class="fold-label"><h3 class="tree-heading"><span class="taxon">9.2. </span><span class="section-title"><a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/" data-mention="4d8f680d-3043-42f2-8635-12ee3f560c8b" title="Databases" id="ref-4d8f680d-3043-42f2-8635-12ee3f560c8b-1">Databases</a></span></h3></header><details open=""><summary aria-label="9.2. Databases" data-title="Databases" data-number="9.2"></summary><section class="block branch" id="r22-section-18" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">9.2.1. </span><span class="section-title"><a class="link local" href="/notes/c792edd0-a9d1-4c6a-ae25-091c41b1f6d4/" data-mention="c792edd0-a9d1-4c6a-ae25-091c41b1f6d4" title="BigTable" id="ref-c792edd0-a9d1-4c6a-ae25-091c41b1f6d4-1">BigTable</a></span></h4></header></section><section class="block branch" id="r22-section-19" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">9.2.2. </span><span class="section-title"><a class="link local" href="/notes/4dbf8b11-e3a7-4f81-82bd-e072ab1af854/" data-mention="4dbf8b11-e3a7-4f81-82bd-e072ab1af854" title="Megastore" id="ref-4dbf8b11-e3a7-4f81-82bd-e072ab1af854-1">Megastore</a></span></h4></header></section><section class="block branch" id="r22-section-20" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">9.2.3. </span><span class="section-title"><a class="link local" href="/notes/14084886-432c-44bb-94a9-931838124767/" data-mention="14084886-432c-44bb-94a9-931838124767" title="Spanner" id="ref-14084886-432c-44bb-94a9-931838124767-1">Spanner</a></span></h4></header></section><section class="block branch" id="r22-section-21" data-outline="" tabindex="-1"><header><h4 class="tree-heading"><span class="taxon">9.2.4. </span><span class="section-title"><a class="link local" href="/notes/3949f1f8-3e53-499e-979a-1a1c10ec6647/" data-mention="3949f1f8-3e53-499e-979a-1a1c10ec6647" title="DynamoDB" id="ref-3949f1f8-3e53-499e-979a-1a1c10ec6647-1">DynamoDB</a></span></h4></header></section></details></section></details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <button type="button" class="text-control js-only" id="toc-scope" aria-expanded="false" aria-controls="section-list">All 21</button>
+    <input id="toc-filter" type="search" placeholder="Find a section or number" aria-label="Find a section or number" autocomplete="off" hidden>
+    <p id="toc-empty" role="status" hidden>No matching sections.</p>
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r22-section-1"><a class="link local" href="#r22-section-1" title="Distributed Monolith"><span class="taxon">1. </span><bdi>Distributed Monolith</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-2"><a class="link local" href="#r22-section-2" title="Short Introduction"><span class="taxon">2. </span><bdi>Short Introduction</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-3"><a class="link local" href="#r22-section-3" title="System Design"><span class="taxon">3. </span><bdi>System Design</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r22-section-4"><a class="link local" href="#r22-section-4" title="High Level Methodology"><span class="taxon">3.1. </span><bdi>High Level Methodology</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r22-section-5"><a class="link local" href="#r22-section-5" title="Pub Sub"><span class="taxon">3.2. </span><bdi>Pub Sub</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-6"><a class="link local" href="#r22-section-6" title="Theory"><span class="taxon">4. </span><bdi>Theory</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r22-section-7"><a class="link local" href="#r22-section-7" title="Verification"><span class="taxon">4.1. </span><bdi>Verification</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-8"><a class="link local" href="#r22-section-8" title="Fallacies"><span class="taxon">5. </span><bdi>Fallacies</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-9"><a class="link local" href="#r22-section-9" title="Errors and Examples"><span class="taxon">6. </span><bdi>Errors and Examples</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-10"><a class="link local" href="#r22-section-10" title="Lamport writings"><span class="taxon">7. </span><bdi>Lamport writings</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-11"><a class="link local" href="#r22-section-11" title="SRE Classroom: Designing a distributed systems in 3 hours"><span class="taxon">8. </span><bdi>SRE Classroom: Designing a distributed systems in 3 hours</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r22-section-12"><a class="link local" href="#r22-section-12" title="Examples"><span class="taxon">9. </span><bdi>Examples</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r22-section-13"><a class="link local" href="#r22-section-13" title="storage"><span class="taxon">9.1. </span><bdi>storage</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r22-section-14"><a class="link local" href="#r22-section-14" title="GFS (Google File System)"><span class="taxon">9.1.1. </span><bdi>GFS (Google File System)</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r22-section-15"><a class="link local" href="#r22-section-15" title="Colossus"><span class="taxon">9.1.2. </span><bdi>Colossus</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r22-section-16"><a class="link local" href="#r22-section-16" title="Tectonic"><span class="taxon">9.1.3. </span><bdi>Tectonic</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r22-section-17"><a class="link local" href="#r22-section-17" title="Databases"><span class="taxon">9.2. </span><bdi>Databases</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r22-section-18"><a class="link local" href="#r22-section-18" title="BigTable"><span class="taxon">9.2.1. </span><bdi>BigTable</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r22-section-19"><a class="link local" href="#r22-section-19" title="Megastore"><span class="taxon">9.2.2. </span><bdi>Megastore</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r22-section-20"><a class="link local" href="#r22-section-20" title="Spanner"><span class="taxon">9.2.3. </span><bdi>Spanner</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r22-section-21"><a class="link local" href="#r22-section-21" title="DynamoDB"><span class="taxon">9.2.4. </span><bdi>DynamoDB</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">11 notes</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="true">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="false">By phrase</button>
+    </div>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-81e6ef47-b252-4240-95e2-7817174cf4e2">
+        
+        <a class="source-link link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/" title="2021 goals" aria-label="Open 2021 goals"><bdi>2021 goals</bdi></a>
+        
+        <details class="mention" data-section="r6-section-3">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>distributed systems</mark></span></span>
+            <span class="locator"><bdi>2021 goals</bdi> <span class="section-name">§ 3  Opportunistic learning</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/81e6ef47-b252-4240-95e2-7817174cf4e2/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-09f78f9d-3bf1-46f0-beb1-0d90a4337b78">
+        
+        <a class="source-link link local" href="/notes/09f78f9d-3bf1-46f0-beb1-0d90a4337b78/" title="actor model" aria-label="Open actor model"><bdi>actor model</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>programming pattern for </span><span class="hit"><mark>distributed systems</mark>, led to innovations such as erlang</span></span>
+            <span class="locator"><bdi>actor model</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/09f78f9d-3bf1-46f0-beb1-0d90a4337b78/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-b6de7239-010f-4ad8-b6a2-214e4b4e367a">
+        
+        <a class="source-link link local" href="/notes/b6de7239-010f-4ad8-b6a2-214e4b4e367a/" title="byzantine fault tolerance (BFT)" aria-label="Open byzantine fault tolerance (BFT)"><bdi>byzantine fault tolerance (BFT)</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>distributed systems</mark></span></span>
+            <span class="locator"><bdi>byzantine fault tolerance (BFT)</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/b6de7239-010f-4ad8-b6a2-214e4b4e367a/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-a2d8c7eb-cf1b-42f8-b05c-6add02be8ab7">
+        
+        <a class="source-link link local" href="/notes/a2d8c7eb-cf1b-42f8-b05c-6add02be8ab7/" title="crdts" aria-label="Open crdts"><bdi>crdts</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>- distributed systems</mark></span></span>
+            <span class="locator"><bdi>crdts</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/a2d8c7eb-cf1b-42f8-b05c-6add02be8ab7/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-c162803e-bd4d-4050-a197-07e97588722c">
+        
+        <a class="source-link link local" href="/notes/c162803e-bd4d-4050-a197-07e97588722c/" title="Eldeeb et al: Chablis: Fast and General Transactions in Geo-distributed Systems" aria-label="Open Eldeeb et al: Chablis: Fast and General Transactions in Geo-distributed Systems"><bdi>Eldeeb et al: Chablis: Fast and General Transactions in Geo-distributed Systems</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>papers, </span><span class="hit"><mark>distributed systems</mark></span></span>
+            <span class="locator"><bdi>Eldeeb et al: Chablis: Fast and General Transactions in Geo-distributed Systems</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/c162803e-bd4d-4050-a197-07e97588722c/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-605258dd-10c6-4840-ae8f-28f636db8c24">
+        
+        <a class="source-link link local" href="/notes/605258dd-10c6-4840-ae8f-28f636db8c24/" title="epaxos" aria-label="Open epaxos"><bdi>epaxos</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span></span><span class="hit"><mark>distributed systems</mark>, paxos</span></span>
+            <span class="locator"><bdi>epaxos</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/605258dd-10c6-4840-ae8f-28f636db8c24/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-d9ad286e-b3c1-435d-a315-387486be8e7b">
+        
+        <a class="source-link link local" href="/notes/d9ad286e-b3c1-435d-a315-387486be8e7b/" title="gossip protocols" aria-label="Open gossip protocols"><bdi>gossip protocols</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>distributed systems</mark></span></span>
+            <span class="locator"><bdi>gossip protocols</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/d9ad286e-b3c1-435d-a315-387486be8e7b/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-e1b7cc98-50da-466a-b9dd-65fbdc6d371c">
+        
+        <a class="source-link link local" href="/notes/e1b7cc98-50da-466a-b9dd-65fbdc6d371c/" title="load balancing" aria-label="Open load balancing"><bdi>load balancing</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>distributed systems</mark></span></span>
+            <span class="locator"><bdi>load balancing</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/e1b7cc98-50da-466a-b9dd-65fbdc6d371c/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-2df7f6a8-6841-45d7-8836-662830524b14">
+        
+        <a class="source-link link local" href="/notes/2df7f6a8-6841-45d7-8836-662830524b14/" title="metastable failures blog post" aria-label="Open metastable failures blog post"><bdi>metastable failures blog post</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>What is a metastable failure? </span><span class="hit"><mark>distributed systems</mark></span></span>
+            <span class="locator"><bdi>metastable failures blog post</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/2df7f6a8-6841-45d7-8836-662830524b14/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-b61cd1ff-6157-4754-a625-a1ae4fcc5770">
+        
+        <a class="source-link link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/" title="paxos" aria-label="Open paxos"><bdi>paxos</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>algorithms, </span><span class="hit"><mark>distributed systems</mark></span></span>
+            <span class="locator"><bdi>paxos</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/b61cd1ff-6157-4754-a625-a1ae4fcc5770/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-2c14d3f0-f562-4f06-a6cd-d91897964369">
+        
+        <a class="source-link link local" href="/notes/2c14d3f0-f562-4f06-a6cd-d91897964369/" title="windows failover clusters (hci)" aria-label="Open windows failover clusters (hci)"><bdi>windows failover clusters (hci)</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>way for windows servers to achieve failover in </span><span class="hit"><mark>distributed systems</mark></span></span>
+            <span class="locator"><bdi>windows failover clusters (hci)</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/2c14d3f0-f562-4f06-a6cd-d91897964369/#ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <h2>Filed here <span class="relation-count">14</span></h2>
+    
+    <details class="pairs"><summary>By subject</summary>
+      
+      <details id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb">
+        <summary><bdi>papers</bdi><span class="relation-count">4</span></summary>
+        <ol>
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0" class="link local" href="/notes/6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0/" dir="auto">broadcasting and multicast</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.e5637e25-81a3-4ba2-85e8-0f1949e4b7f8" class="link local" href="/notes/e5637e25-81a3-4ba2-85e8-0f1949e4b7f8/" dir="auto">cap theorm (brewer&#39;s conjecture and the feasibility of consistent, available, partition-tolerant web services</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.1d4e85e9-e973-4231-9a17-140e1740de55" class="link local" href="/notes/1d4e85e9-e973-4231-9a17-140e1740de55/" dir="auto">gray failures</a></li>
+        
+          <li><a id="with-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb.c7a4c32d-7710-4e0a-8bae-f27b577f7c05" class="link local" href="/notes/c7a4c32d-7710-4e0a-8bae-f27b577f7c05/" dir="auto">impossibility of consensus with one faulty process</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/">All of <bdi>papers</bdi> →</a>
+      </details>
+      
+      <details id="with-2c626284-f74c-4110-83a7-ae07b6d0a451">
+        <summary><bdi>algorithms</bdi><span class="relation-count">3</span></summary>
+        <ol>
+          <li><a id="with-2c626284-f74c-4110-83a7-ae07b6d0a451.6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0" class="link local" href="/notes/6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0/" dir="auto">broadcasting and multicast</a></li>
+        
+          <li><a id="with-2c626284-f74c-4110-83a7-ae07b6d0a451.fbe47ac8-2d5f-4d7b-927a-62dd19e529fc" class="link local" href="/notes/fbe47ac8-2d5f-4d7b-927a-62dd19e529fc/" dir="auto">bully algorithm</a></li>
+        
+          <li><a id="with-2c626284-f74c-4110-83a7-ae07b6d0a451.1e6ed065-14da-40d3-9165-3441580a275d" class="link local" href="/notes/1e6ed065-14da-40d3-9165-3441580a275d/" dir="auto">physalia - amazon ebs</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/2c626284-f74c-4110-83a7-ae07b6d0a451/">All of <bdi>algorithms</bdi> →</a>
+      </details>
+      
+      <details id="with-4d8f680d-3043-42f2-8635-12ee3f560c8b">
+        <summary><bdi>Databases</bdi><span class="relation-count">2</span></summary>
+        <ol>
+          <li><a id="with-4d8f680d-3043-42f2-8635-12ee3f560c8b.5e6d1746-a542-4380-961e-1d323a5f1601" class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" dir="auto">Cassandra</a></li>
+        
+          <li><a id="with-4d8f680d-3043-42f2-8635-12ee3f560c8b.89bcb0b1-6c3a-423d-a756-ef32ed382b31" class="link local" href="/notes/89bcb0b1-6c3a-423d-a756-ef32ed382b31/" dir="auto">dataflow</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/">All of <bdi>Databases</bdi> →</a>
+      </details>
+      
+      <details id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d">
+        <summary><bdi>articles</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-5d4fd56c-329e-4881-aebc-efe6ddf0f29d.d2a2358c-6f5c-4ceb-b34f-6634151afabe" class="link local" href="/notes/d2a2358c-6f5c-4ceb-b34f-6634151afabe/" dir="auto">distributed systems for fun and profit</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/5d4fd56c-329e-4881-aebc-efe6ddf0f29d/">All of <bdi>articles</bdi> →</a>
+      </details>
+      
+      <details id="with-5e6d1746-a542-4380-961e-1d323a5f1601">
+        <summary><bdi>Cassandra</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-5e6d1746-a542-4380-961e-1d323a5f1601.a7874df7-3ad9-434d-8cf8-06f047ae52d2" class="link local" href="/notes/a7874df7-3ad9-434d-8cf8-06f047ae52d2/" dir="auto">Homogenous Time: Ibn Khaldun and Transaction Logs</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/">All of <bdi>Cassandra</bdi> →</a>
+      </details>
+      
+      <details id="with-0c832bad-e9a5-4b04-8a2a-851647119a10">
+        <summary><bdi>computers</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-0c832bad-e9a5-4b04-8a2a-851647119a10.a0a37a5e-a266-46b3-8148-d7a40a5f1f78" class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" dir="auto">kubernetes (k8s)</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/">All of <bdi>computers</bdi> →</a>
+      </details>
+      
+      <details id="with-b1e26b6e-6a74-4e81-8a49-b18ef81bfdae">
+        <summary><bdi>DiCapua - Gatekeepers of the Arab Past</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-b1e26b6e-6a74-4e81-8a49-b18ef81bfdae.a7874df7-3ad9-434d-8cf8-06f047ae52d2" class="link local" href="/notes/a7874df7-3ad9-434d-8cf8-06f047ae52d2/" dir="auto">Homogenous Time: Ibn Khaldun and Transaction Logs</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/b1e26b6e-6a74-4e81-8a49-b18ef81bfdae/">All of <bdi>DiCapua - Gatekeepers of the Arab Past</bdi> →</a>
+      </details>
+      
+      <details id="with-bf94e285-63e1-47ac-b228-2359842f79c7">
+        <summary><bdi>drafts</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-bf94e285-63e1-47ac-b228-2359842f79c7.a7874df7-3ad9-434d-8cf8-06f047ae52d2" class="link local" href="/notes/a7874df7-3ad9-434d-8cf8-06f047ae52d2/" dir="auto">Homogenous Time: Ibn Khaldun and Transaction Logs</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/">All of <bdi>drafts</bdi> →</a>
+      </details>
+      
+      <details id="with-44a22d1b-8486-4a01-9b5c-d275a848cc97">
+        <summary><bdi>ibn khaldun</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-44a22d1b-8486-4a01-9b5c-d275a848cc97.a7874df7-3ad9-434d-8cf8-06f047ae52d2" class="link local" href="/notes/a7874df7-3ad9-434d-8cf8-06f047ae52d2/" dir="auto">Homogenous Time: Ibn Khaldun and Transaction Logs</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/44a22d1b-8486-4a01-9b5c-d275a848cc97/">All of <bdi>ibn khaldun</bdi> →</a>
+      </details>
+      
+      <details id="with-d7a476e6-3506-4335-a5ec-12838c0f4b39">
+        <summary><bdi>Pursely - Familiar Futures</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-d7a476e6-3506-4335-a5ec-12838c0f4b39.a7874df7-3ad9-434d-8cf8-06f047ae52d2" class="link local" href="/notes/a7874df7-3ad9-434d-8cf8-06f047ae52d2/" dir="auto">Homogenous Time: Ibn Khaldun and Transaction Logs</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/d7a476e6-3506-4335-a5ec-12838c0f4b39/">All of <bdi>Pursely - Familiar Futures</bdi> →</a>
+      </details>
+      
+    </details>
+    
+  <ul class="backlinks"><li id="filed-6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0"><a class="link local" href="/notes/6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0/" dir="auto">broadcasting and multicast</a></li><li id="filed-fbe47ac8-2d5f-4d7b-927a-62dd19e529fc"><a class="link local" href="/notes/fbe47ac8-2d5f-4d7b-927a-62dd19e529fc/" dir="auto">bully algorithm</a></li><li id="filed-e5637e25-81a3-4ba2-85e8-0f1949e4b7f8"><a class="link local" href="/notes/e5637e25-81a3-4ba2-85e8-0f1949e4b7f8/" dir="auto">cap theorm (brewer&#39;s conjecture and the feasibility of consistent, available, partition-tolerant web services</a></li><li id="filed-5e6d1746-a542-4380-961e-1d323a5f1601"><a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" dir="auto">Cassandra</a></li><li id="filed-8121558b-8692-4487-b67e-f9f785d33d97"><a class="link local" href="/notes/8121558b-8692-4487-b67e-f9f785d33d97/" dir="auto">clocks (distributed systems)</a></li><li id="filed-89bcb0b1-6c3a-423d-a756-ef32ed382b31"><a class="link local" href="/notes/89bcb0b1-6c3a-423d-a756-ef32ed382b31/" dir="auto">dataflow</a></li><li id="filed-d2a2358c-6f5c-4ceb-b34f-6634151afabe"><a class="link local" href="/notes/d2a2358c-6f5c-4ceb-b34f-6634151afabe/" dir="auto">distributed systems for fun and profit</a></li><li id="filed-fdc93d37-4f12-461f-a77b-e4c43b61b499"><a class="link local" href="/notes/fdc93d37-4f12-461f-a77b-e4c43b61b499/" dir="auto">distributed transactions</a></li><li id="filed-1d4e85e9-e973-4231-9a17-140e1740de55"><a class="link local" href="/notes/1d4e85e9-e973-4231-9a17-140e1740de55/" dir="auto">gray failures</a></li><li id="filed-a7874df7-3ad9-434d-8cf8-06f047ae52d2"><a class="link local" href="/notes/a7874df7-3ad9-434d-8cf8-06f047ae52d2/" dir="auto">Homogenous Time: Ibn Khaldun and Transaction Logs</a></li><li id="filed-c7a4c32d-7710-4e0a-8bae-f27b577f7c05"><a class="link local" href="/notes/c7a4c32d-7710-4e0a-8bae-f27b577f7c05/" dir="auto">impossibility of consensus with one faulty process</a></li><li id="filed-a0a37a5e-a266-46b3-8148-d7a40a5f1f78"><a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" dir="auto">kubernetes (k8s)</a></li><li id="filed-1e6ed065-14da-40d3-9165-3441580a275d"><a class="link local" href="/notes/1e6ed065-14da-40d3-9165-3441580a275d/" dir="auto">physalia - amazon ebs</a></li><li id="filed-f6ab05a3-b84f-42db-8a9f-62470c836025"><a class="link local" href="/notes/f6ab05a3-b84f-42db-8a9f-62470c836025/" dir="auto">raft</a></li></ul>
+</section>
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

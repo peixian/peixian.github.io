@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>TCP SYNs · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>TCP SYNs</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="a041c5ae-6380-4abe-b357-87fc4f281de1">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">TCP SYNs</span> <a class="slug" href="/notes/a041c5ae-6380-4abe-b357-87fc4f281de1/" title="A041C5AE-6380-4ABE-B357-87FC4F281DE1" aria-label="Permanent link to TCP SYNs">[a041c5ae]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/851f079b-17d1-411f-988b-1248b5e0579d/" data-mention="851f079b-17d1-411f-988b-1248b5e0579d" title="networks" dir="auto">networks</a></p>
+<section class="block branch" id="r6-section-1"><details open=""><summary aria-label="1. What Are?" data-title="What Are?" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">What Are?</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://blog.cloudflare.com/syn-packet-handling-in-the-wild/" title="https://blog.cloudflare.com/syn-packet-handling-in-the-wild/">blog.cloudflare.com/syn-packet-handling-in-the-wild/</a></li>
+<li dir="auto">
+<p dir="auto">Two queues in TCP, one a SYN queue and one Accept Queue</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/dedc4f4185152ecc4c4e3041ea0eb321.png" alt="2020-04-27_21-45-03_screenshot.png" width="1138" height="640"/></p>
+</li>
+<li dir="auto">
+<p dir="auto">Syn queue responsible for storing inbound syn packets</p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="https://elixir.free-electrons.com/linux/v4.14.12/source/include/net/inet_sock.h#L73" title="https://elixir.free-electrons.com/linux/v4.14.12/source/include/net/inet_sock.h#L73">elixir.free-electrons.com/linux/v4.14.12/source/include/net/inet_sock.h#L73</a></li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r6-section-2"><details open=""><summary aria-label="2. Blogs" data-title="Blogs" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Blogs</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.snellman.net/blog/archive/2017-07-20-s3-mystery/" title="https://www.snellman.net/blog/archive/2017-07-20-s3-mystery/">www.snellman.net/blog/archive/2017-07-20-s3-mystery/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://kognitio.com/blog/syn-cookies-ate-my-dog-breaking-tcp-on-linux/" title="https://kognitio.com/blog/syn-cookies-ate-my-dog-breaking-tcp-on-linux/">kognitio.com/blog/syn-cookies-ate-my-dog-breaking-tcp-on-linux/</a></li>
+</ul>
+</details></section><section class="block branch" id="r6-section-3"><details open=""><summary aria-label="3. Commits" data-title="Commits" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Commits</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/freebsd/freebsd/commit/56ba0a68edde7b38323f81f9d56998b10668dd9e" title="https://github.com/freebsd/freebsd/commit/56ba0a68edde7b38323f81f9d56998b10668dd9e">github.com/freebsd/freebsd/commit/56ba0a68edde7b38323f81f9d56998b10668dd9e</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/freebsd/freebsd/commit/fc2be30b217171175bae209edb4f697cc0cb542d" title="https://github.com/freebsd/freebsd/commit/fc2be30b217171175bae209edb4f697cc0cb542d">github.com/freebsd/freebsd/commit/fc2be30b217171175bae209edb4f697cc0cb542d</a></li>
+</ul>
+</details></section><section class="block branch" id="r6-section-4"><details open=""><summary aria-label="4. Research" data-title="Research" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Research</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://link.springer.com/chapter/10.1007/978-3-642-36516-4_14" title="https://link.springer.com/chapter/10.1007/978-3-642-36516-4_14">link.springer.com/chapter/10.1007/978-3-642-36516-4_14</a></li>
+</ul>
+</details></section><section class="block branch" id="r6-section-5"><details open=""><summary aria-label="5. Handshake Process" data-title="Handshake Process" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Handshake Process</span></h2></header></summary><ol>
+<li dir="auto"><code>SYN</code> - Client sends a server a <code>SYN</code> packet with a random sequence number</li>
+<li dir="auto"><code>SYN-ACK</code> - Server responds with a <code>SYN-ACK</code> packet and increments the sequence number, and sets its own sequence number</li>
+<li dir="auto">Finally the client sends an <code>ACK</code> and acks the server sequence number</li>
+</ol>
+<ul>
+<li dir="auto">Both syns and acks are 32 bit ints</li>
+</ul>
+</details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r6-section-1"><a class="link local" href="#r6-section-1" title="What Are?"><span class="taxon">1. </span><bdi>What Are?</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-2"><a class="link local" href="#r6-section-2" title="Blogs"><span class="taxon">2. </span><bdi>Blogs</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-3"><a class="link local" href="#r6-section-3" title="Commits"><span class="taxon">3. </span><bdi>Commits</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-4"><a class="link local" href="#r6-section-4" title="Research"><span class="taxon">4. </span><bdi>Research</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r6-section-5"><a class="link local" href="#r6-section-5" title="Handshake Process"><span class="taxon">5. </span><bdi>Handshake Process</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+
+
+
+
+<section id="next-filing" class="next-filing">
+  <h2>Next in <bdi>networks</bdi></h2>
+  <a class="link local" href="/notes/97979793-5a77-4682-bfcc-95de7a7101da/" dir="auto">undersea fiber</a>
+</section>
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

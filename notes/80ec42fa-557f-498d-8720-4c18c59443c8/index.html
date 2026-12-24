@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Gu et al: Efficiently Modeling Long Sequences with Structured State Spaces · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>Gu et al: Efficiently Modeling Long Sequences with Structured State Spaces</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="80ec42fa-557f-498d-8720-4c18c59443c8">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">Gu et al: Efficiently Modeling Long Sequences with Structured State Spaces</span> <a class="slug" href="/notes/80ec42fa-557f-498d-8720-4c18c59443c8/" title="80EC42FA-557F-498D-8720-4C18C59443C8" aria-label="Permanent link to Gu et al: Efficiently Modeling Long Sequences with Structured State Spaces">[80ec42fa]</a></h1>
+  
+</header>
+
+<div id="note"><ul>
+<li dir="auto"><a class="link local" href="/notes/ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb/" data-mention="ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb" title="papers" id="ref-ee903e8e-e6f1-4f58-8b1d-ccbe0cd49ebb-1">papers</a>: <a class="link external bare-url" href="https://arxiv.org/pdf/2111.00396.pdf" title="https://arxiv.org/pdf/2111.00396.pdf">arxiv.org/pdf/2111.00396.pdf</a></li>
+<li dir="auto">Video: Efficiently Modeling Long Sequences with Structured State Spaces</li>
+<li dir="auto">
+<p dir="auto">Open review version: <a class="link external bare-url" href="https://openreview.net/pdf?id=uYLFoz1vlAC" title="https://openreview.net/pdf?id=uYLFoz1vlAC">openreview.net/pdf?id=uYLFoz1vlAC</a></p>
+<ul>
+<li dir="auto">review notes: <a class="link external bare-url" href="https://openreview.net/forum?id=uYLFoz1vlAC" title="https://openreview.net/forum?id=uYLFoz1vlAC">openreview.net/forum?id=uYLFoz1vlAC</a></li>
+</ul>
+</li>
+<li dir="auto">state space continious representation: <a class="link external bare-url" href="https://en.wikipedia.org/wiki/State-space_representation" title="https://en.wikipedia.org/wiki/State-space_representation">en.wikipedia.org/wiki/State-space_representation</a></li>
+<li dir="auto">previous work: <a class="link external bare-url" href="https://openreview.net/pdf?id=yWd42CWN3c" title="https://openreview.net/pdf?id=yWd42CWN3c">openreview.net/pdf?id=yWd42CWN3c</a></li>
+<li dir="auto">
+<p dir="auto">based off of hippo: <a class="link external bare-url" href="https://proceedings.neurips.cc/paper/2020/hash/102f0bb6efb3a6128a3c750dd16729be-Abstract.html" title="https://proceedings.neurips.cc/paper/2020/hash/102f0bb6efb3a6128a3c750dd16729be-Abstract.html">proceedings.neurips.cc/paper/2020/hash/102f0bb6efb3a6128a3c750dd16729be-Abstract.html</a></p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="https://papertalk.org/papertalks/9174" title="https://papertalk.org/papertalks/9174">papertalk.org/papertalks/9174</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/HazyResearch/hippo-code" title="https://github.com/HazyResearch/hippo-code">github.com/HazyResearch/hippo-code</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://proceedings.neurips.cc/paper/2020/file/102f0bb6efb3a6128a3c750dd16729be-Paper.pdf" title="https://proceedings.neurips.cc/paper/2020/file/102f0bb6efb3a6128a3c750dd16729be-Paper.pdf">proceedings.neurips.cc/paper/2020/file/102f0bb6efb3a6128a3c750dd16729be-Paper.pdf</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://crossminds.ai/video/hippo-recurrent-memory-with-optimal-polynomial-projections-606fddf7f43a7f2f827bf91d/" title="https://crossminds.ai/video/hippo-recurrent-memory-with-optimal-polynomial-projections-606fddf7f43a7f2f827bf91d/">crossminds.ai/video/hippo-recurrent-memory-with-optimal-polynomial-projections-606fddf7f43a7f2f827bf91d/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://proceedings.neurips.cc/paper/2020/file/102f0bb6efb3a6128a3c750dd16729be-Paper.pdf" title="https://proceedings.neurips.cc/paper/2020/file/102f0bb6efb3a6128a3c750dd16729be-Paper.pdf">proceedings.neurips.cc/paper/2020/file/102f0bb6efb3a6128a3c750dd16729be-Paper.pdf</a></li>
+</ul>
+</li>
+</ul>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. Past Similar Work: Legendre Memory Unit" data-title="Past Similar Work: Legendre Memory Unit" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Past Similar Work: Legendre Memory Unit</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.youtube.com/watch?v=8t64QaTdBcU" title="https://www.youtube.com/watch?v=8t64QaTdBcU">www.youtube.com/watch?v=8t64QaTdBcU</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://proceedings.neurips.cc/paper/2019/file/952285b9b7e7a1be5aa7849f32ffff05-Paper.pdf" title="https://proceedings.neurips.cc/paper/2019/file/952285b9b7e7a1be5aa7849f32ffff05-Paper.pdf">proceedings.neurips.cc/paper/2019/file/952285b9b7e7a1be5aa7849f32ffff05-Paper.pdf</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://arxiv.org/abs/2102.11417" title="https://arxiv.org/abs/2102.11417">arxiv.org/abs/2102.11417</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://en.wikipedia.org/wiki/Legendre_polynomials#Definition_by_construction_as_an_orthogonal_system" title="https://en.wikipedia.org/wiki/Legendre_polynomials#Definition_by_construction_as_an_orthogonal_system">en.wikipedia.org/wiki/Legendre_polynomials#Definition_by_construction_as_an_orthogonal_system</a></li>
+</ul>
+<section class="block branch" id="r3-section-2"><details open=""><summary aria-label="1.1. State space papers:" data-title="State space papers:" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">State space papers:</span></h3></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.sciencedirect.com/science/article/pii/S0022000067800096" title="https://www.sciencedirect.com/science/article/pii/S0022000067800096">www.sciencedirect.com/science/article/pii/S0022000067800096</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://orb.binghamton.edu/electrical_fac/3/" title="https://orb.binghamton.edu/electrical_fac/3/">orb.binghamton.edu/electrical_fac/3/</a></li>
+<li dir="auto"><a class="link external bare-url" href="http://web.mit.edu/2.14/www/Handouts/StateSpace.pdf" title="http://web.mit.edu/2.14/www/Handouts/StateSpace.pdf">web.mit.edu/2.14/www/Handouts/StateSpace.pdf</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.lunduniversity.lu.se/lup/publication/ba1ac2a2-373f-45d5-a633-7b36aeace6da" title="https://www.lunduniversity.lu.se/lup/publication/ba1ac2a2-373f-45d5-a633-7b36aeace6da">www.lunduniversity.lu.se/lup/publication/ba1ac2a2-373f-45d5-a633-7b36aeace6da</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://lucris.lub.lu.se/ws/portalfiles/portal/22584321/TEAT_7245.pdf" title="https://lucris.lub.lu.se/ws/portalfiles/portal/22584321/TEAT_7245.pdf">lucris.lub.lu.se/ws/portalfiles/portal/22584321/TEAT_7245.pdf</a></li>
+</ul>
+</details></section></details></section></div></section>
+
+</div>
+<footer>
+
+
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

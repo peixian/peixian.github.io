@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>inodes · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>inodes</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="bfc38046-7d0b-426f-ad0b-cfd070b1424c">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">inodes</span> <a class="slug" href="/notes/bfc38046-7d0b-426f-ad0b-cfd070b1424c/" title="BFC38046-7D0B-426F-AD0B-CFD070B1424C" aria-label="Permanent link to inodes">[bfc38046]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" data-mention="e00fa741-9906-4793-bc95-ac454362d138" title="linux" dir="auto">linux</a></p>
+<section class="block branch" id="r2-section-1"><details open=""><summary aria-label="1. What is an inode?" data-title="What is an inode?" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">What is an inode?</span></h2></header></summary><p dir="auto">A way to address a group of blocks on disk, each inode contains some metadata, but does not include the name.</p>
+<p dir="auto">
+  Each name can either be a hard link or a symlink. The inode keeps track of how many hard links there are to it. If there are 0 hard links, the inode is slated to be overwritten in the future.</p>
+<p dir="auto">
+  blocks [1,2,3,4] &lt;- inode &lt;- hardlink &lt;- symlink</p>
+<p dir="auto">
+  This can be examined in ext4 with <code>debugfs</code></p>
+</details></section></div></section>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2 notes</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="true">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="false">By phrase</button>
+    </div>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-777f756c-ef76-4cee-b592-fb2de8f54ff6">
+        
+        <a class="source-link link local" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/" title="Chubby" aria-label="Open Chubby"><bdi>Chubby</bdi></a> <span class="index-context">in <bdi>paxos</bdi></span>
+        
+        <details class="mention" data-section="r14-section-3">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Each file or directory within a chubby server is knownas a node (similar to a </span><span class="hit"><mark>inodes</mark>)</span></span>
+            <span class="locator"><bdi>Chubby</bdi> <span class="section-name">§ 2.1  Chubby Cell</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/777f756c-ef76-4cee-b592-fb2de8f54ff6/#ref-bfc38046-7d0b-426f-ad0b-cfd070b1424c-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-e00fa741-9906-4793-bc95-ac454362d138">
+        
+        <a class="source-link link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" title="linux" aria-label="Open linux"><bdi>linux</bdi></a>
+        
+        <details class="mention" data-section="r70-section-40">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>inodes</mark></span></span>
+            <span class="locator"><bdi>linux</bdi> <span class="section-name">§ 2.5.3  Files</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#ref-bfc38046-7d0b-426f-ad0b-cfd070b1424c-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

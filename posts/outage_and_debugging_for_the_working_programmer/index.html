@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>outage and debugging for the warring programmer · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>outage and debugging for the warring programmer</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="4a518710-373f-4ea5-9b55-444b61ae0ecb">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">outage and debugging for the warring programmer</span> <a class="slug" href="/notes/4a518710-373f-4ea5-9b55-444b61ae0ecb/" title="4A518710-373F-4EA5-9B55-444B61AE0ECB" aria-label="Permanent link to outage and debugging for the warring programmer">[4a518710]</a></h1>
+  
+</header>
+
+<div id="note"><p dir="auto">
+<a class="link local" href="/notes/bf94e285-63e1-47ac-b228-2359842f79c7/" data-mention="bf94e285-63e1-47ac-b228-2359842f79c7" title="drafts" id="ref-bf94e285-63e1-47ac-b228-2359842f79c7-1">drafts</a>, <a class="link local" href="/notes/c46dd1a4-ad17-4c2b-aa1b-e848250847ab/" data-mention="c46dd1a4-ad17-4c2b-aa1b-e848250847ab" title="postmortems and outages" id="ref-c46dd1a4-ad17-4c2b-aa1b-e848250847ab-1">postmortems and outages</a></p>
+<p dir="auto">
+I&#39;ve been shoring up our way of handling outages and issues at work lately, and I figured I&#39;d write up something about it, and how I try to handle outages. This post assumes you&#39;ve know what /proc is others are.</p>
+<ol>
+<li dir="auto">Alert comes in</li>
+<li dir="auto">
+<p dir="auto">Triage Mode</p>
+<ul>
+<li dir="auto">Outage? Are we violating SLO&#39;s? Check dashboards and alerts</li>
+<li dir="auto">Crash recovery? What happens if the service crashes right now, are in flight jobs recoverable, or would we violate data?</li>
+<li dir="auto">Rollback? Deployments? Fix forward? Figure this out before moving to the next stage</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Debugging mode</p>
+<ol>
+<li dir="auto">Is the information obvious in dashboards? Sometimes the answer is obvious with your specific metrics, sometimes it manifests as &#34;more 500s or TCP errors&#34;.</li>
+<li dir="auto">Flip service to debug mode, either via debug level logs or check the pprof port or whatever</li>
+<li dir="auto">
+<p dir="auto">Check logs, either via the cloud logger or box on the machine (if cloud logs are too slow). Check <code>ps aux | grep -i &lt;SERVICE_NAME&gt;</code>, usually log configuration is passed in via the command line or a special config</p>
+<ul>
+<li dir="auto">If not, then resort to <code>lsof</code> to find open files and see if anything looks like a log</li>
+<li dir="auto">
+<p dir="auto">Log analytics</p>
+<ul>
+<li dir="auto"><code>grep -i &lt;thing&gt; | cut -d &#34; &#34; | sort | uniq</code></li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Is the program stalled? Did the service crash and restart? Is there a core dump? Are the dependent services routable? OS error?</p>
+<ul>
+<li dir="auto">OOMKilled -&gt; check syslogs, check dmseg</li>
+<li dir="auto">Crashes -&gt; Pop the core dump and see if there&#39;s anything useful</li>
+<li dir="auto">Stalled -&gt; <code>ps aux | grep</code> and <code>strace interface=network -p &lt;PID&gt;</code>. Maybe <code>tcpdump</code> to validate that your services are actually recieving traffic.</li>
+<li dir="auto">Dependencies -&gt; Can you actually talk to your dependencies? This usually manifests in the logs first, but <code>ping &lt;DEP&gt;</code> or <code>nc</code> to check</li>
+<li dir="auto">OS Error -&gt; <code>dmesg</code></li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Other pathologies?</p>
+<ul>
+<li dir="auto">Deeper debugging needed, get a packet capture via <code>tcpdump -o</code> and place somewhere for retrying</li>
+<li dir="auto"><code>pprof</code>? <code>:observer</code>? <code>gdb~/~pdb</code>? Get something that allows you to inspect program internal state. Possibly the only real way to do this without dramatically impacting performance is sampling in <code>gdb</code>, take a snapshot every 10ms or something.</li>
+<li dir="auto">If you can redeploy and test with new logs, do it. If you can&#39;t (possibly because you don&#39;t know the conditions), the best you can do is get the right set of data to reproduce the metric.</li>
+</ul>
+</li>
+</ol>
+</li>
+</ol>
+</div></section>
+
+</div>
+<footer>
+
+
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

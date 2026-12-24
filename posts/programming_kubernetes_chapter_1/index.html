@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>programming kubernetes chapter 1 - intro · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>programming kubernetes chapter 1 - intro</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="1939b0e5-e867-4ef0-8d8f-a3cadeefda57">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">programming kubernetes chapter 1 - intro</span> <a class="slug" href="/notes/1939b0e5-e867-4ef0-8d8f-a3cadeefda57/" title="1939B0E5-E867-4EF0-8D8F-A3CADEEFDA57" aria-label="Permanent link to programming kubernetes chapter 1 - intro">[1939b0e5]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" data-mention="565a859a-81c4-493b-83c9-cb96d65c479b" title="hausenblas - programming kubernetes" dir="auto">hausenblas - programming kubernetes</a></p>
+<ul>
+<li dir="auto">Building native apps that speak to both the kubelet and the API server</li>
+<li dir="auto">
+<p dir="auto">Extension points</p>
+<ul>
+<li dir="auto"><code>cloud-controller-manager</code> integrates w/ the cloud</li>
+<li dir="auto"><code>kubelet</code> binary lets network/devices/storage and container runtimes</li>
+<li dir="auto"><code>kubectl</code> has plugins</li>
+<li dir="auto">extensions on API server</li>
+<li dir="auto">custom resources and controllers</li>
+<li dir="auto">custom API servers</li>
+<li dir="auto">scheduler extensions</li>
+</ul>
+</li>
+</ul>
+<section class="block branch" id="r6-section-1"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title"><a class="link local" href="/notes/f5441954-b74e-4ff3-be85-653d7b55ad50/" data-mention="f5441954-b74e-4ff3-be85-653d7b55ad50" title="controllers (k8s)" id="ref-f5441954-b74e-4ff3-be85-653d7b55ad50-1">controllers (k8s)</a>  and Operators</span></h2></header><details open=""><summary aria-label="1. controllers (k8s) and Operators" data-title="controllers (k8s) and Operators" data-number="1"></summary><ul>
+<li dir="auto">
+<p dir="auto">Controllers implement a control loop, watching the shared state of the cluster through the API server and making changes in an attempt to move the current state towards the desired state</p>
+<ul>
+<li dir="auto">Controllers act on core resources</li>
+<li dir="auto">Operators are controllers that encode some operational knowledge</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">the controllers pull info, computes the difference between the desired state and the current state, and updates accordingly</p>
+<ul>
+<li dir="auto">somewhat similar to <a class="link local" href="/notes/dfda3b4e-6216-4463-a8b3-37a0cb0f5b93/" data-mention="dfda3b4e-6216-4463-a8b3-37a0cb0f5b93" title="loss function" id="ref-dfda3b4e-6216-4463-a8b3-37a0cb0f5b93-1">loss function</a></li>
+</ul>
+</li>
+</ul>
+<section class="block branch" id="r6-section-2"><details open=""><summary aria-label="1.1. The control loop" data-title="The control loop" data-number="1.1"><header><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">The control loop</span></h3></header></summary><ul>
+<li dir="auto">Read state (hopefully event driven)</li>
+<li dir="auto">Change state</li>
+<li dir="auto">Update status via API server in etcd</li>
+<li dir="auto">repeat</li>
+</ul>
+<section class="block branch" id="r6-section-3"><details open=""><summary aria-label="1.1.1. Data structures used by the controller" data-title="Data structures used by the controller" data-number="1.1.1"><header><h4 class="tree-heading"><span class="taxon">1.1.1. </span><span class="section-title">Data structures used by the controller</span></h4></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Informers</p>
+<ul>
+<li dir="auto">Obtains the state of a cluster, often with a resync mechanism</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Work queues</p>
+<ul>
+<li dir="auto">used for event handler that handles the queuing of state changes</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r6-section-4"><details open=""><summary aria-label="1.1.2. State transitions" data-title="State transitions" data-number="1.1.2"><header><h4 class="tree-heading"><span class="taxon">1.1.2. </span><span class="section-title">State transitions</span></h4></header></summary><ul>
+<li dir="auto">k8s iteratively determines what is the next command to run, when no commands can be run, cluster is in <em>steady state</em></li>
+<li dir="auto">
+<p dir="auto">Kubernetes objects</p>
+<ul>
+<li dir="auto">
+<p dir="auto">kube object store is a set of kube objects</p>
+<ul>
+<li dir="auto">kube objects are data records that come in <code>kinds</code></li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">controller transitions can cascade into one another, state transition from one controller can cause another to happen</li>
+<li dir="auto">therefore kube objects are records of intent, not records of fact</li>
+<li dir="auto">ultimately kube does not make coordinated efforts to transition into a desired state</li>
+</ul>
+</details></section><section class="block branch" id="r6-section-5"><details open=""><summary aria-label="1.1.3. Operators" data-title="Operators" data-number="1.1.3"><header><h4 class="tree-heading"><span class="taxon">1.1.3. </span><span class="section-title">Operators</span></h4></header></summary><p dir="auto">Operators encode specific knowledge about the underlying resource, allowing it to manage specific state, shipping with <a class="link local" href="/notes/88b7fcaa-1e3b-4a6e-9bd0-c746983dbb8c/" data-mention="88b7fcaa-1e3b-4a6e-9bd0-c746983dbb8c" title="custom resource definitions (crds)" id="ref-88b7fcaa-1e3b-4a6e-9bd0-c746983dbb8c-1">custom resource definitions (crds)</a> and custom controllers</p>
+<p dir="auto">
+    For example, a <a class="link local" href="/notes/5e6d1746-a542-4380-961e-1d323a5f1601/" data-mention="5e6d1746-a542-4380-961e-1d323a5f1601" title="Cassandra" id="ref-5e6d1746-a542-4380-961e-1d323a5f1601-1">Cassandra</a> operator can balance nodes accordingly</p>
+</details></section></details></section></details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r6-section-1"><a class="link local" href="#r6-section-1" title="controllers (k8s) and Operators"><span class="taxon">1. </span><bdi>controllers (k8s) and Operators</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r6-section-2"><a class="link local" href="#r6-section-2" title="The control loop"><span class="taxon">1.1. </span><bdi>The control loop</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r6-section-3"><a class="link local" href="#r6-section-3" title="Data structures used by the controller"><span class="taxon">1.1.1. </span><bdi>Data structures used by the controller</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r6-section-4"><a class="link local" href="#r6-section-4" title="State transitions"><span class="taxon">1.1.2. </span><bdi>State transitions</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r6-section-5"><a class="link local" href="#r6-section-5" title="Operators"><span class="taxon">1.1.3. </span><bdi>Operators</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1 note</span></h2>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-565a859a-81c4-493b-83c9-cb96d65c479b">
+        
+        <a class="source-link link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/" title="hausenblas - programming kubernetes" aria-label="Open hausenblas - programming kubernetes"><bdi>hausenblas - programming kubernetes</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>programming kubernetes chapter 1 - intro</mark></span></span>
+            <span class="locator"><bdi>hausenblas - programming kubernetes</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/565a859a-81c4-493b-83c9-cb96d65c479b/#ref-1939b0e5-e867-4ef0-8d8f-a3cadeefda57-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>kafka · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>kafka</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="b99d51cf-2aed-4239-831f-66a4f026b8d5">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">kafka</span> <a class="slug" href="/notes/b99d51cf-2aed-4239-831f-66a4f026b8d5/" title="B99D51CF-2AED-4239-831F-66A4F026B8D5" aria-label="Permanent link to kafka">[b99d51cf]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">Computers</a></p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.cloudkarafka.com/blog/2019-09-28-what-does-in-sync-in-apache-kafka-really-mean.html" title="https://www.cloudkarafka.com/blog/2019-09-28-what-does-in-sync-in-apache-kafka-really-mean.html">www.cloudkarafka.com/blog/2019-09-28-what-does-in-sync-in-apache-kafka-really-mean.html</a></li>
+</ul>
+<section class="block branch" id="r14-section-1"><details open=""><summary aria-label="1. Kafka Debugging" data-title="Kafka Debugging" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Kafka Debugging</span></h2></header></summary><ul>
+<li dir="auto">CP kafka has tools installed under <code>/usr/local/bin</code></li>
+<li dir="auto">
+<p dir="auto">Example:</p>
+<div class="src src-sh">
+<div class="highlight">
+<pre tabindex="0">/usr/bin/kafka-run-class kafka.tools.MirrorMaker --consumer.config source.config \
+--producer.config dest.config \
+--whitelist &#39;.*&#39;
+</pre>
+</div>
+</div>
+</li>
+<li dir="auto">
+<p dir="auto">Can check consumer status with</p>
+<div class="src src-sh">
+<div class="highlight">
+<pre tabindex="0">  /usr/bin/kafka-consumer-groups --bootstrap-server &lt;server:9092 --describe --group notification
+  # or
+  /usr/bin/kafka-consumer-groups --bootstrap-server &lt;server&gt;:9092 --list
+</pre>
+</div>
+</div>
+</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-2"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">SmallRye (<a class="link local" href="/notes/0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0/" data-mention="0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0" title="java" id="ref-0e4e6abb-2cd6-4d9e-9e8f-2b2b1500b2f0-1">java</a>)</span></h2></header><details open=""><summary aria-label="2. SmallRye (java)" data-title="SmallRye (java)" data-number="2"></summary><ul>
+<li dir="auto">
+<p dir="auto">Framework that abstracts over multiple queues, allowing you to send to multiple kafkas</p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="https://smallrye.io/smallrye-reactive-messaging/latest/" title="https://smallrye.io/smallrye-reactive-messaging/latest/">smallrye.io/smallrye-reactive-messaging/latest/</a></li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-3"><details open=""><summary aria-label="3. Design" data-title="Design" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Design</span></h2></header></summary><section class="block branch" id="r14-section-4"><details open=""><summary aria-label="3.1. Producers" data-title="Producers" data-number="3.1"><header><h3 class="tree-heading"><span class="taxon">3.1. </span><span class="section-title">Producers</span></h3></header></summary><p dir="auto"><img loading="lazy" decoding="async" src="/assets/6ac993ae4d462a2406b1360adbaf5b26.png" alt="2024-03-09_19-44-45_screenshot.png" width="1378" height="744"/></p>
+<ul>
+<li dir="auto">Producer makes new messages</li>
+<li dir="auto">
+<p dir="auto">Components</p>
+<ul>
+<li dir="auto">Producer record: a record is kept for each message created, made of <code>&lt;topic&gt;, &lt;key/partition&gt;, &lt;value&gt;</code></li>
+<li dir="auto">Serializer: first thing a producer does to a message is to serialize the data into byte arrays</li>
+<li dir="auto">
+<p dir="auto">Partitioner: after serialization, it returns the parittions of a specific topic where the message should be assigned to. If there&#39;s a key, it uses a hash function on the message key (CRC32)</p>
+<ul>
+<li dir="auto">If it&#39;s a partition, it just assigns it to that partition</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">Default is one partition for each topic.</li>
+<li dir="auto">Producers already know which topic and partition the message should be written to, and sends it to the appropriate broker</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-5"><details open=""><summary aria-label="3.2. Broker" data-title="Broker" data-number="3.2"><header><h3 class="tree-heading"><span class="taxon">3.2. </span><span class="section-title">Broker</span></h3></header></summary><p dir="auto"><img loading="lazy" decoding="async" src="/assets/6a244874528937d3d22262fd3c023585.png" alt="2024-03-09_19-47-42_screenshot.png" width="1106" height="652"/></p>
+<ul>
+<li dir="auto">Workers in kafka, which assign offsets to each message and stores them on disk</li>
+<li dir="auto">There&#39;s a cluster controller, elected via Paxos from <a class="link local" href="/notes/c159b3c2-f80e-4621-8187-3d7ffb2b06c3/" data-mention="c159b3c2-f80e-4621-8187-3d7ffb2b06c3" title="Zookeeper" id="ref-c159b3c2-f80e-4621-8187-3d7ffb2b06c3-1">Zookeeper</a>, now <a class="link local" href="/notes/f6ab05a3-b84f-42db-8a9f-62470c836025/" data-mention="f6ab05a3-b84f-42db-8a9f-62470c836025" title="raft" id="ref-f6ab05a3-b84f-42db-8a9f-62470c836025-1">raft</a>, which is responsbile for assigning partitions to brokers, elects partition leaders, and monitors broker failures</li>
+<li dir="auto">Since there&#39;s multiple brokers, it allows you to scale horizontally.</li>
+<li dir="auto">Tunable replication across different brokers</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-6"><details open=""><summary aria-label="3.3. Consumers" data-title="Consumers" data-number="3.3"><header><h3 class="tree-heading"><span class="taxon">3.3. </span><span class="section-title">Consumers</span></h3></header></summary><ul>
+<li dir="auto">Consumers organize themselves into consumer groups, which are keep the offset of the last ACKed message</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-7"><details open=""><summary aria-label="3.4. Efficiency" data-title="Efficiency" data-number="3.4"><header><h3 class="tree-heading"><span class="taxon">3.4. </span><span class="section-title">Efficiency</span></h3></header></summary><section class="block branch" id="r14-section-8"><header class="fold-label"><h4 class="tree-heading"><span class="taxon">3.4.1. </span><span class="section-title"><a class="link local" href="/notes/00df33a8-c997-49fc-97b2-8f7429e55bf6/" data-mention="00df33a8-c997-49fc-97b2-8f7429e55bf6" title="storage" id="ref-00df33a8-c997-49fc-97b2-8f7429e55bf6-1">storage</a> layout is simple</span></h4></header><details open=""><summary aria-label="3.4.1. storage layout is simple" data-title="storage layout is simple" data-number="3.4.1"></summary><p dir="auto"><img loading="lazy" decoding="async" src="/assets/da4529304a73012b5e59e55ae0c5a229.png" alt="2024-03-09_19-53-09_screenshot.png" width="618" height="738"/></p>
+<ul>
+<li dir="auto">a partition is &#34;just&#34; one big file, really a logical log that comprises a set of segement files approximately the same size.</li>
+<li dir="auto">new messages are appended to the end of the file, and there&#39;s some metadata that tracks the offsets each table has (similar to a sstable)</li>
+<li dir="auto">
+<p dir="auto">Similar to blocks on datastores, you can just delete old chunks of logs as they expire</p>
+<ul>
+<li dir="auto">every message has its id, but internally kafka addresses each message by it&#39;s logical offset</li>
+</ul>
+</li>
+<li dir="auto">when aconsumer sends a pull request to a broker, the broker keeps a data buffer ready for consumption. The broker then proceeds to read off of the different segements</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-9"><details open=""><summary aria-label="3.4.2. Efficient transfer" data-title="Efficient transfer" data-number="3.4.2"><header><h4 class="tree-heading"><span class="taxon">3.4.2. </span><span class="section-title">Efficient transfer</span></h4></header></summary><ul>
+<li dir="auto">Data flows in batches, producers can dispatch multiple requests and consumers can ack batches back</li>
+<li dir="auto">Aggressively caches the data in RAM via the filesystem</li>
+<li dir="auto">
+<p dir="auto">for subscriptions, kafka uses a <code>sendfile</code> syscall that bypasses the application/kernel buffers by copying directly from one fd to another</p>
+<p dir="auto"><img loading="lazy" decoding="async" src="/assets/ccc1e9a693f1750f9c0077b73302a959.png" alt="2024-03-09_19-53-00_screenshot.png" width="1322" height="310"/></p>
+</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-10"><details open=""><summary aria-label="3.4.3. Stateless broker" data-title="Stateless broker" data-number="3.4.3"><header><h4 class="tree-heading"><span class="taxon">3.4.3. </span><span class="section-title">Stateless broker</span></h4></header></summary><ul>
+<li dir="auto">Consumption done by the consumer state is held in ZK, which helps in case of consumer failures.</li>
+<li dir="auto">Kafka&#39;s usage of time based SLA&#39;s (rentention time) is what allows the brokers to delete messages even when the consumer hasn&#39;t acked it</li>
+<li dir="auto">Consumers can also rewind, as it allows you to go back on offsets if there&#39;s errors</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r14-section-11"><details open=""><summary aria-label="3.5. Distributed coordination" data-title="Distributed coordination" data-number="3.5"><header><h3 class="tree-heading"><span class="taxon">3.5. </span><span class="section-title">Distributed coordination</span></h3></header></summary><ul>
+<li dir="auto">Partitions are the smallest unit of parallelism, and those need to be consumed by a single consumer</li>
+<li dir="auto">No specific manager nodes</li>
+<li dir="auto">
+<p dir="auto"><a class="link local" href="/notes/c159b3c2-f80e-4621-8187-3d7ffb2b06c3/" data-mention="c159b3c2-f80e-4621-8187-3d7ffb2b06c3" title="Zookeeper" id="ref-c159b3c2-f80e-4621-8187-3d7ffb2b06c3-2">Zookeeper</a> is responsible for keeping track of</p>
+<ul>
+<li dir="auto">addition or removal of consumers and brokers</li>
+<li dir="auto">registers consumers and brokers by creating emphemeral nodes</li>
+<li dir="auto">all the brokers try to create an emphemeral node called a controller, but only one succeeds. The first one is the leader</li>
+<li dir="auto">Rebalances processes in case brokers or consumers are added or removed</li>
+<li dir="auto">Maintain the consumption from brokers and track the offset of the last consumed messages of a partition</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">ZK registries</p>
+<ul>
+<li dir="auto">Consumer registry - saves information in the consumer registry whenever it starts, has consumer group and subscribed topics</li>
+<li dir="auto">Broker registry - saves information in the broker registry, has the hostname, port, and set of partitions</li>
+<li dir="auto">Ownership registry - which consumer id is consuming from a specific partition</li>
+<li dir="auto">Offset registry - stores info related to each subscribed partition</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Rebalancing has to occur when a consumer or producer dies, but this means that message delivery has to stop</p>
+<ul>
+<li dir="auto">During rebalancing, different consumers have to take ownership of different partitions that are being read from. This means that they create ZK nodes to track them</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-12"><details open=""><summary aria-label="3.6. Delivery guarnetees" data-title="Delivery guarnetees" data-number="3.6"><header><h3 class="tree-heading"><span class="taxon">3.6. </span><span class="section-title">Delivery guarnetees</span></h3></header></summary><ul>
+<li dir="auto">
+<p dir="auto">At-least-once delivery</p>
+<ul>
+<li dir="auto">default, delivers each message once to each consumer group.</li>
+<li dir="auto">Post rebalancing, just continue reading from the last offset</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Exactly once</p>
+<ul>
+<li dir="auto">We can use unique keys in the messages and write the results to a system that supports keys</li>
+<li dir="auto">Records and offsets can be saved somewhere else to dedup on the client end</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">In-order delivery</p>
+<ul>
+<li dir="auto">Kafka guarnetees that messages in a partition are delivered in a specific order</li>
+<li dir="auto">No guarentees across multiple partitions</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Fault tolerance</p>
+<ul>
+<li dir="auto">Avoids log corruption with CRC checks on the created logs</li>
+<li dir="auto">
+<p dir="auto">Also replicates the partitions between different nodes</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Replicas that do not lag are called in-sync replicas</p>
+<ul>
+<li dir="auto">considered to be replicas that have sent a heartbeat to ZK in the last 6 seconds (user configurable)</li>
+<li dir="auto">replicas that fetched messages from the leader in the last 10 seconds (user confiugurable)</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r14-section-13"><details open=""><summary aria-label="3.7. Design Wisdom" data-title="Design Wisdom" data-number="3.7"><header><h3 class="tree-heading"><span class="taxon">3.7. </span><span class="section-title">Design Wisdom</span></h3></header></summary><ul>
+<li dir="auto">Uses unconventional design, such as brokers not keeping state and not guarenteeing cross-partition ordering, but this pushes users to think more about parellism</li>
+<li dir="auto">Key thing is that brokers do not keep state, state is kept in ZK</li>
+</ul>
+</details></section></details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r14-section-1"><a class="link local" href="#r14-section-1" title="Kafka Debugging"><span class="taxon">1. </span><bdi>Kafka Debugging</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-2"><a class="link local" href="#r14-section-2" title="SmallRye (java)"><span class="taxon">2. </span><bdi>SmallRye (java)</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r14-section-3"><a class="link local" href="#r14-section-3" title="Design"><span class="taxon">3. </span><bdi>Design</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-4"><a class="link local" href="#r14-section-4" title="Producers"><span class="taxon">3.1. </span><bdi>Producers</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-5"><a class="link local" href="#r14-section-5" title="Broker"><span class="taxon">3.2. </span><bdi>Broker</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-6"><a class="link local" href="#r14-section-6" title="Consumers"><span class="taxon">3.3. </span><bdi>Consumers</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-7"><a class="link local" href="#r14-section-7" title="Efficiency"><span class="taxon">3.4. </span><bdi>Efficiency</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-8"><a class="link local" href="#r14-section-8" title="storage layout is simple"><span class="taxon">3.4.1. </span><bdi>storage layout is simple</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-9"><a class="link local" href="#r14-section-9" title="Efficient transfer"><span class="taxon">3.4.2. </span><bdi>Efficient transfer</bdi></a></li>
+    
+      <li class="toc-depth-2" data-target="r14-section-10"><a class="link local" href="#r14-section-10" title="Stateless broker"><span class="taxon">3.4.3. </span><bdi>Stateless broker</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-11"><a class="link local" href="#r14-section-11" title="Distributed coordination"><span class="taxon">3.5. </span><bdi>Distributed coordination</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-12"><a class="link local" href="#r14-section-12" title="Delivery guarnetees"><span class="taxon">3.6. </span><bdi>Delivery guarnetees</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r14-section-13"><a class="link local" href="#r14-section-13" title="Design Wisdom"><span class="taxon">3.7. </span><bdi>Design Wisdom</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1 note</span></h2>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-092fd8bd-ad47-4447-9172-f373aef0b3d0">
+        
+        <a class="source-link link local" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/" title="big data processing" aria-label="Open big data processing"><bdi>big data processing</bdi></a>
+        
+        <details class="mention" data-section="r8-section-7">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>kafka</mark></span></span>
+            <span class="locator"><bdi>big data processing</bdi> <span class="section-name">§ 3  kafka</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/092fd8bd-ad47-4447-9172-f373aef0b3d0/#ref-b99d51cf-2aed-4239-831f-66a4f026b8d5-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <h2>Filed here <span class="relation-count">2</span></h2>
+    
+    <details class="pairs"><summary>By subject</summary>
+      
+      <details id="with-6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0">
+        <summary><bdi>broadcasting and multicast</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0.bffe592e-7a99-4b20-933d-5fc66762996e" class="link local" href="/notes/bffe592e-7a99-4b20-933d-5fc66762996e/" dir="auto">exactly once semantics in kafka (atomic broadcast)</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/6fc1fce6-2e7f-47ab-aee0-bffb83b8aef0/">All of <bdi>broadcasting and multicast</bdi> →</a>
+      </details>
+      
+    </details>
+    
+  <ul class="backlinks"><li id="filed-bffe592e-7a99-4b20-933d-5fc66762996e"><a class="link local" href="/notes/bffe592e-7a99-4b20-933d-5fc66762996e/" dir="auto">exactly once semantics in kafka (atomic broadcast)</a></li><li id="filed-811c5ef1-57d4-4fc9-88d7-cfbd64e1789d"><a class="link local" href="/notes/811c5ef1-57d4-4fc9-88d7-cfbd64e1789d/" dir="auto">kafka streams</a></li></ul>
+</section>
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

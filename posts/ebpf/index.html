@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>ebpf · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>ebpf</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="4736790b-b0f1-47fb-be50-0a681ea257d2">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">ebpf</span> <a class="slug" href="/notes/4736790b-b0f1-47fb-be50-0a681ea257d2/" title="4736790B-B0F1-47FB-BE50-0A681EA257D2" aria-label="Permanent link to ebpf">[4736790b]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/851f079b-17d1-411f-988b-1248b5e0579d/" data-mention="851f079b-17d1-411f-988b-1248b5e0579d" title="networks" dir="auto">networks</a> · <a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" data-mention="e00fa741-9906-4793-bc95-ac454362d138" title="linux" dir="auto">linux</a></p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="https://blog.pixielabs.ai/ebpf" title="https://blog.pixielabs.ai/ebpf">blog.pixielabs.ai/ebpf</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://docs.cilium.io/en/v1.9/" title="https://docs.cilium.io/en/v1.9/">docs.cilium.io/en/v1.9/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://blogs.igalia.com/dpino/2019/01/07/introduction-to-xdp-and-ebpf/" title="https://blogs.igalia.com/dpino/2019/01/07/introduction-to-xdp-and-ebpf/">blogs.igalia.com/dpino/2019/01/07/introduction-to-xdp-and-ebpf/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://lwn.net/Articles/603983/" title="https://lwn.net/Articles/603983/">lwn.net/Articles/603983/</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.joyfulbikeshedding.com/blog/2019-01-31-full-system-dynamic-tracing-on-linux-using-ebpf-and-bpftrace.html" title="https://www.joyfulbikeshedding.com/blog/2019-01-31-full-system-dynamic-tracing-on-linux-using-ebpf-and-bpftrace.html">www.joyfulbikeshedding.com/blog/2019-01-31-full-system-dynamic-tracing-on-linux-using-ebpf-and-bpftrace.html</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://ebpf-docs.dylanreimerink.nl/" title="https://ebpf-docs.dylanreimerink.nl/">ebpf-docs.dylanreimerink.nl/</a></li>
+<li dir="auto"><a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" data-mention="e00fa741-9906-4793-bc95-ac454362d138" title="linux" id="ref-e00fa741-9906-4793-bc95-ac454362d138-1">linux</a> lore page: <a class="link external bare-url" href="https://lore.kernel.org/bpf/" title="https://lore.kernel.org/bpf/">lore.kernel.org/bpf/</a></li>
+</ul>
+<section class="block branch" id="r3-section-1"><details open=""><summary aria-label="1. ebpf architecture" data-title="ebpf architecture" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">ebpf architecture</span></h2></header></summary><div class="src src-text">
+<div class="highlight">
+<pre tabindex="0">  [High-Level Code (C)]
+           |
+           v
+  [1. Compiler Frontend (Clang)]
+           |
+           | (Generates)
+           v
+  [2. LLVM Intermediate Representation (IR)]
+           |
+           | (Optimizations)
+           v
+  [3. Compiler Middle End (LLVM Optimizer)]
+           |
+           | (Translates)
+           v
+  [4. Compiler Backend (eBPF Target in LLVM)]
+           |
+           | (eBPF Bytecode)
+           v
+  [5. eBPF Loader (libbpf)]
+           |
+           | (Verification and JIT Compilation)
+           v
+  [6. Linux Kernel (eBPF VM)]
+</pre>
+</div>
+</div>
+</details></section><section class="block branch" id="r3-section-2"><details open=""><summary aria-label="2. Elastic Universal Profiling Agent" data-title="Elastic Universal Profiling Agent" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Elastic Universal Profiling Agent</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.elastic.co/de/blog/elastic-universal-profiling-agent-open-source" title="https://www.elastic.co/de/blog/elastic-universal-profiling-agent-open-source">www.elastic.co/de/blog/elastic-universal-profiling-agent-open-source</a></li>
+</ul>
+</details></section></div></section>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1 note</span></h2>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-e00fa741-9906-4793-bc95-ac454362d138">
+        
+        <a class="source-link link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" title="linux" aria-label="Open linux"><bdi>linux</bdi></a>
+        
+        <details class="mention" data-section="r70-section-44">
+          <summary>
+            <span class="excerpt bare" dir="auto"><span></span><span class="hit"><mark>ebpf</mark></span></span>
+            <span class="locator"><bdi>linux</bdi> <span class="section-name">§ 5  Tracing</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/#ref-4736790b-b0f1-47fb-be50-0a681ea257d2-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+<section id="filed" tabindex="-1">
+  <h2>Filed here <span class="relation-count">1</span></h2>
+    
+    <details class="pairs"><summary>By subject</summary>
+      
+      <details id="with-a0a37a5e-a266-46b3-8148-d7a40a5f1f78">
+        <summary><bdi>kubernetes (k8s)</bdi><span class="relation-count">1</span></summary>
+        <ol>
+          <li><a id="with-a0a37a5e-a266-46b3-8148-d7a40a5f1f78.1185ab96-494e-4825-8a1b-6a91be22a9b8" class="link local" href="/notes/1185ab96-494e-4825-8a1b-6a91be22a9b8/" dir="auto">kubectl-trace</a></li>
+        </ol>
+        <a class="link local topic" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/">All of <bdi>kubernetes (k8s)</bdi> →</a>
+      </details>
+      
+    </details>
+    
+  <ul class="backlinks"><li id="filed-1185ab96-494e-4825-8a1b-6a91be22a9b8"><a class="link local" href="/notes/1185ab96-494e-4825-8a1b-6a91be22a9b8/" dir="auto">kubectl-trace</a></li></ul>
+</section>
+
+
+
+<section id="related" tabindex="-1">
+  <h2>See also</h2>
+  <ul class="backlinks">
+    <li id="related-19792d91-9c61-4200-a9c4-9b523d13da41"><a class="link local" href="/notes/19792d91-9c61-4200-a9c4-9b523d13da41/" dir="auto">kernel bypass</a> <span class="index-context" dir="auto">linux · networks</span></li>
+  </ul>
+</section>
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

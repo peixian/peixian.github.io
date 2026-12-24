@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>load balancing · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>load balancing</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="e1b7cc98-50da-466a-b9dd-65fbdc6d371c">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">load balancing</span> <a class="slug" href="/notes/e1b7cc98-50da-466a-b9dd-65fbdc6d371c/" title="E1B7CC98-50DA-466A-B9DD-65FBDC6D371C" aria-label="Permanent link to load balancing">[e1b7cc98]</a></h1>
+  
+</header>
+
+<div id="note"><p dir="auto"><a class="link local" href="/notes/60e89de2-2826-4c7f-9df6-69a0c00f11a2/" data-mention="60e89de2-2826-4c7f-9df6-69a0c00f11a2" title="distributed systems" id="ref-60e89de2-2826-4c7f-9df6-69a0c00f11a2-1">distributed systems</a></p>
+<section class="block branch" id="r11-section-1"><details open=""><summary aria-label="1. Algorithms Per Server" data-title="Algorithms Per Server" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Algorithms Per Server</span></h2></header></summary><p dir="auto"><img loading="lazy" decoding="async" src="/assets/7a0f0cde89524cb38858d2776844b3ae.png" alt="2024-02-10_18-20-00_screenshot.png" width="1332" height="1136"/></p>
+<section class="block branch" id="r11-section-2"><header class="fold-label"><h3 class="tree-heading"><span class="taxon">1.1. </span><span class="section-title">Leaky Bucket Algorithm</span> <a class="slug" href="/notes/e4795d65-4d5b-4b11-a9a4-5ea39181b4d5/" title="E4795D65-4D5B-4B11-A9A4-5EA39181B4D5" aria-label="Open this section on its own">[e4795d65]</a></h3></header><details open="" data-context="/notes/e4795d65-4d5b-4b11-a9a4-5ea39181b4d5/"><summary aria-label="1.1. Leaky Bucket Algorithm" data-title="Leaky Bucket Algorithm" data-number="1.1"></summary><ul>
+<li dir="auto">Has known properties of capacity (<span class="org-math" data-display="false" data-tex="C">$C$</span>), inflow rate (<span class="org-math" data-display="false" data-tex="R_{in}">$R_{in}$</span>), and outflow rate (<span class="org-math" data-display="false" data-tex="R_{out}">$R_{out}$</span>).</li>
+<li dir="auto">As requests come in, check if the bucket is full, and drop it</li>
+<li dir="auto">Good for avoiding bursts of requests downstream</li>
+<li dir="auto">Slow processing will stall the entire queue</li>
+</ul>
+</details></section><section class="block branch" id="r11-section-3"><details open=""><summary aria-label="1.2. Token Bucket Algorithm" data-title="Token Bucket Algorithm" data-number="1.2"><header><h3 class="tree-heading"><span class="taxon">1.2. </span><span class="section-title">Token Bucket Algorithm</span></h3></header></summary><ul>
+<li dir="auto">Bucket has predefined capacity of tokens, each bucket is periodically filled with tokens at a constant rate. Checks for tokens in a bucket every time we recieve a request</li>
+<li dir="auto">Similar to leaky bucket, but allows for bursts of traffic to come in, and space efficient. At time cutoffs for token refills, however, it could slightly exceed</li>
+</ul>
+</details></section><section class="block branch" id="r11-section-4"><details open=""><summary aria-label="1.3. Fixed Window" data-title="Fixed Window" data-number="1.3"><header><h3 class="tree-heading"><span class="taxon">1.3. </span><span class="section-title">Fixed Window</span></h3></header></summary><p dir="auto"><img loading="lazy" decoding="async" src="/assets/034adc7ad206aa534dbba521893359b9.png" alt="2024-02-10_18-15-30_screenshot.png" width="1144" height="560"/></p>
+<ul>
+<li dir="auto">Same as the others, but has problems like the token one where edges can allow for more requests than normal.</li>
+<li dir="auto">Biggest danger is that a consistent burst of traffic at the window edges could overflow</li>
+</ul>
+</details></section><section class="block branch" id="r11-section-5"><details open=""><summary aria-label="1.4. Sliding Window Log" data-title="Sliding Window Log" data-number="1.4"><header><h3 class="tree-heading"><span class="taxon">1.4. </span><span class="section-title">Sliding Window Log</span></h3></header></summary><ul>
+<li dir="auto">LB keeps track of timestamps when things arrive, whenever a request arrives, we look back and count how many are available.</li>
+<li dir="auto">Avoids the issue of edges, but requires extra memory</li>
+</ul>
+</details></section><section class="block branch" id="r11-section-6"><details open=""><summary aria-label="1.5. Sliding Window Counter" data-title="Sliding Window Counter" data-number="1.5"><header><h3 class="tree-heading"><span class="taxon">1.5. </span><span class="section-title">Sliding Window Counter</span></h3></header></summary><ul>
+<li dir="auto">Divide time into various windows. Keep a sliding window over them, and count how many.</li>
+<li dir="auto">Avoids the issue edges, but has problems in that it assumes previous window requests are distributed evenly across the window time</li>
+<li dir="auto">Smoothes out the burst</li>
+</ul>
+</details></section></details></section><section class="block branch" id="r11-section-7" data-outline=""><details open=""><summary aria-label="2. Distribution Algorithms" data-title="Distribution Algorithms" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Distribution Algorithms</span></h2></header></summary><section class="block branch" id="r11-section-8" data-outline="" tabindex="-1"><header><h3 class="tree-heading"><span class="taxon">2.1. </span><span class="section-title"><a class="link local" href="/notes/846b20e1-af89-41da-afa1-8b4af83eb090/" data-mention="846b20e1-af89-41da-afa1-8b4af83eb090" title="Consistent Hashing" id="ref-846b20e1-af89-41da-afa1-8b4af83eb090-1">Consistent Hashing</a></span></h3></header></section><section class="block branch" id="r11-section-9" data-outline="" tabindex="-1"><header><h3 class="tree-heading"><span class="taxon">2.2. </span><span class="section-title"><a class="link local" href="/notes/aa4ab8fb-bfc1-4841-a634-a97e8642c6ce/" data-mention="aa4ab8fb-bfc1-4841-a634-a97e8642c6ce" title="Adya et al: Slicer Auto-Sharding for Datacenter Applications" id="ref-aa4ab8fb-bfc1-4841-a634-a97e8642c6ce-1">Adya et al: Slicer Auto-Sharding for Datacenter Applications.pdf</a></span></h3></header></section></details></section><section class="block branch" id="r11-section-10"><details open=""><summary aria-label="3. Implementations" data-title="Implementations" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Implementations</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/facebookincubator/katran?tab=readme-ov-file" title="https://github.com/facebookincubator/katran?tab=readme-ov-file">github.com/facebookincubator/katran?tab=readme-ov-file</a> L4 loadbalancer (shiv/katran)</li>
+<li dir="auto">Proxygen - <a class="link external bare-url" href="https://github.com/facebook/proxygen" title="https://github.com/facebook/proxygen">github.com/facebook/proxygen</a></li>
+</ul>
+</details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r11-section-1"><a class="link local" href="#r11-section-1" title="Algorithms Per Server"><span class="taxon">1. </span><bdi>Algorithms Per Server</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-2"><a class="link local" href="#r11-section-2" title="Leaky Bucket Algorithm"><span class="taxon">1.1. </span><bdi>Leaky Bucket Algorithm</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-3"><a class="link local" href="#r11-section-3" title="Token Bucket Algorithm"><span class="taxon">1.2. </span><bdi>Token Bucket Algorithm</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-4"><a class="link local" href="#r11-section-4" title="Fixed Window"><span class="taxon">1.3. </span><bdi>Fixed Window</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-5"><a class="link local" href="#r11-section-5" title="Sliding Window Log"><span class="taxon">1.4. </span><bdi>Sliding Window Log</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-6"><a class="link local" href="#r11-section-6" title="Sliding Window Counter"><span class="taxon">1.5. </span><bdi>Sliding Window Counter</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r11-section-7"><a class="link local" href="#r11-section-7" title="Distribution Algorithms"><span class="taxon">2. </span><bdi>Distribution Algorithms</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-8"><a class="link local" href="#r11-section-8" title="Consistent Hashing"><span class="taxon">2.1. </span><bdi>Consistent Hashing</bdi></a></li>
+    
+      <li class="toc-depth-1" data-target="r11-section-9"><a class="link local" href="#r11-section-9" title="Adya et al: Slicer Auto-Sharding for Datacenter Applications.pdf"><span class="taxon">2.2. </span><bdi>Adya et al: Slicer Auto-Sharding for Datacenter Applications.pdf</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r11-section-10"><a class="link local" href="#r11-section-10" title="Implementations"><span class="taxon">3. </span><bdi>Implementations</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">2 notes</span></h2>
+    
+    <div class="view-order js-only" role="group" aria-label="Arrange backlinks">
+      <button type="button" class="text-control" data-order="note" aria-pressed="true">By note</button>
+      <button type="button" class="text-control" data-order="phrase" aria-pressed="false">By phrase</button>
+    </div>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-aa4ab8fb-bfc1-4841-a634-a97e8642c6ce">
+        
+        <a class="source-link link local" href="/notes/aa4ab8fb-bfc1-4841-a634-a97e8642c6ce/" title="Adya et al: Slicer Auto-Sharding for Datacenter Applications" aria-label="Open Adya et al: Slicer Auto-Sharding for Datacenter Applications"><bdi>Adya et al: Slicer Auto-Sharding for Datacenter Applications</bdi></a>
+        
+        <details class="mention">
+          <summary>
+            <span class="excerpt" dir="auto"><span>papers, </span><span class="hit"><mark>load balancing</mark></span></span>
+            <span class="locator"><bdi>Adya et al: Slicer Auto-Sharding for Datacenter Applications</bdi></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/aa4ab8fb-bfc1-4841-a634-a97e8642c6ce/#ref-e1b7cc98-50da-466a-b9dd-65fbdc6d371c-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    
+      <li id="backlink-3949f1f8-3e53-499e-979a-1a1c10ec6647">
+        
+        <a class="source-link link local" href="/notes/3949f1f8-3e53-499e-979a-1a1c10ec6647/" title="DynamoDB" aria-label="Open DynamoDB"><bdi>DynamoDB</bdi></a> <span class="index-context">in <bdi>Databases</bdi></span>
+        
+        <details class="mention" data-section="r4-section-1">
+          <summary>
+            <span class="excerpt" dir="auto"><span>…on the co-resident partitions, we must find a way to maintain bursts (aka </span><span class="hit"><mark>load balancing</mark>)</span></span>
+            <span class="locator"><bdi>DynamoDB</bdi> <span class="section-name">§ 1  Partitioning</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/3949f1f8-3e53-499e-979a-1a1c10ec6647/#ref-e1b7cc98-50da-466a-b9dd-65fbdc6d371c-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

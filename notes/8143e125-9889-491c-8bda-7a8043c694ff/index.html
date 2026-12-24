@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>Scaling Memcache · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    <a class="index-link parent-link" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/#r51-section-30" title="Databases">« <bdi>Databases</bdi></a>
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>Scaling Memcache</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="8143e125-9889-491c-8bda-7a8043c694ff">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="section">
+
+<header class="document-header" tabindex="-1">
+  <h1><span class="taxon">section</span><span dir="auto">Scaling Memcache</span> <a class="slug" href="/notes/8143e125-9889-491c-8bda-7a8043c694ff/" title="8143E125-9889-491C-8BDA-7A8043C694FF" aria-label="Permanent link to Scaling Memcache">[8143e125]</a></h1>
+  <div class="metadata">Part of <a class="link local" href="/notes/4d8f680d-3043-42f2-8635-12ee3f560c8b/#r51-section-30">Databases</a></div>
+</header>
+
+<div id="note"><ul>
+<li dir="auto"><code>set</code>, <code>get</code>, <code>delete</code> operations</li>
+</ul>
+<section class="block branch" id="r8-section-1"><details open=""><summary aria-label="1. Main data structures of memcache" data-title="Main data structures of memcache" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Main data structures of memcache</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Hash table</p>
+<ul>
+<li dir="auto">Chained hash table, everything is a linked list</li>
+</ul>
+</li>
+<li dir="auto">Cache item data structure</li>
+<li dir="auto">
+<p dir="auto">Slab allocator</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Memcached Items</p>
+<ul>
+<li dir="auto">Item that holds data for a k,v pair</li>
+</ul>
+</li>
+<li dir="auto"><a class="link local" href="/notes/5a2b0672-10ae-439b-babd-7af8c0660f47/" data-mention="5a2b0672-10ae-439b-babd-7af8c0660f47" title="allocators" id="ref-5a2b0672-10ae-439b-babd-7af8c0660f47-1">allocators</a></li>
+<li dir="auto">
+<p dir="auto">A slab is a list of memory sections containing objects (pages) categories by the memroize size range they fall into</p>
+<ul>
+<li dir="auto">By default the memory is split into 42 slabs</li>
+<li dir="auto">first slab for items less than 96 bytes</li>
+<li dir="auto">second for 96-120 bytes</li>
+<li dir="auto">etc</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">LRU list</p>
+<ul>
+<li dir="auto">For evicting the oldest and least used items, LRU matches to different slabs</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-2"><details open=""><summary aria-label="2. Memcache Design" data-title="Memcache Design" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Memcache Design</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Adaptive slab allocator</p>
+<ul>
+<li dir="auto">Peroidic rebalancing of slabs</li>
+<li dir="auto">If slabs needs more memory if it is evicting a lot of items, or if an item that is evicted was being used 20% more recently than the average of the least recently used item in other slab classes</li>
+<li dir="auto">When we identify a needy slab, we free up the least recently used slab and transer it to the needy class</li>
+</ul>
+</li>
+<li dir="auto">Short lived keys are pruned using a circular buffer than removes one item every second</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-3"><details open=""><summary aria-label="3. Memcache Clustering" data-title="Memcache Clustering" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">Memcache Clustering</span></h2></header></summary><ul>
+<li dir="auto">Key load is managed by consistent hashing</li>
+<li dir="auto">although this means we need a memcached router for balancing, hence <a class="link external bare-url" href="https://github.com/facebook/mcrouter" title="https://github.com/facebook/mcrouter">github.com/facebook/mcrouter</a></li>
+<li dir="auto">MC router talks with the memcache ASCII protocol</li>
+<li dir="auto">
+<p dir="auto">Network efficiency issue: incast congestion</p>
+<ul>
+<li dir="auto">When a large number of responses to request overload a DC&#39;s cluster and rack switches, when we to rack to rack, such as broadcasting with memcache</li>
+<li dir="auto">Use a sliding window, similar to TCP</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">High load issues</p>
+<ul>
+<li dir="auto">
+<p dir="auto">Stale sets</p>
+<ul>
+<li dir="auto">When a sequence of concurrent operations get reordered</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Thundering herd</p>
+<ul>
+<li dir="auto">When multiple clients attempt to request the same thing at once</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Solution: use leases</p>
+<ul>
+<li dir="auto">We &#34;lease&#34; the key value to a client by allocating a token, to set the item, the client has to provide the token again</li>
+<li dir="auto">
+<p dir="auto">A token can be invalidated if the Memcached server receives a delete request for the key</p>
+<ul>
+<li dir="auto">Similar to load-linked and store-conditionals</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Different applications need different sizes, what do we do?</p>
+<ul>
+<li dir="auto">Different pools of memcached, such as low-churn keys and high-churn keys</li>
+<li dir="auto">
+<p dir="auto">Replication within pools to improve latency and divide the load</p>
+<ul>
+<li dir="auto">Sometimes we want to split the keyset, but other times we might just want to replicate the key set</li>
+</ul>
+</li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Small outages</p>
+<ul>
+<li dir="auto">Add &#34;gutter&#34; servers, which do not rehash the key-value items to other Memcached using consistent hashing. K/V&#39;s in the gutter pool are drained quickly</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-4"><details open=""><summary aria-label="4. Regional Level Memcache" data-title="Regional Level Memcache" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Regional Level Memcache</span></h2></header></summary><ul>
+<li dir="auto">Scaling a cluster natively makes it so that our networks start to face incast congestion</li>
+<li dir="auto">We&#39;d rather replicate clusters</li>
+<li dir="auto">But how do we invalidate when we replicate?</li>
+<li dir="auto">
+<p dir="auto">THere needs to be two ways of invalidation: either the backend DB invalidates the key on an update, or the client does</p>
+<ul>
+<li dir="auto">We can set an invalidation daemon that discovers or just broadcasts UDP to all memcached instances to invalidate</li>
+<li dir="auto">Note that the dameons batch as well</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-5"><details open=""><summary aria-label="5. Controlling replication in regional pools" data-title="Controlling replication in regional pools" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Controlling replication in regional pools</span></h2></header></summary><ul>
+<li dir="auto">How many places should keys be replicated?</li>
+<li dir="auto">Create a regional pool of memcached servers that multiple clients share, and move data between different pools as needed</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-6"><details open=""><summary aria-label="6. Bringing up new pools" data-title="Bringing up new pools" data-number="6"><header><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Bringing up new pools</span></h2></header></summary><ul>
+<li dir="auto">New pools should look at warm pools to replicate, not the DB, otherwise it threatens to overwhelm the DB</li>
+<li dir="auto">To avoid races, we hold off <code>delete</code> operations, and clients add to the new cluster instead of the old</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-7"><details open=""><summary aria-label="7. Cross Regional Memcached" data-title="Cross Regional Memcached" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Cross Regional Memcached</span></h2></header></summary><ul>
+<li dir="auto">Cross region replication is a huge pain</li>
+<li dir="auto">100-300 ms</li>
+<li dir="auto">
+<p dir="auto">How do we deal with writes from a secondary region?</p>
+<ul>
+<li dir="auto">User writes to one region, and reads from another</li>
+<li dir="auto">Set a remote marker in the local region for a specific key</li>
+<li dir="auto">Perform writes that are appended with the key and the remote marker</li>
+<li dir="auto">Delete the key in the local cluster</li>
+<li dir="auto">Eventual consistency considered acceptable in this case</li>
+</ul>
+</li>
+</ul>
+</details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r8-section-1"><a class="link local" href="#r8-section-1" title="Main data structures of memcache"><span class="taxon">1. </span><bdi>Main data structures of memcache</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-2"><a class="link local" href="#r8-section-2" title="Memcache Design"><span class="taxon">2. </span><bdi>Memcache Design</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-3"><a class="link local" href="#r8-section-3" title="Memcache Clustering"><span class="taxon">3. </span><bdi>Memcache Clustering</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-4"><a class="link local" href="#r8-section-4" title="Regional Level Memcache"><span class="taxon">4. </span><bdi>Regional Level Memcache</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-5"><a class="link local" href="#r8-section-5" title="Controlling replication in regional pools"><span class="taxon">5. </span><bdi>Controlling replication in regional pools</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-6"><a class="link local" href="#r8-section-6" title="Bringing up new pools"><span class="taxon">6. </span><bdi>Bringing up new pools</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-7"><a class="link local" href="#r8-section-7" title="Cross Regional Memcached"><span class="taxon">7. </span><bdi>Cross Regional Memcached</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script src="/static/theme.js"></script>
+  <title>docker/containers · عجفت الغور</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="/static/forester.css">
+  <link rel="stylesheet" href="/static/serif.css">
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/katex/katex.min.css">
+  <script defer src="/static/katex/katex.min.js"></script>
+  <script defer src="/static/manuscript.js"></script>
+  <script defer src="/static/concordance.js"></script>
+  <script defer src="/static/reader.js"></script>
+</head>
+<body class=" with-outline">
+<a class="skip" href="#main">Skip to notes</a>
+<header class="header">
+  
+  <nav class="nav" aria-label="Main">
+    
+    
+    <a class="index-link" href="/" title="Home (g h)">« Index</a>
+    <div class="running" aria-hidden="true">
+      <bdi>docker/containers</bdi>
+      <span id="running-section"></span>
+    </div>
+    
+    <button type="button" id="toc-open" aria-controls="toc" aria-expanded="false"><span>Contents</span><small id="current-section" aria-hidden="true"></small></button>
+    <div class="site-actions">
+      
+      <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
+    </div>
+    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+  </nav>
+</header>
+<section class="search utility" id="search" aria-label="Search notes">
+  <div class="search-line">
+    <label class="sr-only" for="query">Find a note</label>
+    <input id="query" type="search" placeholder="Find a title, passage or address…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="results" aria-describedby="search-status">
+    <button class="text-control" type="button" id="search-close" aria-label="Close search"><kbd>Esc</kbd></button>
+  </div>
+  <div class="search-caption">
+    <p id="search-status" role="status">Search titles or text, or paste an Org link</p>
+    <span aria-hidden="true">↑ ↓ select · ↵ open</span>
+  </div>
+  <ul id="results" role="listbox" aria-label="Matching notes"></ul>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
+</section>
+<section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
+  <div class="utility-heading">
+    <h2>Keyboard shortcuts</h2>
+    <button type="button" class="text-control" id="help-close" aria-label="Close keyboard shortcuts"><kbd>Esc</kbd></button>
+  </div>
+  <dl class="shortcut-list">
+    <div><dt><kbd>/</kbd> or <kbd>⌘/Ctrl K</kbd></dt><dd>Find a note</dd></div>
+    <div><dt><kbd>j</kbd> / <kbd>k</kbd></dt><dd>Next / previous section or linked note</dd></div>
+    <div><dt><kbd>h</kbd> / <kbd>l</kbd></dt><dd>Collapse or go to parent / expand or enter</dd></div>
+    <div><dt><kbd>e</kbd> or Alt-click</dt><dd>Read a linked note here</dd></div>
+    <div><dt><kbd>o</kbd></dt><dd>Open focused note on its own</dd></div>
+    <div><dt><kbd>g g</kbd> / <kbd>G</kbd></dt><dd>First / last section or linked note</dd></div>
+    <div><dt><kbd>g h</kbd> / <kbd>g a</kbd></dt><dd>Home / all notes</dd></div>
+    <div><dt><kbd>g b</kbd> / <kbd>g t</kbd></dt><dd>Backlinks / table of contents</dd></div>
+    <div><dt><kbd>t</kbd></dt><dd>Cycle System, Light, Dark</dd></div>
+    <div><dt><kbd>?</kbd> / <kbd>Esc</kbd></dt><dd>Show / close this reference</dd></div>
+  </dl>
+  <label class="shortcut-setting"><input id="single-keys" type="checkbox" checked> Enable single-key shortcuts</label>
+  <p class="utility-note">Use ↑/↓ or Ctrl N/P in search and Enter to open. Shortcuts pause while typing.</p>
+</section>
+<div class="sr-only" id="reader-status" role="status"></div>
+<main id="grid-wrapper">
+<article id="main" tabindex="-1" data-note="3a46fcc0-9538-4349-9468-608985086d3a">
+<div class="reading">
+<section class="block root-tree" id="outgoing" data-taxon="">
+
+<header class="document-header" tabindex="-1">
+  <h1><span dir="auto">docker/containers</span> <a class="slug" href="/notes/3a46fcc0-9538-4349-9468-608985086d3a/" title="3A46FCC0-9538-4349-9468-608985086D3A" aria-label="Permanent link to docker/containers">[3a46fcc0]</a></h1>
+  
+</header>
+
+<div id="note"><p class="topics" dir="auto">Filed under <a class="link local" href="/notes/0c832bad-e9a5-4b04-8a2a-851647119a10/" data-mention="0c832bad-e9a5-4b04-8a2a-851647119a10" title="computers" dir="auto">computers</a></p>
+<section class="block branch" id="r8-section-1"><details open=""><summary aria-label="1. Overview" data-title="Overview" data-number="1"><header><h2 class="tree-heading"><span class="taxon">1. </span><span class="section-title">Overview</span></h2></header></summary><ul>
+<li dir="auto">
+<p dir="auto">Build on <a class="link local" href="/notes/e00fa741-9906-4793-bc95-ac454362d138/" data-mention="e00fa741-9906-4793-bc95-ac454362d138" title="linux" id="ref-e00fa741-9906-4793-bc95-ac454362d138-1">linux</a> namespaces and cgroups</p>
+<ul>
+<li dir="auto">Namespaces segregate the system by allowing each container to have its own view of the system, via process ID&#39;s, network interfaces, etc</li>
+<li dir="auto">Control groups segregate the physical hardware between them</li>
+<li dir="auto">Capabilities splits the privleages of the root user into distinct units that can be managed</li>
+<li dir="auto"><code>seccomp</code> filters system calls made by processes to restrict kernel functionality</li>
+</ul>
+</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-2"><details open=""><summary aria-label="2. Runtimes" data-title="Runtimes" data-number="2"><header><h2 class="tree-heading"><span class="taxon">2. </span><span class="section-title">Runtimes</span></h2></header></summary><ul>
+<li dir="auto">LXC - tools, templates, and library and language bindings that use the kernel containment features directly - <a class="link external bare-url" href="https://linuxcontainers.org/" title="https://linuxcontainers.org/">linuxcontainers.org/</a></li>
+<li dir="auto"><code>libcontainer</code> - <a class="link local" href="/notes/5129b53f-6d64-4b38-8e86-77f598696a3a/" data-mention="5129b53f-6d64-4b38-8e86-77f598696a3a" title="golang" id="ref-5129b53f-6d64-4b38-8e86-77f598696a3a-1">golang</a> library created for docker that uses the kernel containment features</li>
+<li dir="auto"><code>runc</code> - portable container runtime that implements the OCI spec, cli wrapper for libcontainer</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-3"><details open=""><summary aria-label="3. High Levels" data-title="High Levels" data-number="3"><header><h2 class="tree-heading"><span class="taxon">3. </span><span class="section-title">High Levels</span></h2></header></summary><ul>
+<li dir="auto">Docker - container engine, used to use LXC but then switched to libcontainer/runc</li>
+<li dir="auto">rkt - podnative design that was built by CoreOS (no longer developed)</li>
+<li dir="auto"><code>containerd</code> - daemon that manages the complete container lifecycle, from image transfer to exec to supervision. Used by <a class="link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" data-mention="a0a37a5e-a266-46b3-8148-d7a40a5f1f78" title="kubernetes (k8s)" id="ref-a0a37a5e-a266-46b3-8148-d7a40a5f1f78-1">kubernetes (k8s)</a> and docker internally</li>
+<li dir="auto">CRI-o - lightweight container engine specifically for kube, alternative to running kube</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-4"><details open=""><summary aria-label="4. Debian" data-title="Debian" data-number="4"><header><h2 class="tree-heading"><span class="taxon">4. </span><span class="section-title">Debian</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://knowledgepill.it/posts/docker_install_upgrade/" title="https://knowledgepill.it/posts/docker_install_upgrade/">knowledgepill.it/posts/docker_install_upgrade/</a></li>
+</ul>
+</details></section><section class="block branch" id="r8-section-5"><details open=""><summary aria-label="5. Opening Docker Images" data-title="Opening Docker Images" data-number="5"><header><h2 class="tree-heading"><span class="taxon">5. </span><span class="section-title">Opening Docker Images</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/P3GLEG/Whaler" title="https://github.com/P3GLEG/Whaler">github.com/P3GLEG/Whaler</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/wagoodman/dive" title="https://github.com/wagoodman/dive">github.com/wagoodman/dive</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://www.portainer.io" title="https://www.portainer.io">www.portainer.io</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://github.com/google/Docker-Explorer" title="https://github.com/google/Docker-Explorer">github.com/google/Docker-Explorer</a></li>
+<li dir="auto"><a class="link external bare-url" href="https://theartofmachinery.com/2021/03/18/reverse_engineering_a_docker_image.html" title="https://theartofmachinery.com/2021/03/18/reverse_engineering_a_docker_image.html">theartofmachinery.com/2021/03/18/reverse_engineering_a_docker_image.html</a></li>
+</ul>
+</details></section><section class="block branch" id="r8-section-6"><header class="fold-label"><h2 class="tree-heading"><span class="taxon">6. </span><span class="section-title">Tupperware vs Borg vs Kube</span> <a class="slug" href="/notes/fb5edef0-3ec2-461e-b3ff-3d2160b27811/" title="fb5edef0-3ec2-461e-b3ff-3d2160b27811" aria-label="Open this section on its own">[fb5edef0]</a></h2></header><details open="" data-context="/notes/fb5edef0-3ec2-461e-b3ff-3d2160b27811/"><summary aria-label="6. Tupperware vs Borg vs Kube" data-title="Tupperware vs Borg vs Kube" data-number="6"></summary><ul>
+<li dir="auto">
+<p dir="auto">Twine: A Uniﬁed Cluster Management System for Shared Infrastructure</p>
+<ul>
+<li dir="auto"><a class="link external bare-url" href="https://www.usenix.org/conference/osdi20/presentation/tang" title="https://www.usenix.org/conference/osdi20/presentation/tang">www.usenix.org/conference/osdi20/presentation/tang</a></li>
+</ul>
+</li>
+<li dir="auto">
+<p dir="auto">Regional level (borg is cluster level, but presents a virtual abstract regional level API)</p>
+<ul>
+<li dir="auto">Kubernetes only bothers presenting a 4-5k &#34;cluster&#34; level</li>
+<li dir="auto">Regional level control also introduces significant risk. Rate-limiting destructive operations is a hard learned lesson that people learn many times over. Borg favors external sharding (as in each borg group is on a cluster level), whereas Tupperware shards internally into 20 per region.</li>
+</ul>
+</li>
+<li dir="auto">Most interesting part of the paper was that the compute infra is focused on one CPU 64GB ram boxes, with 4 per sled</li>
+<li dir="auto">Task control is interesting, borg and kube do this via SIGINT or SIGTERM for preemption. Task control is much more customizable, but leads to potential issues where people are not handling unplanned maintanence. Since the expectation for Borg is that you get 5 minutes to vacate a machine, even unplanned maint events are fine for most applications. Tupperware does not do this, which causes some issues with developer incentives. The hard problem (unplanned maint) should be solved first, since the simpler problem (handling maint) is a reduced form of the hard one</li>
+<li dir="auto">Host profiles are interesting, because they allow developers to have fine grained control over their machines. Borg does not offer this, mostly because the foundational teams at Google provide fleet wide improvements (e.g. hugepages). Leaving this up to the user is interesting, but definitely presents problems of stacking since some of these must be enabled on a host level and the cartesian product of configs lead to maintenance headaches.</li>
+<li dir="auto">
+<p dir="auto">The rebalancer is interesting because it iteratively moves you towards something that fits your usage profile, rather than trying to wait for the solver first. Borg will wait for the solver before actually starting your task, whereas tupperware tries to first start your job <strong>somewhere</strong>, and then move it to an appropriate place.</p>
+<ul>
+<li dir="auto">Borg keeps track of what your job historically looks like and incorporates that into the solver, rather than trying to look at it each time</li>
+</ul>
+</li>
+<li dir="auto">Entitlement fragementation seems like a huge problem with noisey neighbors and an overloaded abstraction. It&#39;s good they&#39;re changing it.</li>
+<li dir="auto">Evaluation of TCO is a little sketchy? 33% reduction one is from shard manager, 48% one is from offloading, is this a real measurement number?</li>
+<li dir="auto">Overall, like rocks, this is another FB project with quite a few knobs, which I think seems good in the moment but does not bode well for the future.</li>
+</ul>
+</details></section><section class="block branch" id="r8-section-7"><details open=""><summary aria-label="7. Borg Autopilot" data-title="Borg Autopilot" data-number="7"><header><h2 class="tree-heading"><span class="taxon">7. </span><span class="section-title">Borg Autopilot</span></h2></header></summary><ul>
+<li dir="auto"><a class="link external bare-url" href="https://dl.acm.org/doi/pdf/10.1145/3342195.3387524" title="https://dl.acm.org/doi/pdf/10.1145/3342195.3387524">dl.acm.org/doi/pdf/10.1145/3342195.3387524</a></li>
+<li dir="auto">Verticle and horiztonal autoscaling combination is the most interesting, since most fall into horizontal autoscaling</li>
+<li dir="auto">Difficulty is a programmer problem, vertical autoscaling provides for a good developer experience, since you don&#39;t especially need to do anything different or need to rearchitect your thing</li>
+<li dir="auto">Horiztonal demands that you become totally stateless, thus limiting the usage of scaling up particularly high</li>
+<li dir="auto">Borg and other schedulers are then put into a strange domain where</li>
+<li dir="auto">
+<p dir="auto">Why not cluster oversubscription?</p>
+<ul>
+<li dir="auto">Cluster oversubscription operates on a faster timescale, this needs to reduce into a different timescale</li>
+<li dir="auto">Size limits are required to respond, not to necessarily be oversbuscriped. Prod tasks can also not be oversubscribed</li>
+<li dir="auto">However, better cluster limits means that you have less slack which means that you won&#39;t have as much free batch tier</li>
+</ul>
+</li>
+</ul>
+</details></section></div></section>
+
+<div class="margin">
+<nav id="toc" aria-label="Table of contents">
+  <details open class="toc-disclosure">
+    <summary><h2>Contents</h2></summary>
+    <div class="toc-body">
+    
+    
+    <ul class="block" id="section-list">
+      <li class="toc-depth-0" data-target="r8-section-1"><a class="link local" href="#r8-section-1" title="Overview"><span class="taxon">1. </span><bdi>Overview</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-2"><a class="link local" href="#r8-section-2" title="Runtimes"><span class="taxon">2. </span><bdi>Runtimes</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-3"><a class="link local" href="#r8-section-3" title="High Levels"><span class="taxon">3. </span><bdi>High Levels</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-4"><a class="link local" href="#r8-section-4" title="Debian"><span class="taxon">4. </span><bdi>Debian</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-5"><a class="link local" href="#r8-section-5" title="Opening Docker Images"><span class="taxon">5. </span><bdi>Opening Docker Images</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-6"><a class="link local" href="#r8-section-6" title="Tupperware vs Borg vs Kube"><span class="taxon">6. </span><bdi>Tupperware vs Borg vs Kube</bdi></a></li>
+    
+      <li class="toc-depth-0" data-target="r8-section-7"><a class="link local" href="#r8-section-7" title="Borg Autopilot"><span class="taxon">7. </span><bdi>Borg Autopilot</bdi></a></li>
+    </ul>
+    
+    <p class="tree-tools js-only"><button type="button" data-action="collapse">Fold all</button></p>
+    </div>
+  </details>
+</nav>
+</div>
+
+</div>
+<footer>
+
+
+
+<section id="backlinks" tabindex="-1">
+  <div class="relation-heading">
+    <h2>Backlinks <span class="relation-count">1 note</span></h2>
+    
+  </div>
+  
+    <ul class="references">
+      <li id="backlink-a0a37a5e-a266-46b3-8148-d7a40a5f1f78">
+        
+        <a class="source-link link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/" title="kubernetes (k8s)" aria-label="Open kubernetes (k8s)"><bdi>kubernetes (k8s)</bdi></a>
+        
+        <details class="mention" data-section="r9-section-8">
+          <summary>
+            <span class="excerpt" dir="auto"><span>Cluster in </span><span class="hit"><mark>docker/containers</mark>? - github.com/loft-sh/vind?tab=readme-ov-file</span></span>
+            <span class="locator"><bdi>kubernetes (k8s)</bdi> <span class="section-name">§ 7  Local Development</span></span>
+          </summary>
+          <div class="passages">
+            <a class="passage link local" href="/notes/a0a37a5e-a266-46b3-8148-d7a40a5f1f78/#ref-3a46fcc0-9538-4349-9468-608985086d3a-1">Read full note</a>
+          </div>
+        </details>
+        
+        
+      </li>
+    </ul>
+  
+</section>
+
+
+
+
+
+
+<img class="imprint" alt="" src="/static/imprint.svg" width="38" height="38">
+<p class="generated-at sr-only">Last generated <time datetime="2026-12-24T01:05:24Z">24 Dec 2026, 01:05 UTC</time></p>
+</footer>
+</article>
+</main></body></html>
