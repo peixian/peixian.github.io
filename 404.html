@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <script src="/static/theme.js"></script>
-  <title>Note not found · عجفت الغور</title>
+  <title>Note not found · Test notes</title>
   <link rel="icon" href="/static/favicon.ico" sizes="16x16 32x32">
   <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" sizes="any">
   <link rel="stylesheet" href="/static/forester.css">
@@ -32,12 +32,10 @@
     
     
     <div class="site-actions">
-      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      
       <a class="link local" href="#search" id="search-toggle" aria-controls="search" aria-expanded="false" aria-keyshortcuts="/ Control+k Meta+k">Search</a>
-      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">System</button>
-      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</a>
     </div>
-    <a class="logo" href="/" title="Home (g h)" aria-label="عجفت الغور: home" dir="auto">عجفت الغور</a>
+    <a class="logo" href="/" title="Home (g h)" aria-label="Test notes: home" dir="auto">Test notes</a>
   </nav>
 </header>
 <section class="search utility" id="search" aria-label="Search notes">
@@ -51,7 +49,12 @@
     <span aria-hidden="true">↑ ↓ select · ↵ open</span>
   </div>
   <ul id="results" role="listbox" aria-label="Matching notes"></ul>
-  <noscript><p>Search needs JavaScript. <a class="link local" href="/all/">Browse all notes.</a></p></noscript>
+  <noscript><p>Search needs JavaScript.</p></noscript>
+  <nav class="search-tools" aria-label="Reader tools">
+      <a class="link local" href="/all/" title="All notes (g a)">All notes</a>
+      <button class="text-control js-only" id="theme-toggle" type="button" title="Change color theme (t)">Theme · System</button>
+      <a class="link local" href="#shortcuts" id="help-toggle" aria-controls="shortcuts" aria-expanded="false" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">Keyboard shortcuts</a>
+  </nav>
 </section>
 <section class="utility shortcuts" id="shortcuts" aria-label="Keyboard shortcuts" tabindex="-1">
   <div class="utility-heading">
@@ -86,7 +89,6 @@
 
 <div id="note"><p>This address is not in the collection. <a class="link local" href="#search" data-open-search>Search for the title</a> or <a class="link local" href="/all/">browse all notes</a>.</p></div></section>
 
-
 </div>
 <footer>
 
@@ -95,7 +97,10 @@
 
 
 
-<p class="generated-at">Last generated <time datetime="2026-12-23T20:45:55Z">23 Dec 2026, 20:45 UTC</time></p>
+
+
+
+<p class="generated-at sr-only">Last generated <time datetime="2026-09-13T04:00:00Z">13 Sep 2026, 04:00 UTC</time></p>
 </footer>
 </article>
 </main></body></html>

@@ -1,8 +1,10 @@
 'use strict';
 // A concordance is an index into the same public pages used for ordinary
 // transclusions. Never load a source until a reader asks to see its context.
-window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow, modifiedClick, announce }) {
+window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow, modifiedClick, announce, leave }) {
   const list = document.querySelector('.references'), entries = [];
+  const count = document.querySelector('#backlinks .relation-count');
+  const noteCount = count?.textContent;
   const controls = document.querySelectorAll('[data-order]');
   const byRow = new Map();
   const collator = new Intl.Collator(document.documentElement.lang, { sensitivity:'base', numeric:true });
@@ -23,15 +25,25 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
     if (!list || order === mode) return;
     order = mode;
     list.closest('#backlinks').dataset.order = mode;
+    if (count) count.textContent = mode === 'phrase' ? entries.length + ' passages' : noteCount;
     controls.forEach(control => control.setAttribute('aria-pressed', String(mode === control.dataset.order)));
     const sorted = entries.slice();
     if (order === 'phrase') sorted.sort((a, b) => collator.compare(a.word, b.word));
     sorted.forEach((item, i) => {
-      item.number.textContent = (i + 1) + '.';
+      const repeated = order === 'note' && sorted[i-1]?.url.pathname === item.url.pathname;
+      item.row.classList.toggle('same-source', repeated);
+      // Keep the keyboard sequence in the same order as the printed lines.
+      if (order === 'phrase') item.row.prepend(item.details);
+      else item.row.append(item.details);
       list.append(item.row);
     });
   }
-  controls.forEach(control => control.addEventListener('click', () => arrange(control.dataset.order)));
+  controls.forEach(control => control.addEventListener('click', () => {
+    const focused = document.activeElement === control;
+    arrange(control.dataset.order);
+    if (focused) document.querySelector('[data-order][aria-pressed=false]')?.focus({ preventScroll:true });
+    list.dispatchEvent(new Event('reordered'));
+  }));
 
   function context(node, hit, fromEnd = false) {
     if (!node) return null;
@@ -66,11 +78,12 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
     return line.textContent.trim() ? line : null;
   }
   function showContext(item, hit) {
-    const node = hit.closest('li,tr,p,dt,dd,figcaption,h1,h2,h3,h4,h5,h6') || hit;
+    let node = hit.closest('li,tr,p,dt,dd,figcaption,h1,h2,h3,h4,h5,h6') || hit;
+    if (node.matches('li > p:only-of-type')) node = node.parentElement;
     const parent = node.parentElement.closest('li');
     const name = context(parent)?.textContent.trim() ||
-      item.row.querySelector('.section-name')?.textContent || item.title;
-    const lines = [element('strong', '', name)];
+      item.row.querySelector('.section-name')?.textContent || 'In context';
+    const lines = [];
     const add = (n, target) => {
       if (n?.tagName !== node.tagName) return;
       const line = context(n, target, n === node.previousElementSibling);
@@ -78,9 +91,31 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
       if (target) line.className = 'cited-line';
       lines.push(line);
     };
-    add(node.previousElementSibling);
-    add(node, hit);
-    add(node.nextElementSibling);
+    // In Org an entire bullet can be the link, with the actual discussion
+    // immediately below it. Read just the first two subpoints as context.
+    const subpoints = node.matches('li') && item.summary.querySelector('.bare') &&
+      node.querySelector(':scope > :is(ul,ol)');
+    if (subpoints) {
+      add(node, hit);
+      const list = element('ul');
+      for (const child of Array.from(subpoints.children).slice(0, 2)) {
+        const line = context(child);
+        if (!line) continue;
+        const li = element('li');
+        li.append(line);
+        list.append(li);
+      }
+      if (list.childElementCount) lines.push(list);
+    } else {
+      add(node.previousElementSibling);
+      add(node, hit);
+      add(node.nextElementSibling);
+    }
+    // Unfold the saved excerpt into the passage. Switch the summary to
+    // its location only when the citing line has actually arrived.
+    if (lines.some(line => line.classList.contains('cited-line'))) {
+      item.summary.append(element('bdi', 'passage-heading', name));
+    }
     item.context.replaceChildren(...lines);
   }
   function showError(item, body) {
@@ -96,6 +131,7 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
       const number = item.row.querySelector('.section-name')?.textContent.match(/^§\s*[\d.]+/);
       item.link.textContent = number ? 'Start at ' + number[0] : 'Start at section';
     } else if (body) item.link.hash = '';
+    item.source.href = item.link.href;
     item.retry.hidden = false;
   }
   async function read(item, retry = false) {
@@ -103,7 +139,7 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
     if (item.loaded && !retry) return;
     item.context.setAttribute('aria-busy', 'true');
     item.context.textContent = 'Loading passage…';
-    item.link.href = item.url.href;
+    item.source.href = item.link.href = item.url.href;
     item.link.textContent = 'Read full note';
     item.retry.hidden = true;
     item.pending = (async () => {
@@ -129,28 +165,21 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
   }
   function remember(item, event) {
     if (modifiedClick(event)) return;
-    const { row, summary, link, number } = item;
+    const { row, summary, link, source } = item;
+    const title = event.currentTarget === source && !row.classList.contains('same-source');
     const state = {
-      order, row:row.id, top:summary.getBoundingClientRect().top, linkTop:link.getBoundingClientRect().top,
+      order, row:row.id, title, top:(title ? source : summary).getBoundingClientRect().top, linkTop:link.getBoundingClientRect().top,
       open:entries.filter(i => i.details.open).map(i => i.row.id),
     };
-    history.replaceState({ concordance:state }, '', '#' + row.id);
-    // One same-tab handoff. The destination remains a plain, copyable
-    // citation URL and needs no tracking parameter or permanent log.
-    try {
-      sessionStorage.setItem('forest-visit', JSON.stringify({
-        from:location.href, to:link.href, ordinal:parseInt(number.textContent, 10),
-        title:document.querySelector('.document-header h1 [dir]').textContent,
-      }));
-    } catch { /* The backlink fragment works without storage. */ }
+    history.replaceState({ ...history.state, departure:null, concordance:state }, '', '#' + row.id);
+    leave(event.currentTarget);
   }
   function install(row, details) {
     const summary = details.querySelector('summary');
     const link = details.querySelector('a.passage');
     const url = new URL(link.href);
-    const title = row.querySelector('.source-link').title;
-    const number = element('span', 'mention-no');
-    summary.prepend(number);
+    const source = row.querySelector('.source-link');
+    const title = source.querySelector('bdi').textContent;
     const excerpt = summary.querySelector('.excerpt');
     const word = excerpt.querySelector('mark').textContent.trim();
     const context = element('div', 'context-lines');
@@ -166,7 +195,7 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
       summary.focus({ preventScroll:true });
       summary.scrollIntoView({ block:'nearest' });
     });
-    const item = { row, title, url, word, details, summary, link, number, context, beside, retry };
+    const item = { row, source, title, url, word, details, summary, link, context, beside, retry };
     entries.push(item);
     byRow.set(row, item);
     actions.append(link, retry, beside, close);
@@ -175,6 +204,12 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
       if (details.open) read(item);
     });
     link.addEventListener('click', event => remember(item, event));
+    // The title goes straight to the occurrence. The separate disclosure
+    // reads the surrounding lines in place, without navigating or prefetching.
+    source.href = url.href;
+    source.title = summary.querySelector('.section-name')?.textContent || title;
+    source.setAttribute('aria-label', 'Go to passage in ' + title);
+    source.addEventListener('click', event => remember(item, event));
   }
   if (list) {
     // Static HTML groups a source and all of its occurrences. Give each
@@ -192,7 +227,7 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
         install(dest, details);
       });
     }
-    arrange(history.state?.concordance?.order || 'phrase');
+    arrange(history.state?.concordance?.order || 'note');
   }
   function restore(row) {
     const item = byRow.get(row);
@@ -208,8 +243,8 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
     // A long context can put the disclosure entirely above the viewport.
     // In that case preserve the visible "Read full note" line itself.
     const roof = document.querySelector('.header').offsetHeight + 12;
-    const useLink = same && saved.top < roof && saved.linkTop > 0;
-    const anchor = useLink ? item.link : item.summary;
+    const useLink = same && !saved.title && saved.top < roof && saved.linkTop > 0;
+    const anchor = same && saved.title ? item.source : useLink ? item.link : item.summary;
     const position = useLink ? saved.linkTop : saved?.top;
     anchor.focus({ preventScroll:true });
     const place = () => {
@@ -221,34 +256,6 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
     Promise.all(promises).then(() => requestAnimationFrame(place));
     return true;
   }
-  function returnLink(node, key) {
-    let visit;
-    try { visit = JSON.parse(sessionStorage.getItem('forest-visit')); } catch { /* Direct link. */ }
-    const from = visit?.to === location.href ? new URL(visit.from, location.href) : null;
-    const direct = node.matches('a[data-mention]');
-    const recorded = from?.origin === location.origin && (!direct || from.pathname === node.pathname);
-    if (!direct && !recorded) return null;
-    const a = element('a', 'link local');
-    a.id = 'return-to-reference';
-    const label = direct ? node.title || node.textContent.trim() : visit.title;
-    if (recorded) {
-      a.href = from.href;
-      a.append('« ', element('bdi', '', label), ', link ' + visit.ordinal);
-      // Only reverse a navigation we can identify. A pasted link or a new
-      // tab must never take the reader back to a different site.
-      if (document.referrer === from.origin + from.pathname + from.search && history.length > 1) {
-        a.addEventListener('click', event => {
-          if (!modifiedClick(event)) { event.preventDefault(); history.back(); }
-        });
-      }
-    } else {
-      const occurrence = Number(node.id.split('-').at(-1));
-      a.href = node.href + (occurrence > 1 ? '#cite-' + (occurrence - 1) + '-' : '#backlink-') + key;
-      a.textContent = '« ' + label;
-    }
-    return a;
-  }
-
   // Two independently scrollable leaves. A native modal keeps tab order
   // inside the spread and returns to the initiating row on Escape.
   function alongside(original) {
@@ -276,7 +283,7 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
       selected?.removeAttribute('aria-current');
       selected = choice;
       selected.setAttribute('aria-current', 'true');
-      back.textContent = '« ' + title + ', link ' + parseInt(item.number.textContent, 10);
+      back.textContent = '« ' + title;
       const name = element('div', 'spread-title');
       const open = item.link.cloneNode(true);
       open.textContent = item.title;
@@ -343,5 +350,5 @@ window.ForestConcordance = function ({ loadNote, previewBody, renderMath, narrow
     select(original, current);
   }
   narrow.addEventListener('change', () => { if (narrow.matches && spread?.open) spread.close(); });
-  return { restore, returnLink };
+  return { restore };
 };

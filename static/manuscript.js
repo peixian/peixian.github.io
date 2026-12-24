@@ -1,7 +1,7 @@
 'use strict';
 // Enhancements to the published Org body, including copies read in place.
 // Keep native text, table cells and targets as the source of truth.
-window.ForestManuscript = function ({ narrow, modifiedClick, scheduleOutline, announce }) {
+window.ForestManuscript = function ({ narrow, modifiedClick, scheduleOutline, announce, localVisit }) {
   const $ = selector => document.querySelector(selector);
   const note = $('#note'), toc = $('#toc');
   const create = (tag, className, text) => {
@@ -276,7 +276,7 @@ window.ForestManuscript = function ({ narrow, modifiedClick, scheduleOutline, an
   function jump(info, nearby, replace) {
     const top = replace && active === info ? info.top : info.call.getBoundingClientRect().top;
     if (!replace) history.replaceState({ ...history.state, returnCall:info.call.id, callTop:top }, '');
-    const state = { footnote:info.call.id, callTop:top, nearby };
+    const state = { ...localVisit(replace), footnote:info.call.id, callTop:top, nearby };
     history[replace ? 'replaceState' : 'pushState'](state, '', info.call.hash);
     show(info, state);
   }
@@ -302,7 +302,7 @@ window.ForestManuscript = function ({ narrow, modifiedClick, scheduleOutline, an
     aside.tabIndex = -1;
     aside.setAttribute('aria-label', heading);
     const copy = body.cloneNode(true);
-    copy.querySelectorAll('.inline-reference,.linked-note').forEach(n => n.remove());
+    copy.querySelectorAll('.linked-note').forEach(n => n.remove());
     copy.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
     const actions = create('div', 'footnote-returns');
     actions.append(button('« Back to ' + name, () => returnTo(info)),
@@ -323,7 +323,7 @@ window.ForestManuscript = function ({ narrow, modifiedClick, scheduleOutline, an
       return;
     }
     clear();
-    history.pushState(null, '', '#' + info.call.id);
+    history.pushState(localVisit(), '', '#' + info.call.id);
     focusCall(info.call);
   }
   function focusCall(call, top) {
